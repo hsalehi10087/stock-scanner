@@ -2049,8 +2049,12 @@
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
-  "none": "no_table",
-  "fetched": "2026-11-16"
+  "np_cur": 30331707,
+  "np_prev": 25387142,
+  "codal_pct": "۱۹",
+  "np_growth": 19.5,
+  "verified": true,
+  "fetched": "2026-11-28"
  },
  "دکوثر": {
   "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۹ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)(اصلاحیه)",
@@ -2272,7 +2276,7 @@
  "شتران3": {
   "none": "no_statement",
   "n": 0,
-  "fetched": "2026-11-21"
+  "fetched": "2026-11-28"
  },
  "وامید": {
   "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۹ ماهه منتهی به ۱۴۰۵/۰۷/۳۰ (حسابرسی نشده)",
@@ -2475,5 +2479,111 @@
   "rev_prev": 104984042,
   "rev_growth": 224.6,
   "fetched": "2026-11-25"
+ },
+ "سشرق": {
+  "title": "صورت‌های مالی تلفیقی سال مالی منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی شده)",
+  "period": "1405/06/31",
+  "consolidated": true,
+  "audited": true,
+  "np_cur": 27256010,
+  "np_prev": 13162915,
+  "codal_pct": "۱۰۷",
+  "np_growth": 107.1,
+  "verified": true,
+  "rev_cur": 69126981,
+  "rev_prev": 39007471,
+  "rev_growth": 77.2,
+  "fetched": "2026-11-28"
+ },
+ "زپارس": {
+  "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۹ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
+  "period": "1405/06/31",
+  "consolidated": false,
+  "audited": false,
+  "np_cur": 7040415,
+  "np_prev": 1308744,
+  "codal_pct": "۴۳۸",
+  "np_growth": 438,
+  "verified": true,
+  "rev_cur": 15472631,
+  "rev_prev": 7441472,
+  "rev_growth": 107.9,
+  "fetched": "2026-11-28"
+ },
+ "امین": {
+  "title": "صورت‌های مالی تلفیقی سال مالی منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
+  "period": "1405/06/31",
+  "consolidated": true,
+  "audited": false,
+  "np_cur": 19942935,
+  "np_prev": 14782457,
+  "codal_pct": "۳۵",
+  "np_growth": 34.9,
+  "verified": true,
+  "rev_cur": 36129833,
+  "rev_prev": 30999987,
+  "rev_growth": 16.5,
+  "fetched": "2026-11-28"
+ },
+ "سیمرغ": {
+  "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۹ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
+  "period": "1405/06/31",
+  "consolidated": false,
+  "audited": false,
+  "np_cur": 18766305,
+  "np_prev": 3683241,
+  "codal_pct": "۴۱۰",
+  "np_growth": 409.5,
+  "verified": true,
+  "rev_cur": 104955289,
+  "rev_prev": 38049995,
+  "rev_growth": 175.8,
+  "fetched": "2026-11-28"
+ },
+ "زمگسا": {
+  "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی شده)",
+  "period": "1405/06/31",
+  "consolidated": false,
+  "audited": true,
+  "np_cur": 3072614,
+  "np_prev": 1791709,
+  "codal_pct": "۷۱",
+  "np_growth": 71.5,
+  "verified": true,
+  "rev_cur": 13824933,
+  "rev_prev": 5618356,
+  "rev_growth": 146.1,
+  "fetched": "2026-11-28"
+ },
+ "سصوفی": {
+  "title": "اطلاعات و صورت‌های مالی میاندوره‌ای مجموعه دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی شده)",
+  "period": "1405/06/31",
+  "consolidated": false,
+  "audited": true,
+  "np_cur": 20793817,
+  "np_prev": 15894725,
+  "codal_pct": "۳۱",
+  "np_growth": 30.8,
+  "verified": true,
+  "rev_cur": 37040568,
+  "rev_prev": 27159095,
+  "rev_growth": 36.4,
+  "fetched": "2026-11-28"
+ },
+ "وساپا": {
+  "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی شده) (شرکت تجارت الکترونیک خودرو تابان)(اصلاحیه)",
+  "period": "1405/06/31",
+  "consolidated": false,
+  "audited": true,
+  "np_cur": 152475,
+  "np_prev": -358,
+  "codal_pct": "--",
+  "np_growth": null,
+  "verified": true,
+  "rev_cur": 194941,
+  "rev_prev": 633,
+  "rev_growth": 30696.4,
+  "none": "no_data",
+  "fetched": "2026-11-28"
  }
 }
