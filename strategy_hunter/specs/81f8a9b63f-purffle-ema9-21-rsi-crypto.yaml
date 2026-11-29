@@ -1,0 +1,12 @@
+id: 81f8a9b63f-purffle-ema9-21-rsi-crypto
+name: PurffleTrader EMA 9/21 + RSI crypto bot
+name_fa: ربات رمزارز PurffleTrader با تقاطع EMA 9/21 و RSI
+source: github/trading-strategy
+source_url: https://github.com/Chamanrajragu/purffle-trader
+claim: "«ربات معامله‌ی کاغذی که ۱۰۰ جفت‌ارز بایننس را اسکن می‌کند؛ تقاطع EMA 9/21 با فیلتر RSI، حد سود ‎+3%‎ و حد ضرر ‎-2%‎، بک‌تست ۲ ساله. بهترین نتیجه: EMA 9/21 چند رمزارزی با ‎+35.4%‎ سود، ‎+42.8%‎ بهتر از نگه‌داشتن بیت‌کوین»"
+claimed_return: "+35.4% in 2y (multi-coin EMA 9/21)"
+added: 2026-11-29
+status: not_testable
+asset_class: crypto
+symbols: [BTC-USD]
+reason_not_testable: "کد ربات روی کندل ۱ دقیقه‌ای کار می‌کند (KLINE_INTERVAL = 1m)؛ بازه‌ی کندل بک‌تست ‎+35.4%‎ و فهرست رمزارزها در README به‌طور قطعی خوانده نشد (احتمالاً ۴ ساعته که موتور ندارد)"

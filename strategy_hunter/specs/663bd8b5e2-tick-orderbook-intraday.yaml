@@ -1,0 +1,12 @@
+id: 663bd8b5e2-tick-orderbook-intraday
+name: Tick-level order book intraday algo
+name_fa: الگوریتم روزانه‌ی تیکی بر پایه‌ی دفتر سفارش
+source: elitetrader
+source_url: https://www.elitetrader.com/et/threads/looking-for-strategy-validators-or-partner.389592/
+claim: "«استراتژی روزانه در سطح تیک بر پایه‌ی منطق دفتر سفارش (آخرین قیمت، حجم، bid و ask)؛ ۸۰٪ برد، ‎50-80%‎ بازده سالانه، ‎8-15%‎ بیشترین افت، حدود ۱۰ فرصت در روز»"
+claimed_return: "80% win rate, 50-80% annual"
+added: 2026-11-29
+status: not_testable
+asset_class: stock
+symbols: [SPY]
+reason_not_testable: "روش تیکی و وابسته به دفتر سفارش است و قانون ورود و خروج گفته نشده؛ داده‌ی تیکی در دسترس نیست"
