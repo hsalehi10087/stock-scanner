@@ -1,14 +1,13 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "new": 0,
  "log": [
-  "Congress CapitolTrades: 16869 rows",
+  "Congress CapitolTrades: 12 rows",
   "13F: 161 events",
   "ARK: 0 events",
-  "Congress: 16 events from 16869 rows",
+  "Congress: 10 events from 12 rows",
   "House PTR: 0 new reports, 0 stock events",
-  "Insiders: 40 events",
-  "new events: 0 (total sources: 13F/ARK/Congress/Insiders)",
-  "select failed: single positional indexer is out-of-bounds"
+  "Insiders: 30 events",
+  "new events: 0 (total sources: 13F/ARK/Congress/Insiders)"
  ]
 }
