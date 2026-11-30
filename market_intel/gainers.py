@@ -27,6 +27,16 @@ FILTER_DATE = '2026-11-13'  # از این تاریخ فیلتر قیمت/حجم/
 UA = {'User-Agent': 'Mozilla/5.0 (compatible; gainers-scan/1.0)'}
 
 
+MAX_REPEAT = 3  # سهمی که برای بار سوم (یا بیشتر) سیگنال می‌شود در فهرست نمی‌آید (جهش‌وبرگشت مکرر = ناپایدار)
+
+
+def is_hidden(count, flags):
+    """معیارهای حذف از فهرست/آمار (بر پایه‌ی آمار ۴ هفته‌ی ثبت‌شده در data/gainers_forward):
+    ۱) تکرار سیگنال ≥ ۳؛ ۲) نداشتن پشتوانه‌ی نقدی (جریان نقد عملیاتی منفی یا کمتر از سود خالص).
+    سیگنال حذف‌شده در فایل تاریخچه و ثبت بازده می‌ماند؛ فقط از فهرست روزانه و پیام ردیاب بیرون می‌رود."""
+    return (count or 1) >= MAX_REPEAT or (flags or {}).get('cash') is False
+
+
 def universe():
     out = {}
     for url, sym_col in [('https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt', 'Symbol'),
@@ -153,11 +163,16 @@ def main():
     for r in rows:
         r['count'] = trk.get(r['ticker'], {}).get('count', 1)
         r['ret'] = trk.get(r['ticker'], {}).get('ret', 0.0)
+    # فهرست روزانه: ۲۵ سهم برتر که معیارهای حذف را رد نکرده‌اند
+    top = rows[:25]
+    shown = [r for r in top if not is_hidden(r['count'], r.get('qs_flags'))]
+    hidden_n = len(top) - len(shown)
     # آمار خلاصه فقط برای سیگنال‌های بعد از فعال‌شدن فیلتر (سیگنال‌های قدیمی در فایل می‌مانند ولی آمار را آلوده نمی‌کنند)
-    cur = [x for x in trk.values() if x['first_date'] >= FILTER_DATE]
+    cur = [x for x in trk.values() if x['first_date'] >= FILTER_DATE
+           and not is_hidden(x['count'], (state.get(x['ticker']) or {}).get('qs_flags'))]
     since = min((x['first_date'] for x in cur), default=FILTER_DATE)
     track_msg = T.summary_text('رشد قیمت بیش از ۱۰٪', cur, since, 'بار')
-    track_msg = '\n'.join([Q.best_line(rows), Q.LEGEND, '', track_msg]) if rows else track_msg
+    track_msg = '\n'.join([Q.best_line(shown), Q.LEGEND, '', track_msg]) if shown else track_msg
 
     try:   # ثبت بازده T+1/T+5/T+10 برای همه‌ی سیگنال‌ها (فقط ذخیره در data/gainers_forward؛ ارسالی ندارد)
         import gainers_forward as GF
@@ -166,10 +181,11 @@ def main():
         print(f'⚠️ gainers_forward: {e}', file=sys.stderr)
 
     head = [f'<b>🚀 سهام آمریکا با رشد بیش از ۱۰٪</b> — {date}',
-            f'<i>{len(rows)} سهم از {checked} سهم بررسی‌شده</i>']
-    if rows:
+            f'<i>{len(rows)} سهم از {checked} سهم بررسی‌شده'
+            + (f' — {hidden_n} سهم ناپایدار/بدون پشتوانه‌ی نقدی از جدول کنار گذاشته شد' if hidden_n else '') + '</i>']
+    if shown:
         png = os.path.join(__import__('tempfile').mkdtemp(), 'gainers.png')
-        render_png(rows[:25], png)
+        render_png(shown, png)
         more = f'\nبقیه در فایل تاریخچه‌ی ریپو ثبت شده است.' if len(rows) > 25 else ''
         ok = True
         for cid in chat_ids:
@@ -180,7 +196,7 @@ def main():
         ok = True
         for cid in chat_ids:
             ok &= S.tg_post(token, cid, 'sendMessage', data={'chat_id': cid, 'parse_mode': 'HTML',
-                                                            'text': '\n'.join(head) + '\nامروز سهمی بیش از ۱۰٪ رشد نکرد.'})
+                                                            'text': '\n'.join(head) + ('\nسهم جدیدی که معیارهای فهرست را رد کند نبود.' if rows else '\nامروز سهمی بیش از ۱۰٪ رشد نکرد.')})
     if track_msg:
         for cid in chat_ids:
             for part in S.chunks(track_msg.split('\n')):

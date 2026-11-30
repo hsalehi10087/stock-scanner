@@ -8,6 +8,7 @@
   - passes   : آیا سیگنال از فیلتر فعلی (قیمت، حجم، کیفیت ≥ ۱) رد می‌شد؟
 خروجی: data/gainers_forward/forward.csv و summary.md (آمار جدا برای فیلترشده/فیلترنشده، به تفکیک تکرار و کیفیت).
 """
+import ast
 import glob
 import os
 import sys
@@ -37,6 +38,14 @@ def load_signals(hist_dir=HIST_DIR):
     df['nth'] = df.groupby('ticker').cumcount() + 1
     qs = df['qs'] if 'qs' in df else pd.Series(0, index=df.index)
     df['passes'] = (df['price'] >= MIN_PRICE) & (df['volume'] >= MIN_VOLUME) & (qs.fillna(0) >= 1)
+    def cash(v):
+        try:
+            return ast.literal_eval(v).get('cash')
+        except Exception:
+            return None
+    df['cash'] = df['qs_flags'].map(cash) if 'qs_flags' in df else None
+    # معیارهای حذف از ۳۰ نوامبر: تکرار ≥ ۳ یا نداشتن پشتوانه‌ی نقدی (برای سنجش بعدی اثرشان)
+    df['rule_pass'] = df['passes'] & (df['nth'] < 3) & (df['cash'] != False)  # noqa: E712
     return df
 
 
@@ -68,7 +77,7 @@ def compute(signals, bars):
     for r in signals.itertuples():
         b = bars.get(r.ticker)
         rec = {'ticker': r.ticker, 'date': r.date.date(), 'nth': r.nth, 'passes': bool(r.passes),
-               'qs': getattr(r, 'qs', None), 'price': r.price, 'chg': r.chg}
+               'rule_pass': bool(r.rule_pass), 'cash': r.cash, 'qs': getattr(r, 'qs', None), 'price': r.price, 'chg': r.chg}
         if b is not None:
             idx = b.index.searchsorted(r.date)
             if idx < len(b) and b.index[idx] == r.date and idx + 1 < len(b):
@@ -108,6 +117,8 @@ def summarize(fw):
         out.append(f'## {col}')
         out += block('به تفکیک فیلتر', [('فیلترشده (قیمت≥۵، حجم، کیفیت≥۱)', fw[fw.passes][col]),
                                        ('فیلترنشده/قدیمی', fw[~fw.passes][col])])
+        out += block('با معیارهای حذف (تکرار<۳ و پشتوانه‌ی نقدی)', [('نگه‌داشته‌شده', fw[fw.rule_pass][col]),
+                                                                   ('حذف‌شده (از بین فیلترشده‌ها)', fw[fw.passes & ~fw.rule_pass][col])])
         p = fw[fw.passes]
         out += block('فیلترشده — به تفکیک چندمین سیگنال', [(f'سیگنال {n if n < 3 else "۳+"}', d[col])
                                                          for n, d in p.assign(n=p.nth.clip(upper=3)).groupby('n')])
