@@ -1,5 +1,5 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "split": "2021-05-04",
  "rules": {
   "follow_flow": {
@@ -13,16 +13,16 @@
    "test": {
     "cagr": -1.4,
     "max_dd": -10.7,
-    "sharpe": -0.38,
+    "sharpe": -0.37,
     "weeks": 290,
-    "hit": 45.5
+    "hit": 45.9
    },
    "full": {
     "cagr": -1.1,
     "max_dd": -22.4,
     "sharpe": -0.22,
     "weeks": 964,
-    "hit": 47.8
+    "hit": 47.9
    }
   },
   "follow_net": {
@@ -59,7 +59,7 @@
    "test": {
     "cagr": 0.2,
     "max_dd": -1.4,
-    "sharpe": 0.33,
+    "sharpe": 0.31,
     "weeks": 290,
     "hit": 17.9
    },
@@ -84,14 +84,14 @@
     "max_dd": -7.0,
     "sharpe": -0.15,
     "weeks": 290,
-    "hit": 47.2
+    "hit": 47.6
    },
    "full": {
     "cagr": -1.1,
     "max_dd": -22.4,
     "sharpe": -0.23,
     "weeks": 964,
-    "hit": 47.2
+    "hit": 47.3
    }
   },
   "_buy_all_vs_usd": {
@@ -105,16 +105,16 @@
    "test": {
     "cagr": -2.5,
     "max_dd": -18.9,
-    "sharpe": -0.33,
+    "sharpe": -0.34,
     "weeks": 290,
-    "hit": 46.2
+    "hit": 45.9
    },
    "full": {
     "cagr": -0.5,
     "max_dd": -34.0,
     "sharpe": -0.03,
     "weeks": 964,
-    "hit": 49.0
+    "hit": 48.9
    }
   }
  },
