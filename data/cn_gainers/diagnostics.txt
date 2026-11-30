@@ -1,7 +1,7 @@
-SSE type=1 try1 200 len=1724769
+SSE type=1 try1 200 len=1724749
 SSE type=8 try1 200 len=632144
 SZSE retry 1: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-SZSE xlsx 200 len=545111
+SZSE xlsx 200 len=545120
 tickers=5224
-priced=5224 price_gainers=1400
+priced=5223 price_gainers=1400
 qualified=13 (growth computed for 14 of 1400)
