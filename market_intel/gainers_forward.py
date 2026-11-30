@@ -123,7 +123,7 @@ def update():
     if sig.empty:
         print('gainers_forward: سیگنالی نیست')
         return None
-    bars = fetch_bars(sig['ticker'].unique(), sig['date'].min() - pd.Timedelta(days=7))
+    bars = fetch_bars(sig['ticker'].unique(), (sig['date'].min() - pd.Timedelta(days=7)).date())
     fw = compute(sig, bars)
     os.makedirs(OUT_DIR, exist_ok=True)
     fw.to_csv(os.path.join(OUT_DIR, 'forward.csv'), index=False, encoding='utf-8')
