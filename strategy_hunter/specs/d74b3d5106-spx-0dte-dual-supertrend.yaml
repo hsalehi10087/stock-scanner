@@ -1,0 +1,15 @@
+id: d74b3d5106-spx-0dte-dual-supertrend
+name: SPX 0DTE dual Supertrend
+name_fa: خرید آپشن همان‌روزه‌ی SPX با دو سوپرترند
+source: tradingview-ideas
+source_url: https://www.tradingview.com/chart/SPX/DLQhpMcn-Simple-effective-trading-strategy/
+claim: "«نرخ موفقیت حدود ۶۵٪ در این روش سوپرترند با تأیید دوگانه دیده می‌شود»"
+claimed_return: "~65% win rate"
+added: '2026-11-30'
+status: not_testable
+asset_class: option
+symbols: [SPY]
+notes: >-
+  خرید کال/پوت ATM همان‌روزه‌ی SPX روی کندل ۵ دقیقه‌ای؛ جهت با سوپرترند (10,3) و ورود/خروج با
+  سوپرترند (3,1)، حد ضرر ۳۰٪ پریمیوم، همراه با سطوح فیبوناچی و Smart Money Concepts.
+reason_not_testable: "به کندل ۵ دقیقه‌ای و داده‌ی تاریخی آپشن همان‌روزه نیاز دارد؛ سوپرترند و سطوح فیبوناچی/SMC هم در موتور نیست"
