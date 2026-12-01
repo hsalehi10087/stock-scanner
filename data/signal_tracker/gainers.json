@@ -1914,6 +1914,23 @@
 "profit": true
 }
 },
+"LAKE": {
+"count": 1,
+"events": [
+"2026-11-27"
+],
+"first_date": "2026-11-27",
+"first_price": 9.65,
+"last_date": "2026-11-27",
+"qs": 1,
+"qs_flags": {
+"analysts": false,
+"cash": false,
+"growth": false,
+"momentum": false,
+"profit": true
+}
+},
 "LASR": {
 "count": 2,
 "events": [
@@ -2908,6 +2925,23 @@
 "profit": false
 }
 },
+"SILC": {
+"count": 1,
+"events": [
+"2026-11-27"
+],
+"first_date": "2026-11-27",
+"first_price": 31.67,
+"last_date": "2026-11-27",
+"qs": 2,
+"qs_flags": {
+"analysts": true,
+"cash": false,
+"growth": true,
+"momentum": false,
+"profit": false
+}
+},
 "SITM": {
 "count": 1,
 "events": [
@@ -2954,6 +2988,23 @@
 "qs_flags": {
 "analysts": false,
 "cash": true,
+"growth": false,
+"momentum": false,
+"profit": true
+}
+},
+"SLQT": {
+"count": 1,
+"events": [
+"2026-11-27"
+],
+"first_date": "2026-11-27",
+"first_price": 7.62,
+"last_date": "2026-11-27",
+"qs": 2,
+"qs_flags": {
+"analysts": true,
+"cash": false,
 "growth": false,
 "momentum": false,
 "profit": true
@@ -3354,6 +3405,23 @@
 "growth": false,
 "momentum": false,
 "profit": true
+}
+},
+"VSAT": {
+"count": 1,
+"events": [
+"2026-11-27"
+],
+"first_date": "2026-11-27",
+"first_price": 73.82,
+"last_date": "2026-11-27",
+"qs": 1,
+"qs_flags": {
+"analysts": false,
+"cash": true,
+"growth": false,
+"momentum": false,
+"profit": false
 }
 },
 "VVV": {
