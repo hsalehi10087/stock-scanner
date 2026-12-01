@@ -1,167 +1,167 @@
 {
- "date": "2026-11-30",
- "markets": 4269,
- "candidates": 1105,
- "strong": 1,
+ "date": "2026-12-01",
+ "markets": 3568,
+ "candidates": 715,
+ "strong": 0,
  "new": 0,
  "log": [],
  "vstat": {
-  "prob70_total": 243,
-  "vol>=10k": 1,
-  "vol>=1k": 14,
-  "vol>=100": 46,
-  "event_vol>=10k": 10,
-  "max_vol": 18550.927047999998,
+  "prob70_total": 163,
+  "vol>=10k": 0,
+  "vol>=1k": 0,
+  "vol>=100": 12,
+  "event_vol>=10k": 0,
+  "max_vol": 837.74,
   "top": [
    [
-    "Will NVIDIA (NVDA) close above $140 end of November?",
-    0.96,
-    18551,
-    221233
-   ],
-   [
-    "Will Gold (XAUUSD) hit (HIGH) $3,700 in November?",
-    1.0,
-    9855,
-    391079
-   ],
-   [
-    "Will Robinhood Markets, Inc. (HOOD) hit (HIGH) $70 in November?",
-    0.78,
-    8943,
-    62874
-   ],
-   [
-    "Will Amazon.com, Inc. (AMZN) hit (HIGH) $256 in November?",
-    0.705,
-    3378,
-    75827
-   ],
-   [
-    "Will Tesla (TSLA) close above $350 end of November?",
-    0.972,
-    2266,
-    9615
-   ],
-   [
-    "Will Apple (AAPL) close above $340 end of November?",
-    0.901,
-    2085,
-    3446
-   ],
-   [
-    "Will SpaceX (SPCX) close above $110 end of November?",
-    0.999,
-    2056,
-    3058
-   ],
-   [
-    "Will Rocket Lab USA, Inc. (RKLB) hit (HIGH) $52 in November?",
-    0.795,
-    1986,
-    26496
-   ],
-   [
-    "Will Tesla (TSLA) close above $370 end of November?",
-    0.947,
-    1528,
-    9615
-   ],
-   [
-    "Will S&P 500 (SPY) hit (HIGH) $730 in November?",
-    0.8,
-    1457,
-    155447
-   ],
-   [
-    "Will Amazon (AMZN) close above $230 end of November?",
-    0.941,
-    1268,
-    2610
-   ],
-   [
-    "Will Microsoft (MSFT) close above $480 end of November?",
-    0.758,
-    1204,
-    6967
-   ],
-   [
-    "Will Tesla (TSLA) close above $380 end of November?",
-    0.955,
-    1123,
-    9615
-   ],
-   [
-    "Will Tesla (TSLA) close above $360 end of November?",
-    0.946,
-    1042,
-    9615
-   ],
-   [
-    "Will Meta (META) close above $560 end of November?",
-    0.93,
-    972,
-    5730
-   ],
-   [
-    "Will Meta (META) close above $620 end of November?",
-    0.87,
-    969,
-    5730
-   ],
-   [
-    "Will Google (GOOGL) close above $260 end of November?",
-    0.918,
-    828,
-    4385
+    "S&P 500 (SPY) closes above $725 on December 1?",
+    0.85,
+    838,
+    2284
    ],
    [
     "Will Google (GOOGL) close above $230 end of December?",
-    0.915,
+    0.967,
     800,
-    800
+    808
    ],
    [
-    "Will Amazon (AMZN) close above $250 end of November?",
-    0.745,
-    574,
-    2610
+    "Will NVIDIA (NVDA) hit (HIGH) $156 Week of November 30 2026?",
+    0.765,
+    722,
+    3623
    ],
    [
-    "Will Netflix (NFLX) close above $60 end of November?",
-    0.705,
-    523,
-    660
+    "Micron (MU) Up or Down on December 1?",
+    0.72,
+    636,
+    636
    ],
    [
-    "Will South Korea ETF (EWY) hit (HIGH) $138 in November?",
-    0.77,
-    520,
-    69288
+    "Will NVIDIA (NVDA) finish week of November 30 above $145?",
+    0.71,
+    556,
+    933
    ],
    [
-    "Will Apple (AAPL) close above $350 on November 30?",
-    0.805,
-    482,
-    676
+    "S&P 500 (SPY) closes above $720 on December 1?",
+    0.915,
+    267,
+    2284
    ],
    [
-    "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $174 in November?",
+    "Will Apple (AAPL) hit (HIGH) $360 in December?",
     0.7,
-    460,
-    85685
+    222,
+    359
    ],
    [
-    "Will Apple (AAPL) close above $300 end of November?",
-    0.965,
-    458,
-    3446
+    "Amazon (AMZN) Up or Down on December 1?",
+    0.72,
+    220,
+    220
    ],
    [
-    "S&P 500 (SPY) closes above $715 on November 30?",
-    0.91,
-    456,
-    1906
+    "Will NVIDIA (NVDA) finish week of November 30 above $140?",
+    0.83,
+    217,
+    933
+   ],
+   [
+    "Will Silver (XAGUSD) hit (HIGH) $42 in December?",
+    1.0,
+    197,
+    4959
+   ],
+   [
+    "Will Meta Platforms, Inc. (META) hit (HIGH) $640 in December?",
+    0.85,
+    160,
+    5159
+   ],
+   [
+    "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $174 in December?",
+    0.861,
+    147,
+    147
+   ],
+   [
+    "Will Robinhood Markets, Inc. (HOOD) hit (HIGH) $70 Week of November 30 2026?",
+    0.895,
+    93,
+    341
+   ],
+   [
+    "Will Alphabet Inc. (GOOGL) hit (HIGH) $280 in December?",
+    0.83,
+    90,
+    1905
+   ],
+   [
+    "Will Gold (XAUUSD) hit (HIGH) $3,600 in December?",
+    1.0,
+    80,
+    3438
+   ],
+   [
+    "Will Airbnb, Inc. (ABNB) hit (HIGH) $180 in December?",
+    0.79,
+    60,
+    60
+   ],
+   [
+    "Will Micron Technology, Inc. (MU) hit (HIGH) $720 in December?",
+    0.89,
+    55,
+    516
+   ],
+   [
+    "Will Apple (AAPL) close above $350 on December 1?",
+    0.785,
+    50,
+    110
+   ],
+   [
+    "Will Robinhood Markets, Inc. (HOOD) hit (HIGH) $70 in December?",
+    0.81,
+    41,
+    274
+   ],
+   [
+    "Will S&P 500 (SPY) hit (HIGH) $720 in December?",
+    0.953,
+    41,
+    494
+   ],
+   [
+    "Will S&P 500 (SPY) hit (HIGH) $730 in December?",
+    0.9,
+    40,
+    494
+   ],
+   [
+    "Will Meta Platforms, Inc. (META) hit (HIGH) $600 in December?",
+    0.95,
+    36,
+    5159
+   ],
+   [
+    "Will Apple (AAPL) close above $340 end of December?",
+    0.775,
+    30,
+    80
+   ],
+   [
+    "S&P 500 (SPY) closes above $705 on December 1?",
+    0.923,
+    30,
+    2284
+   ],
+   [
+    "Will Rocket Lab USA, Inc. (RKLB) hit (HIGH) $52 in December?",
+    0.885,
+    25,
+    25
    ]
   ]
  },
@@ -173,59 +173,59 @@
   "Will NVIDIA (NVDA) have the biggest single-day move of the Mag 7 in 2026?",
   "Will Meta (META) have the biggest single-day move of the Mag 7 in 2026?",
   "Will Tesla (TSLA) have the biggest single-day move of the Mag 7 in 2026?",
-  "Will Apple (AAPL) hit (LOW) $320 in November?",
-  "Will Apple (AAPL) hit (LOW) $312 in November?",
-  "Will Apple (AAPL) hit (LOW) $304 in November?",
-  "Will Apple (AAPL) hit (LOW) $296 in November?",
-  "Will Apple (AAPL) hit (LOW) $288 in November?",
-  "Will Apple (AAPL) hit (LOW) $336 in November?",
-  "Will Apple (AAPL) hit (LOW) $328 in November?",
-  "Will Apple (AAPL) hit (LOW) $344 in November?",
-  "Will Apple (AAPL) hit (LOW) $352 in November?",
-  "Will Microsoft Corporation (MSFT) hit (LOW) $465 in November?",
-  "Will Microsoft Corporation (MSFT) hit (LOW) $450 in November?",
-  "Will Microsoft Corporation (MSFT) hit (LOW) $435 in November?",
-  "Will Microsoft Corporation (MSFT) hit (LOW) $420 in November?",
-  "Will Microsoft Corporation (MSFT) hit (LOW) $405 in November?",
-  "Will Microsoft Corporation (MSFT) hit (LOW) $480 in November?",
-  "Will Amazon.com, Inc. (AMZN) hit (LOW) $232 in November?",
-  "Will Amazon.com, Inc. (AMZN) hit (LOW) $224 in November?",
-  "Will Amazon.com, Inc. (AMZN) hit (LOW) $216 in November?",
-  "Will Amazon.com, Inc. (AMZN) hit (LOW) $208 in November?",
-  "Will Amazon.com, Inc. (AMZN) hit (LOW) $200 in November?",
-  "Will Amazon.com, Inc. (AMZN) hit (LOW) $240 in November?",
-  "Will Amazon.com, Inc. (AMZN) hit (LOW) $248 in November?",
-  "Will Alphabet Inc. (GOOGL) hit (LOW) $260 in November?",
-  "Will Alphabet Inc. (GOOGL) hit (LOW) $250 in November?",
-  "Will Alphabet Inc. (GOOGL) hit (LOW) $240 in November?",
-  "Will Alphabet Inc. (GOOGL) hit (LOW) $230 in November?",
-  "Will Alphabet Inc. (GOOGL) hit (LOW) $220 in November?",
-  "Will Alphabet Inc. (GOOGL) hit (LOW) $270 in November?",
-  "Will Meta Platforms, Inc. (META) hit (LOW) $540 in November?",
-  "Will Meta Platforms, Inc. (META) hit (LOW) $520 in November?",
-  "Will Meta Platforms, Inc. (META) hit (LOW) $500 in November?",
-  "Will Meta Platforms, Inc. (META) hit (LOW) $480 in November?",
-  "Will Meta Platforms, Inc. (META) hit (LOW) $460 in November?",
-  "Will Meta Platforms, Inc. (META) hit (LOW) $560 in November?",
-  "Will Meta Platforms, Inc. (META) hit (LOW) $580 in November?",
-  "Will Meta Platforms, Inc. (META) hit (LOW) $600 in November?",
-  "Will Meta Platforms, Inc. (META) hit (LOW) $620 in November?",
-  "Will Tesla, Inc. (TSLA) hit (LOW) $330 in November?",
-  "Will Tesla, Inc. (TSLA) hit (LOW) $315 in November?",
-  "Will Tesla, Inc. (TSLA) hit (LOW) $300 in November?",
-  "Will Tesla, Inc. (TSLA) hit (LOW) $285 in November?",
-  "Will Tesla, Inc. (TSLA) hit (LOW) $270 in November?",
-  "Will Tesla, Inc. (TSLA) hit (LOW) $255 in November?",
-  "Will Tesla, Inc. (TSLA) hit (LOW) $345 in November?",
-  "Will Tesla, Inc. (TSLA) hit (LOW) $360 in November?",
-  "Will Tesla, Inc. (TSLA) hit (LOW) $375 in November?",
-  "Will Tesla, Inc. (TSLA) hit (LOW) $390 in November?",
-  "Will NVIDIA (NVDA) hit (LOW) $120 in November?",
-  "Will NVIDIA (NVDA) hit (LOW) $112 in November?",
-  "Will NVIDIA (NVDA) hit (LOW) $104 in November?",
-  "Will NVIDIA (NVDA) hit (LOW) $96 in November?",
-  "Will NVIDIA (NVDA) hit (LOW) $88 in November?",
-  "Will NVIDIA (NVDA) hit (LOW) $128 in November?"
+  "Will Amazon.com, Inc. (AMZN) hit (LOW) $256 in November?",
+  "Will Airbnb, Inc. (ABNB) hit (LOW) $176 in November?",
+  "Will Coinbase Global, Inc. (COIN) hit (LOW) $90 in November?",
+  "Will Coinbase Global, Inc. (COIN) hit (LOW) $85 in November?",
+  "Will Coinbase Global, Inc. (COIN) hit (LOW) $95 in November?",
+  "Will Coinbase Global, Inc. (COIN) hit (LOW) $100 Week of November 23 2026?",
+  "Will Apple (AAPL) hit (LOW) $352 in December?",
+  "Will Apple (AAPL) hit (LOW) $344 in December?",
+  "Will Apple (AAPL) hit (LOW) $336 in December?",
+  "Will Apple (AAPL) hit (LOW) $328 in December?",
+  "Will Apple (AAPL) hit (LOW) $320 in December?",
+  "Will Apple (AAPL) hit (LOW) $312 in December?",
+  "Will Apple (AAPL) hit (LOW) $304 in December?",
+  "Will Microsoft Corporation (MSFT) hit (LOW) $480 in December?",
+  "Will Microsoft Corporation (MSFT) hit (LOW) $465 in December?",
+  "Will Microsoft Corporation (MSFT) hit (LOW) $450 in December?",
+  "Will Microsoft Corporation (MSFT) hit (LOW) $435 in December?",
+  "Will Microsoft Corporation (MSFT) hit (LOW) $420 in December?",
+  "Will Microsoft Corporation (MSFT) hit (LOW) $405 in December?",
+  "Will Microsoft Corporation (MSFT) hit (LOW) $390 in December?",
+  "Will Amazon.com, Inc. (AMZN) hit (LOW) $248 in December?",
+  "Will Amazon.com, Inc. (AMZN) hit (LOW) $240 in December?",
+  "Will Amazon.com, Inc. (AMZN) hit (LOW) $232 in December?",
+  "Will Amazon.com, Inc. (AMZN) hit (LOW) $224 in December?",
+  "Will Amazon.com, Inc. (AMZN) hit (LOW) $216 in December?",
+  "Will Amazon.com, Inc. (AMZN) hit (LOW) $208 in December?",
+  "Will Amazon.com, Inc. (AMZN) hit (LOW) $200 in December?",
+  "Will Alphabet Inc. (GOOGL) hit (LOW) $270 in December?",
+  "Will Alphabet Inc. (GOOGL) hit (LOW) $260 in December?",
+  "Will Alphabet Inc. (GOOGL) hit (LOW) $250 in December?",
+  "Will Alphabet Inc. (GOOGL) hit (LOW) $240 in December?",
+  "Will Alphabet Inc. (GOOGL) hit (LOW) $230 in December?",
+  "Will Alphabet Inc. (GOOGL) hit (LOW) $220 in December?",
+  "Will Alphabet Inc. (GOOGL) hit (LOW) $210 in December?",
+  "Will Meta Platforms, Inc. (META) hit (LOW) $580 in December?",
+  "Will Meta Platforms, Inc. (META) hit (LOW) $560 in December?",
+  "Will Meta Platforms, Inc. (META) hit (LOW) $540 in December?",
+  "Will Meta Platforms, Inc. (META) hit (LOW) $520 in December?",
+  "Will Meta Platforms, Inc. (META) hit (LOW) $500 in December?",
+  "Will Meta Platforms, Inc. (META) hit (LOW) $480 in December?",
+  "Will Meta Platforms, Inc. (META) hit (LOW) $460 in December?",
+  "Will Tesla, Inc. (TSLA) hit (LOW) $375 in December?",
+  "Will Tesla, Inc. (TSLA) hit (LOW) $360 in December?",
+  "Will Tesla, Inc. (TSLA) hit (LOW) $345 in December?",
+  "Will Tesla, Inc. (TSLA) hit (LOW) $330 in December?",
+  "Will Tesla, Inc. (TSLA) hit (LOW) $315 in December?",
+  "Will Tesla, Inc. (TSLA) hit (LOW) $300 in December?",
+  "Will Tesla, Inc. (TSLA) hit (LOW) $285 in December?",
+  "Will NVIDIA (NVDA) hit (LOW) $152 in December?",
+  "Will NVIDIA (NVDA) hit (LOW) $144 in December?",
+  "Will NVIDIA (NVDA) hit (LOW) $136 in December?",
+  "Will NVIDIA (NVDA) hit (LOW) $128 in December?",
+  "Will NVIDIA (NVDA) hit (LOW) $120 in December?"
  ],
  "candidate_sample": [
   [
@@ -234,399 +234,399 @@
    21
   ],
   [
-   "Will Apple (AAPL) hit (HIGH) $400 in November?",
-   0.003,
-   2070
-  ],
-  [
-   "Will Apple (AAPL) hit (HIGH) $392 in November?",
-   0.005,
-   1796
-  ],
-  [
-   "Will Apple (AAPL) hit (HIGH) $384 in November?",
-   0.013,
-   597
-  ],
-  [
-   "Will Apple (AAPL) hit (HIGH) $376 in November?",
-   0.018,
-   17767
-  ],
-  [
-   "Will Apple (AAPL) hit (HIGH) $368 in November?",
-   0.225,
-   1947
-  ],
-  [
    "Will Apple (AAPL) hit (HIGH) $360 in November?",
-   0.615,
-   7906
-  ],
-  [
-   "Will Microsoft Corporation (MSFT) hit (HIGH) $615 in November?",
-   0.014,
-   621
-  ],
-  [
-   "Will Microsoft Corporation (MSFT) hit (HIGH) $600 in November?",
-   0.005,
-   857
-  ],
-  [
-   "Will Microsoft Corporation (MSFT) hit (HIGH) $585 in November?",
-   0.001,
-   6675
-  ],
-  [
-   "Will Microsoft Corporation (MSFT) hit (HIGH) $570 in November?",
-   0.058,
-   2710
-  ],
-  [
-   "Will Microsoft Corporation (MSFT) hit (HIGH) $630 in November?",
-   0.005,
-   411
-  ],
-  [
-   "Will Microsoft Corporation (MSFT) hit (HIGH) $555 in November?",
-   0.013,
-   936
-  ],
-  [
-   "Will Microsoft Corporation (MSFT) hit (HIGH) $540 in November?",
-   0.069,
-   1334
-  ],
-  [
-   "Will Microsoft Corporation (MSFT) hit (HIGH) $525 in November?",
-   0.057,
-   1499
-  ],
-  [
-   "Will Microsoft Corporation (MSFT) hit (HIGH) $510 in November?",
-   0.475,
-   6944
-  ],
-  [
-   "Will Microsoft Corporation (MSFT) hit (HIGH) $495 in November?",
-   0.6,
-   68
-  ],
-  [
-   "Will Amazon.com, Inc. (AMZN) hit (HIGH) $304 in November?",
-   0.028,
-   1498
-  ],
-  [
-   "Will Amazon.com, Inc. (AMZN) hit (HIGH) $296 in November?",
-   0.014,
-   7972
-  ],
-  [
-   "Will Amazon.com, Inc. (AMZN) hit (HIGH) $288 in November?",
-   0.026,
-   371
-  ],
-  [
-   "Will Amazon.com, Inc. (AMZN) hit (HIGH) $280 in November?",
-   0.021,
-   1620
-  ],
-  [
-   "Will Amazon.com, Inc. (AMZN) hit (HIGH) $312 in November?",
-   0.412,
-   201
-  ],
-  [
-   "Will Amazon.com, Inc. (AMZN) hit (HIGH) $272 in November?",
-   0.45,
-   439
+   0.345,
+   8698
   ],
   [
    "Will Amazon.com, Inc. (AMZN) hit (HIGH) $264 in November?",
-   0.57,
-   4589
-  ],
-  [
-   "Will Amazon.com, Inc. (AMZN) hit (HIGH) $256 in November?",
-   0.705,
-   3378
-  ],
-  [
-   "Will Alphabet Inc. (GOOGL) hit (HIGH) $390 in November?",
-   0.002,
-   776
-  ],
-  [
-   "Will Alphabet Inc. (GOOGL) hit (HIGH) $380 in November?",
-   0.015,
-   11691
-  ],
-  [
-   "Will Alphabet Inc. (GOOGL) hit (HIGH) $370 in November?",
-   0.013,
-   893
-  ],
-  [
-   "Will Alphabet Inc. (GOOGL) hit (HIGH) $360 in November?",
-   0.014,
-   1983
-  ],
-  [
-   "Will Alphabet Inc. (GOOGL) hit (HIGH) $350 in November?",
-   0.011,
-   644
-  ],
-  [
-   "Will Alphabet Inc. (GOOGL) hit (HIGH) $340 in November?",
-   0.011,
-   1532
-  ],
-  [
-   "Will Alphabet Inc. (GOOGL) hit (HIGH) $330 in November?",
-   0.06,
-   1099
-  ],
-  [
-   "Will Alphabet Inc. (GOOGL) hit (HIGH) $310 in November?",
-   0.029,
-   773
-  ],
-  [
-   "Will Alphabet Inc. (GOOGL) hit (HIGH) $320 in November?",
-   0.027,
-   830
-  ],
-  [
-   "Will Alphabet Inc. (GOOGL) hit (HIGH) $300 in November?",
-   0.021,
-   637
-  ],
-  [
-   "Will Alphabet Inc. (GOOGL) hit (HIGH) $290 in November?",
-   0.255,
-   2297
-  ],
-  [
-   "Will Alphabet Inc. (GOOGL) hit (HIGH) $280 in November?",
-   0.51,
-   3553
-  ],
-  [
-   "Will Meta Platforms, Inc. (META) hit (HIGH) $780 in November?",
-   0.006,
-   558
-  ],
-  [
-   "Will Meta Platforms, Inc. (META) hit (HIGH) $760 in November?",
-   0.001,
-   3782
-  ],
-  [
-   "Will Meta Platforms, Inc. (META) hit (HIGH) $740 in November?",
-   0.002,
-   4891
-  ],
-  [
-   "Will Meta Platforms, Inc. (META) hit (HIGH) $720 in November?",
-   0.024,
-   14442
-  ],
-  [
-   "Will Meta Platforms, Inc. (META) hit (HIGH) $700 in November?",
-   0.041,
-   1275
-  ],
-  [
-   "Will Meta Platforms, Inc. (META) hit (HIGH) $680 in November?",
-   0.034,
-   1097
-  ],
-  [
-   "Will Meta Platforms, Inc. (META) hit (HIGH) $660 in November?",
-   0.335,
-   5490
+   0.338,
+   5426
   ],
   [
    "Will Meta Platforms, Inc. (META) hit (HIGH) $640 in November?",
-   0.59,
-   2535
+   0.345,
+   0
   ],
   [
-   "Will Tesla, Inc. (TSLA) hit (HIGH) $465 in November?",
-   0.013,
-   3139
+   "Will Airbnb, Inc. (ABNB) hit (HIGH) $188 in November?",
+   0.34,
+   0
   ],
   [
-   "Will Tesla, Inc. (TSLA) hit (HIGH) $450 in November?",
-   0.018,
-   2569
+   "Will Robinhood Markets, Inc. (HOOD) hit (HIGH) $70 in November?",
+   0.2,
+   11666
   ],
   [
-   "Will Tesla, Inc. (TSLA) hit (HIGH) $435 in November?",
-   0.013,
-   1481
+   "Will Micron Technology, Inc. (MU) hit (HIGH) $720 in November?",
+   0.184,
+   4834
   ],
   [
-   "Will Tesla, Inc. (TSLA) hit (HIGH) $420 in November?",
-   0.206,
-   5001
+   "Will SpaceX (SPCX) hit (HIGH) $140 in November?",
+   0.151,
+   7799
   ],
   [
-   "Will Tesla, Inc. (TSLA) hit (HIGH) $480 in November?",
-   0.002,
-   1051
+   "Will South Korea ETF (EWY) hit (HIGH) $166 in November?",
+   0.317,
+   1055
   ],
   [
-   "Will Tesla, Inc. (TSLA) hit (HIGH) $495 in November?",
-   0.005,
-   1358
+   "Will South Korea ETF (EWY) hit (HIGH) $146 in November?",
+   0.345,
+   3344
   ],
   [
-   "Will Tesla, Inc. (TSLA) hit (HIGH) $405 in November?",
-   0.515,
-   7091
+   "Will South Korea ETF (EWY) hit (HIGH) $148 in November?",
+   0.31,
+   5135
   ],
   [
-   "Will NVIDIA (NVDA) hit (HIGH) $264 in November?",
-   0.006,
-   1448
+   "Will Meta (META) close above $590 on November 24?",
+   0.004,
+   1836
   ],
   [
-   "Will NVIDIA (NVDA) hit (HIGH) $256 in November?",
-   0.005,
-   6467
+   "Will Apple (AAPL) hit (HIGH) $408 in December?",
+   0.102,
+   0
   ],
   [
-   "Will NVIDIA (NVDA) hit (HIGH) $248 in November?",
-   0.002,
-   1464
+   "Will Apple (AAPL) hit (HIGH) $400 in December?",
+   0.06,
+   0
   ],
   [
-   "Will NVIDIA (NVDA) hit (HIGH) $240 in November?",
-   0.002,
-   11886
+   "Will Apple (AAPL) hit (HIGH) $392 in December?",
+   0.445,
+   0
   ],
   [
-   "Will NVIDIA (NVDA) hit (HIGH) $232 in November?",
-   0.006,
-   2070
+   "Will Apple (AAPL) hit (HIGH) $384 in December?",
+   0.435,
+   0
   ],
   [
-   "Will NVIDIA (NVDA) hit (HIGH) $224 in November?",
-   0.002,
-   7739
+   "Will Apple (AAPL) hit (HIGH) $376 in December?",
+   0.475,
+   0
   ],
   [
-   "Will NVIDIA (NVDA) hit (HIGH) $216 in November?",
-   0.006,
-   24751
+   "Will Apple (AAPL) hit (HIGH) $368 in December?",
+   0.485,
+   0
   ],
   [
-   "Will NVIDIA (NVDA) hit (HIGH) $208 in November?",
-   0.006,
-   33357
+   "Will Apple (AAPL) hit (HIGH) $360 in December?",
+   0.7,
+   222
   ],
   [
-   "Will NVIDIA (NVDA) hit (HIGH) $200 in November?",
-   0.005,
-   51987
+   "Will Microsoft Corporation (MSFT) hit (HIGH) $585 in December?",
+   0.05,
+   0
   ],
   [
-   "Will NVIDIA (NVDA) hit (HIGH) $192 in November?",
-   0.006,
-   26934
+   "Will Microsoft Corporation (MSFT) hit (HIGH) $570 in December?",
+   0.09,
+   0
   ],
   [
-   "Will NVIDIA (NVDA) hit (HIGH) $184 in November?",
-   0.019,
-   18789
+   "Will Microsoft Corporation (MSFT) hit (HIGH) $555 in December?",
+   0.305,
+   0
   ],
   [
-   "Will NVIDIA (NVDA) hit (HIGH) $176 in November?",
-   0.034,
-   23282
+   "Will Microsoft Corporation (MSFT) hit (HIGH) $540 in December?",
+   0.27,
+   0
   ],
   [
-   "Will NVIDIA (NVDA) hit (HIGH) $168 in November?",
-   0.058,
-   12953
+   "Will Microsoft Corporation (MSFT) hit (HIGH) $525 in December?",
+   0.415,
+   0
   ],
   [
-   "Will NVIDIA (NVDA) hit (HIGH) $160 in November?",
-   0.225,
-   9332
+   "Will Microsoft Corporation (MSFT) hit (HIGH) $510 in December?",
+   0.58,
+   0
   ],
   [
-   "Will NVIDIA (NVDA) hit (HIGH) $152 in November?",
-   0.55,
+   "Will Microsoft Corporation (MSFT) hit (HIGH) $495 in December?",
+   0.925,
+   21
+  ],
+  [
+   "Will Amazon.com, Inc. (AMZN) hit (HIGH) $304 in December?",
+   0.095,
+   21
+  ],
+  [
+   "Will Amazon.com, Inc. (AMZN) hit (HIGH) $296 in December?",
+   0.21,
    5
   ],
   [
-   "Will Netflix, Inc. (NFLX) hit (HIGH) $100 in November?",
-   0.002,
-   538
+   "Will Amazon.com, Inc. (AMZN) hit (HIGH) $288 in December?",
+   0.305,
+   0
   ],
   [
-   "Will Netflix, Inc. (NFLX) hit (HIGH) $95 in November?",
-   0.005,
-   592
+   "Will Amazon.com, Inc. (AMZN) hit (HIGH) $280 in December?",
+   0.46,
+   32
   ],
   [
-   "Will Netflix, Inc. (NFLX) hit (HIGH) $90 in November?",
-   0.011,
-   303
+   "Will Amazon.com, Inc. (AMZN) hit (HIGH) $272 in December?",
+   0.645,
+   0
   ],
   [
-   "Will Netflix, Inc. (NFLX) hit (HIGH) $85 in November?",
-   0.024,
-   220
+   "Will Amazon.com, Inc. (AMZN) hit (HIGH) $264 in December?",
+   0.765,
+   0
   ],
   [
-   "Will Netflix, Inc. (NFLX) hit (HIGH) $80 in November?",
-   0.013,
-   804
+   "Will Amazon.com, Inc. (AMZN) hit (HIGH) $256 in December?",
+   0.715,
+   0
   ],
   [
-   "Will Netflix, Inc. (NFLX) hit (HIGH) $75 in November?",
-   0.003,
-   6942
+   "Will Alphabet Inc. (GOOGL) hit (HIGH) $340 in December?",
+   0.215,
+   0
   ],
   [
-   "Will Netflix, Inc. (NFLX) hit (HIGH) $70 in November?",
-   0.029,
-   3438
+   "Will Alphabet Inc. (GOOGL) hit (HIGH) $330 in December?",
+   0.31,
+   0
   ],
   [
-   "Will Netflix, Inc. (NFLX) hit (HIGH) $65 in November?",
-   0.05,
-   341
+   "Will Alphabet Inc. (GOOGL) hit (HIGH) $320 in December?",
+   0.425,
+   0
   ],
   [
-   "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $234 in November?",
-   0.014,
-   580
+   "Will Alphabet Inc. (GOOGL) hit (HIGH) $310 in December?",
+   0.59,
+   0
   ],
   [
-   "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $228 in November?",
-   0.011,
-   2043
+   "Will Alphabet Inc. (GOOGL) hit (HIGH) $300 in December?",
+   0.735,
+   5
   ],
   [
-   "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $222 in November?",
-   0.005,
-   482
+   "Will Alphabet Inc. (GOOGL) hit (HIGH) $290 in December?",
+   0.84,
+   20
   ],
   [
-   "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $216 in November?",
-   0.009,
-   3319
+   "Will Alphabet Inc. (GOOGL) hit (HIGH) $280 in December?",
+   0.83,
+   90
   ],
   [
-   "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $210 in November?",
-   0.002,
-   2496
+   "Will Alphabet Inc. (GOOGL) hit (HIGH) $350 in December?",
+   0.505,
+   0
+  ],
+  [
+   "Will Meta Platforms, Inc. (META) hit (HIGH) $720 in December?",
+   0.28,
+   7
+  ],
+  [
+   "Will Meta Platforms, Inc. (META) hit (HIGH) $700 in December?",
+   0.34,
+   60
+  ],
+  [
+   "Will Meta Platforms, Inc. (META) hit (HIGH) $680 in December?",
+   0.58,
+   0
+  ],
+  [
+   "Will Meta Platforms, Inc. (META) hit (HIGH) $660 in December?",
+   0.75,
+   0
+  ],
+  [
+   "Will Meta Platforms, Inc. (META) hit (HIGH) $640 in December?",
+   0.85,
+   160
+  ],
+  [
+   "Will Meta Platforms, Inc. (META) hit (HIGH) $620 in December?",
+   0.8,
+   11
+  ],
+  [
+   "Will Meta Platforms, Inc. (META) hit (HIGH) $600 in December?",
+   0.95,
+   36
+  ],
+  [
+   "Will Meta Platforms, Inc. (META) hit (HIGH) $740 in December?",
+   0.2,
+   7
+  ],
+  [
+   "Will Tesla, Inc. (TSLA) hit (HIGH) $480 in December?",
+   0.18,
+   0
+  ],
+  [
+   "Will Tesla, Inc. (TSLA) hit (HIGH) $465 in December?",
+   0.365,
+   0
+  ],
+  [
+   "Will Tesla, Inc. (TSLA) hit (HIGH) $450 in December?",
+   0.51,
+   0
+  ],
+  [
+   "Will Tesla, Inc. (TSLA) hit (HIGH) $435 in December?",
+   0.655,
+   10
+  ],
+  [
+   "Will Tesla, Inc. (TSLA) hit (HIGH) $420 in December?",
+   0.85,
+   20
+  ],
+  [
+   "Will Tesla, Inc. (TSLA) hit (HIGH) $405 in December?",
+   0.698,
+   25
+  ],
+  [
+   "Will Tesla, Inc. (TSLA) hit (HIGH) $390 in December?",
+   0.698,
+   0
+  ],
+  [
+   "Will Tesla, Inc. (TSLA) hit (HIGH) $495 in December?",
+   0.115,
+   0
+  ],
+  [
+   "Will NVIDIA (NVDA) hit (HIGH) $208 in December?",
+   0.095,
+   188
+  ],
+  [
+   "Will NVIDIA (NVDA) hit (HIGH) $200 in December?",
+   0.15,
+   40
+  ],
+  [
+   "Will NVIDIA (NVDA) hit (HIGH) $192 in December?",
+   0.21,
+   551
+  ],
+  [
+   "Will NVIDIA (NVDA) hit (HIGH) $184 in December?",
+   0.335,
+   0
+  ],
+  [
+   "Will NVIDIA (NVDA) hit (HIGH) $176 in December?",
+   0.405,
+   0
+  ],
+  [
+   "Will NVIDIA (NVDA) hit (HIGH) $168 in December?",
+   0.255,
+   10
+  ],
+  [
+   "Will NVIDIA (NVDA) hit (HIGH) $160 in December?",
+   0.73,
+   0
+  ],
+  [
+   "Will Netflix, Inc. (NFLX) hit (HIGH) $90 in December?",
+   0.4,
+   0
+  ],
+  [
+   "Will Netflix, Inc. (NFLX) hit (HIGH) $85 in December?",
+   0.505,
+   0
+  ],
+  [
+   "Will Netflix, Inc. (NFLX) hit (HIGH) $80 in December?",
+   0.375,
+   0
+  ],
+  [
+   "Will Netflix, Inc. (NFLX) hit (HIGH) $75 in December?",
+   0.505,
+   0
+  ],
+  [
+   "Will Netflix, Inc. (NFLX) hit (HIGH) $70 in December?",
+   0.24,
+   0
+  ],
+  [
+   "Will Netflix, Inc. (NFLX) hit (HIGH) $65 in December?",
+   0.545,
+   0
+  ],
+  [
+   "Will Netflix, Inc. (NFLX) hit (HIGH) $60 in December?",
+   0.59,
+   0
+  ],
+  [
+   "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $198 in December?",
+   0.285,
+   0
+  ],
+  [
+   "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $192 in December?",
+   0.58,
+   0
+  ],
+  [
+   "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $186 in December?",
+   0.51,
+   0
+  ],
+  [
+   "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $180 in December?",
+   0.625,
+   0
+  ],
+  [
+   "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $174 in December?",
+   0.861,
+   147
+  ],
+  [
+   "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $168 in December?",
+   0.84,
+   0
+  ],
+  [
+   "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $162 in December?",
+   0.86,
+   0
+  ],
+  [
+   "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $204 in December?",
+   0.225,
+   0
+  ],
+  [
+   "Will Opendoor Technologies Inc. (OPEN) hit (HIGH) $4.50 in December?",
+   0.5,
+   0
   ]
  ]
 }
