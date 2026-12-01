@@ -411,6 +411,23 @@
 "profit": true
 }
 },
+"CPAC": {
+"count": 1,
+"events": [
+"2026-11-30"
+],
+"first_date": "2026-11-30",
+"first_price": 9.88,
+"last_date": "2026-11-30",
+"qs": 4,
+"qs_flags": {
+"analysts": true,
+"cash": true,
+"growth": true,
+"momentum": false,
+"profit": true
+}
+},
 "CRDO": {
 "count": 1,
 "events": [
@@ -761,6 +778,23 @@
 "profit": true
 }
 },
+"IPXGU": {
+"count": 1,
+"events": [
+"2026-11-30"
+],
+"first_date": "2026-11-30",
+"first_price": 7.5,
+"last_date": "2026-11-30",
+"qs": 0,
+"qs_flags": {
+"analysts": null,
+"cash": null,
+"growth": false,
+"momentum": null,
+"profit": null
+}
+},
 "IREN": {
 "count": 1,
 "events": [
@@ -873,6 +907,23 @@
 "profit": false
 }
 },
+"MPU": {
+"count": 1,
+"events": [
+"2026-11-30"
+],
+"first_date": "2026-11-30",
+"first_price": 6.41,
+"last_date": "2026-11-30",
+"qs": 1,
+"qs_flags": {
+"analysts": false,
+"cash": false,
+"growth": false,
+"momentum": false,
+"profit": true
+}
+},
 "MRAM": {
 "count": 1,
 "events": [
@@ -942,14 +993,15 @@
 }
 },
 "NCT": {
-"count": 2,
+"count": 3,
 "events": [
 "2026-11-19",
-"2026-11-18"
+"2026-11-18",
+"2026-11-30"
 ],
 "first_date": "2026-11-19",
 "first_price": 5.71,
-"last_date": "2026-11-18"
+"last_date": "2026-11-30"
 },
 "NMAX": {
 "count": 1,
@@ -1030,13 +1082,14 @@
 }
 },
 "OTLY": {
-"count": 1,
+"count": 2,
 "events": [
-"2026-11-27"
+"2026-11-27",
+"2026-11-30"
 ],
 "first_date": "2026-11-27",
 "first_price": 13.89,
-"last_date": "2026-11-27",
+"last_date": "2026-11-30",
 "qs": 1,
 "qs_flags": {
 "analysts": false,
