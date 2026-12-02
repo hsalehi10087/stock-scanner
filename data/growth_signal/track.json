@@ -1,5 +1,5 @@
 {
- "date": "2026-11-28",
+ "date": "2026-12-01",
  "markets": {
   "us": [
    {
@@ -11,7 +11,7 @@
     "ret_pct": -8.0,
     "max_pct": 5.2,
     "min_pct": -8.0,
-    "index_pct": -5.5
+    "index_pct": -4.1
    },
    {
     "date": "2026-10-28",
@@ -22,7 +22,7 @@
     "ret_pct": -12.1,
     "max_pct": 1.3,
     "min_pct": -12.1,
-    "index_pct": -5.5
+    "index_pct": -4.1
    },
    {
     "date": "2026-10-28",
@@ -33,7 +33,7 @@
     "ret_pct": -9.5,
     "max_pct": 3.1,
     "min_pct": -9.5,
-    "index_pct": -5.5
+    "index_pct": -4.1
    },
    {
     "date": "2026-10-28",
@@ -44,7 +44,7 @@
     "ret_pct": -11.2,
     "max_pct": 11.6,
     "min_pct": -11.2,
-    "index_pct": -5.5
+    "index_pct": -4.1
    },
    {
     "date": "2026-10-28",
@@ -52,10 +52,10 @@
     "name": "H&R Block",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -0.0,
+    "ret_pct": -4.1,
     "max_pct": 17.6,
-    "min_pct": -3.0,
-    "index_pct": -5.5
+    "min_pct": -4.1,
+    "index_pct": -4.1
    },
    {
     "date": "2026-10-28",
@@ -66,7 +66,7 @@
     "ret_pct": -8.3,
     "max_pct": -2.0,
     "min_pct": -8.3,
-    "index_pct": -5.5
+    "index_pct": -4.1
    },
    {
     "date": "2026-10-28",
@@ -74,10 +74,10 @@
     "name": "Delta Air Lines",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 4.9,
+    "ret_pct": 2.9,
     "max_pct": 14.0,
     "min_pct": -1.1,
-    "index_pct": -5.5
+    "index_pct": -4.1
    },
    {
     "date": "2026-10-28",
@@ -88,18 +88,7 @@
     "ret_pct": -22.9,
     "max_pct": 1.7,
     "min_pct": -22.9,
-    "index_pct": -5.5
-   },
-   {
-    "date": "2026-10-29",
-    "ticker": "WKC",
-    "name": "World Kinect Corporation",
-    "stopped": false,
-    "stop_date": null,
-    "ret_pct": -1.8,
-    "max_pct": 3.8,
-    "min_pct": -5.0,
-    "index_pct": -5.7
+    "index_pct": -4.1
    },
    {
     "date": "2026-10-29",
@@ -110,7 +99,7 @@
     "ret_pct": -8.2,
     "max_pct": 8.2,
     "min_pct": -8.2,
-    "index_pct": -5.7
+    "index_pct": -4.3
    },
    {
     "date": "2026-10-29",
@@ -118,10 +107,10 @@
     "name": "Monster Beverage",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -6.7,
+    "ret_pct": -7.0,
     "max_pct": 6.8,
     "min_pct": -7.6,
-    "index_pct": -5.7
+    "index_pct": -4.3
    },
    {
     "date": "2026-10-29",
@@ -129,21 +118,21 @@
     "name": "LivaNova",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 17.9,
-    "max_pct": 17.9,
+    "ret_pct": 18.7,
+    "max_pct": 18.7,
     "min_pct": -2.1,
-    "index_pct": -5.7
+    "index_pct": -4.3
    },
    {
     "date": "2026-10-29",
-    "ticker": "AR",
-    "name": "Antero Resources",
-    "stopped": true,
-    "stop_date": "2026-11-04",
-    "ret_pct": -11.1,
-    "max_pct": -0.1,
-    "min_pct": -11.1,
-    "index_pct": -5.7
+    "ticker": "WKC",
+    "name": "World Kinect Corporation",
+    "stopped": false,
+    "stop_date": null,
+    "ret_pct": -0.2,
+    "max_pct": 3.8,
+    "min_pct": -5.0,
+    "index_pct": -4.3
    },
    {
     "date": "2026-10-29",
@@ -154,7 +143,18 @@
     "ret_pct": -19.5,
     "max_pct": -0.5,
     "min_pct": -19.5,
-    "index_pct": -5.7
+    "index_pct": -4.3
+   },
+   {
+    "date": "2026-10-29",
+    "ticker": "AR",
+    "name": "Antero Resources",
+    "stopped": true,
+    "stop_date": "2026-11-04",
+    "ret_pct": -11.1,
+    "max_pct": -0.1,
+    "min_pct": -11.1,
+    "index_pct": -4.3
    },
    {
     "date": "2026-10-29",
@@ -162,10 +162,10 @@
     "name": "Victory Capital Holdings, Inc.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 6.4,
+    "ret_pct": 12.4,
     "max_pct": 13.3,
     "min_pct": -1.3,
-    "index_pct": -5.7
+    "index_pct": -4.3
    },
    {
     "date": "2026-10-29",
@@ -173,10 +173,43 @@
     "name": "Stepan Company",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -2.1,
+    "ret_pct": -2.4,
     "max_pct": 3.3,
     "min_pct": -7.2,
-    "index_pct": -5.7
+    "index_pct": -4.3
+   },
+   {
+    "date": "2026-10-30",
+    "ticker": "MA",
+    "name": "Mastercard",
+    "stopped": false,
+    "stop_date": null,
+    "ret_pct": 4.0,
+    "max_pct": 5.8,
+    "min_pct": -1.6,
+    "index_pct": -3.9
+   },
+   {
+    "date": "2026-10-30",
+    "ticker": "EHC",
+    "name": "Encompass Health",
+    "stopped": false,
+    "stop_date": null,
+    "ret_pct": 0.7,
+    "max_pct": 8.4,
+    "min_pct": 0.6,
+    "index_pct": -3.9
+   },
+   {
+    "date": "2026-10-30",
+    "ticker": "LLY",
+    "name": "Lilly (Eli)",
+    "stopped": false,
+    "stop_date": null,
+    "ret_pct": 0.2,
+    "max_pct": 5.1,
+    "min_pct": -1.9,
+    "index_pct": -3.9
    },
    {
     "date": "2026-10-30",
@@ -187,51 +220,7 @@
     "ret_pct": -10.5,
     "max_pct": 0.3,
     "min_pct": -10.5,
-    "index_pct": -5.3
-   },
-   {
-    "date": "2026-10-30",
-    "ticker": "MA",
-    "name": "Mastercard",
-    "stopped": false,
-    "stop_date": null,
-    "ret_pct": 4.9,
-    "max_pct": 5.8,
-    "min_pct": -1.6,
-    "index_pct": -5.3
-   },
-   {
-    "date": "2026-10-30",
-    "ticker": "EHC",
-    "name": "Encompass Health",
-    "stopped": false,
-    "stop_date": null,
-    "ret_pct": 5.9,
-    "max_pct": 8.4,
-    "min_pct": 0.6,
-    "index_pct": -5.3
-   },
-   {
-    "date": "2026-10-30",
-    "ticker": "LLY",
-    "name": "Lilly (Eli)",
-    "stopped": false,
-    "stop_date": null,
-    "ret_pct": 1.4,
-    "max_pct": 5.1,
-    "min_pct": -1.9,
-    "index_pct": -5.3
-   },
-   {
-    "date": "2026-10-30",
-    "ticker": "CROX",
-    "name": "Crocs",
-    "stopped": false,
-    "stop_date": null,
-    "ret_pct": 7.8,
-    "max_pct": 9.0,
-    "min_pct": 0.2,
-    "index_pct": -5.3
+    "index_pct": -3.9
    },
    {
     "date": "2026-10-30",
@@ -242,7 +231,7 @@
     "ret_pct": -9.3,
     "max_pct": 1.7,
     "min_pct": -9.3,
-    "index_pct": -5.3
+    "index_pct": -3.9
    },
    {
     "date": "2026-10-30",
@@ -253,7 +242,18 @@
     "ret_pct": -21.0,
     "max_pct": -0.2,
     "min_pct": -21.0,
-    "index_pct": -5.3
+    "index_pct": -3.9
+   },
+   {
+    "date": "2026-10-30",
+    "ticker": "CROX",
+    "name": "Crocs",
+    "stopped": false,
+    "stop_date": null,
+    "ret_pct": 7.8,
+    "max_pct": 9.0,
+    "min_pct": 0.2,
+    "index_pct": -3.9
    },
    {
     "date": "2026-10-30",
@@ -264,7 +264,18 @@
     "ret_pct": -8.9,
     "max_pct": -4.9,
     "min_pct": -8.9,
-    "index_pct": -5.3
+    "index_pct": -3.9
+   },
+   {
+    "date": "2026-10-31",
+    "ticker": "THG",
+    "name": "Hanover Insurance",
+    "stopped": false,
+    "stop_date": null,
+    "ret_pct": 0.6,
+    "max_pct": 3.7,
+    "min_pct": 0.3,
+    "index_pct": -2.2
    },
    {
     "date": "2026-10-31",
@@ -272,10 +283,10 @@
     "name": "BrightSpring Health Services",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -3.0,
+    "ret_pct": -1.2,
     "max_pct": 8.6,
     "min_pct": -6.1,
-    "index_pct": -3.6
+    "index_pct": -2.2
    },
    {
     "date": "2026-10-31",
@@ -283,10 +294,10 @@
     "name": "Exelixis",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -2.6,
+    "ret_pct": -2.8,
     "max_pct": 4.8,
     "min_pct": -6.9,
-    "index_pct": -3.6
+    "index_pct": -2.2
    },
    {
     "date": "2026-10-31",
@@ -294,10 +305,10 @@
     "name": "Manhattan Associates",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 2.0,
+    "ret_pct": 2.1,
     "max_pct": 4.8,
     "min_pct": -2.2,
-    "index_pct": -3.6
+    "index_pct": -2.2
    },
    {
     "date": "2026-10-31",
@@ -305,10 +316,10 @@
     "name": "Pediatrix Medical Group",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 2.7,
+    "ret_pct": -2.2,
     "max_pct": 10.0,
-    "min_pct": 0.4,
-    "index_pct": -3.6
+    "min_pct": -2.2,
+    "index_pct": -2.2
    },
    {
     "date": "2026-10-31",
@@ -319,7 +330,7 @@
     "ret_pct": -10.2,
     "max_pct": -4.6,
     "min_pct": -10.2,
-    "index_pct": -3.6
+    "index_pct": -2.2
    },
    {
     "date": "2026-10-31",
@@ -327,21 +338,10 @@
     "name": "Nasdaq, Inc.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 2.7,
-    "max_pct": 3.6,
+    "ret_pct": 4.8,
+    "max_pct": 4.8,
     "min_pct": -3.1,
-    "index_pct": -3.6
-   },
-   {
-    "date": "2026-10-31",
-    "ticker": "THG",
-    "name": "Hanover Insurance",
-    "stopped": false,
-    "stop_date": null,
-    "ret_pct": 2.0,
-    "max_pct": 3.7,
-    "min_pct": 0.3,
-    "index_pct": -3.6
+    "index_pct": -2.2
    },
    {
     "date": "2026-11-03",
@@ -352,7 +352,7 @@
     "ret_pct": -11.4,
     "max_pct": -2.7,
     "min_pct": -11.4,
-    "index_pct": -3.2
+    "index_pct": -1.7
    },
    {
     "date": "2026-11-03",
@@ -360,10 +360,10 @@
     "name": "Expeditors International",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -0.5,
+    "ret_pct": 1.4,
     "max_pct": 1.9,
     "min_pct": -8.0,
-    "index_pct": -3.2
+    "index_pct": -1.7
    },
    {
     "date": "2026-11-05",
@@ -374,7 +374,7 @@
     "ret_pct": -9.8,
     "max_pct": 0.2,
     "min_pct": -9.8,
-    "index_pct": -5.0
+    "index_pct": -3.6
    },
    {
     "date": "2026-11-10",
@@ -382,10 +382,10 @@
     "name": "Paylocity",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 1.8,
+    "ret_pct": -1.2,
     "max_pct": 3.7,
     "min_pct": -2.7,
-    "index_pct": -3.2
+    "index_pct": -1.8
    },
    {
     "date": "2026-11-10",
@@ -393,10 +393,10 @@
     "name": "Palomar Holdings, Inc.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 6.9,
+    "ret_pct": 5.1,
     "max_pct": 7.0,
     "min_pct": -0.1,
-    "index_pct": -3.2
+    "index_pct": -1.8
    },
    {
     "date": "2026-11-11",
@@ -407,7 +407,7 @@
     "ret_pct": -8.3,
     "max_pct": 0.1,
     "min_pct": -8.3,
-    "index_pct": -2.9
+    "index_pct": -1.4
    },
    {
     "date": "2026-11-11",
@@ -415,10 +415,10 @@
     "name": "Box, Inc.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 9.9,
+    "ret_pct": 7.3,
     "max_pct": 9.9,
     "min_pct": 0.9,
-    "index_pct": -2.9
+    "index_pct": -1.4
    },
    {
     "date": "2026-11-12",
@@ -429,7 +429,7 @@
     "ret_pct": -8.1,
     "max_pct": -0.1,
     "min_pct": -8.1,
-    "index_pct": -4.1
+    "index_pct": -2.7
    },
    {
     "date": "2026-11-12",
@@ -437,10 +437,10 @@
     "name": "Lifestance Health",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 1.7,
+    "ret_pct": -3.5,
     "max_pct": 1.7,
     "min_pct": -7.2,
-    "index_pct": -4.1
+    "index_pct": -2.7
    },
    {
     "date": "2026-11-13",
@@ -451,7 +451,7 @@
     "ret_pct": -9.0,
     "max_pct": -0.3,
     "min_pct": -9.0,
-    "index_pct": -3.8
+    "index_pct": -2.4
    },
    {
     "date": "2026-11-13",
@@ -462,7 +462,7 @@
     "ret_pct": -8.3,
     "max_pct": -0.3,
     "min_pct": -8.3,
-    "index_pct": -3.8
+    "index_pct": -2.4
    },
    {
     "date": "2026-11-14",
@@ -470,10 +470,10 @@
     "name": "The Cheesecake Factory, Inc.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 1.9,
+    "ret_pct": 1.2,
     "max_pct": 10.0,
     "min_pct": -1.1,
-    "index_pct": -3.5
+    "index_pct": -2.0
    },
    {
     "date": "2026-11-14",
@@ -484,7 +484,7 @@
     "ret_pct": -12.3,
     "max_pct": -1.7,
     "min_pct": -12.3,
-    "index_pct": -3.5
+    "index_pct": -2.0
    },
    {
     "date": "2026-11-17",
@@ -492,10 +492,10 @@
     "name": "Church & Dwight",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -1.8,
+    "ret_pct": -3.3,
     "max_pct": -1.2,
     "min_pct": -4.4,
-    "index_pct": -1.6
+    "index_pct": -0.1
    },
    {
     "date": "2026-11-17",
@@ -506,7 +506,7 @@
     "ret_pct": -13.3,
     "max_pct": -3.9,
     "min_pct": -13.3,
-    "index_pct": -1.6
+    "index_pct": -0.1
    },
    {
     "date": "2026-11-18",
@@ -514,10 +514,10 @@
     "name": "Frontdoor, Inc.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -0.1,
+    "ret_pct": -0.8,
     "max_pct": -0.1,
     "min_pct": -5.2,
-    "index_pct": -0.6
+    "index_pct": 0.9
    },
    {
     "date": "2026-11-18",
@@ -525,10 +525,10 @@
     "name": "Pursuit Attractions & Hospitality, Inc.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -2.6,
+    "ret_pct": -3.1,
     "max_pct": 1.6,
     "min_pct": -6.1,
-    "index_pct": -0.6
+    "index_pct": 0.9
    },
    {
     "date": "2026-11-20",
@@ -536,10 +536,10 @@
     "name": "Chemed Corp.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 2.3,
+    "ret_pct": -1.7,
     "max_pct": 2.3,
-    "min_pct": -0.5,
-    "index_pct": 1.7
+    "min_pct": -1.7,
+    "index_pct": 3.2
    },
    {
     "date": "2026-11-20",
@@ -547,10 +547,10 @@
     "name": "Donnelley Financial Solutions, Inc.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 0.6,
+    "ret_pct": -1.5,
     "max_pct": 1.2,
-    "min_pct": -1.3,
-    "index_pct": 1.7
+    "min_pct": -1.5,
+    "index_pct": 3.2
    },
    {
     "date": "2026-11-21",
@@ -558,10 +558,10 @@
     "name": "Tutor Perini Corporation",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 6.3,
-    "max_pct": 6.7,
+    "ret_pct": 13.7,
+    "max_pct": 13.7,
     "min_pct": 3.3,
-    "index_pct": 5.6
+    "index_pct": 7.1
    },
    {
     "date": "2026-11-24",
@@ -569,10 +569,10 @@
     "name": "CNO Financial Group",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 1.4,
-    "max_pct": 1.4,
+    "ret_pct": 1.9,
+    "max_pct": 1.9,
     "min_pct": 0.1,
-    "index_pct": 1.9
+    "index_pct": 3.4
    },
    {
     "date": "2026-11-24",
@@ -580,10 +580,10 @@
     "name": "CSX Corporation",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 3.8,
-    "max_pct": 3.8,
-    "min_pct": 1.2,
-    "index_pct": 1.9
+    "ret_pct": 5.2,
+    "max_pct": 5.2,
+    "min_pct": 0.9,
+    "index_pct": 3.4
    },
    {
     "date": "2026-11-25",
@@ -591,10 +591,10 @@
     "name": "Kinetik Holdings, Inc.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 10.9,
+    "ret_pct": 8.8,
     "max_pct": 10.9,
     "min_pct": 1.5,
-    "index_pct": 3.9
+    "index_pct": 5.4
    },
    {
     "date": "2026-11-26",
@@ -602,10 +602,10 @@
     "name": "EXL Service",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 1.5,
+    "ret_pct": -2.0,
     "max_pct": 1.5,
-    "min_pct": 1.5,
-    "index_pct": 1.6
+    "min_pct": -2.0,
+    "index_pct": 3.1
    },
    {
     "date": "2026-11-26",
@@ -613,21 +613,10 @@
     "name": "CDW Corporation",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 2.4,
+    "ret_pct": -1.2,
     "max_pct": 2.4,
-    "min_pct": 2.4,
-    "index_pct": 1.6
-   },
-   {
-    "date": "2026-11-27",
-    "ticker": "RS",
-    "name": "Reliance, Inc.",
-    "stopped": false,
-    "stop_date": null,
-    "ret_pct": 0.5,
-    "max_pct": 0.5,
-    "min_pct": 0.5,
-    "index_pct": 1.1
+    "min_pct": -2.8,
+    "index_pct": 3.1
    },
    {
     "date": "2026-11-27",
@@ -635,10 +624,32 @@
     "name": "BGC Group, Inc.",
     "stopped": false,
     "stop_date": null,
+    "ret_pct": 0.4,
+    "max_pct": 1.6,
+    "min_pct": 0.4,
+    "index_pct": 2.6
+   },
+   {
+    "date": "2026-11-27",
+    "ticker": "RS",
+    "name": "Reliance, Inc.",
+    "stopped": false,
+    "stop_date": null,
     "ret_pct": 1.3,
     "max_pct": 1.3,
-    "min_pct": 1.3,
-    "index_pct": 1.1
+    "min_pct": 0.0,
+    "index_pct": 2.6
+   },
+   {
+    "date": "2026-11-28",
+    "ticker": "NIC",
+    "name": "Nicolet Bankshares",
+    "stopped": false,
+    "stop_date": null,
+    "ret_pct": -2.3,
+    "max_pct": -1.5,
+    "min_pct": -2.3,
+    "index_pct": 1.5
    }
   ],
   "cn": [
@@ -651,7 +662,7 @@
     "ret_pct": -12.5,
     "max_pct": 1.1,
     "min_pct": -12.5,
-    "index_pct": -8.4
+    "index_pct": -5.0
    },
    {
     "date": "2026-10-28",
@@ -662,7 +673,7 @@
     "ret_pct": -12.3,
     "max_pct": -0.0,
     "min_pct": -12.3,
-    "index_pct": -8.4
+    "index_pct": -5.0
    },
    {
     "date": "2026-11-05",
@@ -670,10 +681,10 @@
     "name": "ZHEJIANG CF MOTO POWER CO LTD",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -4.3,
-    "max_pct": 0.9,
+    "ret_pct": 1.8,
+    "max_pct": 1.8,
     "min_pct": -4.3,
-    "index_pct": -10.2
+    "index_pct": -6.8
    },
    {
     "date": "2026-11-10",
@@ -684,7 +695,7 @@
     "ret_pct": -12.4,
     "max_pct": 0.1,
     "min_pct": -12.4,
-    "index_pct": -9.7
+    "index_pct": -6.2
    },
    {
     "date": "2026-11-10",
@@ -695,7 +706,7 @@
     "ret_pct": -9.1,
     "max_pct": -0.0,
     "min_pct": -9.1,
-    "index_pct": -9.7
+    "index_pct": -6.2
    },
    {
     "date": "2026-11-11",
@@ -706,7 +717,7 @@
     "ret_pct": -11.2,
     "max_pct": -0.0,
     "min_pct": -11.2,
-    "index_pct": -10.9
+    "index_pct": -7.5
    },
    {
     "date": "2026-11-13",
@@ -717,7 +728,7 @@
     "ret_pct": -8.6,
     "max_pct": 0.4,
     "min_pct": -8.6,
-    "index_pct": -6.1
+    "index_pct": -2.5
    },
    {
     "date": "2026-11-13",
@@ -725,10 +736,10 @@
     "name": "MIDEA GROUP",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 2.7,
-    "max_pct": 4.9,
-    "min_pct": 0.0,
-    "index_pct": -6.1
+    "ret_pct": 2.2,
+    "max_pct": 4.4,
+    "min_pct": -0.5,
+    "index_pct": -2.5
    },
    {
     "date": "2026-11-14",
@@ -736,10 +747,10 @@
     "name": "SHAANXI COAL INDUSTRY",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 0.9,
-    "max_pct": 3.4,
-    "min_pct": 0.7,
-    "index_pct": -6.1
+    "ret_pct": 3.6,
+    "max_pct": 3.6,
+    "min_pct": 0.6,
+    "index_pct": -2.5
    },
    {
     "date": "2026-11-17",
@@ -747,10 +758,10 @@
     "name": "QUECTEL WIRELESS SOLUTIONS CO L",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 7.4,
-    "max_pct": 7.4,
+    "ret_pct": 18.5,
+    "max_pct": 18.5,
     "min_pct": -7.4,
-    "index_pct": -2.0
+    "index_pct": 1.7
    },
    {
     "date": "2026-11-17",
@@ -761,7 +772,7 @@
     "ret_pct": -10.7,
     "max_pct": -0.0,
     "min_pct": -10.7,
-    "index_pct": -2.0
+    "index_pct": 1.7
    }
   ],
   "in": [
@@ -774,7 +785,7 @@
     "ret_pct": -9.5,
     "max_pct": 0.3,
     "min_pct": -9.5,
-    "index_pct": 12.8
+    "index_pct": 15.2
    },
    {
     "date": "2026-10-28",
@@ -782,10 +793,10 @@
     "name": "Tips Music Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -2.1,
+    "ret_pct": -3.5,
     "max_pct": 4.9,
     "min_pct": -3.8,
-    "index_pct": 12.8
+    "index_pct": 15.2
    },
    {
     "date": "2026-10-28",
@@ -796,7 +807,7 @@
     "ret_pct": -8.7,
     "max_pct": 0.0,
     "min_pct": -8.7,
-    "index_pct": 12.8
+    "index_pct": 15.2
    },
    {
     "date": "2026-10-28",
@@ -804,10 +815,10 @@
     "name": "Sona BLW Precision Forgings Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -0.1,
+    "ret_pct": 4.5,
     "max_pct": 5.3,
     "min_pct": -0.7,
-    "index_pct": 12.8
+    "index_pct": 15.2
    },
    {
     "date": "2026-10-28",
@@ -815,10 +826,10 @@
     "name": "Aarti Pharmalabs Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 15.1,
-    "max_pct": 16.3,
+    "ret_pct": 16.4,
+    "max_pct": 16.4,
     "min_pct": -1.0,
-    "index_pct": 12.8
+    "index_pct": 15.2
    },
    {
     "date": "2026-10-28",
@@ -829,7 +840,7 @@
     "ret_pct": -9.6,
     "max_pct": 0.0,
     "min_pct": -9.6,
-    "index_pct": 12.8
+    "index_pct": 15.2
    },
    {
     "date": "2026-10-28",
@@ -837,10 +848,10 @@
     "name": "Bosch Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 3.2,
-    "max_pct": 10.2,
+    "ret_pct": 11.5,
+    "max_pct": 11.5,
     "min_pct": -0.9,
-    "index_pct": 12.8
+    "index_pct": 15.2
    },
    {
     "date": "2026-10-28",
@@ -851,7 +862,7 @@
     "ret_pct": -8.9,
     "max_pct": 0.9,
     "min_pct": -8.9,
-    "index_pct": 12.8
+    "index_pct": 15.2
    },
    {
     "date": "2026-10-29",
@@ -859,10 +870,10 @@
     "name": "Westlife Foodworld Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -0.1,
+    "ret_pct": 2.7,
     "max_pct": 11.7,
     "min_pct": -3.1,
-    "index_pct": 11.7
+    "index_pct": 14.0
    },
    {
     "date": "2026-10-29",
@@ -873,7 +884,7 @@
     "ret_pct": -10.8,
     "max_pct": -1.1,
     "min_pct": -10.8,
-    "index_pct": 11.7
+    "index_pct": 14.0
    },
    {
     "date": "2026-10-29",
@@ -881,10 +892,10 @@
     "name": "Acutaas Chemicals Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 2.1,
-    "max_pct": 2.3,
+    "ret_pct": 2.4,
+    "max_pct": 2.4,
     "min_pct": -5.5,
-    "index_pct": 11.7
+    "index_pct": 14.0
    },
    {
     "date": "2026-10-29",
@@ -892,10 +903,10 @@
     "name": "Indo Count Industries Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 32.4,
-    "max_pct": 32.8,
+    "ret_pct": 43.6,
+    "max_pct": 43.6,
     "min_pct": -1.1,
-    "index_pct": 11.7
+    "index_pct": 14.0
    },
    {
     "date": "2026-10-29",
@@ -903,10 +914,10 @@
     "name": "Leela Palaces Hotels & Resorts Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 9.2,
-    "max_pct": 10.5,
+    "ret_pct": 12.3,
+    "max_pct": 12.3,
     "min_pct": 0.4,
-    "index_pct": 11.7
+    "index_pct": 14.0
    },
    {
     "date": "2026-10-29",
@@ -914,10 +925,10 @@
     "name": "Vijaya Diagnostic Centre Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 5.9,
+    "ret_pct": 7.3,
     "max_pct": 11.0,
     "min_pct": -3.8,
-    "index_pct": 11.7
+    "index_pct": 14.0
    },
    {
     "date": "2026-10-30",
@@ -925,10 +936,10 @@
     "name": "Gland Pharma Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 8.4,
-    "max_pct": 9.2,
+    "ret_pct": 11.9,
+    "max_pct": 11.9,
     "min_pct": -1.1,
-    "index_pct": 11.1
+    "index_pct": 13.4
    },
    {
     "date": "2026-10-30",
@@ -936,10 +947,10 @@
     "name": "Nazara Technologies Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -5.5,
+    "ret_pct": -2.3,
     "max_pct": 7.8,
     "min_pct": -5.5,
-    "index_pct": 11.1
+    "index_pct": 13.4
    },
    {
     "date": "2026-10-30",
@@ -947,10 +958,10 @@
     "name": "Allied Blenders and Distillers Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 20.4,
-    "max_pct": 20.4,
+    "ret_pct": 24.2,
+    "max_pct": 24.2,
     "min_pct": -0.2,
-    "index_pct": 11.1
+    "index_pct": 13.4
    },
    {
     "date": "2026-10-30",
@@ -958,10 +969,10 @@
     "name": "Sansera Engineering Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 14.3,
-    "max_pct": 15.6,
+    "ret_pct": 17.4,
+    "max_pct": 17.4,
     "min_pct": -0.9,
-    "index_pct": 11.1
+    "index_pct": 13.4
    },
    {
     "date": "2026-10-30",
@@ -969,10 +980,10 @@
     "name": "Coforge Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 0.9,
+    "ret_pct": 2.3,
     "max_pct": 4.4,
     "min_pct": -2.6,
-    "index_pct": 11.1
+    "index_pct": 13.4
    },
    {
     "date": "2026-10-30",
@@ -980,10 +991,10 @@
     "name": "Divi's Laboratories Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 17.9,
-    "max_pct": 19.5,
+    "ret_pct": 24.0,
+    "max_pct": 24.0,
     "min_pct": -0.3,
-    "index_pct": 11.1
+    "index_pct": 13.4
    },
    {
     "date": "2026-10-30",
@@ -991,10 +1002,10 @@
     "name": "Laurus Labs Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 5.2,
-    "max_pct": 5.3,
+    "ret_pct": 8.1,
+    "max_pct": 8.1,
     "min_pct": -6.7,
-    "index_pct": 11.1
+    "index_pct": 13.4
    },
    {
     "date": "2026-10-31",
@@ -1002,10 +1013,10 @@
     "name": "Tanla Platforms Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -1.6,
+    "ret_pct": -1.7,
     "max_pct": 16.9,
-    "min_pct": -1.6,
-    "index_pct": 11.1
+    "min_pct": -1.7,
+    "index_pct": 13.4
    },
    {
     "date": "2026-10-31",
@@ -1013,10 +1024,10 @@
     "name": "Zydus Lifesciences Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -7.1,
+    "ret_pct": -5.5,
     "max_pct": -0.4,
     "min_pct": -7.1,
-    "index_pct": 11.1
+    "index_pct": 13.4
    },
    {
     "date": "2026-10-31",
@@ -1027,7 +1038,7 @@
     "ret_pct": -11.1,
     "max_pct": 3.8,
     "min_pct": -11.1,
-    "index_pct": 11.1
+    "index_pct": 13.4
    },
    {
     "date": "2026-10-31",
@@ -1035,10 +1046,10 @@
     "name": "Shreeji Shipping Global Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 9.5,
+    "ret_pct": 9.4,
     "max_pct": 9.5,
     "min_pct": 0.9,
-    "index_pct": 11.1
+    "index_pct": 13.4
    },
    {
     "date": "2026-10-31",
@@ -1046,10 +1057,10 @@
     "name": "Garware Hi-Tech Films Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 8.7,
+    "ret_pct": 8.3,
     "max_pct": 14.2,
     "min_pct": -0.2,
-    "index_pct": 11.1
+    "index_pct": 13.4
    },
    {
     "date": "2026-10-31",
@@ -1057,10 +1068,10 @@
     "name": "Indian Hotels Co. Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 9.0,
+    "ret_pct": 10.2,
     "max_pct": 12.4,
     "min_pct": 1.3,
-    "index_pct": 11.1
+    "index_pct": 13.4
    },
    {
     "date": "2026-11-03",
@@ -1068,10 +1079,10 @@
     "name": "Metropolis Healthcare Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 2.1,
-    "max_pct": 2.4,
+    "ret_pct": 3.9,
+    "max_pct": 3.9,
     "min_pct": -1.8,
-    "index_pct": 7.5
+    "index_pct": 9.8
    },
    {
     "date": "2026-11-03",
@@ -1079,10 +1090,10 @@
     "name": "Gabriel India Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 10.4,
+    "ret_pct": 8.4,
     "max_pct": 17.1,
     "min_pct": -1.9,
-    "index_pct": 7.5
+    "index_pct": 9.8
    },
    {
     "date": "2026-11-05",
@@ -1090,10 +1101,10 @@
     "name": "Navin Fluorine International Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 18.2,
+    "ret_pct": 17.5,
     "max_pct": 18.2,
     "min_pct": 0.0,
-    "index_pct": 4.4
+    "index_pct": 6.6
    },
    {
     "date": "2026-11-05",
@@ -1101,10 +1112,10 @@
     "name": "Aurobindo Pharma Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 0.4,
-    "max_pct": 3.5,
+    "ret_pct": 4.1,
+    "max_pct": 4.1,
     "min_pct": -0.4,
-    "index_pct": 4.4
+    "index_pct": 6.6
    },
    {
     "date": "2026-11-10",
@@ -1112,10 +1123,10 @@
     "name": "Pearl Global Industries Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 7.2,
-    "max_pct": 10.1,
+    "ret_pct": 13.6,
+    "max_pct": 13.6,
     "min_pct": -2.2,
-    "index_pct": 2.2
+    "index_pct": 4.4
    },
    {
     "date": "2026-11-10",
@@ -1123,10 +1134,10 @@
     "name": "Anthem Biosciences Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 2.7,
-    "max_pct": 2.7,
+    "ret_pct": 6.5,
+    "max_pct": 6.5,
     "min_pct": -4.6,
-    "index_pct": 2.2
+    "index_pct": 4.4
    },
    {
     "date": "2026-11-10",
@@ -1134,10 +1145,10 @@
     "name": "Mankind Pharma Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 0.8,
-    "max_pct": 0.8,
+    "ret_pct": 2.3,
+    "max_pct": 2.3,
     "min_pct": -2.2,
-    "index_pct": 2.2
+    "index_pct": 4.4
    },
    {
     "date": "2026-11-10",
@@ -1145,10 +1156,10 @@
     "name": "Welspun Living Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 13.2,
-    "max_pct": 13.2,
+    "ret_pct": 13.7,
+    "max_pct": 13.7,
     "min_pct": -2.4,
-    "index_pct": 2.2
+    "index_pct": 4.4
    },
    {
     "date": "2026-11-10",
@@ -1156,10 +1167,10 @@
     "name": "Quess Corp Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -5.4,
+    "ret_pct": -6.4,
     "max_pct": 1.9,
-    "min_pct": -5.6,
-    "index_pct": 2.2
+    "min_pct": -6.4,
+    "index_pct": 4.4
    },
    {
     "date": "2026-11-10",
@@ -1167,21 +1178,10 @@
     "name": "Aditya Infotech Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 1.9,
-    "max_pct": 1.9,
+    "ret_pct": 2.1,
+    "max_pct": 2.1,
     "min_pct": -6.7,
-    "index_pct": 2.2
-   },
-   {
-    "date": "2026-11-11",
-    "ticker": "LALPATHLAB.NS",
-    "name": "Dr. Lal Path Labs Ltd.",
-    "stopped": false,
-    "stop_date": null,
-    "ret_pct": -2.2,
-    "max_pct": 0.6,
-    "min_pct": -3.2,
-    "index_pct": 1.4
+    "index_pct": 4.4
    },
    {
     "date": "2026-11-11",
@@ -1189,10 +1189,21 @@
     "name": "TVS Motor Company Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -0.7,
-    "max_pct": 1.1,
+    "ret_pct": 1.2,
+    "max_pct": 1.2,
     "min_pct": -4.2,
-    "index_pct": 1.4
+    "index_pct": 3.5
+   },
+   {
+    "date": "2026-11-11",
+    "ticker": "LALPATHLAB.NS",
+    "name": "Dr. Lal Path Labs Ltd.",
+    "stopped": false,
+    "stop_date": null,
+    "ret_pct": -1.1,
+    "max_pct": 0.6,
+    "min_pct": -3.2,
+    "index_pct": 3.5
    },
    {
     "date": "2026-11-11",
@@ -1200,21 +1211,10 @@
     "name": "Gujarat Fluorochemicals Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 0.0,
+    "ret_pct": 2.0,
     "max_pct": 3.2,
     "min_pct": -2.3,
-    "index_pct": 1.4
-   },
-   {
-    "date": "2026-11-11",
-    "ticker": "ACMESOLAR.NS",
-    "name": "ACME Solar Holdings Ltd.",
-    "stopped": false,
-    "stop_date": null,
-    "ret_pct": 1.8,
-    "max_pct": 1.8,
-    "min_pct": -3.9,
-    "index_pct": 1.4
+    "index_pct": 3.5
    },
    {
     "date": "2026-11-11",
@@ -1222,10 +1222,21 @@
     "name": "EPL Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -1.3,
+    "ret_pct": -2.0,
     "max_pct": 0.1,
     "min_pct": -4.3,
-    "index_pct": 1.4
+    "index_pct": 3.5
+   },
+   {
+    "date": "2026-11-11",
+    "ticker": "ACMESOLAR.NS",
+    "name": "ACME Solar Holdings Ltd.",
+    "stopped": false,
+    "stop_date": null,
+    "ret_pct": 3.6,
+    "max_pct": 3.6,
+    "min_pct": -3.9,
+    "index_pct": 3.5
    },
    {
     "date": "2026-11-11",
@@ -1233,10 +1244,10 @@
     "name": "Aether Industries Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 7.7,
-    "max_pct": 7.7,
+    "ret_pct": 9.4,
+    "max_pct": 9.4,
     "min_pct": -2.4,
-    "index_pct": 1.4
+    "index_pct": 3.5
    },
    {
     "date": "2026-11-12",
@@ -1244,10 +1255,10 @@
     "name": "Knowledge Marine & Engineering Works Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -3.1,
+    "ret_pct": -1.1,
     "max_pct": 3.5,
     "min_pct": -4.1,
-    "index_pct": 1.2
+    "index_pct": 3.4
    },
    {
     "date": "2026-11-13",
@@ -1255,10 +1266,10 @@
     "name": "KRBL Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -4.0,
+    "ret_pct": -4.5,
     "max_pct": -0.0,
     "min_pct": -5.4,
-    "index_pct": 1.8
+    "index_pct": 4.0
    },
    {
     "date": "2026-11-13",
@@ -1266,10 +1277,10 @@
     "name": "Multi Commodity Exchange of India Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 4.8,
-    "max_pct": 4.8,
+    "ret_pct": 10.2,
+    "max_pct": 10.2,
     "min_pct": -5.0,
-    "index_pct": 1.8
+    "index_pct": 4.0
    },
    {
     "date": "2026-11-13",
@@ -1277,10 +1288,10 @@
     "name": "Entero Healthcare Solutions Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -7.4,
+    "ret_pct": -6.6,
     "max_pct": 0.9,
     "min_pct": -7.4,
-    "index_pct": 1.8
+    "index_pct": 4.0
    },
    {
     "date": "2026-11-17",
@@ -1288,10 +1299,10 @@
     "name": "K.P.R. Mill Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 0.0,
+    "ret_pct": -0.2,
     "max_pct": 0.0,
     "min_pct": -3.6,
-    "index_pct": 0.9
+    "index_pct": 3.0
    },
    {
     "date": "2026-11-17",
@@ -1299,10 +1310,10 @@
     "name": "Lumax Auto Technologies Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -3.2,
-    "max_pct": 0.0,
+    "ret_pct": 4.0,
+    "max_pct": 4.0,
     "min_pct": -3.7,
-    "index_pct": 0.9
+    "index_pct": 3.0
    },
    {
     "date": "2026-11-17",
@@ -1310,10 +1321,10 @@
     "name": "QUALITY POWER ELECTRICAL EQUIPMENTS Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -4.9,
+    "ret_pct": 0.5,
     "max_pct": 2.9,
     "min_pct": -6.7,
-    "index_pct": 0.9
+    "index_pct": 3.0
    },
    {
     "date": "2026-11-18",
@@ -1321,10 +1332,10 @@
     "name": "Stylam Industries Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -1.0,
+    "ret_pct": -2.9,
     "max_pct": 1.5,
-    "min_pct": -1.1,
-    "index_pct": 1.5
+    "min_pct": -2.9,
+    "index_pct": 3.7
    },
    {
     "date": "2026-11-19",
@@ -1332,10 +1343,10 @@
     "name": "Minda Corporation Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -5.5,
+    "ret_pct": -4.1,
     "max_pct": 0.0,
     "min_pct": -5.9,
-    "index_pct": 0.4
+    "index_pct": 2.5
    },
    {
     "date": "2026-11-19",
@@ -1343,10 +1354,10 @@
     "name": "Kajaria Ceramics Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 0.2,
+    "ret_pct": 1.2,
     "max_pct": 1.7,
     "min_pct": -0.2,
-    "index_pct": 0.4
+    "index_pct": 2.5
    },
    {
     "date": "2026-11-19",
@@ -1354,10 +1365,10 @@
     "name": "Craftsman Automation Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 0.6,
-    "max_pct": 0.6,
+    "ret_pct": 1.8,
+    "max_pct": 1.8,
     "min_pct": -2.4,
-    "index_pct": 0.4
+    "index_pct": 2.5
    },
    {
     "date": "2026-11-20",
@@ -1365,32 +1376,10 @@
     "name": "Great Eastern Shipping Co. Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 1.2,
-    "max_pct": 1.2,
+    "ret_pct": 1.8,
+    "max_pct": 1.8,
     "min_pct": -0.0,
-    "index_pct": -0.7
-   },
-   {
-    "date": "2026-11-24",
-    "ticker": "DCBBANK.NS",
-    "name": "DCB Bank Ltd.",
-    "stopped": false,
-    "stop_date": null,
-    "ret_pct": -6.0,
-    "max_pct": 1.6,
-    "min_pct": -6.0,
-    "index_pct": 1.0
-   },
-   {
-    "date": "2026-11-24",
-    "ticker": "MAHABANK.NS",
-    "name": "Bank of Maharashtra",
-    "stopped": false,
-    "stop_date": null,
-    "ret_pct": -1.9,
-    "max_pct": 1.2,
-    "min_pct": -3.4,
-    "index_pct": 1.0
+    "index_pct": 1.4
    },
    {
     "date": "2026-11-24",
@@ -1398,21 +1387,32 @@
     "name": "Arvind Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -4.2,
+    "ret_pct": -3.4,
     "max_pct": -2.7,
     "min_pct": -5.1,
-    "index_pct": 1.0
+    "index_pct": 3.2
    },
    {
-    "date": "2026-11-25",
-    "ticker": "HAL.NS",
-    "name": "Hindustan Aeronautics Ltd.",
+    "date": "2026-11-24",
+    "ticker": "MAHABANK.NS",
+    "name": "Bank of Maharashtra",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 2.8,
-    "max_pct": 2.8,
-    "min_pct": -0.5,
-    "index_pct": -0.8
+    "ret_pct": 1.4,
+    "max_pct": 1.4,
+    "min_pct": -3.4,
+    "index_pct": 3.2
+   },
+   {
+    "date": "2026-11-24",
+    "ticker": "DCBBANK.NS",
+    "name": "DCB Bank Ltd.",
+    "stopped": false,
+    "stop_date": null,
+    "ret_pct": -7.1,
+    "max_pct": 1.6,
+    "min_pct": -7.1,
+    "index_pct": 3.2
    },
    {
     "date": "2026-11-25",
@@ -1420,10 +1420,21 @@
     "name": "Trent Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -1.4,
+    "ret_pct": -0.3,
     "max_pct": -0.0,
     "min_pct": -1.7,
-    "index_pct": -0.8
+    "index_pct": 1.3
+   },
+   {
+    "date": "2026-11-25",
+    "ticker": "HAL.NS",
+    "name": "Hindustan Aeronautics Ltd.",
+    "stopped": false,
+    "stop_date": null,
+    "ret_pct": 6.9,
+    "max_pct": 6.9,
+    "min_pct": -0.5,
+    "index_pct": 1.3
    },
    {
     "date": "2026-11-26",
@@ -1431,10 +1442,10 @@
     "name": "Action Construction Equipment Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 2.4,
-    "max_pct": 2.4,
+    "ret_pct": 3.7,
+    "max_pct": 3.7,
     "min_pct": 0.0,
-    "index_pct": -1.1
+    "index_pct": 1.0
    },
    {
     "date": "2026-11-26",
@@ -1442,10 +1453,10 @@
     "name": "Anand Rathi Wealth Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 0.1,
-    "max_pct": 0.1,
+    "ret_pct": 1.2,
+    "max_pct": 1.2,
     "min_pct": 0.0,
-    "index_pct": -1.1
+    "index_pct": 1.0
    },
    {
     "date": "2026-11-26",
@@ -1453,10 +1464,10 @@
     "name": "Shaily Engineering Plastics Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -0.9,
-    "max_pct": -0.0,
+    "ret_pct": 1.4,
+    "max_pct": 1.4,
     "min_pct": -0.9,
-    "index_pct": -1.1
+    "index_pct": 1.0
    },
    {
     "date": "2026-11-26",
@@ -1464,21 +1475,10 @@
     "name": "INOX India Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -1.1,
-    "max_pct": 0.0,
+    "ret_pct": 2.5,
+    "max_pct": 2.5,
     "min_pct": -1.1,
-    "index_pct": -1.1
-   },
-   {
-    "date": "2026-11-27",
-    "ticker": "PARAS.NS",
-    "name": "Paras Defence and Space Technologies Ltd.",
-    "stopped": false,
-    "stop_date": null,
-    "ret_pct": -0.0,
-    "max_pct": -0.0,
-    "min_pct": -0.0,
-    "index_pct": 0.0
+    "index_pct": 1.0
    },
    {
     "date": "2026-11-27",
@@ -1486,10 +1486,10 @@
     "name": "Cupid Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 0.0,
-    "max_pct": 0.0,
+    "ret_pct": 7.8,
+    "max_pct": 7.8,
     "min_pct": 0.0,
-    "index_pct": 0.0
+    "index_pct": 2.1
    },
    {
     "date": "2026-11-27",
@@ -1497,10 +1497,21 @@
     "name": "Aegis Logistics Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 0.0,
+    "ret_pct": -0.9,
     "max_pct": 0.0,
-    "min_pct": 0.0,
-    "index_pct": 0.0
+    "min_pct": -0.9,
+    "index_pct": 2.1
+   },
+   {
+    "date": "2026-11-27",
+    "ticker": "PARAS.NS",
+    "name": "Paras Defence and Space Technologies Ltd.",
+    "stopped": false,
+    "stop_date": null,
+    "ret_pct": 7.5,
+    "max_pct": 7.5,
+    "min_pct": -0.0,
+    "index_pct": 2.1
    },
    {
     "date": "2026-11-27",
@@ -1508,10 +1519,10 @@
     "name": "Asahi India Glass Ltd.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -0.0,
-    "max_pct": -0.0,
+    "ret_pct": 2.0,
+    "max_pct": 2.0,
     "min_pct": -0.0,
-    "index_pct": 0.0
+    "index_pct": 2.1
    }
   ],
   "jp": [
@@ -1524,7 +1535,7 @@
     "ret_pct": -9.6,
     "max_pct": 2.3,
     "min_pct": -9.6,
-    "index_pct": -4.6
+    "index_pct": -3.6
    },
    {
     "date": "2026-10-29",
@@ -1535,7 +1546,7 @@
     "ret_pct": -9.4,
     "max_pct": 1.0,
     "min_pct": -9.4,
-    "index_pct": -4.6
+    "index_pct": -3.6
    },
    {
     "date": "2026-10-29",
@@ -1546,7 +1557,7 @@
     "ret_pct": -10.0,
     "max_pct": 1.6,
     "min_pct": -10.0,
-    "index_pct": -4.6
+    "index_pct": -3.6
    },
    {
     "date": "2026-10-30",
@@ -1554,10 +1565,10 @@
     "name": "",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 3.6,
+    "ret_pct": 0.4,
     "max_pct": 5.6,
     "min_pct": -2.2,
-    "index_pct": -3.7
+    "index_pct": -2.7
    },
    {
     "date": "2026-10-30",
@@ -1565,10 +1576,10 @@
     "name": "",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 15.5,
+    "ret_pct": 16.2,
     "max_pct": 18.2,
     "min_pct": -1.1,
-    "index_pct": -3.7
+    "index_pct": -2.7
    },
    {
     "date": "2026-10-31",
@@ -1576,10 +1587,10 @@
     "name": "NS UNITED KAIUN KA",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 0.1,
-    "max_pct": 0.2,
+    "ret_pct": 0.4,
+    "max_pct": 0.4,
     "min_pct": -0.1,
-    "index_pct": -3.5
+    "index_pct": -2.5
    },
    {
     "date": "2026-10-31",
@@ -1590,28 +1601,6 @@
     "ret_pct": -9.4,
     "max_pct": 0.1,
     "min_pct": -9.4,
-    "index_pct": -3.5
-   },
-   {
-    "date": "2026-11-03",
-    "ticker": "4008.T",
-    "name": "SUMITOMO SEIKA CHEMICALS CO",
-    "stopped": true,
-    "stop_date": "2026-11-17",
-    "ret_pct": -9.5,
-    "max_pct": -0.9,
-    "min_pct": -9.5,
-    "index_pct": -2.5
-   },
-   {
-    "date": "2026-11-03",
-    "ticker": "4911.T",
-    "name": "SHISEIDO COMPANY LIMITED",
-    "stopped": false,
-    "stop_date": null,
-    "ret_pct": 10.7,
-    "max_pct": 15.2,
-    "min_pct": -1.4,
     "index_pct": -2.5
    },
    {
@@ -1623,7 +1612,29 @@
     "ret_pct": -8.3,
     "max_pct": -1.6,
     "min_pct": -8.3,
-    "index_pct": -2.5
+    "index_pct": -1.6
+   },
+   {
+    "date": "2026-11-03",
+    "ticker": "4911.T",
+    "name": "SHISEIDO COMPANY LIMITED",
+    "stopped": false,
+    "stop_date": null,
+    "ret_pct": 13.8,
+    "max_pct": 15.2,
+    "min_pct": -1.4,
+    "index_pct": -1.6
+   },
+   {
+    "date": "2026-11-03",
+    "ticker": "4008.T",
+    "name": "SUMITOMO SEIKA CHEMICALS CO",
+    "stopped": true,
+    "stop_date": "2026-11-17",
+    "ret_pct": -9.5,
+    "max_pct": -0.9,
+    "min_pct": -9.5,
+    "index_pct": -1.6
    },
    {
     "date": "2026-11-10",
@@ -1631,10 +1642,10 @@
     "name": "JAPAN AIRLINES CO LTD",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 0.4,
+    "ret_pct": 1.5,
     "max_pct": 4.2,
     "min_pct": -0.8,
-    "index_pct": -3.1
+    "index_pct": -2.1
    },
    {
     "date": "2026-11-10",
@@ -1642,10 +1653,10 @@
     "name": "CAPCOM CO LTD",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -2.1,
+    "ret_pct": -1.5,
     "max_pct": 5.5,
     "min_pct": -2.4,
-    "index_pct": -3.1
+    "index_pct": -2.1
    },
    {
     "date": "2026-11-11",
@@ -1656,7 +1667,7 @@
     "ret_pct": -0.8,
     "max_pct": 0.3,
     "min_pct": -5.4,
-    "index_pct": -4.3
+    "index_pct": -3.3
    },
    {
     "date": "2026-11-11",
@@ -1667,7 +1678,18 @@
     "ret_pct": -8.1,
     "max_pct": 0.0,
     "min_pct": -8.1,
-    "index_pct": -4.3
+    "index_pct": -3.3
+   },
+   {
+    "date": "2026-11-12",
+    "ticker": "8163.T",
+    "name": "SRS HLDS CO LTD",
+    "stopped": false,
+    "stop_date": null,
+    "ret_pct": 6.8,
+    "max_pct": 11.3,
+    "min_pct": 0.0,
+    "index_pct": -3.3
    },
    {
     "date": "2026-11-12",
@@ -1678,18 +1700,18 @@
     "ret_pct": -9.7,
     "max_pct": 1.3,
     "min_pct": -9.7,
-    "index_pct": -4.3
+    "index_pct": -3.3
    },
    {
-    "date": "2026-11-12",
-    "ticker": "8163.T",
-    "name": "SRS HLDS CO LTD",
+    "date": "2026-11-13",
+    "ticker": "3989.T",
+    "name": "SHARINGTECHNOLOGY INC",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 7.4,
-    "max_pct": 11.3,
-    "min_pct": 0.0,
-    "index_pct": -4.3
+    "ret_pct": -0.9,
+    "max_pct": 0.0,
+    "min_pct": -1.0,
+    "index_pct": -2.4
    },
    {
     "date": "2026-11-13",
@@ -1700,18 +1722,7 @@
     "ret_pct": -9.4,
     "max_pct": 0.0,
     "min_pct": -9.4,
-    "index_pct": -3.4
-   },
-   {
-    "date": "2026-11-13",
-    "ticker": "3989.T",
-    "name": "SHARINGTECHNOLOGY INC",
-    "stopped": false,
-    "stop_date": null,
-    "ret_pct": -1.0,
-    "max_pct": 0.0,
-    "min_pct": -1.0,
-    "index_pct": -3.4
+    "index_pct": -2.4
    },
    {
     "date": "2026-11-14",
@@ -1719,10 +1730,10 @@
     "name": "SYSMEX CORP",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 5.9,
+    "ret_pct": 2.2,
     "max_pct": 5.9,
     "min_pct": 1.7,
-    "index_pct": -3.4
+    "index_pct": -2.4
    },
    {
     "date": "2026-11-17",
@@ -1730,10 +1741,10 @@
     "name": "FURYU CORPORATION",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 10.1,
+    "ret_pct": 4.4,
     "max_pct": 13.4,
     "min_pct": -1.6,
-    "index_pct": -1.0
+    "index_pct": 0.0
    },
    {
     "date": "2026-11-17",
@@ -1741,10 +1752,10 @@
     "name": "MABUCHI MOTOR CO",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -0.9,
-    "max_pct": 0.0,
+    "ret_pct": 1.5,
+    "max_pct": 1.5,
     "min_pct": -3.5,
-    "index_pct": -1.0
+    "index_pct": 0.0
    },
    {
     "date": "2026-11-18",
@@ -1752,10 +1763,10 @@
     "name": "FOOD & LIFE COMPANIES LTD",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -5.6,
+    "ret_pct": -2.9,
     "max_pct": 1.2,
     "min_pct": -5.6,
-    "index_pct": -0.9
+    "index_pct": 0.1
    },
    {
     "date": "2026-11-18",
@@ -1763,10 +1774,10 @@
     "name": "RIKEN TECHNOS CORPORATION",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -2.8,
+    "ret_pct": -1.1,
     "max_pct": 0.0,
     "min_pct": -7.3,
-    "index_pct": -0.9
+    "index_pct": 0.1
    },
    {
     "date": "2026-11-19",
@@ -1774,10 +1785,10 @@
     "name": "KOTOBUKI SPIRITS",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -3.4,
+    "ret_pct": -3.9,
     "max_pct": 0.0,
-    "min_pct": -4.0,
-    "index_pct": -0.3
+    "min_pct": -4.4,
+    "index_pct": 0.7
    },
    {
     "date": "2026-11-19",
@@ -1785,10 +1796,10 @@
     "name": "OTSUKA HLDGS CO LTD",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 7.2,
+    "ret_pct": 5.9,
     "max_pct": 8.0,
     "min_pct": 0.0,
-    "index_pct": -0.3
+    "index_pct": 0.7
    },
    {
     "date": "2026-11-20",
@@ -1796,10 +1807,10 @@
     "name": "SHIFT INC",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 16.6,
+    "ret_pct": 11.5,
     "max_pct": 16.6,
     "min_pct": 0.0,
-    "index_pct": 3.0
+    "index_pct": 4.1
    },
    {
     "date": "2026-11-20",
@@ -1807,10 +1818,10 @@
     "name": "CURVES HOLDINGS CO LTD",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 0.4,
+    "ret_pct": -0.4,
     "max_pct": 0.8,
     "min_pct": -1.9,
-    "index_pct": 3.0
+    "index_pct": 4.1
    },
    {
     "date": "2026-11-27",
@@ -1818,10 +1829,10 @@
     "name": "AKATSUKI INC",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 3.9,
-    "max_pct": 3.9,
-    "min_pct": 3.9,
-    "index_pct": 1.5
+    "ret_pct": 1.9,
+    "max_pct": 5.8,
+    "min_pct": 1.9,
+    "index_pct": 2.5
    },
    {
     "date": "2026-11-27",
@@ -1829,10 +1840,32 @@
     "name": "JAC RECRUITMENT CO LTD",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -1.3,
+    "ret_pct": -3.1,
     "max_pct": -1.3,
-    "min_pct": -1.3,
-    "index_pct": 1.5
+    "min_pct": -3.1,
+    "index_pct": 2.5
+   },
+   {
+    "date": "2026-11-28",
+    "ticker": "4417.T",
+    "name": "GLOBAL SECURITY EXPERTS INC",
+    "stopped": false,
+    "stop_date": null,
+    "ret_pct": 0.0,
+    "max_pct": 0.0,
+    "min_pct": 0.0,
+    "index_pct": 1.0
+   },
+   {
+    "date": "2026-11-28",
+    "ticker": "4180.T",
+    "name": "APPIER GROUP INC",
+    "stopped": true,
+    "stop_date": "2026-12-01",
+    "ret_pct": -8.6,
+    "max_pct": -5.1,
+    "min_pct": -8.6,
+    "index_pct": 1.0
    }
   ],
   "tw": [
@@ -1845,7 +1878,7 @@
     "ret_pct": -8.1,
     "max_pct": 0.2,
     "min_pct": -8.1,
-    "index_pct": -20.6
+    "index_pct": -17.0
    },
    {
     "date": "2026-10-28",
@@ -1853,10 +1886,10 @@
     "name": "",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 24.3,
-    "max_pct": 27.2,
+    "ret_pct": 40.7,
+    "max_pct": 40.7,
     "min_pct": -5.1,
-    "index_pct": -20.6
+    "index_pct": -17.0
    },
    {
     "date": "2026-10-28",
@@ -1867,7 +1900,7 @@
     "ret_pct": -8.3,
     "max_pct": 0.0,
     "min_pct": -8.3,
-    "index_pct": -20.6
+    "index_pct": -17.0
    },
    {
     "date": "2026-10-29",
@@ -1878,7 +1911,7 @@
     "ret_pct": -10.6,
     "max_pct": 0.0,
     "min_pct": -10.6,
-    "index_pct": -19.4
+    "index_pct": -15.7
    },
    {
     "date": "2026-10-30",
@@ -1889,7 +1922,7 @@
     "ret_pct": -13.6,
     "max_pct": 0.9,
     "min_pct": -13.6,
-    "index_pct": -16.5
+    "index_pct": -12.7
    },
    {
     "date": "2026-10-30",
@@ -1900,7 +1933,7 @@
     "ret_pct": -8.3,
     "max_pct": 0.0,
     "min_pct": -8.3,
-    "index_pct": -16.5
+    "index_pct": -12.7
    },
    {
     "date": "2026-10-31",
@@ -1911,7 +1944,7 @@
     "ret_pct": -8.7,
     "max_pct": -0.5,
     "min_pct": -8.7,
-    "index_pct": -16.5
+    "index_pct": -12.7
    },
    {
     "date": "2026-10-31",
@@ -1922,7 +1955,7 @@
     "ret_pct": -9.1,
     "max_pct": -1.5,
     "min_pct": -9.1,
-    "index_pct": -16.5
+    "index_pct": -12.7
    },
    {
     "date": "2026-10-31",
@@ -1933,7 +1966,7 @@
     "ret_pct": -10.3,
     "max_pct": 3.8,
     "min_pct": -10.3,
-    "index_pct": -16.5
+    "index_pct": -12.7
    },
    {
     "date": "2026-10-31",
@@ -1944,7 +1977,7 @@
     "ret_pct": -9.5,
     "max_pct": 0.5,
     "min_pct": -9.5,
-    "index_pct": -16.5
+    "index_pct": -12.7
    },
    {
     "date": "2026-10-31",
@@ -1955,7 +1988,7 @@
     "ret_pct": -10.1,
     "max_pct": 5.2,
     "min_pct": -10.1,
-    "index_pct": -16.5
+    "index_pct": -12.7
    },
    {
     "date": "2026-10-31",
@@ -1966,7 +1999,7 @@
     "ret_pct": -15.5,
     "max_pct": -3.8,
     "min_pct": -15.5,
-    "index_pct": -16.5
+    "index_pct": -12.7
    },
    {
     "date": "2026-10-31",
@@ -1977,7 +2010,7 @@
     "ret_pct": -11.2,
     "max_pct": -0.6,
     "min_pct": -11.2,
-    "index_pct": -16.5
+    "index_pct": -12.7
    },
    {
     "date": "2026-10-31",
@@ -1985,10 +2018,10 @@
     "name": "LEADTEK RESEARCH",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 7.8,
+    "ret_pct": 22.5,
     "max_pct": 60.8,
     "min_pct": 7.8,
-    "index_pct": -16.5
+    "index_pct": -12.7
    },
    {
     "date": "2026-11-03",
@@ -1999,7 +2032,7 @@
     "ret_pct": -8.1,
     "max_pct": 2.0,
     "min_pct": -8.1,
-    "index_pct": -13.3
+    "index_pct": -9.3
    },
    {
     "date": "2026-11-03",
@@ -2010,7 +2043,7 @@
     "ret_pct": -9.1,
     "max_pct": 2.3,
     "min_pct": -9.1,
-    "index_pct": -13.3
+    "index_pct": -9.3
    },
    {
     "date": "2026-11-03",
@@ -2021,7 +2054,7 @@
     "ret_pct": -9.0,
     "max_pct": 0.0,
     "min_pct": -9.0,
-    "index_pct": -13.3
+    "index_pct": -9.3
    },
    {
     "date": "2026-11-10",
@@ -2029,10 +2062,10 @@
     "name": "VISCO VISION INC",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 6.4,
-    "max_pct": 7.8,
+    "ret_pct": 13.5,
+    "max_pct": 13.5,
     "min_pct": -7.5,
-    "index_pct": -11.7
+    "index_pct": -7.7
    },
    {
     "date": "2026-11-10",
@@ -2043,7 +2076,7 @@
     "ret_pct": -12.1,
     "max_pct": 0.0,
     "min_pct": -12.1,
-    "index_pct": -11.7
+    "index_pct": -7.7
    },
    {
     "date": "2026-11-11",
@@ -2054,7 +2087,7 @@
     "ret_pct": -13.9,
     "max_pct": 0.0,
     "min_pct": -13.9,
-    "index_pct": -11.6
+    "index_pct": -7.5
    },
    {
     "date": "2026-11-11",
@@ -2065,7 +2098,7 @@
     "ret_pct": -8.9,
     "max_pct": 2.2,
     "min_pct": -8.9,
-    "index_pct": -11.6
+    "index_pct": -7.5
    },
    {
     "date": "2026-11-12",
@@ -2076,7 +2109,7 @@
     "ret_pct": -8.0,
     "max_pct": 3.9,
     "min_pct": -8.0,
-    "index_pct": -10.2
+    "index_pct": -6.1
    },
    {
     "date": "2026-11-12",
@@ -2087,7 +2120,7 @@
     "ret_pct": -8.6,
     "max_pct": 1.8,
     "min_pct": -8.6,
-    "index_pct": -10.2
+    "index_pct": -6.1
    },
    {
     "date": "2026-11-13",
@@ -2098,7 +2131,7 @@
     "ret_pct": -13.7,
     "max_pct": 0.0,
     "min_pct": -13.7,
-    "index_pct": -12.1
+    "index_pct": -8.1
    },
    {
     "date": "2026-11-13",
@@ -2109,7 +2142,7 @@
     "ret_pct": -9.9,
     "max_pct": 0.0,
     "min_pct": -9.9,
-    "index_pct": -12.1
+    "index_pct": -8.1
    },
    {
     "date": "2026-11-14",
@@ -2120,7 +2153,7 @@
     "ret_pct": -10.2,
     "max_pct": -7.1,
     "min_pct": -10.2,
-    "index_pct": -12.1
+    "index_pct": -8.1
    },
    {
     "date": "2026-11-17",
@@ -2128,10 +2161,10 @@
     "name": "BRIGHTON-BEST INTERNATION (TAIW",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 2.8,
-    "max_pct": 3.0,
+    "ret_pct": 9.3,
+    "max_pct": 9.3,
     "min_pct": -3.6,
-    "index_pct": -7.5
+    "index_pct": -3.3
    },
    {
     "date": "2026-11-17",
@@ -2142,7 +2175,7 @@
     "ret_pct": -12.4,
     "max_pct": 0.0,
     "min_pct": -12.4,
-    "index_pct": -7.5
+    "index_pct": -3.3
    },
    {
     "date": "2026-11-18",
@@ -2153,7 +2186,7 @@
     "ret_pct": -9.9,
     "max_pct": 0.0,
     "min_pct": -9.9,
-    "index_pct": -7.8
+    "index_pct": -3.6
    },
    {
     "date": "2026-11-19",
@@ -2161,10 +2194,10 @@
     "name": "CHUNGHWA TELECOM",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -0.3,
+    "ret_pct": -2.1,
     "max_pct": 0.3,
     "min_pct": -2.1,
-    "index_pct": -3.1
+    "index_pct": 1.3
    },
    {
     "date": "2026-11-24",
@@ -2172,10 +2205,10 @@
     "name": "RUENTEX ENGINEERING & CONST. CO",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 0.0,
-    "max_pct": 0.5,
+    "ret_pct": 4.2,
+    "max_pct": 4.2,
     "min_pct": 0.0,
-    "index_pct": -3.4
+    "index_pct": 1.0
    }
   ],
   "kr": [
@@ -2188,7 +2221,7 @@
     "ret_pct": -15.0,
     "max_pct": 1.3,
     "min_pct": -15.0,
-    "index_pct": -8.4
+    "index_pct": -4.8
    },
    {
     "date": "2026-10-28",
@@ -2199,7 +2232,7 @@
     "ret_pct": -9.2,
     "max_pct": 15.9,
     "min_pct": -9.2,
-    "index_pct": -8.4
+    "index_pct": -4.8
    },
    {
     "date": "2026-10-30",
@@ -2210,7 +2243,7 @@
     "ret_pct": -16.0,
     "max_pct": 0.0,
     "min_pct": -16.0,
-    "index_pct": -6.7
+    "index_pct": -3.1
    },
    {
     "date": "2026-11-10",
@@ -2221,7 +2254,7 @@
     "ret_pct": -9.8,
     "max_pct": 0.0,
     "min_pct": -9.8,
-    "index_pct": 0.7
+    "index_pct": 4.7
    },
    {
     "date": "2026-11-13",
@@ -2232,7 +2265,7 @@
     "ret_pct": -12.7,
     "max_pct": 0.0,
     "min_pct": -12.7,
-    "index_pct": -4.1
+    "index_pct": -0.3
    },
    {
     "date": "2026-11-13",
@@ -2243,7 +2276,7 @@
     "ret_pct": -17.7,
     "max_pct": 0.0,
     "min_pct": -17.7,
-    "index_pct": -4.1
+    "index_pct": -0.3
    },
    {
     "date": "2026-11-26",
@@ -2251,10 +2284,10 @@
     "name": "PUM-TECH KOREA",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -1.8,
-    "max_pct": -0.6,
+    "ret_pct": -1.1,
+    "max_pct": 1.3,
     "min_pct": -1.8,
-    "index_pct": 6.2
+    "index_pct": 10.3
    },
    {
     "date": "2026-11-26",
@@ -2262,10 +2295,10 @@
     "name": "SamsungE&A",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -1.3,
-    "max_pct": -1.3,
+    "ret_pct": 2.4,
+    "max_pct": 3.2,
     "min_pct": -4.4,
-    "index_pct": 6.2
+    "index_pct": 10.3
    }
   ],
   "hk": [
@@ -2275,21 +2308,21 @@
     "name": "BEONE MEDICINES",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 5.1,
-    "max_pct": 5.1,
+    "ret_pct": 7.0,
+    "max_pct": 7.1,
     "min_pct": -5.5,
-    "index_pct": -7.3
+    "index_pct": -6.5
    },
    {
     "date": "2026-11-18",
     "ticker": "0178.HK",
     "name": "SA SA INT'L",
     "stopped": true,
-    "stop_date": "2026-11-24",
-    "ret_pct": -8.9,
-    "max_pct": 0.0,
-    "min_pct": -8.9,
-    "index_pct": -2.6
+    "stop_date": "2026-11-23",
+    "ret_pct": -9.5,
+    "max_pct": -2.8,
+    "min_pct": -9.5,
+    "index_pct": -1.7
    },
    {
     "date": "2026-11-18",
@@ -2297,10 +2330,10 @@
     "name": "JNBY",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -6.5,
+    "ret_pct": -5.0,
     "max_pct": -0.0,
     "min_pct": -6.5,
-    "index_pct": -2.6
+    "index_pct": -1.7
    }
   ],
   "gb": [
@@ -2343,7 +2376,7 @@
     "name": "Applied Nutrition",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 1.3,
+    "ret_pct": 3.0,
     "max_pct": 7.4,
     "min_pct": -0.4,
     "index_pct": -0.5
@@ -2398,7 +2431,7 @@
     "name": "Funding Circle",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 3.9,
+    "ret_pct": 4.7,
     "max_pct": 8.4,
     "min_pct": -2.8,
     "index_pct": -1.3
@@ -2409,7 +2442,7 @@
     "name": "RS Group",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -3.4,
+    "ret_pct": -3.8,
     "max_pct": 2.2,
     "min_pct": -6.2,
     "index_pct": -1.3
@@ -2436,7 +2469,7 @@
     "ret_pct": -8.1,
     "max_pct": 2.1,
     "min_pct": -8.1,
-    "index_pct": -1.8
+    "index_pct": -2.0
    },
    {
     "date": "2026-10-30",
@@ -2444,10 +2477,10 @@
     "name": "Fuchs Petrolub",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -4.3,
+    "ret_pct": -3.5,
     "max_pct": 0.2,
     "min_pct": -4.6,
-    "index_pct": -2.0
+    "index_pct": -2.2
    },
    {
     "date": "2026-10-30",
@@ -2458,7 +2491,7 @@
     "ret_pct": -12.9,
     "max_pct": 5.3,
     "min_pct": -12.9,
-    "index_pct": -2.0
+    "index_pct": -2.2
    },
    {
     "date": "2026-10-30",
@@ -2466,10 +2499,10 @@
     "name": "Allianz",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 5.4,
+    "ret_pct": 6.1,
     "max_pct": 8.5,
     "min_pct": -0.3,
-    "index_pct": -2.0
+    "index_pct": -2.2
    },
    {
     "date": "2026-10-30",
@@ -2477,10 +2510,10 @@
     "name": "Talanx",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 5.5,
-    "max_pct": 5.5,
+    "ret_pct": 6.2,
+    "max_pct": 6.2,
     "min_pct": 0.1,
-    "index_pct": -2.0
+    "index_pct": -2.2
    },
    {
     "date": "2026-10-30",
@@ -2491,7 +2524,7 @@
     "ret_pct": -8.1,
     "max_pct": 4.9,
     "min_pct": -8.1,
-    "index_pct": -2.0
+    "index_pct": -2.2
    },
    {
     "date": "2026-10-31",
@@ -2499,10 +2532,10 @@
     "name": "Befesa",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 0.0,
+    "ret_pct": 0.1,
     "max_pct": 7.8,
     "min_pct": -3.8,
-    "index_pct": -1.5
+    "index_pct": -1.7
    },
    {
     "date": "2026-11-10",
@@ -2510,10 +2543,10 @@
     "name": "Hannover Re",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -0.5,
+    "ret_pct": 0.1,
     "max_pct": 1.4,
     "min_pct": -2.7,
-    "index_pct": -4.3
+    "index_pct": -4.6
    },
    {
     "date": "2026-11-10",
@@ -2521,10 +2554,10 @@
     "name": "GEA Group",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -4.0,
+    "ret_pct": -3.3,
     "max_pct": 1.5,
     "min_pct": -5.8,
-    "index_pct": -4.3
+    "index_pct": -4.6
    }
   ],
   "ca": [
@@ -2537,7 +2570,7 @@
     "ret_pct": -21.4,
     "max_pct": 0.9,
     "min_pct": -21.4,
-    "index_pct": -3.7
+    "index_pct": -3.3
    },
    {
     "date": "2026-10-28",
@@ -2545,10 +2578,10 @@
     "name": "CALIAN GROUP LTD",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 1.9,
+    "ret_pct": -3.6,
     "max_pct": 9.7,
-    "min_pct": -3.3,
-    "index_pct": -3.7
+    "min_pct": -7.4,
+    "index_pct": -3.3
    },
    {
     "date": "2026-10-28",
@@ -2559,7 +2592,7 @@
     "ret_pct": -10.0,
     "max_pct": 1.9,
     "min_pct": -10.0,
-    "index_pct": -3.7
+    "index_pct": -3.3
    },
    {
     "date": "2026-10-29",
@@ -2570,7 +2603,7 @@
     "ret_pct": -14.4,
     "max_pct": 0.3,
     "min_pct": -14.4,
-    "index_pct": -3.9
+    "index_pct": -3.5
    },
    {
     "date": "2026-10-29",
@@ -2581,7 +2614,7 @@
     "ret_pct": -8.6,
     "max_pct": 1.9,
     "min_pct": -8.6,
-    "index_pct": -3.9
+    "index_pct": -3.5
    },
    {
     "date": "2026-10-30",
@@ -2589,10 +2622,10 @@
     "name": "MULLEN GROUP LTD.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 5.3,
-    "max_pct": 5.3,
-    "min_pct": -4.4,
-    "index_pct": -3.9
+    "ret_pct": 8.3,
+    "max_pct": 8.3,
+    "min_pct": -4.6,
+    "index_pct": -3.5
    },
    {
     "date": "2026-10-30",
@@ -2603,7 +2636,7 @@
     "ret_pct": -15.3,
     "max_pct": 0.6,
     "min_pct": -15.3,
-    "index_pct": -3.9
+    "index_pct": -3.5
    },
    {
     "date": "2026-10-30",
@@ -2614,7 +2647,7 @@
     "ret_pct": -12.5,
     "max_pct": -0.3,
     "min_pct": -12.5,
-    "index_pct": -3.9
+    "index_pct": -3.5
    },
    {
     "date": "2026-10-30",
@@ -2625,7 +2658,7 @@
     "ret_pct": -11.0,
     "max_pct": 5.4,
     "min_pct": -11.0,
-    "index_pct": -3.9
+    "index_pct": -3.5
    },
    {
     "date": "2026-10-30",
@@ -2633,21 +2666,10 @@
     "name": "HAMMOND MANUFACTURING CO. LTD, ",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -4.7,
+    "ret_pct": -3.8,
     "max_pct": 14.2,
     "min_pct": -7.2,
-    "index_pct": -3.9
-   },
-   {
-    "date": "2026-10-30",
-    "ticker": "JWEL.TO",
-    "name": "JAMIESON WELLNESS INC",
-    "stopped": false,
-    "stop_date": null,
-    "ret_pct": 0.4,
-    "max_pct": 0.4,
-    "min_pct": 0.0,
-    "index_pct": -3.9
+    "index_pct": -3.5
    },
    {
     "date": "2026-10-30",
@@ -2658,7 +2680,7 @@
     "ret_pct": -8.2,
     "max_pct": 2.2,
     "min_pct": -8.2,
-    "index_pct": -3.9
+    "index_pct": -3.5
    },
    {
     "date": "2026-10-30",
@@ -2669,7 +2691,7 @@
     "ret_pct": -9.3,
     "max_pct": 0.7,
     "min_pct": -9.3,
-    "index_pct": -3.9
+    "index_pct": -3.5
    },
    {
     "date": "2026-10-31",
@@ -2680,7 +2702,7 @@
     "ret_pct": -11.6,
     "max_pct": -2.4,
     "min_pct": -11.6,
-    "index_pct": -2.2
+    "index_pct": -1.8
    },
    {
     "date": "2026-11-10",
@@ -2691,7 +2713,7 @@
     "ret_pct": -8.6,
     "max_pct": -1.5,
     "min_pct": -8.6,
-    "index_pct": -4.4
+    "index_pct": -4.0
    },
    {
     "date": "2026-11-10",
@@ -2699,21 +2721,21 @@
     "name": "WASTE CONNECTIONS INC",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -0.8,
+    "ret_pct": -3.1,
     "max_pct": 5.2,
     "min_pct": -3.8,
-    "index_pct": -4.4
+    "index_pct": -4.0
    },
    {
     "date": "2026-11-13",
     "ticker": "LBS.TO",
     "name": "LIFE & BANC SPLIT CORP.",
     "stopped": true,
-    "stop_date": "2026-11-19",
-    "ret_pct": -8.7,
-    "max_pct": -1.3,
-    "min_pct": -8.7,
-    "index_pct": -3.6
+    "stop_date": "2026-11-18",
+    "ret_pct": -8.2,
+    "max_pct": -2.2,
+    "min_pct": -8.2,
+    "index_pct": -3.2
    },
    {
     "date": "2026-11-17",
@@ -2724,7 +2746,7 @@
     "ret_pct": -12.0,
     "max_pct": -2.9,
     "min_pct": -12.0,
-    "index_pct": -2.3
+    "index_pct": -1.8
    },
    {
     "date": "2026-11-18",
@@ -2732,10 +2754,10 @@
     "name": "VECIMA NETWORKS INC.",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -5.8,
+    "ret_pct": -5.9,
     "max_pct": -1.7,
     "min_pct": -7.8,
-    "index_pct": -1.3
+    "index_pct": -0.9
    }
   ],
   "au": [
@@ -2745,10 +2767,10 @@
     "name": "MONADEL FPO [MND]",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -4.7,
+    "ret_pct": 3.0,
     "max_pct": 7.2,
     "min_pct": -7.5,
-    "index_pct": -3.2
+    "index_pct": -0.6
    },
    {
     "date": "2026-11-10",
@@ -2759,7 +2781,7 @@
     "ret_pct": -8.8,
     "max_pct": 1.1,
     "min_pct": -8.8,
-    "index_pct": -3.2
+    "index_pct": -0.6
    },
    {
     "date": "2026-11-10",
@@ -2770,7 +2792,7 @@
     "ret_pct": -9.9,
     "max_pct": -0.0,
     "min_pct": -9.9,
-    "index_pct": -3.2
+    "index_pct": -0.6
    },
    {
     "date": "2026-11-10",
@@ -2778,10 +2800,10 @@
     "name": "CSHARE FPO [CPU]",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 8.6,
-    "max_pct": 10.6,
+    "ret_pct": 16.2,
+    "max_pct": 16.2,
     "min_pct": -0.0,
-    "index_pct": -3.2
+    "index_pct": -0.6
    },
    {
     "date": "2026-11-13",
@@ -2789,10 +2811,10 @@
     "name": "PROMEDICUS FPO [PME]",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": 1.2,
-    "max_pct": 1.2,
+    "ret_pct": 4.3,
+    "max_pct": 5.3,
     "min_pct": -7.3,
-    "index_pct": -2.7
+    "index_pct": -0.1
    },
    {
     "date": "2026-11-13",
@@ -2800,10 +2822,10 @@
     "name": "MEDIBANK FPO [MPL]",
     "stopped": false,
     "stop_date": null,
-    "ret_pct": -2.2,
-    "max_pct": 0.9,
+    "ret_pct": 0.5,
+    "max_pct": 1.7,
     "min_pct": -3.3,
-    "index_pct": -2.7
+    "index_pct": -0.1
    }
   ]
  }
