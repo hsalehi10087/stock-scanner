@@ -1,25 +1,25 @@
-2026-12-01 23:04 new=113 with_body=70 skipped={'dup_url': 220, 'dup_title': 16, 'blocked': 24} per_asset={'gold': 19, 'silver': 5, 'bitcoin': 22, 'copper': 4, 'oil': 28, 'ai': 38, 'rates': 22}
-200 finnhub/general n=100
-200 finnhub/forex n=1
-200 finnhub/crypto n=92
-200 forexlive len=136370
-200 oilprice len=16275
-200 coindesk len=31644
-200 cointelegraph len=52762
-200 mining.com len=234892
-200 investing-commodities len=4739
-200 investing-economy len=4755
-200 cnbc-markets len=20338
-200 marketwatch len=8083
+2026-12-02 18:00 new=109 with_body=77 skipped={'dup_url': 130, 'dup_title': 14, 'blocked': 20} per_asset={'gold': 25, 'silver': 6, 'bitcoin': 24, 'copper': 5, 'oil': 21, 'ai': 20, 'rates': 25}
+ERR finnhub/general ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='finnhub.io', port=443): Read timed out. (read timeout=30)"))
+ERR finnhub/forex ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='finnhub.io', port=443): Read timed out. (read timeout=30)"))
+ERR finnhub/crypto ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='finnhub.io', port=443): Read timed out. (read timeout=30)"))
+200 forexlive len=114091
+200 oilprice len=16088
+200 coindesk len=30898
+200 cointelegraph len=52568
+200 mining.com len=221227
+200 investing-commodities len=4785
+200 investing-economy len=4597
+200 cnbc-markets len=20435
+200 marketwatch len=8696
 200 fed-press len=14848
-200 googlenews-gold len=78798
-429 googlenews-silver len=1103
-200 googlenews-bitcoin len=82291
-200 googlenews-copper len=61939
-200 googlenews-oil len=40371
-200 googlenews-rates len=78964
-200 googlenews-ai len=39969
-200 googlenews-ai-small len=41270
-200 googlenews-ai-infra len=27759
-200 googlenews-ai-chips len=36848
-enrich tried=113 {'http_401': 13, 'ok': 70, 'http_403': 18, 'fetch_err': 1, 'no_body': 3, 'http_429': 8}
+200 googlenews-gold len=79101
+200 googlenews-silver len=42376
+200 googlenews-bitcoin len=78073
+200 googlenews-copper len=33624
+200 googlenews-oil len=42367
+200 googlenews-rates len=20216
+200 googlenews-ai len=31681
+200 googlenews-ai-small len=35121
+200 googlenews-ai-infra len=1187
+200 googlenews-ai-chips len=53205
+enrich tried=109 {'http_403': 16, 'ok': 77, 'no_body': 3, 'http_401': 2, 'http_429': 11}
