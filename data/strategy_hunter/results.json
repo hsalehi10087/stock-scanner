@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:12:21+00:00",
+ "updated": "2026-12-03T13:59:17+00:00",
  "results": {
   "0268bc9aff-spx-0dte-iron-butterfly-250pm": {
    "name": "SPX 0DTE iron butterfly 2:50pm",
@@ -64,24 +64,24 @@
     "total": 81.64
    },
    "buyhold_full": {
-    "cagr": 9.63,
-    "sharpe": 0.45,
+    "cagr": 9.5,
+    "sharpe": 0.44,
     "max_dd": -96.22,
-    "total": 529.18
+    "total": 513.66
    },
    "buyhold_out_sample": {
-    "cagr": 10.68,
-    "sharpe": 0.45,
+    "cagr": 9.74,
+    "sharpe": 0.44,
     "max_dd": -59.97,
-    "total": 83.8
+    "total": 74.67
    },
    "trades": 136,
    "win_rate": 81.6,
    "avg_trade_pct": 1.02,
    "exposure": 0.13,
-   "period": "2006-11-17 → 2026-12-01",
-   "oos_start": "2020-11-23",
-   "forward_days": 11,
+   "period": "2006-11-17 → 2026-12-02",
+   "oos_start": "2020-11-24",
+   "forward_days": 12,
    "forward_usd": 887.6,
    "verdict": "قبول"
   },
@@ -149,42 +149,42 @@
    "status": "implemented",
    "reason_not_testable": null,
    "full": {
-    "cagr": 65.35,
+    "cagr": 65.33,
     "sharpe": 1.3,
     "max_dd": -56.35,
     "total": 40191.78
    },
    "in_sample": {
-    "cagr": 84.29,
+    "cagr": 83.91,
     "sharpe": 1.42,
     "max_dd": -56.35,
-    "total": 16385.77
+    "total": 16129.31
    },
    "out_sample": {
-    "cagr": 27.58,
-    "sharpe": 0.92,
+    "cagr": 28.35,
+    "sharpe": 0.94,
     "max_dd": -33.17,
-    "total": 139.19
+    "total": 144.4
    },
    "buyhold_full": {
-    "cagr": 55.26,
-    "sharpe": 1.0,
+    "cagr": 53.53,
+    "sharpe": 0.98,
     "max_dd": -83.4,
-    "total": 18919.91
+    "total": 16558.89
    },
    "buyhold_out_sample": {
-    "cagr": 21.76,
-    "sharpe": 0.66,
-    "max_dd": -53.06,
-    "total": 102.37
+    "cagr": 18.04,
+    "sharpe": 0.59,
+    "max_dd": -58.04,
+    "total": 81.11
    },
    "trades": 55,
    "win_rate": 47.3,
    "avg_trade_pct": 20.11,
    "exposure": 0.56,
-   "period": "2015-01-01 → 2026-12-02",
-   "oos_start": "2023-05-06",
-   "forward_days": 13,
+   "period": "2015-01-01 → 2026-12-03",
+   "oos_start": "2023-05-07",
+   "forward_days": 14,
    "forward_usd": 1000.0,
    "verdict": "قبول"
   },
@@ -339,43 +339,43 @@
    "status": "implemented",
    "reason_not_testable": null,
    "full": {
-    "cagr": 13.89,
-    "sharpe": 0.72,
+    "cagr": 13.71,
+    "sharpe": 0.71,
     "max_dd": -43.52,
-    "total": 369.5
+    "total": 360.98
    },
    "in_sample": {
-    "cagr": 4.87,
+    "cagr": 4.86,
     "sharpe": 0.35,
     "max_dd": -43.52,
-    "total": 48.57
+    "total": 48.5
    },
    "out_sample": {
-    "cagr": 37.99,
-    "sharpe": 1.36,
+    "cagr": 37.25,
+    "sharpe": 1.34,
     "max_dd": -29.55,
-    "total": 215.43
+    "total": 209.86
    },
    "buyhold_full": {
-    "cagr": 31.36,
+    "cagr": 31.08,
     "sharpe": 1.01,
     "max_dd": -45.05,
-    "total": 2461.41
+    "total": 2399.71
    },
    "buyhold_out_sample": {
-    "cagr": 57.9,
-    "sharpe": 1.35,
+    "cagr": 56.75,
+    "sharpe": 1.33,
     "max_dd": -45.05,
-    "total": 410.17
+    "total": 397.88
    },
    "trades": 2822,
    "win_rate": 38.3,
    "avg_trade_pct": 1.06,
    "exposure": 0.97,
-   "period": "2015-01-02 → 2026-12-01",
+   "period": "2015-01-02 → 2026-12-02",
    "oos_start": "2023-05-03",
-   "forward_days": 3,
-   "forward_usd": 1045.53,
+   "forward_days": 4,
+   "forward_usd": 1027.05,
    "verdict": "قبول"
   },
   "18da1bc880-spy-stochastic-grid-search": {
@@ -541,42 +541,42 @@
    "status": "implemented",
    "reason_not_testable": null,
    "full": {
-    "cagr": -5.13,
+    "cagr": -5.11,
     "sharpe": -0.12,
-    "max_dd": -83.3,
-    "total": -68.83
+    "max_dd": -83.22,
+    "total": -68.68
    },
    "in_sample": {
-    "cagr": -8.68,
+    "cagr": -8.62,
     "sharpe": -0.26,
-    "max_dd": -78.72,
-    "total": -75.46
+    "max_dd": -78.62,
+    "total": -75.23
    },
    "out_sample": {
-    "cagr": 4.04,
-    "sharpe": 0.3,
+    "cagr": 3.67,
+    "sharpe": 0.28,
     "max_dd": -33.52,
-    "total": 30.04
+    "total": 27.04
    },
    "buyhold_full": {
     "cagr": 4.85,
     "sharpe": 0.31,
     "max_dd": -72.68,
-    "total": 184.74
+    "total": 184.83
    },
    "buyhold_out_sample": {
-    "cagr": -0.62,
+    "cagr": -0.56,
     "sharpe": 0.13,
     "max_dd": -60.81,
-    "total": -4.02
+    "total": -3.68
    },
-   "trades": 637,
-   "win_rate": 53.8,
+   "trades": 636,
+   "win_rate": 53.9,
    "avg_trade_pct": -0.07,
    "exposure": 0.7,
-   "period": "2004-10-08 → 2026-12-01",
-   "oos_start": "2020-04-07",
-   "forward_days": 26,
+   "period": "2004-10-08 → 2026-12-02",
+   "oos_start": "2020-04-08",
+   "forward_days": 27,
    "forward_usd": 928.24,
    "verdict": "رد: بازده نسبت به ریسک ضعیف"
   },
@@ -770,21 +770,21 @@
     "cagr": 10.64,
     "sharpe": 0.64,
     "max_dd": -55.19,
-    "total": 2950.82
+    "total": 2950.04
    },
    "buyhold_out_sample": {
-    "cagr": 14.73,
+    "cagr": 14.65,
     "sharpe": 0.85,
     "max_dd": -33.72,
-    "total": 303.11
+    "total": 299.99
    },
    "trades": 92,
    "win_rate": 80.4,
    "avg_trade_pct": 1.17,
    "exposure": 0.06,
-   "period": "1993-02-01 → 2026-12-01",
-   "oos_start": "2016-09-30",
-   "forward_days": 21,
+   "period": "1993-02-01 → 2026-12-02",
+   "oos_start": "2016-10-03",
+   "forward_days": 22,
    "forward_usd": 996.9,
    "verdict": "رد: بازده نسبت به ریسک ضعیف"
   },
@@ -833,43 +833,43 @@
    "status": "implemented",
    "reason_not_testable": null,
    "full": {
-    "cagr": 11.13,
-    "sharpe": 0.52,
+    "cagr": 10.93,
+    "sharpe": 0.51,
     "max_dd": -66.12,
-    "total": 332.95
+    "total": 322.42
    },
    "in_sample": {
-    "cagr": 7.37,
-    "sharpe": 0.4,
+    "cagr": 7.13,
+    "sharpe": 0.39,
     "max_dd": -49.5,
-    "total": 99.71
+    "total": 95.35
    },
    "out_sample": {
-    "cagr": 20.41,
+    "cagr": 20.31,
     "sharpe": 0.75,
     "max_dd": -36.62,
-    "total": 116.79
+    "total": 116.23
    },
    "buyhold_full": {
-    "cagr": 25.47,
+    "cagr": 25.44,
     "sharpe": 0.78,
     "max_dd": -76.74,
-    "total": 2236.34
+    "total": 2230.32
    },
    "buyhold_out_sample": {
-    "cagr": 44.67,
+    "cagr": 44.53,
     "sharpe": 1.08,
     "max_dd": -37.21,
-    "total": 365.9
+    "total": 364.7
    },
-   "trades": 95,
-   "win_rate": 70.5,
+   "trades": 94,
+   "win_rate": 70.2,
    "avg_trade_pct": 1.8,
-   "exposure": 0.47,
-   "period": "2013-01-02 → 2026-12-01",
+   "exposure": 0.46,
+   "period": "2013-01-02 → 2026-12-02",
    "oos_start": "2022-09-26",
-   "forward_days": 27,
-   "forward_usd": 1056.39,
+   "forward_days": 28,
+   "forward_usd": 1053.66,
    "verdict": "رد: بهتر از نگه‌داشتن ساده نیست"
   },
   "40f0082a54-sp500-2x-golden-cross": {
@@ -909,36 +909,36 @@
     "total": 1828.0
    },
    "in_sample": {
-    "cagr": 8.58,
+    "cagr": 8.57,
     "sharpe": 0.74,
     "max_dd": -19.72,
-    "total": 601.61
+    "total": 599.92
    },
    "out_sample": {
-    "cagr": 10.56,
+    "cagr": 10.48,
     "sharpe": 0.85,
     "max_dd": -21.98,
-    "total": 176.87
+    "total": 174.8
    },
    "buyhold_full": {
     "cagr": 10.64,
     "sharpe": 0.64,
     "max_dd": -55.19,
-    "total": 2950.82
+    "total": 2950.04
    },
    "buyhold_out_sample": {
-    "cagr": 14.73,
+    "cagr": 14.65,
     "sharpe": 0.85,
     "max_dd": -33.72,
-    "total": 303.11
+    "total": 299.99
    },
    "trades": 25,
    "win_rate": 64.0,
    "avg_trade_pct": 15.49,
    "exposure": 0.75,
-   "period": "1993-02-01 → 2026-12-01",
-   "oos_start": "2016-09-30",
-   "forward_days": 20,
+   "period": "1993-02-01 → 2026-12-02",
+   "oos_start": "2016-10-03",
+   "forward_days": 21,
    "forward_usd": 962.62,
    "verdict": "قبول"
   },
@@ -977,36 +977,36 @@
     "total": 49.32
    },
    "in_sample": {
-    "cagr": 1.05,
-    "sharpe": 0.17,
+    "cagr": 1.16,
+    "sharpe": 0.18,
     "max_dd": -28.05,
-    "total": 13.2
+    "total": 14.67
    },
    "out_sample": {
-    "cagr": 5.96,
-    "sharpe": 0.62,
+    "cagr": 5.62,
+    "sharpe": 0.59,
     "max_dd": -14.57,
-    "total": 34.12
+    "total": 31.91
    },
    "buyhold_full": {
-    "cagr": 7.28,
-    "sharpe": 0.49,
+    "cagr": 7.48,
+    "sharpe": 0.5,
     "max_dd": -44.36,
-    "total": 227.4
+    "total": 238.11
    },
    "buyhold_out_sample": {
-    "cagr": 15.49,
-    "sharpe": 0.84,
+    "cagr": 15.84,
+    "sharpe": 0.85,
     "max_dd": -33.9,
-    "total": 107.46
+    "total": 110.71
    },
    "trades": 186,
    "win_rate": 40.9,
    "avg_trade_pct": 0.26,
    "exposure": 0.39,
-   "period": "2010-01-04 → 2026-12-02",
-   "oos_start": "2021-11-04",
-   "forward_days": 28,
+   "period": "2010-01-04 → 2026-12-03",
+   "oos_start": "2021-11-05",
+   "forward_days": 29,
    "forward_usd": 1000.0,
    "verdict": "رد: بهتر از نگه‌داشتن ساده نیست"
   },
@@ -1102,41 +1102,41 @@
     "cagr": 7.83,
     "sharpe": 0.68,
     "max_dd": -25.39,
-    "total": 1177.38
+    "total": 1177.05
    },
    "in_sample": {
-    "cagr": 6.78,
+    "cagr": 6.77,
     "sharpe": 0.61,
     "max_dd": -25.39,
-    "total": 372.54
+    "total": 371.41
    },
    "out_sample": {
-    "cagr": 10.38,
-    "sharpe": 0.86,
+    "cagr": 10.3,
+    "sharpe": 0.85,
     "max_dd": -24.43,
-    "total": 172.36
+    "total": 170.25
    },
    "buyhold_full": {
     "cagr": 10.64,
     "sharpe": 0.64,
     "max_dd": -55.19,
-    "total": 2950.82
+    "total": 2950.04
    },
    "buyhold_out_sample": {
-    "cagr": 14.73,
+    "cagr": 14.65,
     "sharpe": 0.85,
     "max_dd": -33.72,
-    "total": 303.11
+    "total": 299.99
    },
    "trades": 103,
    "win_rate": 26.2,
    "avg_trade_pct": 3.4,
    "exposure": 0.76,
-   "period": "1993-02-01 → 2026-12-01",
-   "oos_start": "2016-09-30",
-   "forward_days": 25,
-   "forward_usd": 935.85,
-   "verdict": "قبول"
+   "period": "1993-02-01 → 2026-12-02",
+   "oos_start": "2016-10-03",
+   "forward_days": 26,
+   "forward_usd": 935.61,
+   "verdict": "رد: بهتر از نگه‌داشتن ساده نیست"
   },
   "4e5794da7c-spy-qqq-gex-option-selling": {
    "name": "SPY/QQQ option selling with GEX filter",
@@ -1404,10 +1404,10 @@
    "status": "implemented",
    "reason_not_testable": null,
    "full": {
-    "cagr": -11.51,
+    "cagr": -11.53,
     "sharpe": -0.72,
     "max_dd": -28.53,
-    "total": -21.62
+    "total": -21.65
    },
    "in_sample": {
     "cagr": -9.07,
@@ -1416,31 +1416,31 @@
     "total": -12.43
    },
    "out_sample": {
-    "cagr": -16.94,
+    "cagr": -16.99,
     "sharpe": -1.54,
-    "max_dd": -12.56,
-    "total": -10.5
+    "max_dd": -12.59,
+    "total": -10.53
    },
    "buyhold_full": {
-    "cagr": -21.08,
-    "sharpe": -0.31,
-    "max_dd": -55.86,
-    "total": -37.61
+    "cagr": -27.12,
+    "sharpe": -0.48,
+    "max_dd": -59.35,
+    "total": -46.76
    },
    "buyhold_out_sample": {
-    "cagr": -34.33,
-    "sharpe": -0.81,
-    "max_dd": -36.1,
-    "total": -22.22
+    "cagr": -47.52,
+    "sharpe": -1.31,
+    "max_dd": -41.16,
+    "total": -31.98
    },
    "trades": 125,
    "win_rate": 30.4,
    "avg_trade_pct": -0.18,
    "exposure": 0.16,
-   "period": "2024-12-04 → 2026-12-02",
-   "oos_start": "2026-04-28",
-   "forward_days": 541,
-   "forward_usd": 989.41,
+   "period": "2024-12-05 → 2026-12-03",
+   "oos_start": "2026-04-29",
+   "forward_days": 565,
+   "forward_usd": 989.18,
    "verdict": "رد: در آزمون خارج از نمونه زیان‌ده"
   },
   "6d26f491e2-ema9-21-rsi-macd-1h-stocks": {
@@ -1459,44 +1459,44 @@
    "status": "implemented",
    "reason_not_testable": null,
    "full": {
-    "cagr": 2.49,
-    "sharpe": 0.37,
+    "cagr": 2.62,
+    "sharpe": 0.39,
     "max_dd": -11.77,
-    "total": 7.29
+    "total": 7.71
    },
    "in_sample": {
-    "cagr": 3.6,
-    "sharpe": 0.51,
-    "max_dd": -7.37,
-    "total": 7.34
+    "cagr": 2.36,
+    "sharpe": 0.35,
+    "max_dd": -9.55,
+    "total": 4.81
    },
    "out_sample": {
-    "cagr": -0.05,
-    "sharpe": 0.03,
-    "max_dd": -5.17,
-    "total": -0.05
+    "cagr": 3.22,
+    "sharpe": 0.5,
+    "max_dd": -4.37,
+    "total": 2.77
    },
    "buyhold_full": {
-    "cagr": 35.55,
-    "sharpe": 1.12,
+    "cagr": 33.52,
+    "sharpe": 1.07,
     "max_dd": -31.95,
-    "total": 138.74
+    "total": 129.38
    },
    "buyhold_out_sample": {
-    "cagr": -2.7,
-    "sharpe": 0.08,
+    "cagr": -1.86,
+    "sharpe": 0.11,
     "max_dd": -31.95,
-    "total": -2.33
+    "total": -1.6
    },
-   "trades": 94,
-   "win_rate": 31.9,
-   "avg_trade_pct": 0.17,
-   "exposure": 0.38,
-   "period": "2024-01-05 → 2026-12-01",
-   "oos_start": "2026-01-15",
-   "forward_days": 101,
+   "trades": 93,
+   "win_rate": 33.3,
+   "avg_trade_pct": 0.18,
+   "exposure": 0.37,
+   "period": "2024-01-08 → 2026-12-02",
+   "oos_start": "2026-01-21",
+   "forward_days": 108,
    "forward_usd": 1000.0,
-   "verdict": "رد: در آزمون خارج از نمونه زیان‌ده"
+   "verdict": "قبول"
   },
   "6e5773fb3d-nq-15min-orb": {
    "name": "NQ 15-minute opening range breakout",
@@ -1700,7 +1700,7 @@
     "total": 151.44
    },
    "in_sample": {
-    "cagr": 12.61,
+    "cagr": 12.6,
     "sharpe": 0.69,
     "max_dd": -26.31,
     "total": 112.6
@@ -1712,24 +1712,24 @@
     "total": 18.27
    },
    "buyhold_full": {
-    "cagr": 20.01,
-    "sharpe": 0.64,
+    "cagr": 18.9,
+    "sharpe": 0.63,
     "max_dd": -93.96,
-    "total": 423.22
+    "total": 381.12
    },
    "buyhold_out_sample": {
-    "cagr": -27.34,
-    "sharpe": -0.13,
-    "max_dd": -67.61,
-    "total": -58.09
+    "cagr": -28.73,
+    "sharpe": -0.16,
+    "max_dd": -68.05,
+    "total": -60.24
    },
    "trades": 221,
    "win_rate": 51.6,
    "avg_trade_pct": 0.49,
    "exposure": 0.17,
-   "period": "2017-11-09 → 2026-12-02",
-   "oos_start": "2024-03-14",
-   "forward_days": 28,
+   "period": "2017-11-09 → 2026-12-03",
+   "oos_start": "2024-03-15",
+   "forward_days": 29,
    "forward_usd": 1000.0,
    "verdict": "قبول"
   },
@@ -1770,36 +1770,36 @@
     "total": 1915.49
    },
    "in_sample": {
-    "cagr": 8.78,
-    "sharpe": 0.76,
+    "cagr": 8.77,
+    "sharpe": 0.75,
     "max_dd": -19.44,
-    "total": 632.72
+    "total": 630.96
    },
    "out_sample": {
-    "cagr": 10.57,
+    "cagr": 10.49,
     "sharpe": 0.86,
     "max_dd": -20.16,
-    "total": 177.15
+    "total": 175.07
    },
    "buyhold_full": {
     "cagr": 10.64,
     "sharpe": 0.64,
     "max_dd": -55.19,
-    "total": 2950.82
+    "total": 2950.04
    },
    "buyhold_out_sample": {
-    "cagr": 14.73,
+    "cagr": 14.65,
     "sharpe": 0.85,
     "max_dd": -33.72,
-    "total": 303.11
+    "total": 299.99
    },
    "trades": 15,
    "win_rate": 93.3,
    "avg_trade_pct": 24.95,
    "exposure": 0.73,
-   "period": "1993-02-01 → 2026-12-01",
-   "oos_start": "2016-09-30",
-   "forward_days": 23,
+   "period": "1993-02-01 → 2026-12-02",
+   "oos_start": "2016-10-03",
+   "forward_days": 24,
    "forward_usd": 937.43,
    "verdict": "رد: معامله‌ی کافی نیست"
   },
@@ -1876,30 +1876,30 @@
     "total": 150.1
    },
    "out_sample": {
-    "cagr": 12.94,
+    "cagr": 12.93,
     "sharpe": 0.78,
     "max_dd": -23.21,
     "total": 174.77
    },
    "buyhold_full": {
-    "cagr": 10.43,
+    "cagr": 10.41,
     "sharpe": 0.5,
     "max_dd": -82.96,
-    "total": 1458.81
+    "total": 1450.08
    },
    "buyhold_out_sample": {
-    "cagr": 17.92,
+    "cagr": 17.83,
     "sharpe": 0.8,
     "max_dd": -35.12,
-    "total": 293.11
+    "total": 290.91
    },
    "trades": 95,
    "win_rate": 24.2,
    "avg_trade_pct": 2.84,
    "exposure": 0.73,
-   "period": "1999-03-10 → 2026-12-01",
+   "period": "1999-03-10 → 2026-12-02",
    "oos_start": "2018-08-03",
-   "forward_days": 16,
+   "forward_days": 17,
    "forward_usd": 985.37,
    "verdict": "قبول"
   },
@@ -2134,43 +2134,43 @@
    "status": "implemented",
    "reason_not_testable": null,
    "full": {
-    "cagr": 4.04,
-    "sharpe": 0.29,
-    "max_dd": -53.01,
-    "total": 26.47
+    "cagr": 1.76,
+    "sharpe": 0.22,
+    "max_dd": -58.11,
+    "total": 10.89
    },
    "in_sample": {
-    "cagr": 23.61,
+    "cagr": 23.5,
     "sharpe": 0.76,
     "max_dd": -44.76,
-    "total": 140.89
+    "total": 140.13
    },
    "out_sample": {
-    "cagr": -30.21,
-    "sharpe": -1.12,
-    "max_dd": -48.36,
-    "total": -47.25
+    "cagr": -35.36,
+    "sharpe": -1.33,
+    "max_dd": -53.82,
+    "total": -53.96
    },
    "buyhold_full": {
-    "cagr": 12.74,
-    "sharpe": 0.49,
+    "cagr": 10.26,
+    "sharpe": 0.46,
     "max_dd": -76.63,
-    "total": 103.5
+    "total": 78.44
    },
    "buyhold_out_sample": {
-    "cagr": -23.45,
-    "sharpe": -0.39,
-    "max_dd": -53.06,
-    "total": -37.81
+    "cagr": -29.09,
+    "sharpe": -0.55,
+    "max_dd": -57.99,
+    "total": -45.73
    },
    "trades": 5,
    "win_rate": 60.0,
    "avg_trade_pct": 14.77,
    "exposure": 0.49,
-   "period": "2021-01-01 → 2026-12-02",
-   "oos_start": "2025-02-22",
-   "forward_days": 16,
-   "forward_usd": 921.68,
+   "period": "2021-01-01 → 2026-12-03",
+   "oos_start": "2025-02-23",
+   "forward_days": 17,
+   "forward_usd": 808.16,
    "verdict": "رد: معامله‌ی کافی نیست"
   },
   "9fb231fb7f-nq-prev-day-range-filter": {
@@ -2384,33 +2384,33 @@
     "cagr": 3.92,
     "sharpe": 0.5,
     "max_dd": -18.15,
-    "total": 110.68
+    "total": 110.69
    },
    "out_sample": {
-    "cagr": 2.98,
+    "cagr": 2.97,
     "sharpe": 0.44,
     "max_dd": -10.81,
     "total": 27.57
    },
    "buyhold_full": {
-    "cagr": 10.43,
+    "cagr": 10.41,
     "sharpe": 0.5,
     "max_dd": -82.96,
-    "total": 1458.81
+    "total": 1450.08
    },
    "buyhold_out_sample": {
-    "cagr": 17.92,
+    "cagr": 17.83,
     "sharpe": 0.8,
     "max_dd": -35.12,
-    "total": 293.11
+    "total": 290.91
    },
    "trades": 56,
    "win_rate": 75.0,
    "avg_trade_pct": 1.86,
    "exposure": 0.02,
-   "period": "1999-03-10 → 2026-12-01",
+   "period": "1999-03-10 → 2026-12-02",
    "oos_start": "2018-08-03",
-   "forward_days": 16,
+   "forward_days": 17,
    "forward_usd": 983.94,
    "verdict": "رد: بازده نسبت به ریسک ضعیف"
   },
@@ -2429,7 +2429,7 @@
    "status": "implemented",
    "reason_not_testable": null,
    "full": {
-    "cagr": 66.28,
+    "cagr": 66.26,
     "sharpe": 1.32,
     "max_dd": -74.38,
     "total": 49834.37
@@ -2441,30 +2441,30 @@
     "total": 20232.15
    },
    "out_sample": {
-    "cagr": 27.79,
+    "cagr": 27.76,
     "sharpe": 0.92,
     "max_dd": -35.7,
     "total": 145.68
    },
    "buyhold_full": {
-    "cagr": 49.0,
-    "sharpe": 0.94,
+    "cagr": 47.39,
+    "sharpe": 0.92,
     "max_dd": -83.4,
-    "total": 12970.54
+    "total": 11356.61
    },
    "buyhold_out_sample": {
-    "cagr": 22.78,
-    "sharpe": 0.68,
-    "max_dd": -53.06,
-    "total": 112.21
+    "cagr": 18.43,
+    "sharpe": 0.6,
+    "max_dd": -58.0,
+    "total": 86.01
    },
    "trades": 170,
    "win_rate": 40.0,
    "avg_trade_pct": 6.24,
    "exposure": 0.6,
-   "period": "2014-09-17 → 2026-12-02",
+   "period": "2014-09-17 → 2026-12-03",
    "oos_start": "2023-04-05",
-   "forward_days": 38,
+   "forward_days": 39,
    "forward_usd": 1000.0,
    "verdict": "قبول"
   },
@@ -2515,6 +2515,60 @@
    "status": "not_testable",
    "reason_not_testable": "اسکالپ با مدل یادگیری ماشین روی داده‌ی تیک در MT5؛ قانون‌ها منتشر نشده و داده‌ی تاریخی مینی‌شاخص برزیل در Yahoo نیست",
    "verdict": "غیرقابل آزمون: اسکالپ با مدل یادگیری ماشین روی داده‌ی تیک در MT5؛ قانون‌ها منتشر نشده و داده‌ی تاریخی مینی‌شاخص برزیل در Yahoo نیست"
+  },
+  "bc4a9b4d86-sp500-sma200-month-end": {
+   "name": "S&P 500 200-day MA month-end check",
+   "name_fa": "میانگین ۲۰۰ روزه روی S&P 500 با بررسی آخر ماه",
+   "source": "medium/backtesting",
+   "source_url": "https://medium.com/@tolgahas583/i-backtested-the-200-day-moving-average-across-76-years-of-s-p-500-crashes-54aaf29e5626?source=rss------backtesting-5",
+   "claim": "«میانگین متحرک ۲۰۰ روزه را روی ۷۶ سال سقوط‌های S&P 500 آزمودم؛ یک تغییر یک‌خطی (بررسی فقط در آخر ماه) معاملات کاذب را ۷۸٫۶٪ کم کرد»",
+   "claimed_return": "whipsaw trades -78.6% (month-end check vs daily)",
+   "asset_class": "etf",
+   "symbols": [
+    "^GSPC"
+   ],
+   "added": "2026-12-03",
+   "status": "implemented",
+   "reason_not_testable": null,
+   "full": {
+    "cagr": 7.36,
+    "sharpe": 0.69,
+    "max_dd": -33.24,
+    "total": 23181.13
+   },
+   "in_sample": {
+    "cagr": 7.27,
+    "sharpe": 0.71,
+    "max_dd": -33.24,
+    "total": 4248.15
+   },
+   "out_sample": {
+    "cagr": 7.53,
+    "sharpe": 0.65,
+    "max_dd": -27.57,
+    "total": 432.51
+   },
+   "buyhold_full": {
+    "cagr": 8.26,
+    "sharpe": 0.58,
+    "max_dd": -56.78,
+    "total": 44325.33
+   },
+   "buyhold_out_sample": {
+    "cagr": 8.81,
+    "sharpe": 0.55,
+    "max_dd": -56.78,
+    "total": 598.88
+   },
+   "trades": 56,
+   "win_rate": 66.1,
+   "avg_trade_pct": 11.91,
+   "exposure": 0.71,
+   "period": "1950-01-03 → 2026-12-02",
+   "oos_start": "2003-11-04",
+   "forward_days": 0,
+   "forward_usd": 1000.0,
+   "verdict": "قبول"
   },
   "bd9d38fbb8-nq-orb-fvg-irl-erl": {
    "name": "15-min ORB + FVG and IRL to ERL",
@@ -2580,7 +2634,7 @@
     "cagr": 5.83,
     "sharpe": 0.58,
     "max_dd": -19.5,
-    "total": 380.48
+    "total": 380.49
    },
    "in_sample": {
     "cagr": 6.07,
@@ -2595,24 +2649,24 @@
     "total": 53.21
    },
    "buyhold_full": {
-    "cagr": 10.43,
+    "cagr": 10.41,
     "sharpe": 0.5,
     "max_dd": -82.96,
-    "total": 1458.81
+    "total": 1450.08
    },
    "buyhold_out_sample": {
-    "cagr": 17.92,
+    "cagr": 17.83,
     "sharpe": 0.8,
     "max_dd": -35.12,
-    "total": 293.11
+    "total": 290.91
    },
    "trades": 198,
    "win_rate": 64.1,
    "avg_trade_pct": 0.83,
    "exposure": 0.08,
-   "period": "1999-03-10 → 2026-12-01",
+   "period": "1999-03-10 → 2026-12-02",
    "oos_start": "2018-08-03",
-   "forward_days": 24,
+   "forward_days": 25,
    "forward_usd": 972.9,
    "verdict": "رد: بهتر از نگه‌داشتن ساده نیست"
   },
@@ -2921,43 +2975,43 @@
    "status": "implemented",
    "reason_not_testable": null,
    "full": {
-    "cagr": 7.59,
+    "cagr": 7.58,
     "sharpe": 0.67,
     "max_dd": -28.57,
-    "total": 1083.79
+    "total": 1083.49
    },
    "in_sample": {
-    "cagr": 6.5,
-    "sharpe": 0.59,
+    "cagr": 6.48,
+    "sharpe": 0.58,
     "max_dd": -28.57,
-    "total": 343.32
+    "total": 342.25
    },
    "out_sample": {
-    "cagr": 10.25,
+    "cagr": 10.17,
     "sharpe": 0.86,
     "max_dd": -19.53,
-    "total": 169.04
+    "total": 166.96
    },
    "buyhold_full": {
     "cagr": 10.64,
     "sharpe": 0.64,
     "max_dd": -55.19,
-    "total": 2950.82
+    "total": 2950.04
    },
    "buyhold_out_sample": {
-    "cagr": 14.73,
+    "cagr": 14.65,
     "sharpe": 0.85,
     "max_dd": -33.72,
-    "total": 303.11
+    "total": 299.99
    },
    "trades": 108,
    "win_rate": 28.7,
    "avg_trade_pct": 2.85,
    "exposure": 0.76,
-   "period": "1993-02-01 → 2026-12-01",
-   "oos_start": "2016-09-30",
-   "forward_days": 3,
-   "forward_usd": 1004.3,
+   "period": "1993-02-01 → 2026-12-02",
+   "oos_start": "2016-10-03",
+   "forward_days": 4,
+   "forward_usd": 1004.04,
    "verdict": "قبول"
   },
   "e1eae742e4-fib-ote-15m-shift": {
@@ -3040,42 +3094,42 @@
    "status": "implemented",
    "reason_not_testable": null,
    "full": {
-    "cagr": 73.17,
+    "cagr": 73.15,
     "sharpe": 1.48,
     "max_dd": -49.24,
     "total": 51667.82
    },
    "in_sample": {
-    "cagr": 94.57,
-    "sharpe": 1.63,
+    "cagr": 94.03,
+    "sharpe": 1.62,
     "max_dd": -49.24,
-    "total": 19992.81
+    "total": 19594.55
    },
    "out_sample": {
-    "cagr": 31.59,
-    "sharpe": 1.05,
+    "cagr": 31.92,
+    "sharpe": 1.06,
     "max_dd": -30.3,
-    "total": 155.44
+    "total": 157.64
    },
    "buyhold_full": {
-    "cagr": 60.26,
-    "sharpe": 1.05,
+    "cagr": 58.4,
+    "sharpe": 1.03,
     "max_dd": -83.4,
-    "total": 21326.56
+    "total": 18687.67
    },
    "buyhold_out_sample": {
-    "cagr": 21.45,
-    "sharpe": 0.65,
-    "max_dd": -53.06,
-    "total": 94.22
+    "cagr": 17.16,
+    "sharpe": 0.57,
+    "max_dd": -57.99,
+    "total": 71.77
    },
    "trades": 40,
    "win_rate": 52.5,
    "avg_trade_pct": 27.67,
    "exposure": 0.46,
-   "period": "2015-07-20 → 2026-12-02",
-   "oos_start": "2023-07-05",
-   "forward_days": 7,
+   "period": "2015-07-20 → 2026-12-03",
+   "oos_start": "2023-07-06",
+   "forward_days": 8,
    "forward_usd": 1000.0,
    "verdict": "قبول"
   },
