@@ -1,0 +1,28 @@
+id: bc4a9b4d86-sp500-sma200-month-end
+name: S&P 500 200-day MA month-end check
+name_fa: میانگین ۲۰۰ روزه روی S&P 500 با بررسی آخر ماه
+source: medium/backtesting
+source_url: https://medium.com/@tolgahas583/i-backtested-the-200-day-moving-average-across-76-years-of-s-p-500-crashes-54aaf29e5626?source=rss------backtesting-5
+claim: "«میانگین متحرک ۲۰۰ روزه را روی ۷۶ سال سقوط‌های S&P 500 آزمودم؛ یک تغییر یک‌خطی (بررسی فقط در آخر ماه) معاملات کاذب را ۷۸٫۶٪ کم کرد»"
+claimed_return: "whipsaw trades -78.6% (month-end check vs daily)"
+added: '2026-12-03'
+status: implemented
+asset_class: etf
+symbols: ['^GSPC']
+timeframe: 1d
+start: '1950-01-03'
+notes: >-
+  متن کامل مقاله در دسترس نبود (فقط خلاصه‌ی آن). فرض: میانگین ساده‌ی ۲۰۰ روزه روی شاخص S&P 500 (نماد ^GSPC، از ۱۹۵۰ ≈ ۷۶ سال).
+  وضعیت فقط در آخر ماه بررسی می‌شود: اگر بسته‌شدن آخرین روز ماه بالای میانگین بود خرید، اگر زیر آن بود خروج به نقد.
+  چون موتور «آخرین روز ماه» را بدون نگاه به آینده نمی‌شناسد، روز اول ماه تازه شناسایی می‌شود (روز ماه کمتر از دیروز)
+  و مقایسه با داده‌ی روز قبل (آخر ماه) انجام می‌شود؛ پس معامله یک روز دیرتر از نسخه‌ی اصلی اجرا می‌شود.
+  شاخص قابل معامله نیست؛ هزینه مثل ETF فرض شد. سود نقد (اوراق) در دوره‌ی بیرون از بازار حساب نمی‌شود. فقط خرید.
+indicators:
+  sma200: {fn: sma, n: 200}
+  dom: {fn: day_of_month}
+  dom1: {fn: prev, col: dom, k: 1}
+  close1: {fn: prev, col: close, k: 1}
+  sma200_1: {fn: prev, col: sma200, k: 1}
+entry: dom < dom1 and close1 > sma200_1
+exit: dom < dom1 and close1 < sma200_1
+side: long
