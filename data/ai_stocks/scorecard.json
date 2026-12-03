@@ -1,13 +1,13 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "first_pick_date": "2026-10-23",
- "days_measured": 40,
- "portfolio_pct": -12.8,
+ "days_measured": 41,
+ "portfolio_pct": -10.2,
  "benchmarks_pct": {
-  "QQQ": -3.9,
-  "SMH": -11.3
+  "QQQ": -3.0,
+  "SMH": -8.9
  },
- "hit_rate_vs_qqq_pct": 38.0,
+ "hit_rate_vs_qqq_pct": 41.0,
  "per_ticker": [
   {
    "ticker": "AAOI",
@@ -28,10 +28,10 @@
   {
    "ticker": "INOD",
    "from": "2026-11-06",
-   "to": "2026-12-02",
-   "in_list_now": true,
-   "ret_pct": -9.7,
-   "qqq_same_period_pct": 1.6
+   "to": "2026-12-03",
+   "in_list_now": false,
+   "ret_pct": -7.5,
+   "qqq_same_period_pct": 2.4
   },
   {
    "ticker": "IONQ",
@@ -44,26 +44,26 @@
   {
    "ticker": "ONTO",
    "from": "2026-11-16",
-   "to": "2026-12-02",
+   "to": "2026-12-03",
    "in_list_now": true,
-   "ret_pct": -1.5,
-   "qqq_same_period_pct": 0.7
+   "ret_pct": 3.2,
+   "qqq_same_period_pct": 1.6
   },
   {
    "ticker": "OUST",
    "from": "2026-11-02",
-   "to": "2026-12-02",
+   "to": "2026-12-03",
    "in_list_now": true,
-   "ret_pct": 16.5,
-   "qqq_same_period_pct": -2.2
+   "ret_pct": 20.9,
+   "qqq_same_period_pct": -1.3
   },
   {
    "ticker": "SITM",
    "from": "2026-10-23",
-   "to": "2026-12-02",
+   "to": "2026-12-03",
    "in_list_now": true,
-   "ret_pct": -2.2,
-   "qqq_same_period_pct": -5.4
+   "ret_pct": 2.7,
+   "qqq_same_period_pct": -4.6
   },
   {
    "ticker": "SOUN",
@@ -76,10 +76,10 @@
   {
    "ticker": "ZETA",
    "from": "2026-11-30",
-   "to": "2026-12-02",
+   "to": "2026-12-03",
    "in_list_now": true,
-   "ret_pct": 6.7,
-   "qqq_same_period_pct": 1.3
+   "ret_pct": 5.8,
+   "qqq_same_period_pct": 2.1
   }
  ],
  "note": "وزن برابر، ورود با بسته‌شدن روز انتشار، بدون هزینه‌ی معامله"
