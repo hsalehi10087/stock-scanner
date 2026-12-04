@@ -261,6 +261,110 @@ def options(res_path):
     print('\n'.join(L))
 
 
+MOVES_SEEN = os.path.join(OUT, 'moves_seen.json')
+MOVES_MSGS = {k: os.path.join(OUT, f'moves_{k}_message.txt') for k in ('flat1y', 'up1m', 'dormant')}
+MAX_SHOW = 12
+
+
+def moves_plan(moves_path):
+    """نمادهای «ثابت یک‌ساله» که رشد کدالشان باید گرفته شود (همان کش ۳۰ روزه‌ی گزارش اصلی)."""
+    mv = jload(moves_path, {})
+    cache = jload(CACHE, {})
+    today = dt.date.today()
+    syms = [nz(x['sym']) for x in mv.get('flat1y', [])[:30] if need_fetch(cache, nz(x['sym']), today)]
+    print(json.dumps({'syms': syms, 'total': len(mv.get('flat1y', [])[:30])}, ensure_ascii=False))
+
+
+def _px(v):
+    return fa(f'{v:,.0f}')
+
+
+def _pc(v):
+    return fa(f'{v:+.0f}') + '٪'
+
+
+def moves(moves_path, codal_path):
+    """سه گزارش جدا: ثابت یک‌ساله با سود کدال رو به بالا / رشد یک‌ماهه ≥۲۰٪ تازه‌شروع / رشد‌نکرده با حجم تازه بالا رفته."""
+    mv = jload(moves_path, {})
+    if mv.get('error'):
+        sys.exit(mv['error'])
+    cod = jload(codal_path, {'res': {}}) if codal_path and codal_path != '-' else {'res': {}}
+    cache = jload(CACHE, {})
+    today = dt.date.today()
+    for sym, rec in (cod.get('res') or {}).items():
+        rec = dict(rec)
+        if rec.get('none') or rec.get('np_growth') is None:
+            rec['none'] = rec.get('none') or 'no_data'
+        rec['fetched'] = str(today)
+        cache[nz(sym)] = rec
+    os.makedirs(OUT, exist_ok=True)
+    json.dump(cache, open(CACHE, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    seen = jload(MOVES_SEEN, {})
+    d = jdate(mv.get('meta', {}).get('date', ''))
+    liquid = mv.get('meta', {}).get('liquid', 0)
+    new_seen = {}
+
+    def mark(kind, sym):
+        new_seen[kind] = new_seen.get(kind, []) + [sym]
+        return '🆕 ' if sym not in seen.get(kind, []) else ''
+
+    def head(title, note):
+        return [f'<b>{title}</b> — {fa(d)}', f'<i>{fa(liquid)} سهم پرمعامله‌ی بورس بررسی شد. {note}</i>', '']
+
+    # ۱) ثابت یک‌ساله + سود کدال رو به بالا
+    flat = [(nz(x['sym']), x) for x in mv.get('flat1y', [])]
+    ok, no_data, down = [], 0, 0
+    for sym, x in flat:
+        c = cache.get(sym)
+        if not c or c.get('none') or c.get('np_growth') is None or not c.get('verified'):
+            no_data += 1
+        elif c['np_growth'] > 0:
+            ok.append((sym, x, c))
+        else:
+            down += 1
+    L = head('🧱 سهم‌های یک‌ساله در یک محدوده‌ی قیمتی ثابت، با سود رو به بالا در کدال',
+             '«ثابت» یعنی بیشتر روزهای یک سال اخیر قیمت بین یک کف و یک سقف نزدیک مانده و تغییر کل سال کمتر از ۲۰٪ بوده (محدوده با قیمت تعدیل‌شده بعد از افزایش سرمایه حساب شده).')
+    for sym, x, c in ok[:MAX_SHOW]:
+        rv = c.get('rev_growth')
+        L.append(f"{mark('flat1y', sym)}<b>{sym}</b> — {nz(x['name'])} | قیمت {_px(x['last'])}")
+        L.append(f"   محدوده‌ی یک‌ساله: {_px(x['lo'])} تا {_px(x['hi'])} ریال | تغییر کل سال {_pc(x['net'])}")
+        L.append(f"   📈 سود خالص کدال {_pc(c['np_growth'])} نسبت به دوره‌ی مشابه سال قبل" + (f" | فروش {_pc(rv)}" if rv is not None else ''))
+    if not ok:
+        L.append('امروز سهمی با این دو شرط پیدا نشد.')
+    if len(ok) > MAX_SHOW:
+        L.append(f'… و {fa(len(ok) - MAX_SHOW)} سهم دیگر در فایل ریپو.')
+    L += ['', f"<i>{fa(len(flat))} سهم ثابت یک‌ساله بود؛ سود {fa(len(ok))} تای آن رو به بالا، {fa(down)} تا کاهشی، و برای {fa(no_data)} تا داده‌ی کدال نیامد (سیگنال نمی‌شود). "
+          'صرفاً برای بررسی بیشتر؛ توصیه‌ی خرید نیست.</i>']
+    open(MOVES_MSGS['flat1y'], 'w', encoding='utf-8').write('\n'.join(L) + '\n')
+    print('\n'.join(L), '\n')
+
+    # ۲) رشد یک‌ماهه بیش از ۲۰٪ که تازه شروع شده
+    L = head('🚀 سهم‌های با رشد یک‌ماهه بیش از ۲۰٪ (تازه شروع به صعود)',
+             'یعنی ۴ ماه پیش از آن تقریباً ثابت بوده، یک ماه اخیر بیش از ۲۰٪ بالا رفته و هنوز نزدیک بیشینه‌ی همین ماه است.')
+    for x in mv.get('up1m', [])[:MAX_SHOW]:
+        L.append(f"{mark('up1m', nz(x['sym']))}<b>{nz(x['sym'])}</b> — {nz(x['name'])} | قیمت {_px(x['last'])}")
+        L.append(f"   یک ماه اخیر {_pc(x['r22'])} | ۵ روز اخیر {_pc(x['r5'])} | ماه‌های قبل از آن {_pc(x['prior'])} | حجم ماه اخیر {fa(x['volx'])} برابر قبل")
+    if not mv.get('up1m'):
+        L.append('امروز سهمی با این شرط پیدا نشد.')
+    L += ['', '<i>صعود تازه‌شروع هم ممکن است برگردد؛ صرفاً برای بررسی بیشتر، توصیه‌ی خرید نیست.</i>']
+    open(MOVES_MSGS['up1m'], 'w', encoding='utf-8').write('\n'.join(L) + '\n')
+    print('\n'.join(L), '\n')
+
+    # ۳) حدود ۳ ماه رشد نکرده و حجم تازه بالا رفته
+    L = head('😴 سهم‌هایی که حدود ۳ ماه رشد نکرده‌اند و حجم معاملاتشان تازه بالا رفته',
+             'یعنی ۳ ماه اخیر قیمت تقریباً ثابت بوده (تغییر کمتر از ۱۰٪)، ولی میانگین حجم ۵ روز اخیر دست‌کم ۲ برابر ۶۰ روز قبل از آن شده.')
+    for x in mv.get('dormant', [])[:MAX_SHOW]:
+        L.append(f"{mark('dormant', nz(x['sym']))}<b>{nz(x['sym'])}</b> — {nz(x['name'])} | قیمت {_px(x['last'])}")
+        L.append(f"   ۳ ماه اخیر {_pc(x['net3'])} | ۵ روز اخیر {_pc(x['r5'])} | حجم {fa(x['volx'])} برابر قبل")
+    if not mv.get('dormant'):
+        L.append('امروز سهمی با این شرط پیدا نشد.')
+    L += ['', '<i>افزایش حجم همیشه شروع صعود نیست؛ می‌تواند فروش هم باشد. صرفاً برای بررسی بیشتر، توصیه‌ی خرید نیست.</i>']
+    open(MOVES_MSGS['dormant'], 'w', encoding='utf-8').write('\n'.join(L) + '\n')
+    print('\n'.join(L))
+    json.dump(new_seen, open(MOVES_SEEN, 'w', encoding='utf-8'), ensure_ascii=False)
+    json.dump(mv, open(os.path.join(OUT, 'moves_today.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
+
 if __name__ == '__main__':
     cmd = sys.argv[1]
     if cmd == 'plan':
@@ -269,5 +373,9 @@ if __name__ == '__main__':
         merge(sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5] if len(sys.argv) > 5 else None)
     elif cmd == 'options':
         options(sys.argv[2])
+    elif cmd == 'moves_plan':
+        moves_plan(sys.argv[2])
+    elif cmd == 'moves':
+        moves(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else '-')
     else:
-        sys.exit('plan | merge | options')
+        sys.exit('plan | merge | options | moves_plan | moves')
