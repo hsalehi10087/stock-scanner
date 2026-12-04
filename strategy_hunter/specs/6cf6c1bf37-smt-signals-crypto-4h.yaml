@@ -1,0 +1,16 @@
+id: 6cf6c1bf37-smt-signals-crypto-4h
+name: SMT Signals crypto futures 4h
+name_fa: سیگنال‌های SMT برای فیوچرز کریپتو ۴ ساعته
+source: github/trading-strategy
+source_url: https://github.com/SMT-Signals/smt-signals.github.io
+claim: "«سیگنال‌های فیوچرز کریپتو روی نمودار ۴ ساعته که خودکار با پول واقعی معامله می‌شوند. همه‌ی نتیجه‌ها منتشر می‌شود، حتی ضررها.» — نتیجه بر حسب R و بک‌تست از ۲۰۱۹ روی سایت آمده."
+claimed_return: "بدون عدد در متن (نتیجه بر حسب R روی سایت)"
+added: '2026-12-04'
+status: not_testable
+reason_not_testable: "کد ربات خصوصی است و قانون ورود و خروج منتشر نشده؛ فقط لاگ سیگنال‌ها هست. تایم‌فریم هم ۴ ساعته و روی چند کوین است"
+asset_class: crypto
+symbols: [BTC-USD]
+timeframe: 1h
+notes: >-
+  ریپو فقط سایت ساخته‌شده و داده‌ی سیگنال‌ها (data/signals.csv) را دارد. می‌شود نتیجه‌ی اعلام‌شده را با این فایل
+  وارسی کرد ولی قانون معامله را نمی‌شود دوباره ساخت. BTC-USD فقط نماد جایگزین است.

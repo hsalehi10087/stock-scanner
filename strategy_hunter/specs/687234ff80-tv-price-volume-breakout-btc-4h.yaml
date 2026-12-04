@@ -1,0 +1,17 @@
+id: 687234ff80-tv-price-volume-breakout-btc-4h
+name: TradingView price and volume breakout BTC 4H
+name_fa: شکست قیمت و حجم تریدینگ‌ویو روی بیت‌کوین ۴ ساعته
+source: dev.to/trading
+source_url: https://dev.to/moonthetrain/tradingview-price-and-volume-breakout-strategy-backtest-1kh1
+claim: "«شکست حجم تریدینگ‌ویو به پایتون منتقل شد: ضریب سود ۶٫۹۵ روی بیت‌کوین ۴ ساعته، ۹ برابر با جابه‌جایی یک‌ساعته‌ی کندل، و دامنه‌ی کندل هم به خوبی حجم جواب می‌دهد.»"
+claimed_return: "PF 6.95"
+added: '2026-12-04'
+status: not_testable
+reason_not_testable: "تایم‌فریم ۴ ساعته است و متن کامل پست از این محیط باز نشد؛ طول پنجره‌ی شکست، میانگین متحرک فیلتر و قانون خروج معلوم نیست"
+asset_class: crypto
+symbols: [BTC-USD]
+timeframe: 1h
+notes: >-
+  به نظر می‌رسد پست همان اسکریپت «Price and Volume Breakout Buy Strategy» (TradeDots) را بازسازی کرده:
+  خرید وقتی بسته‌شدن و حجم هر دو از بیشترین مقدارِ چند کندل قبل بالاتر باشد و قیمت بالای یک میانگین متحرک باشد.
+  ولی صفحه‌ی اسکریپت هم عدد پنجره، نوع و طول میانگین و قانون خروج را نمی‌گوید، پس قانون دقیق قابل ساختن نیست.
