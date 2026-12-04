@@ -1,61 +1,37 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "markets": {
   "us": {
    "signals": [
     {
-     "ticker": "PCVX",
-     "name": "Vaxcyte, Inc. - Common Stock",
-     "price": 50.0,
-     "chg": -23.12
+     "ticker": "MDB",
+     "name": "MongoDB, Inc. - Class A Common Stock",
+     "price": 270.88,
+     "chg": -19.38
     },
     {
-     "ticker": "GOSS",
-     "name": "Gossamer Bio, Inc. - Common Stock",
-     "price": 9.54,
-     "chg": -18.81
+     "ticker": "M",
+     "name": "Macy's Inc Common Stock",
+     "price": 20.97,
+     "chg": -15.38
     },
     {
-     "ticker": "YARW",
-     "name": "Yarrow Bioscience, Inc. - Common Stock",
-     "price": 15.72,
-     "chg": -17.26
+     "ticker": "DLX",
+     "name": "Deluxe Corporation Common Stock",
+     "price": 22.33,
+     "chg": -12.84
     },
     {
-     "ticker": "AEHL",
-     "name": "Antelope Enterprise Holdings Limited - Class A Ordinary Shares",
-     "price": 11.12,
-     "chg": -14.46
-    },
-    {
-     "ticker": "PRGS",
-     "name": "Progress Software Corporation - Common Stock",
-     "price": 36.24,
-     "chg": -14.29
-    },
-    {
-     "ticker": "VLGEA",
-     "name": "Village Super Market, Inc. - Class A Common Stock",
-     "price": 33.24,
-     "chg": -13.66
-    },
-    {
-     "ticker": "RBRK",
-     "name": "Rubrik, Inc. Class A Common Stock",
-     "price": 100.85,
-     "chg": -13.6
-    },
-    {
-     "ticker": "CNR",
-     "name": "Core Natural Resources, Inc. Common Stock",
-     "price": 74.55,
-     "chg": -11.05
+     "ticker": "KPLT",
+     "name": "Katapult Holdings, Inc. - Common Stock",
+     "price": 7.38,
+     "chg": -11.56
     },
     {
      "ticker": "GRFS",
      "name": "Grifols, S.A. - American Depositary Shares",
-     "price": 7.7,
-     "chg": -10.26
+     "price": 6.85,
+     "chg": -11.04
     }
    ]
   }
