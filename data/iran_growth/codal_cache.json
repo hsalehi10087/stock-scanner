@@ -1,6 +1,5 @@
 {
  "کیمیا": {
-  "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
@@ -13,25 +12,23 @@
   "rev_prev": 5568402,
   "rev_growth": 151.1,
   "none": "no_data",
-  "fetched": "2026-11-17"
+  "fetched": "2026-12-04"
  },
  "فاراک": {
-  "title": "صورت‌های مالی سال مالی منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)(اصلاحیه)",
   "period": "1405/06/31",
-  "consolidated": false,
+  "consolidated": true,
   "audited": false,
-  "np_cur": 41858973,
-  "np_prev": 6951525,
-  "codal_pct": "۵۰۲",
-  "np_growth": 502.2,
+  "np_cur": 43145094,
+  "np_prev": 6274417,
+  "codal_pct": "۵۸۸",
+  "np_growth": 587.6,
   "verified": true,
-  "rev_cur": 88431594,
-  "rev_prev": 52335994,
-  "rev_growth": 69.0,
-  "fetched": "2026-11-02"
+  "rev_cur": 92383327,
+  "rev_prev": 55431714,
+  "rev_growth": 66.7,
+  "fetched": "2026-12-04"
  },
  "تایرا": {
-  "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
@@ -43,7 +40,7 @@
   "rev_cur": 214502849,
   "rev_prev": 112369587,
   "rev_growth": 90.9,
-  "fetched": "2026-11-02"
+  "fetched": "2026-12-04"
  },
  "فسپا": {
   "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
@@ -61,109 +58,67 @@
   "fetched": "2026-11-02"
  },
  "دارو": {
-  "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
   "period": "1405/06/31",
   "consolidated": false,
-  "audited": false,
-  "np_cur": 60190257,
-  "np_prev": 8528109,
-  "codal_pct": "۶۰۶",
-  "np_growth": 605.8,
-  "verified": true,
-  "rev_cur": 131604501,
-  "rev_prev": 35704557,
-  "rev_growth": 268.6,
-  "fetched": "2026-11-02"
+  "audited": true,
+  "none": "no_table",
+  "fetched": "2026-12-04"
  },
  "دلر": {
-  "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
   "period": "1405/06/31",
   "consolidated": false,
-  "audited": false,
-  "np_cur": 34151879,
+  "audited": true,
+  "np_cur": 34164832,
   "np_prev": 7522919,
   "codal_pct": "۳۵۴",
-  "np_growth": 354.0,
+  "np_growth": 354.1,
   "verified": true,
   "rev_cur": 83344583,
   "rev_prev": 28373343,
   "rev_growth": 193.7,
-  "fetched": "2026-11-02"
+  "fetched": "2026-12-04"
  },
  "کهمدا": {
-  "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۳ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
-  "np_cur": 8773151,
-  "np_prev": 2029675,
-  "codal_pct": "۳۳۲",
-  "np_growth": 332.2,
-  "verified": true,
-  "rev_cur": 12897651,
-  "rev_prev": 7708090,
-  "rev_growth": 67.3,
-  "fetched": "2026-11-02"
+  "none": "no_table",
+  "fetched": "2026-12-04"
  },
  "فسازان": {
-  "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
   "period": "1405/06/31",
-  "consolidated": false,
-  "audited": false,
-  "np_cur": 12983569,
-  "np_prev": 1904906,
-  "codal_pct": "۵۸۲",
-  "np_growth": 581.6,
+  "consolidated": true,
+  "audited": true,
+  "np_cur": 17209772,
+  "np_prev": 2530012,
+  "codal_pct": "۵۸۰",
+  "np_growth": 580.2,
   "verified": true,
-  "rev_cur": 80247758,
-  "rev_prev": 33443393,
-  "rev_growth": 140.0,
-  "fetched": "2026-11-02"
+  "rev_cur": 115606809,
+  "rev_prev": 41943821,
+  "rev_growth": 175.6,
+  "fetched": "2026-12-04"
  },
  "فجر": {
-  "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
   "period": "1405/06/31",
   "consolidated": false,
-  "audited": false,
-  "np_cur": 26767069,
-  "np_prev": 4650334,
-  "codal_pct": "۴۷۶",
-  "np_growth": 475.6,
-  "verified": true,
-  "rev_cur": 76260852,
-  "rev_prev": 41211803,
-  "rev_growth": 85.0,
-  "fetched": "2026-11-02"
+  "audited": true,
+  "none": "no_table",
+  "fetched": "2026-12-04"
  },
  "دابور": {
-  "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)(اصلاحیه)",
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
-  "np_cur": 16668476,
-  "np_prev": 5119465,
-  "codal_pct": "۲۲۶",
-  "np_growth": 225.6,
-  "verified": true,
-  "rev_cur": 35516082,
-  "rev_prev": 17308350,
-  "rev_growth": 105.2,
-  "fetched": "2026-11-02"
+  "none": "no_table",
+  "fetched": "2026-12-04"
  },
  "دفارا": {
-  "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
-  "np_cur": 16340966,
-  "np_prev": 2806709,
-  "codal_pct": "۴۸۲",
-  "np_growth": 482.2,
-  "verified": true,
-  "rev_cur": 39911022,
-  "rev_prev": 17927528,
-  "rev_growth": 122.6,
-  "fetched": "2026-11-02"
+  "none": "no_table",
+  "fetched": "2026-12-04"
  },
  "کطبس": {
   "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
@@ -196,7 +151,6 @@
   "fetched": "2026-11-02"
  },
  "کساوه": {
-  "title": "اطلاعات و صورت‌های مالی میاندوره‌ای تلفیقی دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
   "period": "1405/06/31",
   "consolidated": true,
   "audited": false,
@@ -208,13 +162,12 @@
   "rev_cur": 43354053,
   "rev_prev": 21115944,
   "rev_growth": 105.3,
-  "fetched": "2026-11-02"
+  "fetched": "2026-12-04"
  },
  "دسینا": {
-  "title": "اطلاعات و صورت‌های مالی میاندوره‌ای تلفیقی دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
   "period": "1405/06/31",
   "consolidated": true,
-  "audited": false,
+  "audited": true,
   "np_cur": 20034875,
   "np_prev": 8792468,
   "codal_pct": "۱۲۸",
@@ -223,10 +176,9 @@
   "rev_cur": 41558983,
   "rev_prev": 19993033,
   "rev_growth": 107.9,
-  "fetched": "2026-11-02"
+  "fetched": "2026-12-04"
  },
  "کرازی": {
-  "title": "اطلاعات و صورت‌های مالی میاندوره‌ای تلفیقی دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
   "period": "1405/06/31",
   "consolidated": true,
   "audited": false,
@@ -238,10 +190,9 @@
   "rev_cur": 17258811,
   "rev_prev": 7126864,
   "rev_growth": 142.2,
-  "fetched": "2026-11-02"
+  "fetched": "2026-12-04"
  },
  "فخاس": {
-  "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
@@ -252,29 +203,27 @@
   "verified": true,
   "rev_cur": 282101662,
   "rev_prev": 128255194,
-  "rev_growth": 120.0,
-  "fetched": "2026-11-02"
+  "rev_growth": 120,
+  "fetched": "2026-12-04"
  },
  "پاسا": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
   "consolidated": false,
-  "audited": false,
-  "np_cur": 6248667,
+  "audited": true,
+  "np_cur": 6028350,
   "np_prev": 3072135,
-  "codal_pct": "۱۰۳",
-  "np_growth": 103.4,
+  "codal_pct": "۹۶",
+  "np_growth": 96.2,
   "verified": true,
   "rev_cur": 27024726,
   "rev_prev": 21143106,
   "rev_growth": 27.8,
-  "fetched": "2026-11-02"
+  "fetched": "2026-12-04"
  },
  "شسینا": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
   "consolidated": false,
-  "audited": false,
+  "audited": true,
   "np_cur": 2047502,
   "np_prev": 820389,
   "codal_pct": "۱۵۰",
@@ -283,7 +232,7 @@
   "rev_cur": 5609922,
   "rev_prev": 3493463,
   "rev_growth": 60.6,
-  "fetched": "2026-11-02"
+  "fetched": "2026-12-04"
  },
  "ولکار": {
   "title": "(ذخیره‌ی میانی)",
@@ -301,7 +250,6 @@
   "fetched": "2026-11-02"
  },
  "کحافظ": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
@@ -313,22 +261,16 @@
   "rev_cur": 26239880,
   "rev_prev": 13112760,
   "rev_growth": 100.1,
-  "fetched": "2026-11-02"
+  "fetched": "2026-12-04"
  },
  "وبشهر": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
-  "np_cur": 46661355,
-  "np_prev": 6941376,
-  "codal_pct": "۵۷۲",
-  "np_growth": 572.2,
-  "verified": true,
-  "fetched": "2026-11-02"
+  "none": "no_table",
+  "fetched": "2026-12-04"
  },
  "پتایر": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
@@ -340,49 +282,35 @@
   "rev_cur": 42491971,
   "rev_prev": 25669250,
   "rev_growth": 65.5,
-  "fetched": "2026-11-02"
+  "fetched": "2026-12-04"
  },
  "اپال": {
-  "title": "(ذخیره‌ی میانی)",
-  "period": "1405/04/31",
+  "period": "1405/07/30",
   "consolidated": false,
   "audited": false,
-  "np_cur": -3050320,
-  "np_prev": 155809,
-  "codal_pct": "(۲,۰۵۸)",
-  "np_growth": -2057.7,
-  "verified": true,
-  "fetched": "2026-11-02"
+  "none": "no_table",
+  "fetched": "2026-12-04"
  },
  "غپینو": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
-  "consolidated": false,
-  "audited": false,
-  "np_cur": 26601417,
-  "np_prev": 8923550,
-  "codal_pct": "۱۹۸",
-  "np_growth": 198.1,
+  "consolidated": true,
+  "audited": true,
+  "np_cur": 29305003,
+  "np_prev": 9375980,
+  "codal_pct": "۲۱۳",
+  "np_growth": 212.6,
   "verified": true,
-  "rev_cur": 62980308,
-  "rev_prev": 24633283,
-  "rev_growth": 155.7,
-  "fetched": "2026-11-02"
+  "rev_cur": 73568392,
+  "rev_prev": 27257492,
+  "rev_growth": 169.9,
+  "fetched": "2026-12-04"
  },
  "رتاپ": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
-  "np_cur": 4780280,
-  "np_prev": 155439,
-  "codal_pct": "۲,۹۷۵",
-  "np_growth": 2975.3,
-  "verified": true,
-  "rev_cur": 100588679,
-  "rev_prev": 46676431,
-  "rev_growth": 115.5,
-  "fetched": "2026-11-02"
+  "none": "no_table",
+  "fetched": "2026-12-04"
  },
  "آلومینا": {
   "title": "(ذخیره‌ی میانی)",
@@ -400,7 +328,6 @@
   "fetched": "2026-11-02"
  },
  "اسیاتک": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
@@ -411,50 +338,40 @@
   "verified": true,
   "rev_cur": 23951553,
   "rev_prev": 17742759,
-  "rev_growth": 35.0,
-  "fetched": "2026-11-02"
+  "rev_growth": 35,
+  "fetched": "2026-12-04"
  },
  "فرآور": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
-  "np_cur": 5557944,
-  "np_prev": 1028718,
-  "codal_pct": "۴۴۰",
-  "np_growth": 440.3,
-  "verified": true,
-  "rev_cur": 17506788,
-  "rev_prev": 8332225,
-  "rev_growth": 110.1,
-  "fetched": "2026-11-02"
+  "none": "no_table",
+  "fetched": "2026-12-04"
  },
  "وصنعت": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/05/31",
   "consolidated": true,
-  "audited": false,
-  "np_cur": 28125081,
+  "audited": true,
+  "np_cur": 28378437,
   "np_prev": 22008544,
-  "codal_pct": "۲۸",
-  "np_growth": 27.8,
+  "codal_pct": "۲۹",
+  "np_growth": 28.9,
   "verified": true,
-  "fetched": "2026-11-02"
+  "fetched": "2026-12-04"
  },
  "فباهنر": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
   "consolidated": false,
-  "audited": false,
-  "np_cur": 34056293,
+  "audited": true,
+  "np_cur": 33030687,
   "np_prev": 11460994,
-  "codal_pct": "۱۹۷",
-  "np_growth": 197.1,
+  "codal_pct": "۱۸۸",
+  "np_growth": 188.2,
   "verified": true,
   "rev_cur": 167918711,
   "rev_prev": 81923597,
-  "rev_growth": 105.0,
-  "fetched": "2026-11-02"
+  "rev_growth": 105,
+  "fetched": "2026-12-04"
  },
  "وتوسم": {
   "title": "(ذخیره‌ی میانی)",
@@ -469,34 +386,25 @@
   "fetched": "2026-11-02"
  },
  "غسالم": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
   "consolidated": false,
-  "audited": false,
-  "np_cur": 7015684,
+  "audited": true,
+  "np_cur": 7016451,
   "np_prev": 2916443,
   "codal_pct": "۱۴۱",
   "np_growth": 140.6,
   "verified": true,
   "rev_cur": 32182470,
   "rev_prev": 13755535,
-  "rev_growth": 134.0,
-  "fetched": "2026-11-02"
+  "rev_growth": 134,
+  "fetched": "2026-12-04"
  },
  "ثاخت": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/03/31",
   "consolidated": false,
   "audited": false,
-  "np_cur": 12322226,
-  "np_prev": 6604419,
-  "codal_pct": "۸۷",
-  "np_growth": 86.6,
-  "verified": true,
-  "rev_cur": 15338649,
-  "rev_prev": 68507,
-  "rev_growth": 22289.9,
-  "fetched": "2026-11-02"
+  "none": "no_table",
+  "fetched": "2026-12-04"
  },
  "سکرد": {
   "title": "(ذخیره‌ی میانی)",
@@ -514,7 +422,6 @@
   "fetched": "2026-11-02"
  },
  "وبوعلی": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/05/31",
   "consolidated": false,
   "audited": false,
@@ -523,10 +430,9 @@
   "codal_pct": "۹۴",
   "np_growth": 94.2,
   "verified": true,
-  "fetched": "2026-11-02"
+  "fetched": "2026-12-04"
  },
  "وتوشه": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
@@ -535,31 +441,25 @@
   "codal_pct": "۵۴",
   "np_growth": 54.3,
   "verified": true,
-  "fetched": "2026-11-02"
+  "fetched": "2026-12-04"
  },
  "ومهان": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
-  "consolidated": false,
-  "audited": false,
-  "np_cur": 616463634,
-  "np_prev": 25820565,
-  "codal_pct": "۲,۲۸۷",
-  "np_growth": 2287.5,
-  "verified": true,
-  "fetched": "2026-11-02"
+  "consolidated": true,
+  "audited": true,
+  "none": "no_table",
+  "fetched": "2026-12-04"
  },
  "وصندوق": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
-  "consolidated": false,
+  "consolidated": true,
   "audited": false,
-  "np_cur": 218454429,
+  "np_cur": 218482870,
   "np_prev": 49132740,
   "codal_pct": "۳۴۵",
-  "np_growth": 344.6,
+  "np_growth": 344.7,
   "verified": true,
-  "fetched": "2026-11-02"
+  "fetched": "2026-12-04"
  },
  "حتوکا": {
   "title": "(ذخیره‌ی میانی)",
@@ -577,7 +477,6 @@
   "fetched": "2026-11-02"
  },
  "ونیکی": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
@@ -586,19 +485,18 @@
   "codal_pct": "۶۷",
   "np_growth": 66.6,
   "verified": true,
-  "fetched": "2026-11-02"
+  "fetched": "2026-12-04"
  },
  "اتکام": {
-  "title": "(ذخیره‌ی میانی)",
-  "period": "1405/03/31",
+  "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
-  "np_cur": 15221145,
-  "np_prev": 4489160,
-  "codal_pct": "۲۳۹",
-  "np_growth": 239.1,
+  "np_cur": 18633345,
+  "np_prev": 7771969,
+  "codal_pct": "۱۴۰",
+  "np_growth": 139.8,
   "verified": true,
-  "fetched": "2026-11-02"
+  "fetched": "2026-12-04"
  },
  "ساربیل": {
   "title": "(ذخیره‌ی میانی)",
@@ -631,19 +529,9 @@
   "fetched": "2026-11-02"
  },
  "فولاد": {
-  "title": "(ذخیره‌ی میانی)",
-  "period": "1405/06/31",
-  "consolidated": false,
-  "audited": false,
-  "np_cur": 591629286,
-  "np_prev": 253913965,
-  "codal_pct": "۱۳۳",
-  "np_growth": 133.0,
-  "verified": true,
-  "rev_cur": 2509422184,
-  "rev_prev": 1608734238,
-  "rev_growth": 56.0,
-  "fetched": "2026-11-02"
+  "none": "no_statement",
+  "n": 20,
+  "fetched": "2026-12-04"
  },
  "پردیس": {
   "title": "(ذخیره‌ی میانی)",
@@ -658,7 +546,6 @@
   "fetched": "2026-11-02"
  },
  "امید": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
@@ -670,10 +557,9 @@
   "rev_cur": 54402601,
   "rev_prev": 43586479,
   "rev_growth": 24.8,
-  "fetched": "2026-11-02"
+  "fetched": "2026-12-04"
  },
  "دسبحان": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
@@ -685,10 +571,9 @@
   "rev_cur": 62538658,
   "rev_prev": 20798314,
   "rev_growth": 200.7,
-  "fetched": "2026-11-02"
+  "fetched": "2026-12-04"
  },
  "دیران": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
@@ -699,8 +584,8 @@
   "verified": true,
   "rev_cur": 16485144,
   "rev_prev": 4921438,
-  "rev_growth": 235.0,
-  "fetched": "2026-11-02"
+  "rev_growth": 235,
+  "fetched": "2026-12-04"
  },
  "داسوه": {
   "title": "(ذخیره‌ی میانی)",
@@ -718,22 +603,13 @@
   "fetched": "2026-11-02"
  },
  "دالبر": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
-  "np_cur": 41065657,
-  "np_prev": 11488567,
-  "codal_pct": "۲۵۷",
-  "np_growth": 257.4,
-  "verified": true,
-  "rev_cur": 91649643,
-  "rev_prev": 33982376,
-  "rev_growth": 169.7,
-  "fetched": "2026-11-02"
+  "none": "no_table",
+  "fetched": "2026-12-04"
  },
  "درازک": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
@@ -745,25 +621,23 @@
   "rev_cur": 25209785,
   "rev_prev": 10121663,
   "rev_growth": 149.1,
-  "fetched": "2026-11-02"
+  "fetched": "2026-12-04"
  },
  "دلقما": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
   "consolidated": false,
-  "audited": false,
-  "np_cur": 12094954,
+  "audited": true,
+  "np_cur": 12104341,
   "np_prev": 3382542,
   "codal_pct": "۲۵۸",
-  "np_growth": 257.6,
+  "np_growth": 257.8,
   "verified": true,
   "rev_cur": 28189344,
   "rev_prev": 10297042,
   "rev_growth": 173.8,
-  "fetched": "2026-11-02"
+  "fetched": "2026-12-04"
  },
  "دکیمی": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
@@ -775,67 +649,42 @@
   "rev_cur": 15856912,
   "rev_prev": 7034369,
   "rev_growth": 125.4,
-  "fetched": "2026-11-02"
+  "fetched": "2026-12-04"
  },
  "دزهراوی": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
   "consolidated": false,
-  "audited": false,
-  "np_cur": 6390330,
-  "np_prev": 1545600,
-  "codal_pct": "۳۱۳",
-  "np_growth": 313.5,
-  "verified": true,
-  "rev_cur": 17123094,
-  "rev_prev": 7270403,
-  "rev_growth": 135.5,
-  "fetched": "2026-11-02"
+  "audited": true,
+  "none": "no_table",
+  "fetched": "2026-12-04"
  },
  "شغدیر": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
   "consolidated": false,
-  "audited": false,
-  "np_cur": 15945224,
-  "np_prev": 1661004,
-  "codal_pct": "۸۶۰",
-  "np_growth": 860.0,
-  "verified": true,
-  "rev_cur": 61794763,
-  "rev_prev": 29404220,
-  "rev_growth": 110.2,
-  "fetched": "2026-11-02"
+  "audited": true,
+  "none": "no_table",
+  "fetched": "2026-12-04"
  },
  "فنورد": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
   "consolidated": false,
-  "audited": false,
-  "np_cur": 9436627,
+  "audited": true,
+  "np_cur": 9106466,
   "np_prev": 925376,
-  "codal_pct": "۹۲۰",
-  "np_growth": 919.8,
+  "codal_pct": "۸۸۴",
+  "np_growth": 884.1,
   "verified": true,
   "rev_cur": 50647864,
   "rev_prev": 23995701,
   "rev_growth": 111.1,
-  "fetched": "2026-11-02"
+  "fetched": "2026-12-04"
  },
  "دتماد": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
   "consolidated": false,
-  "audited": false,
-  "np_cur": 18082726,
-  "np_prev": 5294383,
-  "codal_pct": "۲۴۲",
-  "np_growth": 241.5,
-  "verified": true,
-  "rev_cur": 41090466,
-  "rev_prev": 15019799,
-  "rev_growth": 173.6,
-  "fetched": "2026-11-02"
+  "audited": true,
+  "none": "no_table",
+  "fetched": "2026-12-04"
  },
  "سپید": {
   "title": "(ذخیره‌ی میانی)",
@@ -868,46 +717,25 @@
   "fetched": "2026-11-02"
  },
  "شاراک": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
-  "consolidated": false,
-  "audited": false,
-  "np_cur": 80708573,
-  "np_prev": 14509947,
-  "codal_pct": "۴۵۶",
-  "np_growth": 456.2,
-  "verified": true,
-  "rev_cur": 566967648,
-  "rev_prev": 187698453,
-  "rev_growth": 202.1,
-  "fetched": "2026-11-02"
+  "consolidated": true,
+  "audited": true,
+  "none": "no_table",
+  "fetched": "2026-12-04"
  },
  "وصنا": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
-  "np_cur": 49186811,
-  "np_prev": 1543051,
-  "codal_pct": "۳,۰۸۸",
-  "np_growth": 3087.6,
-  "verified": true,
-  "fetched": "2026-11-02"
+  "none": "no_table",
+  "fetched": "2026-12-04"
  },
  "پی پاد": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
-  "np_cur": 8460451,
-  "np_prev": 2074762,
-  "codal_pct": "۳۰۸",
-  "np_growth": 307.8,
-  "verified": true,
-  "rev_cur": 75105968,
-  "rev_prev": 46501612,
-  "rev_growth": 61.5,
-  "fetched": "2026-11-02"
+  "none": "no_table",
+  "fetched": "2026-12-04"
  },
  "دپارس": {
   "title": "(ذخیره‌ی میانی)",
@@ -940,22 +768,20 @@
   "fetched": "2026-11-02"
  },
  "فایرا": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
   "np_cur": 183254220,
   "np_prev": 14042429,
   "codal_pct": "۱,۲۰۵",
-  "np_growth": 1205.0,
+  "np_growth": 1205,
   "verified": true,
   "rev_cur": 446006432,
   "rev_prev": 150737973,
   "rev_growth": 195.9,
-  "fetched": "2026-11-02"
+  "fetched": "2026-12-04"
  },
  "کمنگنز": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
@@ -967,22 +793,21 @@
   "rev_cur": 10244448,
   "rev_prev": 3614348,
   "rev_growth": 183.4,
-  "fetched": "2026-11-02"
+  "fetched": "2026-12-04"
  },
  "کنور": {
-  "title": "(ذخیره‌ی میانی)",
   "period": "1405/06/31",
-  "consolidated": false,
-  "audited": false,
-  "np_cur": 36477732,
-  "np_prev": 14379979,
-  "codal_pct": "۱۵۴",
-  "np_growth": 153.7,
+  "consolidated": true,
+  "audited": true,
+  "np_cur": 44170971,
+  "np_prev": 18462679,
+  "codal_pct": "۱۳۹",
+  "np_growth": 139.2,
   "verified": true,
-  "rev_cur": 89103544,
-  "rev_prev": 44362239,
-  "rev_growth": 100.9,
-  "fetched": "2026-11-02"
+  "rev_cur": 94390519,
+  "rev_prev": 49164543,
+  "rev_growth": 92,
+  "fetched": "2026-12-04"
  },
  "کاما": {
   "title": "اطلاعات و صورت‌های مالی میاندوره‌ای تلفیقی دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
@@ -1046,7 +871,7 @@
   "rev_cur": 211897218,
   "rev_prev": 129143165,
   "rev_growth": 64.1,
-  "fetched": "2026-11-04"
+  "fetched": "2026-12-04"
  },
  "البرز": {
   "period": "1405/06/31",
@@ -1057,7 +882,7 @@
   "codal_pct": "۱۲۰",
   "np_growth": 119.7,
   "verified": true,
-  "fetched": "2026-11-04"
+  "fetched": "2026-12-04"
  },
  "وآفری": {
   "period": "1405/06/31",
@@ -1079,21 +904,14 @@
   "codal_pct": "۴۹",
   "np_growth": 49.1,
   "verified": true,
-  "fetched": "2026-11-04"
+  "fetched": "2026-12-04"
  },
  "بنیرو": {
   "period": "1405/06/31",
   "consolidated": true,
   "audited": false,
-  "np_cur": 14383446,
-  "np_prev": 8085329,
-  "codal_pct": "۷۸",
-  "np_growth": 77.9,
-  "verified": true,
-  "rev_cur": 38162241,
-  "rev_prev": 20983411,
-  "rev_growth": 81.9,
-  "fetched": "2026-11-04"
+  "none": "no_table",
+  "fetched": "2026-12-04"
  },
  "وبصادر": {
   "period": "1405/06/31",
@@ -1107,7 +925,7 @@
   "rev_cur": 1562596081,
   "rev_prev": 803581212,
   "rev_growth": 94.5,
-  "fetched": "2026-11-04"
+  "fetched": "2026-12-04"
  },
  "داتام": {
   "period": "1405/06/31",
@@ -1138,15 +956,8 @@
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
-  "np_cur": 72264164,
-  "np_prev": 42751720,
-  "codal_pct": "۶۹",
-  "np_growth": 69,
-  "verified": true,
-  "rev_cur": 331205366,
-  "rev_prev": 574283280,
-  "rev_growth": -42.3,
-  "fetched": "2026-11-04"
+  "none": "no_table",
+  "fetched": "2026-12-04"
  },
  "داترا": {
   "period": "1405/06/31",
@@ -1160,7 +971,7 @@
   "rev_cur": 8670201,
   "rev_prev": 2619339,
   "rev_growth": 231,
-  "fetched": "2026-11-04"
+  "fetched": "2026-12-04"
  },
  "فارس": {
   "period": "1405/06/31",
@@ -1176,16 +987,16 @@
  "خراسان": {
   "period": "1405/06/31",
   "consolidated": false,
-  "audited": false,
-  "np_cur": 90313988,
+  "audited": true,
+  "np_cur": 91383877,
   "np_prev": 25331807,
-  "codal_pct": "۲۵۷",
-  "np_growth": 256.5,
+  "codal_pct": "۲۶۱",
+  "np_growth": 260.7,
   "verified": true,
   "rev_cur": 155433345,
   "rev_prev": 67886646,
   "rev_growth": 129,
-  "fetched": "2026-11-04"
+  "fetched": "2026-12-04"
  },
  "ثامید": {
   "period": "1405/06/31",
@@ -1199,7 +1010,7 @@
   "rev_cur": 27430251,
   "rev_prev": 23241052,
   "rev_growth": 18,
-  "fetched": "2026-11-04"
+  "fetched": "2026-12-04"
  },
  "سخوز": {
   "period": "1405/06/31",
@@ -1213,7 +1024,7 @@
   "rev_cur": 21861839,
   "rev_prev": 20011628,
   "rev_growth": 9.2,
-  "fetched": "2026-11-04"
+  "fetched": "2026-12-04"
  },
  "نماد": {
   "period": "1405/03/31",
@@ -1239,10 +1050,9 @@
   "rev_cur": 92700325,
   "rev_prev": 67795775,
   "rev_growth": 36.7,
-  "fetched": "2026-11-04"
+  "fetched": "2026-12-04"
  },
  "لخزر": {
-  "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
@@ -1254,7 +1064,7 @@
   "rev_cur": 24614252,
   "rev_prev": 15114222,
   "rev_growth": 62.9,
-  "fetched": "2026-11-04"
+  "fetched": "2026-12-04"
  },
  "سقاین": {
   "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
@@ -1272,7 +1082,6 @@
   "fetched": "2026-11-04"
  },
  "سیسکو": {
-  "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۹ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
@@ -1284,22 +1093,21 @@
   "rev_cur": 519932118,
   "rev_prev": 269170016,
   "rev_growth": 93.2,
-  "fetched": "2026-11-04"
+  "fetched": "2026-12-04"
  },
  "شاملا": {
-  "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
   "period": "1405/06/31",
   "consolidated": false,
-  "audited": false,
-  "np_cur": 20663661,
+  "audited": true,
+  "np_cur": 20603399,
   "np_prev": 7045651,
-  "codal_pct": "۱۹۳",
-  "np_growth": 193.3,
+  "codal_pct": "۱۹۲",
+  "np_growth": 192.4,
   "verified": true,
   "rev_cur": 40716379,
   "rev_prev": 16907487,
   "rev_growth": 140.8,
-  "fetched": "2026-11-04"
+  "fetched": "2026-12-04"
  },
  "کسرا": {
   "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
@@ -1317,7 +1125,6 @@
   "fetched": "2026-11-04"
  },
  "وبانک": {
-  "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
@@ -1326,10 +1133,9 @@
   "codal_pct": "۶۶۹",
   "np_growth": 668.6,
   "verified": true,
-  "fetched": "2026-11-04"
+  "fetched": "2026-12-04"
  },
  "تنوین": {
-  "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
@@ -1341,10 +1147,9 @@
   "rev_cur": 23823242,
   "rev_prev": 13516928,
   "rev_growth": 76.2,
-  "fetched": "2026-11-04"
+  "fetched": "2026-12-04"
  },
  "جم پیلن": {
-  "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)(اصلاحیه)",
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
@@ -1356,7 +1161,7 @@
   "rev_cur": 151504355,
   "rev_prev": 95357712,
   "rev_growth": 58.9,
-  "fetched": "2026-11-04"
+  "fetched": "2026-12-04"
  },
  "سنیر": {
   "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)(اصلاحیه)",
@@ -1374,19 +1179,11 @@
   "fetched": "2026-11-04"
  },
  "کویر": {
-  "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
   "period": "1405/06/31",
-  "consolidated": false,
-  "audited": false,
-  "np_cur": 12318814,
-  "np_prev": 4668176,
-  "codal_pct": "۱۶۴",
-  "np_growth": 163.9,
-  "verified": true,
-  "rev_cur": 166460367,
-  "rev_prev": 82044155,
-  "rev_growth": 102.9,
-  "fetched": "2026-11-04"
+  "consolidated": true,
+  "audited": true,
+  "none": "no_table",
+  "fetched": "2026-12-04"
  },
  "فپنتا": {
   "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۴/۳۱ (حسابرسی نشده)",
@@ -1404,19 +1201,18 @@
   "fetched": "2026-11-04"
  },
  "سغرب": {
-  "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
   "period": "1405/06/31",
   "consolidated": false,
-  "audited": false,
-  "np_cur": 5364013,
+  "audited": true,
+  "np_cur": 5589511,
   "np_prev": 4251133,
-  "codal_pct": "۲۶",
-  "np_growth": 26.2,
+  "codal_pct": "۳۱",
+  "np_growth": 31.5,
   "verified": true,
   "rev_cur": 13606388,
   "rev_prev": 10007831,
   "rev_growth": 36,
-  "fetched": "2026-11-04"
+  "fetched": "2026-12-04"
  },
  "شخارک": {
   "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
@@ -1434,22 +1230,20 @@
   "fetched": "2026-11-04"
  },
  "قمرو": {
-  "title": "صورت‌های مالی سال مالی منتهی به ۱۴۰۵/۰۴/۳۱ (حسابرسی نشده)(اصلاحیه)",
-  "period": "1405/04/31",
+  "period": "1405/07/30",
   "consolidated": false,
   "audited": false,
-  "np_cur": 7250000,
-  "np_prev": 3319076,
-  "codal_pct": "۱۱۸",
-  "np_growth": 118.4,
+  "np_cur": 4024178,
+  "np_prev": 658727,
+  "codal_pct": "۵۱۱",
+  "np_growth": 510.9,
   "verified": true,
-  "rev_cur": 32129418,
-  "rev_prev": 16527318,
-  "rev_growth": 94.4,
-  "fetched": "2026-11-04"
+  "rev_cur": 10058265,
+  "rev_prev": 5330376,
+  "rev_growth": 88.7,
+  "fetched": "2026-12-04"
  },
  "فسبزوار": {
-  "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۹ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
   "period": "1405/06/31",
   "consolidated": false,
   "audited": false,
@@ -1461,7 +1255,7 @@
   "rev_cur": 204546530,
   "rev_prev": 103821805,
   "rev_growth": 97,
-  "fetched": "2026-11-04"
+  "fetched": "2026-12-04"
  },
  "غچین": {
   "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۳ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
@@ -2206,12 +2000,18 @@
   "fetched": "2026-11-16"
  },
  "غشهد": {
-  "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
   "period": "1405/06/31",
   "consolidated": false,
-  "audited": false,
-  "none": "no_table",
-  "fetched": "2026-11-25"
+  "audited": true,
+  "np_cur": 2781735,
+  "np_prev": 1348065,
+  "codal_pct": "۱۰۶",
+  "np_growth": 106.4,
+  "verified": true,
+  "rev_cur": 1066399,
+  "rev_prev": 1249739,
+  "rev_growth": -14.7,
+  "fetched": "2026-12-04"
  },
  "کپارس": {
   "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۹ ماهه منتهی به ۱۴۰۵/۰۷/۳۰ (حسابرسی نشده)",
@@ -2655,5 +2455,12 @@
   "none": "no_statement",
   "n": 3,
   "fetched": "2026-12-01"
+ },
+ "کماسه": {
+  "period": "1405/06/31",
+  "consolidated": true,
+  "audited": false,
+  "none": "no_table",
+  "fetched": "2026-12-04"
  }
 }
