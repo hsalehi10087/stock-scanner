@@ -1,52 +1,52 @@
 {
- "date": "2026-12-05",
- "generated_at": "2026-12-04T23:54:36+00:00",
- "articles_read": 281,
- "method": "281 خبر یکتا از سه فایل آخر بررسی شد و متن یا بخش اصلی متن جمع‌شده‌ی 83 خبر برچسب‌خورده خوانده شد (بیشتر تا حدود ۱۲۰۰ نویسه، خبرهای مهم تا ۴۰۰۰). WebFetch در این اجرا اجازه‌ی دسترسی نگرفت؛ خبرهای بدون متن فقط برچسب خوردند و در stories و views نیامدند. خبرهای بی‌ربط، تبلیغاتی و پیش‌بینی‌های خودکار کنار گذاشته شدند.",
- "full_read": 83,
+ "date": "2026-12-06",
+ "generated_at": "2026-12-05T23:55:07+00:00",
+ "articles_read": 179,
+ "method": "179 خبر یکتا از سه فایل آخر بررسی شد؛ متن یا بخش اصلی متن جمع‌شده‌ی 59 خبر برچسب‌خورده خوانده شد (خبرهای مهم کامل‌تر). از WebFetch فقط یک صفحه باز شد و بقیه‌ی درخواست‌ها اجازه نگرفتند؛ خبرهای بدون متن فقط برچسب خوردند و در stories و views نیامدند. خبرهای بی‌ربط، قدیمی، تبلیغاتی و پیش‌بینی‌های خودکار کنار گذاشته شدند.",
+ "full_read": 59,
  "assets": {
   "gold": {
    "stance": "دوگانه",
    "counts": {
-    "bull": 12,
-    "bear": 8,
-    "neutral": 2
+    "bull": 8,
+    "bear": 2,
+    "neutral": 1
    },
    "confidence": "بالا",
-   "summary_fa": "طلا جمعه پیش از آمار اشتغال با دلار قوی بیش از ۲ درصد افت کرد، اما کاهش غیرمنتظره‌ی ۶ هزار شغل دلار و بازده اوراق را پایین آورد و قیمت برگشت. افزایش نرخ هفته‌ی آینده همچنان محتمل‌ترین سناریو است و Citi هدف‌های کوتاه‌مدتش را به‌شدت پایین آورده است.",
+   "summary_fa": "طلا پس از افت بیش از ۲ درصدی جمعه، با آمار ضعیف اشتغال آمریکا برگشت و دومین هفته‌ی مثبت پیاپی را رقم زد. با این حال افزایش نرخ در نشست هفته‌ی آینده قیمت‌گذاری شده و Citi هدف‌های کوتاه‌مدتش را به‌شدت پایین آورده است.",
    "stories": [
     {
-     "id": "3a5b80f8b1bd",
-     "title_fa": "برگشت طلا پس از آمار ضعیف اشتغال",
-     "understood_fa": "اقتصاد آمریکا در نوامبر ۶ هزار شغل از دست داد، در حالی که انتظار ۹۰ هزار شغل جدید بود. بازده اوراق و دلار از اوج پایین آمدند و طلا از کف روز برگشت، چون معامله‌گران فکر می‌کنند ضعف بازار کار می‌تواند مسیر بلندمدت فدرال رزرو را تغییر دهد. مقاومت بعدی در محدوده‌ی ۳٬۷۸۰ تا ۳٬۸۰۰ دلار است.",
-     "publisher": "FXEmpire",
-     "url": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-rebounds-from-session-lows-after-nfp-report-1649903"
+     "id": "aa1cd924f700",
+     "title_fa": "دومین هفته‌ی مثبت طلا پس از آمار ضعیف اشتغال",
+     "understood_fa": "طلای نقدی جمعه ۱٫۴ درصد بالا رفت و به ۳٬۷۶۶ دلار رسید که بالاترین سطح از ۱۸ نوامبر است؛ رشد هفته ۳٫۶ درصد بود. علت، کاهش ۶ هزار شغل در برابر انتظار ۹۰ هزار شغل جدید بود. بازار حالا برای ۲۰۲۷ دو افزایش نرخ قیمت‌گذاری می‌کند، نه سه افزایش، و این به سود طلاست.",
+     "publisher": "Livemint",
+     "url": "https://www.livemint.com/market/commodities/gold-price-forecast-fxempire-sees-potential-rally-towards-rs-1-45-lakh-10-grams-as-bullion-reclaims-key-average-11796460865014.html"
     },
     {
      "id": "465e4aca7627",
-     "title_fa": "Citi هدف‌های کوتاه‌مدت طلا را پایین آورد",
-     "understood_fa": "Citi هدف صفر تا سه ماه طلا را از ۴٬۵۰۰ به ۳٬۷۰۰ دلار و هدف ۶ تا ۱۲ ماه را از ۵٬۰۰۰ به ۴٬۲۰۰ دلار کم کرد و در سناریوی اصلی، بازیابی تا حدود ۴٬۰۰۰ دلار را برای سه ماه اول ۲۰۲۷ می‌بیند. در معاملات پیش از آمار اشتغال، دلار در اوج ۲۱ ماهه و بازده ۱۰ ساله‌ی ۵٫۰۷ درصد فشار اصلی بودند.",
+     "title_fa": "Citi هدف‌های طلا را کم کرد",
+     "understood_fa": "Citi هدف صفر تا سه ماه طلا را از ۴٬۵۰۰ به ۳٬۷۰۰ دلار و هدف ۶ تا ۱۲ ماه را از ۵٬۰۰۰ به ۴٬۲۰۰ دلار کاهش داده است. سناریوی اصلی آن بازیابی تا حدود ۴٬۰۰۰ دلار در سه ماه اول ۲۰۲۷ است. دلار نزدیک اوج ۲۱ ماهه و بازده ۱۰ ساله‌ی ۵٫۰۷ درصد فشار اصلی بر طلا بوده‌اند.",
      "publisher": "TradingView",
      "url": "https://www.tradingview.com/news/invezz:42fb634b5094b:0-gold-price-today-stays-below-3-700-ahead-of-payrolls-data/"
     },
     {
-     "id": "d5f287f56ae8",
-     "title_fa": "پول از رمزارزها به سمت طلا رفت",
-     "understood_fa": "طلا پنج‌شنبه تا ۳٬۷۴۳ دلار بالا رفت که بالاترین سطح از ۱۸ نوامبر بود. آمار ضعیف‌تر اشتغال، نفت ارزان‌تر و نگرانی درباره‌ی امنیت رمزنگاری بیت‌کوین خریداران را به دارایی‌های سنتی برگرداند.",
-     "publisher": "mining.com",
-     "url": "https://www.mining.com/gold-price-gains-as-crypto-rout-shakes-faith-in-digital-assets/"
+     "id": "67eb3c51c997",
+     "title_fa": "بازار کار ضعیف راه نفس طلا شد",
+     "understood_fa": "تحلیلگران در این گزارش می‌گویند آمار اشتغال اثر کمی بر انتظار تصمیم هفته‌ی آینده دارد، اما مسیر بعدی فدرال رزرو را زیر سؤال می‌برد. رشد دستمزد ماهانه ۰٫۲ درصد بود که از انتظار ۰٫۳ درصد کمتر است. این ترکیب فشار بر طلا را کمتر می‌کند.",
+     "publisher": "Gold Eagle",
+     "url": "https://www.gold-eagle.com/gold-price-bounce-from-near-session-lows-after-us-economy-lost-6k-jobs-november"
     }
    ],
    "views": [
     {
      "who": "Citi",
-     "view_fa": "هدف صفر تا سه ماه را به ۳٬۷۰۰ و هدف ۶ تا ۱۲ ماه را به ۴٬۲۰۰ دلار کاهش داده و فقط بازیابی کندی تا حدود ۴٬۰۰۰ دلار در اوایل ۲۰۲۷ انتظار دارد.",
+     "view_fa": "هدف کوتاه‌مدت طلا را به ۳٬۷۰۰ و هدف ۶ تا ۱۲ ماه را به ۴٬۲۰۰ دلار پایین آورده و فقط بازیابی تا حدود ۴٬۰۰۰ دلار در اوایل ۲۰۲۷ را انتظار دارد.",
      "url": "https://www.tradingview.com/news/invezz:42fb634b5094b:0-gold-price-today-stays-below-3-700-ahead-of-payrolls-data/"
     },
     {
-     "who": "TD Securities",
-     "view_fa": "Bart Melek می‌گوید نفت ارزان‌تر و انتظار اشتغال ضعیف‌تر به فدرال رزرو اجازه می‌دهد سخت‌گیرتر از آنچه بازار قیمت‌گذاری کرده عمل نکند.",
-     "url": "https://www.mining.com/gold-price-gains-as-crypto-rout-shakes-faith-in-digital-assets/"
+     "who": "CMS Prime",
+     "view_fa": "Terri-Leigh Bennett می‌گوید با توقف استخدام و فروکش فشار دستمزد، شرایط برای طلا قوی است و تا وقتی ۳٬۷۰۰ دلار حفظ شود احتمالاً هر افت قیمت خریدار دارد.",
+     "url": "https://www.gold-eagle.com/gold-price-bounce-from-near-session-lows-after-us-economy-lost-6k-jobs-november"
     }
    ],
    "prev_stance": "دوگانه",
@@ -55,33 +55,33 @@
   "silver": {
    "stance": "دوگانه",
    "counts": {
-    "bull": 6,
-    "bear": 3,
-    "neutral": 1
+    "bull": 4,
+    "bear": 1,
+    "neutral": 2
    },
-   "confidence": "بالا",
-   "summary_fa": "نقره جمعه ابتدا بیش از ۵ درصد تا نزدیک ۴۳ دلار ریخت و پس از آمار ضعیف اشتغال دوباره بالای ۴۶ دلار برگشت. پایین آمدن انتظار نرخ برای ۲۰۲۷ کمک می‌کند، اما نشست فدرال رزرو و نگرانی از تقاضای صنعتی جلوی خوش‌بینی کامل را می‌گیرد.",
+   "confidence": "متوسط",
+   "summary_fa": "نقره جمعه ابتدا بیش از ۵ درصد افت کرد و پس از آمار ضعیف اشتغال، با پایین آمدن بازده اوراق و دلار، دوباره بالای ۴۶ دلار برگشت. کسری عرضه پشتوانه است، ولی افزایش نرخ هفته‌ی آینده و تردید درباره‌ی مصرف صنعتی جلوی خوش‌بینی کامل را می‌گیرد.",
    "stories": [
     {
      "id": "29ecb1de8ba5",
-     "title_fa": "آمار اشتغال ریزش نقره را برگرداند",
-     "understood_fa": "نقره‌ی نقدی اوایل جمعه بیش از ۵ درصد تا نزدیک ۴۳ دلار افت کرد، اما پس از کاهش ۶ هزار شغل و افت بازده و دلار، همه‌ی ضرر را جبران کرد و بالای ۴۶ دلار برگشت. بازار هنوز افزایش ۰٫۲۵ درصدی هفته‌ی آینده را محتمل می‌داند، ولی درباره‌ی ادامه‌ی افزایش‌ها در ۲۰۲۷ تردید بیشتری پیدا کرده است.",
+     "title_fa": "نقره ریزش صبح جمعه را جبران کرد",
+     "understood_fa": "نقره‌ی نقدی اوایل جمعه بیش از ۵ درصد تا نزدیک ۴۳ دلار افت کرد، اما بعد از خبر کاهش شغل‌ها همه‌ی ضرر را جبران کرد و بالای ۴۶ دلار برگشت. دلیلش پایین آمدن بازده اوراق و دلار بود. افزایش ۰٫۲۵ درصدی هفته‌ی آینده هنوز محتمل است، اما درباره‌ی ادامه‌ی افزایش‌ها در ۲۰۲۷ تردید بیشتر شده است.",
      "publisher": "FXEmpire",
      "url": "https://www.fxempire.com/forecasts/article/silver-xag-forecast-weak-jobs-data-falling-yields-drive-rally-toward-47-80-breakout-1649881"
     },
     {
      "id": "af0887601c94",
-     "title_fa": "کمبود عرضه هست، اما مصرف صنعتی محل سؤال است",
-     "understood_fa": "برآورد Silver Institute و Metals Focus برای امسال کسری ۳۵ میلیون اونسی است، ولی کل مصرف صنعتی حدود ۳ درصد کمتر پیش‌بینی شده است. نویسنده می‌گوید ضعف اقتصاد از یک طرف با کم شدن انتظار نرخ به نقره کمک می‌کند و از طرف دیگر می‌تواند خرید صنعتی را کم کند.",
+     "title_fa": "کسری عرضه در کنار مصرف صنعتی ضعیف‌تر",
+     "understood_fa": "برآورد Silver Institute و Metals Focus برای امسال کسری ۳۵ میلیون اونسی است، ولی کل مصرف صنعتی حدود ۳ درصد کمتر پیش‌بینی شده است. نویسنده هشدار می‌دهد ضعف اقتصاد می‌تواند با کم شدن انتظار نرخ به نقره کمک کند و هم‌زمان خرید صنعتی را کم کند.",
      "publisher": "FXEmpire",
      "url": "https://www.fxempire.com/forecasts/article/silver-rallies-after-us-job-losses-but-id-sell-weakness-near-47-50-1649818"
     }
    ],
    "views": [
     {
-     "who": "FXEmpire",
-     "view_fa": "روند اصلی در نمودار روزانه صعودی است؛ عبور از ۴۶٫۸۳ دلار ادامه‌ی رشد را تأیید می‌کند و شکستن ۴۲٫۲۴ دلار روند را نزولی می‌کند.",
-     "url": "https://www.fxempire.com/forecasts/article/silver-xag-forecast-weak-jobs-data-falling-yields-drive-rally-toward-47-80-breakout-1649881"
+     "who": "Silver Institute / Metals Focus",
+     "view_fa": "برای امسال کسری جهانی ۳۵ میلیون اونس برآورد کرده‌اند، در حالی که کل تقاضای صنعتی حدود ۳ درصد کاهش می‌یابد.",
+     "url": "https://www.fxempire.com/forecasts/article/silver-rallies-after-us-job-losses-but-id-sell-weakness-near-47-50-1649818"
     }
    ],
    "prev_stance": "دوگانه",
@@ -90,45 +90,45 @@
   "bitcoin": {
    "stance": "نزولی",
    "counts": {
-    "bull": 1,
-    "bear": 25,
-    "neutral": 2
+    "bull": 0,
+    "bear": 20,
+    "neutral": 1
    },
    "confidence": "بالا",
-   "summary_fa": "ریزش بیت‌کوین پس از هشدار درباره‌ی امنیت رمزنگاری ادامه یافت و قیمت زیر ۵۰ هزار دلار رفت. زیان تحقق‌یافته‌ی رکورد، ورود زیاد سکه به صرافی‌ها، کاهش هدف قیمت از سوی Standard Chartered و ریزش سهام هوش مصنوعی فشار را بیشتر کرده‌اند.",
+   "summary_fa": "ریزش بیت‌کوین آخر هفته شدیدتر شد و قیمت به محدوده‌ی ۴۲ تا ۴۵ هزار دلار رسید، چون ترس از شکسته شدن رمزنگاری آن با پیشرفت هوش مصنوعی و رایانش کوانتومی بالا گرفته است. تسویه‌ی اجباری معامله‌ها، خروج پول از ETFها، فشار وام‌های با وثیقه‌ی بیت‌کوین و کاهش هدف Standard Chartered فشار را بیشتر کرده‌اند.",
    "stories": [
     {
+     "id": "327c798a62af",
+     "title_fa": "سقوط تا حدود ۴۲ هزار دلار",
+     "understood_fa": "بیت‌کوین در زمان این گزارش ۱۱ درصد دیگر افت کرد و به ۴۲٬۵۹۸ دلار رسید؛ بیشتر ریزش در سه روز اخیر از ۶۰ هزار دلار بوده است. جرقه‌ی ترس، هشدارهای شرکت‌های فناوری درباره‌ی لزوم رفتن به رمزنگاری مقاوم در برابر کوانتوم بود. نویسنده می‌گوید هنوز کفی نمی‌بیند و حمایت بعدی را حدود ۳۸ تا ۴۰ هزار دلار می‌داند.",
+     "publisher": "Forexlive",
+     "url": "https://investinglive.com/cryptocurrency/it-s-all-coming-undone-in-crypto-as-the-cryptographic-crash-continues/"
+    },
+    {
+     "id": "441b8bc6954a",
+     "title_fa": "فروش هیجانی به سطح‌های کم‌سابقه رسید",
+     "understood_fa": "طبق این گزارش بیت‌کوین در ۲۴ ساعت ۱۶ درصد افت کرد، تسویه‌ی قراردادهای آتی به ۴٫۴ میلیارد دلار رسید و از ETFها در دو روز آخر هفته ۱٫۲ میلیارد دلار خارج شد. شاخص ترس و طمع به ۲ رسیده است. نویسنده می‌گوید نشانه‌های خستگی فروش دیده می‌شود، اما کف احتمالی را جایی بین ۲۵ تا ۴۰ هزار دلار می‌داند.",
+     "publisher": "FXEmpire",
+     "url": "https://www.fxempire.com/forecasts/article/bitcoin-price-prediction-btc-floor-may-not-be-far-as-panic-selling-hits-extreme-levels-1650008"
+    },
+    {
      "id": "d49de5a58819",
-     "title_fa": "Standard Chartered هدف قیمت را به‌شدت پایین آورد",
-     "understood_fa": "این بانک هدف پایان ۲۰۲۶ را از ۱۰۰ به ۶۰ هزار دلار، پایان ۲۰۲۷ را از ۲۰۰ به ۱۰۰ هزار و پایان ۲۰۳۰ را از ۵۰۰ به ۲۵۰ هزار دلار کم کرد. تحلیلگرش می‌گوید خود زنجیره‌ی بلوکی مستقیم آسیب‌پذیر نیست، اما حدود ۲ میلیون بیت‌کوین در کیف‌پول‌هایی با کلید عمومی آشکار در خطر نظری‌اند و نبود مدیریت مرکزی رفع مشکل را سخت می‌کند.",
+     "title_fa": "Standard Chartered هدف‌ها را نصف کرد",
+     "understood_fa": "Standard Chartered هدف پایان ۲۰۲۶ را از ۱۰۰ هزار به ۶۰ هزار و هدف پایان ۲۰۲۷ را از ۲۰۰ هزار به ۱۰۰ هزار دلار کاهش داد. Geoff Kendrick می‌گوید خود زنجیره‌ی بلوکی مستقیم در خطر نیست، اما حدود ۲ میلیون بیت‌کوین در کیف‌پول‌هایی با کلید عمومی آشکار آسیب‌پذیرند. تا حل این مشکل انتظار دارد سهم بیت‌کوین در بازار رمزارز کم شود.",
      "publisher": "Yahoo Finance",
      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-2026-price-target-slashed-175706143.html"
-    },
-    {
-     "id": "f72950c6793c",
-     "title_fa": "بزرگ‌ترین روز تسلیم فروشندگان",
-     "understood_fa": "بیت‌کوین جمعه تا حدود ۵۰ هزار دلار پایین رفت. به گفته‌ی Glassnode دارندگان پنج‌شنبه حدود ۴ میلیارد دلار زیان تحقق دادند که رکورد است. شروع ریزش هشدار آژانس امنیت ملی آمریکا و شرکت‌های فناوری درباره‌ی رمزنگاری بود، هرچند مقام‌ها گفتند خطر فوری و گسترده نیست.",
-     "publisher": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
-    },
-    {
-     "id": "449fbc2dd290",
-     "title_fa": "توسعه‌دهندگان وعده‌ی راه‌حل دادند",
-     "understood_fa": "توسعه‌دهندگان بیت‌کوین امنیت در برابر رایانه‌ی کوانتومی را اولویت کرده‌اند و می‌خواهند تا پایان ژانویه‌ی ۲۰۲۷ اولین پیشنهادها را ارائه کنند. هنوز هیچ حمله‌ی عملی نشان داده نشده، اما انتظار نرخ بالاتر، بازده واقعی بالا و دلار قوی هم از قبل به بازار فشار می‌آوردند.",
-     "publisher": "Forexlive",
-     "url": "https://investinglive.com/cryptocurrency/bitcoin-selloff-deepens-as-quantum-scare-adds-to-an-already-negative-macro-backdrop-what-s-next/"
     }
    ],
    "views": [
     {
      "who": "Standard Chartered",
-     "view_fa": "Geoff Kendrick هدف پایان ۲۰۲۶ را ۶۰ هزار دلار گذاشته و می‌گوید تا وقتی خطر کوانتومی مهار نشود سهم بیت‌کوین از بازار رمزارز احتمالاً کم می‌شود؛ او خرید اتریوم در برابر بیت‌کوین را ترجیح می‌دهد.",
+     "view_fa": "هدف پایان ۲۰۲۶ را به ۶۰ هزار دلار کاهش داده، چون ریسک هوش مصنوعی و کوانتوم برای کیف‌پول‌های آسیب‌پذیر به‌شدت بیشتر دیده می‌شود؛ خرید اتریوم در برابر بیت‌کوین را ترجیح می‌دهد.",
      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-2026-price-target-slashed-175706143.html"
     },
     {
-     "who": "Citi",
-     "view_fa": "هدف ۱۲ ماهه‌ی بیت‌کوین را از ۱۱۳٬۰۰۰ به ۹۹٬۵۳۲ دلار کاهش داده است.",
-     "url": "https://cryptoticker.io/en/bitcoin-price-prediction-citi-target-cryptoquant-value-zone/"
+     "who": "BlockTower Capital",
+     "view_fa": "Ari Paul کف احتمالی را ۳۰ تا ۳۵ هزار دلار می‌داند و می‌گوید در آن محدوده خرید می‌کند، اما نه با همه‌ی سرمایه، چون مطمئن نیست مشکل امنیتی به‌موقع حل شود.",
+     "url": "https://wisevoter.com/world/2026/12/05/bitcoin-bottom-30000-35000-security-concern"
     }
    ],
    "prev_stance": "نزولی",
@@ -139,29 +139,29 @@
    "counts": {
     "bull": 0,
     "bear": 2,
-    "neutral": 4
+    "neutral": 1
    },
    "confidence": "پایین",
-   "summary_fa": "برگشت مس با دلار قوی و بازده بالای اوراق متوقف شد و صندوق‌ها بخش بزرگی از شرط خرید خود را بسته‌اند. در مقابل، موجودی انبارها در چین کم است و پروژه‌های بزرگ تازه سال‌ها تا تولید فاصله دارند.",
+   "summary_fa": "مس پس از افت ۱۵٫۶ درصدی در نوامبر، در روزهای اول دسامبر با ضعف دلار کمی آرام گرفته است. صندوق‌ها بیشتر شرط خرید خود را کم کرده‌اند، اما شرکت‌های بزرگ همچنان روی تقاضای بلندمدت سرمایه‌گذاری می‌کنند.",
    "stories": [
     {
-     "id": "31410731213e",
-     "title_fa": "صندوق‌ها از شرط خرید مس عقب نشستند",
-     "understood_fa": "خالص موقعیت صندوق‌ها در آتی مس نیویورک از رکورد ۱۴ میلیارد دلار در ۲۲ سپتامبر به ۴٫۳ میلیارد در ۱۷ نوامبر رسید که دومین کاهش بزرگ هشت‌هفته‌ای از ۲۰۰۶ است. پژوهشگر GEM می‌گوید مس به دارایی مالی هم تبدیل شده، ولی تغییر موقعیت صندوق‌ها قیمت هفته‌ی بعد را پیش‌بینی نمی‌کند.",
+     "id": "702cb744a4bc",
+     "title_fa": "نوامبر سنگین برای مس و معدنکاران",
+     "understood_fa": "مس نوامبر را با ۱۵٫۶ درصد افت در ۵٫۴۶ دلار هر پوند تمام کرد، اما تا جمعه پس از آمار ضعیف اشتغال و ضعف دلار به ۵٫۵۷ دلار برگشت. دلیل فروش، ابهام تعرفه‌ها، تغییر فضای نرخ بهره، دلار قوی و ریزش سهام فناوری عنوان شده است. ارزش ۵۰ معدنکار بزرگ در سه ماه ۶۱۷ میلیارد دلار کم شده است.",
      "publisher": "mining.com",
-     "url": "https://www.mining.com/investors-slash-copper-bets-by-9-7-billion-in-eight-weeks/"
+     "url": "https://www.mining.com/worlds-biggest-mining-companies-lose-617-billion-in-three-months-as-copper-joins-the-rout/"
     },
     {
-     "id": "94de49e06fb8",
-     "title_fa": "دلار قوی جلوی رشد را گرفت",
-     "understood_fa": "مس جمعه پیش از آمار اشتغال حدود ۱٫۸ درصد افت کرد و نزدیک ۵٫۵۸ دلار در هر پوند بود. موجودی انبارهای اصلی چین به کمی بیش از ۵۰ هزار تن رسیده است. به نظر نویسنده حمایت مهم ۵٫۳۰ دلار است و عبور از ۵٫۷۵ می‌تواند راه ۶ دلار را باز کند.",
-     "publisher": "FXEmpire",
-     "url": "https://www.fxempire.com/forecasts/article/copper-price-forecast-strong-dollar-stalls-the-rebound-toward-6-1649741"
+     "id": "0b5c3c786054",
+     "title_fa": "صندوق‌ها از مس عقب کشیدند",
+     "understood_fa": "خالص موقعیت صندوق‌ها در مس بورس نیویورک از رکورد ۱۴ میلیارد دلار در ۲۲ سپتامبر به ۴٫۳ میلیارد در ۱۷ نوامبر رسید. این گزارش می‌گوید این عقب‌نشینی شاید هنوز تمام نشده باشد، ولی تغییر موقعیت صندوق‌ها شواهد کمی برای پیش‌بینی قیمت هفته‌های بعد می‌دهد.",
+     "publisher": "IndexBox",
+     "url": "https://www.indexbox.io/blog/investors-cut-copper-bets-by-97-billion-over-eight-weeks/"
     },
     {
      "id": "7a0df7df4461",
-     "title_fa": "BHP می‌خواهد تولید مس استرالیا را دو برابر کند",
-     "understood_fa": "BHP آماده‌ی سرمایه‌گذاری تا ۱۷٫۴ میلیارد دلار در جنوب استرالیا است، چون چشم‌انداز تقاضا و قیمت بالای مس محاسبه را عوض کرده است. تصمیم نهایی برای ۲۰۲۷ برنامه‌ریزی شده، پس اثر فوری بر عرضه ندارد.",
+     "title_fa": "BHP برای دو برابر کردن تولید مس برنامه دارد",
+     "understood_fa": "BHP آماده است تا ۱۷٫۴ میلیارد دلار برای دو برابر کردن تولید مس در جنوب استرالیا سرمایه‌گذاری کند، ولی تصمیم نهایی ۲۰۲۷ گرفته می‌شود. دلیلش چشم‌انداز تقاضا از برقی‌سازی، مراکز داده و هوش مصنوعی است که تا ۲۰۴۰ حدود ۳۰ درصد رشد برای آن پیش‌بینی شده است. این خبر اثر فوری بر عرضه ندارد.",
      "publisher": "IDNFinancials",
      "url": "https://www.idnfinancials.com/news/72726/bhp-to-invest-usd-17-4-billion-to-double-australia-copper-production"
     }
@@ -169,8 +169,8 @@
    "views": [
     {
      "who": "GEM Mining Consulting",
-     "view_fa": "Patricio Faúndez می‌گوید صندوق‌ها معمولاً هم‌زمان با رشد قیمت خرید می‌کنند و با افت آن می‌فروشند و این هم‌زمانی علت بودن آن‌ها را ثابت نمی‌کند.",
-     "url": "https://www.mining.com/investors-slash-copper-bets-by-9-7-billion-in-eight-weeks/"
+     "view_fa": "کاهش هشت‌هفته‌ای موقعیت صندوق‌ها دومین کاهش بزرگ از ۲۰۰۶ بوده است؛ این تغییرها همراه قیمت حرکت می‌کنند ولی قیمت هفته‌های بعد را خوب پیش‌بینی نمی‌کنند.",
+     "url": "https://www.indexbox.io/blog/investors-cut-copper-bets-by-97-billion-over-eight-weeks/"
     }
    ],
    "prev_stance": "دوگانه",
@@ -179,31 +179,31 @@
   "oil": {
    "stance": "نزولی",
    "counts": {
-    "bull": 4,
-    "bear": 27,
-    "neutral": 3
+    "bull": 3,
+    "bear": 24,
+    "neutral": 5
    },
    "confidence": "بالا",
-   "summary_fa": "نفت جمعه باز هم پایین آمد و به سمت زیان هفتگی رفت، چون ذخایر آمریکا بالا رفته، تولیدش رکورد زده و پیش‌بینی مازاد عرضه در ۲۰۲۷ بیشتر شده است. حملات در تنگه‌ی هرمز و تهدیدهای ایران و حوثی‌ها خطر جهش ناگهانی را زنده نگه داشته‌اند.",
+   "summary_fa": "برنت جمعه در ۹۱٫۶۳ دلار بسته شد و هفته را حدود ۴ درصد پایین‌تر تمام کرد، چون ذخایر آمریکا بالا رفت، تولیدش رکورد زد و پیش‌بینی مازاد عرضه در ۲۰۲۷ بیشتر شد. حملات در تنگه‌ی هرمز و تهدید حوثی‌ها علیه تأسیسات عربستان خطر جهش ناگهانی را زنده نگه داشته‌اند.",
    "stories": [
     {
+     "id": "92fe06701c61",
+     "title_fa": "دومین روز پیاپی افت نفت",
+     "understood_fa": "برنت جمعه ۱٫۴ درصد افت کرد و به ۹۱٫۶۳ دلار و WTI به ۸۳٫۱۵ دلار رسید. ذخایر تجاری آمریکا برای چهارمین هفته بالا رفت و ۳٫۳ میلیون بشکه اضافه شد، در حالی که انتظار حدود ۰٫۴ میلیون بود؛ تولید هم به رکورد ۱۴٫۰۹ میلیون بشکه در روز رسید. بازیابی تدریجی صادرات خلیج فارس نگرانی از مازاد عرضه را بیشتر کرده است.",
+     "publisher": "BigGo Finance",
+     "url": "https://finance.biggo.com/news/5181cc88-01a3-4206-b98f-ae969b0b691e"
+    },
+    {
      "id": "913a10d727a2",
-     "title_fa": "Macquarie مازاد ۳ میلیون بشکه‌ای می‌بیند",
-     "understood_fa": "Macquarie می‌گوید سال ۲۰۲۷ عرضه‌ی جهانی می‌تواند حدود ۳ میلیون بشکه در روز از تقاضا بیشتر شود، حتی اگر وضعیت نه جنگ نه صلح ادامه یابد. برآورد میانگین برنت ۲۰۲۷ را از ۸۲ به ۷۸ دلار کم کرد. Rystad و Goldman Sachs هم مازاد پیش‌بینی کرده‌اند.",
+     "title_fa": "Macquarie مازاد بزرگ ۲۰۲۷ را پیش‌بینی می‌کند",
+     "understood_fa": "Macquarie می‌گوید عرضه‌ی جهانی سال آینده حدود ۳ میلیون بشکه در روز از تقاضا بیشتر می‌شود و میانگین برنت را از ۸۲ به ۷۸ دلار کاهش داده است. Rystad حتی از مازادی تا ۵ میلیون و Goldman Sachs از ۲ میلیون بشکه حرف می‌زنند. این پیش‌بینی‌ها فرض می‌کنند درگیری خاورمیانه به‌زودی تشدید جدی نمی‌شود.",
      "publisher": "oilprice",
      "url": "https://oilprice.com/Latest-Energy-News/World-News/Macquarie-Sees-3-Million-Bpd-Global-Oil-Surplus-in-2027.html"
     },
     {
-     "id": "62eec1aeb50c",
-     "title_fa": "عرضه‌ی آمریکا بر خطر خاورمیانه چربید",
-     "understood_fa": "برنت جمعه صبح ۱٫۴ درصد افت کرد و به ۹۱٫۶۸ دلار رسید، پس از ریزش ۲٫۵ درصدی پنج‌شنبه، چون ذخایر نفت خام و فرآورده در آمریکا بالا رفت. بارگیری خلیج فارس در نوامبر بالای ۸۰ درصد سطح پیش از جنگ بود، هرچند حمله به نفتکش‌ها ادامه دارد.",
-     "publisher": "The Globe and Mail",
-     "url": "https://www.theglobeandmail.com/investing/article-oil-extends-decline-as-rising-us-supply-offsets-middle-east/"
-    },
-    {
      "id": "df23c2ab30bf",
      "title_fa": "تأسیسات نفتی عربستان زیر تهدید حوثی‌ها",
-     "understood_fa": "دو حمله‌ی حوثی‌ها به راس تنوره، بزرگ‌ترین پالایشگاه عربستان، رسید و بندر جازان هم هدف قرار گرفت. حوثی‌ها از شرکت‌های کشتیرانی خواسته‌اند بنادر سعودی دریای سرخ، از جمله ینبع، را ترک کنند. این خطر می‌تواند عرضه را مختل کند.",
+     "understood_fa": "طبق گزارش، دو حمله‌ی حوثی‌ها به راس تنوره، بزرگ‌ترین پالایشگاه عربستان، رسیده و یک پرتابه هم به بندر جازان خورده است. حوثی‌ها به شرکت‌های کشتیرانی گفته‌اند بندرهای دریای سرخ عربستان، از جمله ینبع که نفت دورزننده‌ی هرمز از آن بار می‌شود، را ترک کنند. این ریسک اصلی صعودی برای قیمت است.",
      "publisher": "oilprice",
      "url": "https://oilprice.com/Energy/Energy-General/Saudi-Arabias-Oil-Infrastructure-Faces-a-Growing-Houthi-Threat.html"
     }
@@ -211,59 +211,59 @@
    "views": [
     {
      "who": "Macquarie",
-     "view_fa": "با برگشت عرضه‌ی خاورمیانه بازار در ۲۰۲۷ مازاد سالمی خواهد داشت و میانگین برنت ۷۸ دلار می‌شود.",
+     "view_fa": "مازاد حدود ۳ میلیون بشکه در روز در ۲۰۲۷ را انتظار دارد و پیش‌بینی میانگین برنت را به ۷۸ دلار کاهش داده است.",
      "url": "https://oilprice.com/Latest-Energy-News/World-News/Macquarie-Sees-3-Million-Bpd-Global-Oil-Surplus-in-2027.html"
     },
     {
-     "who": "BMI Research",
-     "view_fa": "می‌گوید زود است درباره‌ی روند پایدار قضاوت کرد، اما حملات پیاپی می‌تواند توان صادرات منطقه را بیشتر محدود کند و قیمت در ماه‌های آینده بالاتر برود.",
-     "url": "https://www.theglobeandmail.com/investing/article-oil-extends-decline-as-rising-us-supply-offsets-middle-east/"
+     "who": "Goldman Sachs",
+     "view_fa": "پیش‌بینی میانگین برنت ۸۸ دلار در سال آینده و ۷۸ دلار در دسامبر ۲۰۲۷ را دارد، با این فرض که تنش خاورمیانه تغییر بزرگی نکند.",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Macquarie-Sees-3-Million-Bpd-Global-Oil-Surplus-in-2027.html"
     }
    ],
-   "prev_stance": "دوگانه",
-   "change_fa": "از «دوگانه» به «نزولی»"
+   "prev_stance": "نزولی",
+   "change_fa": ""
   },
   "rates": {
    "stance": "صعودی",
    "counts": {
-    "bull": 14,
-    "bear": 5,
-    "neutral": 0
+    "bull": 13,
+    "bear": 4,
+    "neutral": 3
    },
    "confidence": "بالا",
-   "summary_fa": "بازار و اقتصاددانان همچنان افزایش ۰٫۲۵ درصدی نرخ در نشست هفته‌ی آینده را بسیار محتمل می‌دانند. اما کاهش ۶ هزار شغل در نوامبر احتمال ۰٫۵ درصد را تقریباً از بین برد و انتظار افزایش‌های ۲۰۲۷ را از سه بار به دو بار کم کرد.",
+   "summary_fa": "افزایش ۰٫۲۵ درصدی نرخ در نشست هفته‌ی آینده همچنان انتظار غالب بازار و اقتصاددانان است، چون تورم هنوز بالاست. آمار ضعیف اشتغال شرط‌بندی روی افزایش ۰٫۵ درصدی را تقریباً حذف کرد و انتظار افزایش‌های ۲۰۲۷ را از سه بار به دو بار رساند.",
    "stories": [
     {
      "id": "562e59f0a84c",
-     "title_fa": "افزایش هفته‌ی آینده سر جایش، ۲۰۲۷ نامطمئن‌تر",
-     "understood_fa": "اقتصاددانان می‌گویند کاهش ۶ هزار شغل جلوی افزایش نرخ به محدوده‌ی ۴ تا ۴٫۲۵ درصد را نمی‌گیرد. قراردادهای آتی اکنون دو افزایش دیگر در ۲۰۲۷ قیمت‌گذاری کرده‌اند، نه سه تا. تورم معیار فدرال رزرو در اکتبر ۳٫۸ درصد و هسته‌ی آن ۳٫۳ درصد بود، ولی رشد دستمزد ۳ درصدی فرصت آهسته‌تر رفتن می‌دهد.",
+     "title_fa": "افزایش هفته‌ی آینده تقریباً سر جایش است",
+     "understood_fa": "به گزارش Reuters، کاهش ۶ هزار شغل مانع افزایش نرخ هفته‌ی آینده به محدوده‌ی ۴ تا ۴٫۲۵ درصد نمی‌شود، اما ادامه‌ی راه را مبهم‌تر می‌کند. بازار آتی حالا دو افزایش ۰٫۲۵ درصدی برای ۲۰۲۷ قیمت‌گذاری می‌کند، نه سه تا. تورم معیار فدرال رزرو در اکتبر ۳٫۸ درصد و تورم هسته ۳٫۳ درصد بوده است.",
      "publisher": "Yahoo Finance",
      "url": "https://finance.yahoo.com/economy/policy/articles/fed-rate-hike-seen-next-160753717.html"
     },
     {
      "id": "b1dbc236e7ba",
-     "title_fa": "آمار اشتغال اختلاف نظرها را بیشتر کرد",
-     "understood_fa": "اشتغال نوامبر ۶ هزار نفر کم شد و میانگین سه‌ماهه به ۴۷ هزار رسید، هرچند بیکاری به ۴ درصد پایین آمد. Goldman Sachs Asset Management هنوز افزایش در دسامبر و یکی دیگر در ژانویه یا مارس را انتظار دارد، اما Torsten Slok از Apollo می‌گوید دیگر روشن نیست فدرال رزرو باید هفته‌ی آینده نرخ را بالا ببرد.",
+     "title_fa": "گزارش اشتغال اختلاف نظرها را بیشتر کرد",
+     "understood_fa": "میانگین سه‌ماهه‌ی رشد شغل به فقط ۴۷ هزار رسیده و نرخ بیکاری با کوچک شدن نیروی کار به ۴ درصد کاهش یافته است. Goldman Sachs Asset Management همچنان افزایش بعدی در ژانویه یا مارس را انتظار دارد، ولی Torsten Slok از Apollo می‌گوید دیگر بدیهی نیست فدرال رزرو هفته‌ی آینده نرخ را بالا ببرد.",
      "publisher": "cnbc-markets",
      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
     },
     {
-     "id": "19a73cd60c57",
-     "title_fa": "ترامپ دوباره کاهش نرخ خواست",
-     "understood_fa": "ترامپ گفت رئیس فدرال رزرو، Kevin Warsh، با او تلفنی صحبت کرده و از قوت اقتصاد گفته است. ترامپ می‌گوید به‌جای افزایش، نرخ باید پایین بیاید؛ با این حال بازار همچنان افزایش را انتظار دارد.",
-     "publisher": "cnbc-markets",
-     "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
+     "id": "d9b891b7f4be",
+     "title_fa": "ING: دسامبر قطعی، بعدش نه",
+     "understood_fa": "Padhraic Garvey از ING گزارش اشتغال را آشفته می‌داند و می‌گوید افزایش دسامبر قطعی و ژانویه محتمل است، اما بیشتر از آن تضمینی ندارد. او بنزین ارزان‌تر را عاملی می‌داند که می‌تواند قیمت‌گذاری افزایش‌های بعدی را ملایم کند.",
+     "publisher": "US Muslims",
+     "url": "https://www.usmuslims.com/service/amp/eyes-turn-to-fed-rate-decision-after-surprise-us-job-losses-385519h.htm"
     }
    ],
    "views": [
     {
      "who": "JPMorgan",
-     "view_fa": "Michael Feroli می‌گوید بازار کار سالم مانده و انتظار رأی یکپارچه برای افزایش ۰٫۲۵ درصدی در نشست هفته‌ی آینده را دارد.",
+     "view_fa": "Michael Feroli می‌گوید بازار کار همچنان سالم است و انتظار دارد هفته‌ی آینده همه‌ی اعضا به افزایش ۰٫۲۵ درصدی رأی دهند.",
      "url": "https://finance.yahoo.com/economy/policy/articles/fed-rate-hike-seen-next-160753717.html"
     },
     {
      "who": "Apollo Global Management",
-     "view_fa": "Torsten Slok می‌گوید تورم بالا از افزایش و بازار کار ضعیف از کاهش نرخ حمایت می‌کند و این گزارش شکاف داخل فدرال رزرو را عمیق‌تر می‌کند.",
+     "view_fa": "Torsten Slok می‌گوید تورم بالا از افزایش و بازار کار ضعیف از کاهش حمایت می‌کند و دیگر روشن نیست فدرال رزرو هفته‌ی آینده باید نرخ را بالا ببرد.",
      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
     }
    ],
@@ -271,10 +271,10 @@
    "change_fa": ""
   }
  },
- "watch_fa": "تصمیم نرخ و پیش‌بینی‌های جدید فدرال رزرو در ۹ دسامبر و نشست خبری Warsh، آمار تورم مصرف‌کننده‌ی آمریکا در ۱۰ دسامبر و گزارش مالی Broadcom در چهارشنبه مهم‌ترین رویدادهای پیش‌رو هستند.",
+ "watch_fa": "تصمیم نرخ و پیش‌بینی‌های جدید فدرال رزرو و نشست خبری Warsh در ۹ دسامبر، آمار تورم مصرف‌کننده‌ی آمریکا فردای آن، تصمیم بانک مرکزی استرالیا در سه‌شنبه و آمار تجارت و تورم چین در سه‌شنبه و چهارشنبه مهم‌ترین رویدادهای پیش‌رو هستند.",
  "labels": [
   {
-   "id": "092a37114a0d",
+   "id": "0a3f29972a29",
    "asset": "bitcoin",
    "label": "bear"
   },
@@ -284,9 +284,14 @@
    "label": "bear"
   },
   {
-   "id": "0f25b973d518",
+   "id": "0ae24d7f17b6",
    "asset": "bitcoin",
-   "label": "bull"
+   "label": "bear"
+  },
+  {
+   "id": "14c2812e95f8",
+   "asset": "bitcoin",
+   "label": "bear"
   },
   {
    "id": "161441771126",
@@ -294,22 +299,17 @@
    "label": "bear"
   },
   {
-   "id": "17a07dd6ffd8",
+   "id": "290271174292",
    "asset": "bitcoin",
    "label": "bear"
   },
   {
-   "id": "3c579d115b6b",
+   "id": "2da6125713cf",
    "asset": "bitcoin",
    "label": "bear"
   },
   {
-   "id": "401ef496a940",
-   "asset": "bitcoin",
-   "label": "bear"
-  },
-  {
-   "id": "430818fac7dc",
+   "id": "327c798a62af",
    "asset": "bitcoin",
    "label": "bear"
   },
@@ -319,17 +319,12 @@
    "label": "bear"
   },
   {
-   "id": "449fbc2dd290",
+   "id": "441b8bc6954a",
    "asset": "bitcoin",
    "label": "bear"
   },
   {
-   "id": "59970acdf496",
-   "asset": "bitcoin",
-   "label": "neutral"
-  },
-  {
-   "id": "5e325ade51bb",
+   "id": "6f27daeb129e",
    "asset": "bitcoin",
    "label": "bear"
   },
@@ -339,32 +334,22 @@
    "label": "bear"
   },
   {
-   "id": "89a541c1c515",
-   "asset": "bitcoin",
-   "label": "neutral"
-  },
-  {
-   "id": "a322e127db45",
-   "asset": "bitcoin",
-   "label": "bear"
-  },
-  {
    "id": "a337a577e64b",
    "asset": "bitcoin",
    "label": "bear"
   },
   {
-   "id": "b4026374ce82",
+   "id": "af599b6fb88f",
+   "asset": "bitcoin",
+   "label": "bear"
+  },
+  {
+   "id": "b99ce9a2d809",
    "asset": "bitcoin",
    "label": "bear"
   },
   {
    "id": "bf5e020607fc",
-   "asset": "bitcoin",
-   "label": "bear"
-  },
-  {
-   "id": "bf839c028b06",
    "asset": "bitcoin",
    "label": "bear"
   },
@@ -376,20 +361,10 @@
   {
    "id": "d88456e50442",
    "asset": "bitcoin",
-   "label": "bear"
-  },
-  {
-   "id": "dbe8d4680c04",
-   "asset": "bitcoin",
-   "label": "bear"
+   "label": "neutral"
   },
   {
    "id": "ded754ccdcfc",
-   "asset": "bitcoin",
-   "label": "bear"
-  },
-  {
-   "id": "e413d18cfc81",
    "asset": "bitcoin",
    "label": "bear"
   },
@@ -399,27 +374,17 @@
    "label": "bear"
   },
   {
-   "id": "f3ab255cc352",
-   "asset": "bitcoin",
-   "label": "bear"
-  },
-  {
    "id": "f72950c6793c",
    "asset": "bitcoin",
    "label": "bear"
   },
   {
-   "id": "fecf48d621ff",
-   "asset": "bitcoin",
+   "id": "0b5c3c786054",
+   "asset": "copper",
    "label": "bear"
   },
   {
-   "id": "1aa12ca77288",
-   "asset": "copper",
-   "label": "neutral"
-  },
-  {
-   "id": "31410731213e",
+   "id": "702cb744a4bc",
    "asset": "copper",
    "label": "bear"
   },
@@ -429,27 +394,17 @@
    "label": "neutral"
   },
   {
-   "id": "92d51be50272",
-   "asset": "copper",
-   "label": "neutral"
-  },
-  {
-   "id": "94de49e06fb8",
-   "asset": "copper",
-   "label": "bear"
-  },
-  {
-   "id": "d92a7e5d99ed",
-   "asset": "copper",
-   "label": "neutral"
-  },
-  {
-   "id": "04dd996cb9df",
+   "id": "07202640446b",
    "asset": "gold",
    "label": "bull"
   },
   {
-   "id": "1c9f8cddeae4",
+   "id": "0e7df5a9c40c",
+   "asset": "gold",
+   "label": "bull"
+  },
+  {
+   "id": "3817c0f3f191",
    "asset": "gold",
    "label": "bull"
   },
@@ -459,49 +414,29 @@
    "label": "bull"
   },
   {
-   "id": "3b012bb76e40",
-   "asset": "gold",
-   "label": "neutral"
-  },
-  {
-   "id": "3ed8efd118d0",
-   "asset": "gold",
-   "label": "bull"
-  },
-  {
    "id": "465e4aca7627",
    "asset": "gold",
    "label": "bear"
   },
   {
-   "id": "4f5cc3d264c3",
-   "asset": "gold",
-   "label": "bull"
-  },
-  {
-   "id": "5155e4d4c040",
+   "id": "52fa0c5162db",
    "asset": "gold",
    "label": "neutral"
   },
   {
-   "id": "582becee4a57",
-   "asset": "gold",
-   "label": "bear"
-  },
-  {
-   "id": "87474273a6bf",
+   "id": "5c10f83fddc3",
    "asset": "gold",
    "label": "bull"
   },
   {
-   "id": "8f898dd6645e",
+   "id": "67eb3c51c997",
    "asset": "gold",
    "label": "bull"
   },
   {
-   "id": "9026177679fd",
+   "id": "aa1cd924f700",
    "asset": "gold",
-   "label": "bear"
+   "label": "bull"
   },
   {
    "id": "af599b6fb88f",
@@ -514,47 +449,12 @@
    "label": "bear"
   },
   {
-   "id": "c26668ac8277",
-   "asset": "gold",
-   "label": "bear"
-  },
-  {
-   "id": "d0da22c3fce7",
-   "asset": "gold",
-   "label": "bear"
-  },
-  {
-   "id": "d5f287f56ae8",
-   "asset": "gold",
-   "label": "bull"
-  },
-  {
-   "id": "e4af2a5c363a",
-   "asset": "gold",
-   "label": "bear"
-  },
-  {
-   "id": "e82f7a788ae1",
-   "asset": "gold",
-   "label": "bull"
-  },
-  {
-   "id": "ee87f7c6ccda",
-   "asset": "gold",
-   "label": "bull"
-  },
-  {
-   "id": "f3c83753a5ff",
-   "asset": "gold",
-   "label": "bull"
-  },
-  {
-   "id": "fb4cd7bba115",
-   "asset": "gold",
-   "label": "bear"
-  },
-  {
    "id": "060e49678d90",
+   "asset": "oil",
+   "label": "bear"
+  },
+  {
+   "id": "0a62794971bd",
    "asset": "oil",
    "label": "bear"
   },
@@ -564,44 +464,34 @@
    "label": "bear"
   },
   {
+   "id": "15f5f0bffef1",
+   "asset": "oil",
+   "label": "bear"
+  },
+  {
    "id": "1d1a56621c32",
    "asset": "oil",
    "label": "bear"
   },
   {
-   "id": "205c64641236",
+   "id": "21e488dccf4f",
+   "asset": "oil",
+   "label": "bear"
+  },
+  {
+   "id": "27b88d16b9b2",
+   "asset": "oil",
+   "label": "bear"
+  },
+  {
+   "id": "2f8d88764e45",
+   "asset": "oil",
+   "label": "bear"
+  },
+  {
+   "id": "384b5e933c3b",
    "asset": "oil",
    "label": "bull"
-  },
-  {
-   "id": "2446760ac2f8",
-   "asset": "oil",
-   "label": "bear"
-  },
-  {
-   "id": "25cd2a5fdce6",
-   "asset": "oil",
-   "label": "bear"
-  },
-  {
-   "id": "2c220ff575e4",
-   "asset": "oil",
-   "label": "bear"
-  },
-  {
-   "id": "330f58efdae1",
-   "asset": "oil",
-   "label": "bear"
-  },
-  {
-   "id": "3acb58eefd5c",
-   "asset": "oil",
-   "label": "bear"
-  },
-  {
-   "id": "40d1a8241761",
-   "asset": "oil",
-   "label": "bear"
   },
   {
    "id": "41bc2ef692b3",
@@ -624,7 +514,7 @@
    "label": "bear"
   },
   {
-   "id": "568b176bfd69",
+   "id": "580f831c45cc",
    "asset": "oil",
    "label": "bear"
   },
@@ -634,19 +524,19 @@
    "label": "bear"
   },
   {
-   "id": "61a6b7282e68",
-   "asset": "oil",
-   "label": "bear"
-  },
-  {
-   "id": "62eec1aeb50c",
-   "asset": "oil",
-   "label": "bear"
-  },
-  {
-   "id": "649b489ebbf0",
+   "id": "5f7a5ccfb6de",
    "asset": "oil",
    "label": "neutral"
+  },
+  {
+   "id": "64263dc0a7b0",
+   "asset": "oil",
+   "label": "bear"
+  },
+  {
+   "id": "707fdedeba46",
+   "asset": "oil",
+   "label": "bear"
   },
   {
    "id": "7d2d26df2f7d",
@@ -654,17 +544,22 @@
    "label": "bull"
   },
   {
-   "id": "8e0dbcaf9cf7",
-   "asset": "oil",
-   "label": "bull"
-  },
-  {
-   "id": "9049ad975838",
+   "id": "8196622dd280",
    "asset": "oil",
    "label": "bear"
   },
   {
+   "id": "8e0dbcaf9cf7",
+   "asset": "oil",
+   "label": "neutral"
+  },
+  {
    "id": "913a10d727a2",
+   "asset": "oil",
+   "label": "bear"
+  },
+  {
+   "id": "92fe06701c61",
    "asset": "oil",
    "label": "bear"
   },
@@ -679,22 +574,17 @@
    "label": "bear"
   },
   {
-   "id": "9ec2f5636aa8",
+   "id": "af599b6fb88f",
+   "asset": "oil",
+   "label": "neutral"
+  },
+  {
+   "id": "b627e3847ed4",
    "asset": "oil",
    "label": "bear"
   },
   {
-   "id": "a5bfcb3cf452",
-   "asset": "oil",
-   "label": "bear"
-  },
-  {
-   "id": "c0989f1f4a38",
-   "asset": "oil",
-   "label": "bear"
-  },
-  {
-   "id": "da5ca2522385",
+   "id": "b72140968c32",
    "asset": "oil",
    "label": "bear"
   },
@@ -709,17 +599,12 @@
    "label": "neutral"
   },
   {
-   "id": "ef3f05b36fa9",
+   "id": "ea3a55f678af",
    "asset": "oil",
    "label": "bear"
   },
   {
-   "id": "f90c3934ec8d",
-   "asset": "oil",
-   "label": "bear"
-  },
-  {
-   "id": "fd088ffcb728",
+   "id": "ef84522401fd",
    "asset": "oil",
    "label": "bear"
   },
@@ -729,37 +614,17 @@
    "label": "bull"
   },
   {
-   "id": "0838cc1f66c6",
+   "id": "0e7df5a9c40c",
    "asset": "rates",
    "label": "bull"
   },
   {
-   "id": "1378d28890b0",
-   "asset": "rates",
-   "label": "bull"
-  },
-  {
-   "id": "19a73cd60c57",
-   "asset": "rates",
-   "label": "bear"
-  },
-  {
-   "id": "318c571b6f73",
-   "asset": "rates",
-   "label": "bull"
-  },
-  {
-   "id": "3f2e74005d8e",
+   "id": "1536335b05a3",
    "asset": "rates",
    "label": "bull"
   },
   {
    "id": "4886bcb1ea9c",
-   "asset": "rates",
-   "label": "bear"
-  },
-  {
-   "id": "4dc28ec255c3",
    "asset": "rates",
    "label": "bear"
   },
@@ -779,12 +644,12 @@
    "label": "bull"
   },
   {
-   "id": "79fff1dd3650",
+   "id": "76e1fffe674c",
    "asset": "rates",
    "label": "bull"
   },
   {
-   "id": "7ad7c13e66c0",
+   "id": "79fff1dd3650",
    "asset": "rates",
    "label": "bull"
   },
@@ -799,19 +664,39 @@
    "label": "bull"
   },
   {
+   "id": "9ac9bd684863",
+   "asset": "rates",
+   "label": "bear"
+  },
+  {
+   "id": "9c320590593c",
+   "asset": "rates",
+   "label": "bull"
+  },
+  {
    "id": "aea4319ae4c2",
    "asset": "rates",
    "label": "bull"
   },
   {
-   "id": "b1dbc236e7ba",
+   "id": "af599b6fb88f",
    "asset": "rates",
    "label": "bear"
   },
   {
-   "id": "c964f1cb72b2",
+   "id": "b0ba67881691",
    "asset": "rates",
-   "label": "bull"
+   "label": "neutral"
+  },
+  {
+   "id": "b1dbc236e7ba",
+   "asset": "rates",
+   "label": "neutral"
+  },
+  {
+   "id": "c66d1cc44f52",
+   "asset": "rates",
+   "label": "neutral"
   },
   {
    "id": "cb6687e4f40f",
@@ -819,9 +704,9 @@
    "label": "bull"
   },
   {
-   "id": "140cdf483ff8",
-   "asset": "silver",
-   "label": "neutral"
+   "id": "d9b891b7f4be",
+   "asset": "rates",
+   "label": "bull"
   },
   {
    "id": "29ecb1de8ba5",
@@ -829,32 +714,27 @@
    "label": "bull"
   },
   {
-   "id": "2ec645d59c92",
-   "asset": "silver",
-   "label": "bear"
-  },
-  {
    "id": "3a5b80f8b1bd",
    "asset": "silver",
    "label": "bull"
   },
   {
-   "id": "582becee4a57",
+   "id": "3ef35c90b1aa",
    "asset": "silver",
-   "label": "bear"
+   "label": "neutral"
   },
   {
-   "id": "6c38a60cc8b9",
+   "id": "4886bcb1ea9c",
+   "asset": "silver",
+   "label": "neutral"
+  },
+  {
+   "id": "556f6027dbd9",
    "asset": "silver",
    "label": "bull"
   },
   {
-   "id": "87474273a6bf",
-   "asset": "silver",
-   "label": "bull"
-  },
-  {
-   "id": "8f898dd6645e",
+   "id": "5b2f6f287c2b",
    "asset": "silver",
    "label": "bull"
   },
@@ -862,11 +742,6 @@
    "id": "af0887601c94",
    "asset": "silver",
    "label": "bear"
-  },
-  {
-   "id": "f570c5959632",
-   "asset": "silver",
-   "label": "bull"
   }
  ]
 }
