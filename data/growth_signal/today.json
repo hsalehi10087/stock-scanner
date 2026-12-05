@@ -1,62 +1,228 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-05",
  "markets": {
   "us": {
-   "data_date": "2026-12-01",
-   "scored": 1473,
-   "technical": 131,
-   "checked": 4,
+   "data_date": "2026-12-04",
+   "scored": 1476,
+   "technical": 188,
+   "checked": 14,
    "signals": [
     {
-     "ticker": "EHC",
-     "name": "Encompass Health",
-     "price": 132.4,
+     "ticker": "CHYM",
+     "name": "Chime Financial",
+     "price": 35.24,
+     "setups": [
+      "trend",
+      "longpat"
+     ],
+     "tech_rank": 0.938,
+     "fundamentals": [
+      "کیفیت رشد",
+      "سود پیاپی (SEC)"
+     ],
+     "quality": "⭐۵/۵ ⚠️رقیق‌شدن",
+     "profit_streak": 3,
+     "profit_basis": "گزارش رسمی SEC، نسبت به همان فصل سال قبل",
+     "profit_more": true,
+     "chart": "شکست سقف ۵۲ هفته",
+     "chart_score": 1.7,
+     "sec": {
+      "date": "2026-12-05",
+      "period_end": "2026-09-30",
+      "stale": false,
+      "derived": false,
+      "revenue_yoy": 32.1,
+      "net_income_yoy": 179.9,
+      "eps_yoy": 173.3,
+      "profit_streak_yoy": 3,
+      "revenue_streak_yoy": 3,
+      "operating_margin": 4.8,
+      "margin_up": true,
+      "net_margin": 6.1,
+      "one_off": true,
+      "revenue_ttm": 2631514000,
+      "net_income_ttm": 80253000,
+      "eps_ttm": 3.48
+     },
+     "k8": []
+    },
+    {
+     "ticker": "FA",
+     "name": "First Advantage Corporation",
+     "price": 23.0,
+     "setups": [
+      "trend",
+      "longpat"
+     ],
+     "tech_rank": 0.921,
+     "fundamentals": [
+      "کیفیت رشد",
+      "سود پیاپی (SEC)"
+     ],
+     "quality": "⭐۴/۵",
+     "profit_streak": 5,
+     "profit_basis": "گزارش رسمی SEC، نسبت به همان فصل سال قبل",
+     "profit_more": true,
+     "chart": "سقف دوقلو (هشدار)، سرووشانه معکوس، مثلث صعودی",
+     "chart_score": 2.5,
+     "sec": {
+      "date": "2026-12-05",
+      "period_end": "2026-09-30",
+      "stale": false,
+      "derived": false,
+      "revenue_yoy": 13.8,
+      "net_income_yoy": 690.2,
+      "eps_yoy": 1100.0,
+      "profit_streak_yoy": 5,
+      "revenue_streak_yoy": 8,
+      "operating_margin": 12.9,
+      "margin_up": true,
+      "net_margin": 4.4,
+      "one_off": false,
+      "revenue_ttm": 1719757000,
+      "net_income_ttm": 43040000,
+      "eps_ttm": 0.26
+     },
+     "k8": []
+    }
+   ],
+   "market_up50": false,
+   "cap": 2,
+   "dropped": {
+    "ext": 5,
+    "rsi": 2,
+    "earn": 0,
+    "fund": 10,
+    "sec": 2
+   }
+  },
+  "cn": {
+   "data_date": "2026-12-04",
+   "scored": 1500,
+   "technical": 25,
+   "checked": 7,
+   "signals": [
+    {
+     "ticker": "603259.SS",
+     "name": "WUXI APPTEC CO LTD",
+     "price": 152.35,
+     "setups": [
+      "trend",
+      "pullback"
+     ],
+     "tech_rank": 0.659,
+     "fundamentals": [
+      "صورت مالی",
+      "کن‌اسلیم",
+      "بافت",
+      "کیفیت رشد",
+      "سود پیاپی"
+     ],
+     "quality": "⭐۴/۵ ⚠️رقیق‌شدن",
+     "profit_streak": 2,
+     "profit_basis": "فصل‌به‌فصل",
+     "profit_more": false,
+     "chart": "روند صعودی",
+     "chart_score": 1.0,
+     "sec": null,
+     "k8": []
+    },
+    {
+     "ticker": "603893.SS",
+     "name": "FUZHOU ROCKCHIP ELECTRONICS CO",
+     "price": 224.8,
+     "setups": [
+      "trend",
+      "longpat"
+     ],
+     "tech_rank": 0.165,
+     "fundamentals": [
+      "صورت مالی",
+      "بافت"
+     ],
+     "quality": "⭐۲/۵",
+     "profit_streak": 0,
+     "profit_basis": "فصل‌به‌فصل",
+     "profit_more": false,
+     "chart": "مثلث صعودی، شکست سقف ۵۲ هفته",
+     "chart_score": 2.7,
+     "sec": null,
+     "k8": []
+    }
+   ],
+   "market_up50": false,
+   "cap": 2,
+   "dropped": {
+    "ext": 3,
+    "rsi": 0,
+    "earn": 0,
+    "fund": 5
+   }
+  },
+  "in": {
+   "data_date": "2026-12-04",
+   "scored": 718,
+   "technical": 106,
+   "checked": 21,
+   "signals": [
+    {
+     "ticker": "QUESS.NS",
+     "name": "Quess Corp Ltd.",
+     "price": 337.95,
      "setups": [
       "trend",
       "pullback",
       "longpat"
      ],
-     "tech_rank": 0.557,
+     "tech_rank": 0.976,
      "fundamentals": [
-      "بافت",
-      "سود پیاپی (SEC)"
+      "صورت مالی",
+      "کن‌اسلیم",
+      "کیفیت رشد",
+      "سود پیاپی"
      ],
-     "quality": "⭐۳/۵",
-     "profit_streak": 8,
-     "profit_basis": "گزارش رسمی SEC، نسبت به همان فصل سال قبل",
+     "quality": "⭐۵/۵",
+     "profit_streak": 4,
+     "profit_basis": "فصل‌به‌فصل",
      "profit_more": true,
-     "chart": "کف دوقلو (شکست خط گردن)، فنجان‌ودسته (شکست سقف)",
-     "chart_score": 3.0,
-     "sec": {
-      "date": "2026-12-01",
-      "period_end": "2026-09-30",
-      "stale": false,
-      "derived": false,
-      "revenue_yoy": 8.9,
-      "net_income_yoy": 18.5,
-      "eps_yoy": 21.0,
-      "profit_streak_yoy": 8,
-      "revenue_streak_yoy": 8,
-      "operating_margin": null,
-      "margin_up": false,
-      "net_margin": 9.3,
-      "one_off": false,
-      "revenue_ttm": 6338100000,
-      "net_income_ttm": 644400000,
-      "eps_ttm": 6.4
-     },
+     "chart": "کف دوقلو (در انتظار شکست)",
+     "chart_score": 1.5,
+     "sec": null,
      "k8": []
     },
     {
-     "ticker": "SN",
-     "name": "SharkNinja",
-     "price": 240.42,
+     "ticker": "FLUOROCHEM.NS",
+     "name": "Gujarat Fluorochemicals Ltd.",
+     "price": 5180.3,
      "setups": [
       "breakout",
       "trend",
       "longpat"
      ],
-     "tech_rank": 0.511,
+     "tech_rank": 0.365,
+     "fundamentals": [
+      "صورت مالی",
+      "سود پیاپی"
+     ],
+     "quality": "⭐۳/۵",
+     "profit_streak": 3,
+     "profit_basis": "فصل‌به‌فصل",
+     "profit_more": true,
+     "chart": "شکست سقف ۵۲ هفته",
+     "chart_score": 1.7,
+     "sec": null,
+     "k8": []
+    },
+    {
+     "ticker": "ACUTAAS.NS",
+     "name": "Acutaas Chemicals Ltd.",
+     "price": 4179.9,
+     "setups": [
+      "trend",
+      "vcp",
+      "longpat"
+     ],
+     "tech_rank": 0.357,
      "fundamentals": [
       "صورت مالی",
       "کن‌اسلیم",
@@ -65,149 +231,6 @@
      ],
      "quality": "⭐۴/۵",
      "profit_streak": 1,
-     "profit_basis": "گزارش رسمی SEC، نسبت به همان فصل سال قبل",
-     "profit_more": false,
-     "chart": "شکست سقف ۵۲ هفته",
-     "chart_score": 1.7,
-     "sec": {
-      "date": "2026-12-01",
-      "period_end": "2026-09-30",
-      "stale": false,
-      "derived": false,
-      "revenue_yoy": 21.2,
-      "net_income_yoy": 79.3,
-      "eps_yoy": 79.7,
-      "profit_streak_yoy": 1,
-      "revenue_streak_yoy": 3,
-      "operating_margin": 22.4,
-      "margin_up": true,
-      "net_margin": 17.1,
-      "one_off": false,
-      "revenue_ttm": 7256143000,
-      "net_income_ttm": 844851000,
-      "eps_ttm": 5.96
-     },
-     "k8": []
-    }
-   ],
-   "market_up50": false,
-   "cap": 2,
-   "dropped": {
-    "ext": 0,
-    "rsi": 0,
-    "earn": 0,
-    "fund": 2
-   }
-  },
-  "cn": {
-   "data_date": "2026-12-01",
-   "scored": 1500,
-   "technical": 18,
-   "checked": 8,
-   "signals": [
-    {
-     "ticker": "603338.SS",
-     "name": "ZHEJIANG DINGLI MACHINERY CO LT",
-     "price": 61.8,
-     "setups": [
-      "breakout",
-      "trend"
-     ],
-     "tech_rank": 0.263,
-     "fundamentals": [
-      "صورت مالی",
-      "بافت",
-      "سود پیاپی"
-     ],
-     "quality": "⭐۳/۵",
-     "profit_streak": 3,
-     "profit_basis": "فصل‌به‌فصل",
-     "profit_more": true,
-     "chart": "شکست سقف ۵۲ هفته",
-     "chart_score": 0.7,
-     "sec": null,
-     "k8": []
-    },
-    {
-     "ticker": "603129.SS",
-     "name": "ZHEJIANG CF MOTO POWER CO LTD",
-     "price": 326.5,
-     "setups": [
-      "trend",
-      "longpat"
-     ],
-     "tech_rank": 0.003,
-     "fundamentals": [
-      "صورت مالی",
-      "بافت",
-      "کیفیت رشد",
-      "سود پیاپی"
-     ],
-     "quality": "⭐۴/۵",
-     "profit_streak": 3,
-     "profit_basis": "فصل‌به‌فصل",
-     "profit_more": true,
-     "chart": "شکست سقف ۵۲ هفته",
-     "chart_score": 1.7,
-     "sec": null,
-     "k8": []
-    }
-   ],
-   "market_up50": false,
-   "cap": 2,
-   "dropped": {
-    "ext": 6,
-    "rsi": 0,
-    "earn": 0,
-    "fund": 6
-   }
-  },
-  "in": {
-   "data_date": "2026-11-30",
-   "scored": 708,
-   "technical": 97,
-   "checked": 18,
-   "signals": [
-    {
-     "ticker": "PGIL.NS",
-     "name": "Pearl Global Industries Ltd.",
-     "price": 1525.8,
-     "setups": [
-      "breakout",
-      "trend",
-      "longpat"
-     ],
-     "tech_rank": 0.962,
-     "fundamentals": [
-      "صورت مالی",
-      "کیفیت رشد",
-      "سود پیاپی"
-     ],
-     "quality": "⭐۴/۵",
-     "profit_streak": 3,
-     "profit_basis": "فصل‌به‌فصل",
-     "profit_more": true,
-     "chart": "شکست سقف ۵۲ هفته",
-     "chart_score": 1.7,
-     "sec": null,
-     "k8": []
-    },
-    {
-     "ticker": "LODHA.NS",
-     "name": "Lodha Developers Ltd.",
-     "price": 1291.8,
-     "setups": [
-      "breakout",
-      "trend",
-      "longpat"
-     ],
-     "tech_rank": 0.34,
-     "fundamentals": [
-      "صورت مالی",
-      "بافت"
-     ],
-     "quality": "⭐۳/۵",
-     "profit_streak": 0,
      "profit_basis": "فصل‌به‌فصل",
      "profit_more": false,
      "chart": "شکست سقف ۵۲ هفته",
@@ -216,64 +239,38 @@
      "k8": []
     },
     {
-     "ticker": "GLAND.NS",
-     "name": "Gland Pharma Ltd.",
-     "price": 3468.8,
+     "ticker": "PETRONET.NS",
+     "name": "Petronet LNG Ltd.",
+     "price": 345.0,
      "setups": [
       "breakout",
       "trend",
       "longpat"
      ],
-     "tech_rank": 0.281,
+     "tech_rank": 0.345,
      "fundamentals": [
-      "صورت مالی",
-      "کن‌اسلیم",
+      "بافت",
       "کیفیت رشد"
      ],
      "quality": "⭐۴/۵",
-     "profit_streak": 0,
+     "profit_streak": 1,
      "profit_basis": "فصل‌به‌فصل",
      "profit_more": false,
-     "chart": "کف دوقلو (شکست خط گردن)، شکست سقف ۵۲ هفته",
+     "chart": "فنجان‌ودسته (شکست سقف)، شکست سقف ۵۲ هفته",
      "chart_score": 3.0,
      "sec": null,
      "k8": []
     },
     {
-     "ticker": "MANKIND.NS",
-     "name": "Mankind Pharma Ltd.",
-     "price": 2730.0,
+     "ticker": "RUBICON.NS",
+     "name": "Rubicon Research Ltd.",
+     "price": 1980.2,
      "setups": [
-      "breakout",
       "trend",
       "longpat"
      ],
-     "tech_rank": 0.099,
+     "tech_rank": 0.909,
      "fundamentals": [
-      "کیفیت رشد",
-      "سود پیاپی"
-     ],
-     "quality": "⭐۴/۵",
-     "profit_streak": 3,
-     "profit_basis": "فصل‌به‌فصل",
-     "profit_more": true,
-     "chart": "فنجان‌ودسته (نزدیک سقف)، شکست سقف ۵۲ هفته",
-     "chart_score": 2.7,
-     "sec": null,
-     "k8": []
-    },
-    {
-     "ticker": "AUROPHARMA.NS",
-     "name": "Aurobindo Pharma Ltd.",
-     "price": 1858.0,
-     "setups": [
-      "breakout",
-      "trend",
-      "longpat"
-     ],
-     "tech_rank": 0.061,
-     "fundamentals": [
-      "صورت مالی",
       "کیفیت رشد",
       "سود پیاپی"
      ],
@@ -281,68 +278,25 @@
      "profit_streak": 4,
      "profit_basis": "فصل‌به‌فصل",
      "profit_more": true,
-     "chart": "کف دوقلو (شکست خط گردن)، شکست سقف ۵۲ هفته",
-     "chart_score": 3.0,
-     "sec": null,
-     "k8": []
-    },
-    {
-     "ticker": "BOSCHLTD.NS",
-     "name": "Bosch Ltd.",
-     "price": 53100.0,
-     "setups": [
-      "breakout",
-      "trend",
-      "longpat"
-     ],
-     "tech_rank": 0.013,
-     "fundamentals": [
-      "صورت مالی",
-      "کن‌اسلیم",
-      "بافت",
-      "سود پیاپی"
-     ],
-     "quality": "⭐۲/۵",
-     "profit_streak": 3,
-     "profit_basis": "فصل‌به‌فصل",
-     "profit_more": true,
      "chart": "شکست سقف ۵۲ هفته",
      "chart_score": 1.7,
      "sec": null,
      "k8": []
-    }
-   ],
-   "market_up50": true,
-   "cap": 8,
-   "dropped": {
-    "ext": 5,
-    "rsi": 2,
-    "earn": 0,
-    "fund": 12
-   }
-  },
-  "jp": {
-   "data_date": "2026-12-01",
-   "scored": 1497,
-   "technical": 106,
-   "checked": 17,
-   "signals": [
+    },
     {
-     "ticker": "9110.T",
-     "name": "NS UNITED KAIUN KA",
-     "price": 10580.0,
+     "ticker": "ATHERENERG.NS",
+     "name": "Ather Energy Ltd.",
+     "price": 1947.0,
      "setups": [
-      "breakout",
       "trend",
       "longpat"
      ],
-     "tech_rank": 0.041,
+     "tech_rank": 0.886,
      "fundamentals": [
-      "صورت مالی",
-      "کن‌اسلیم",
+      "کیفیت رشد",
       "سود پیاپی"
      ],
-     "quality": "⭐۳/۵ (۱ نامعلوم)",
+     "quality": "⭐۴/۵",
      "profit_streak": 2,
      "profit_basis": "فصل‌به‌فصل",
      "profit_more": false,
@@ -352,25 +306,85 @@
      "k8": []
     },
     {
-     "ticker": "1961.T",
-     "name": "SANKI ENGINEERING CO",
-     "price": 2661.0,
+     "ticker": "KMEW.NS",
+     "name": "Knowledge Marine & Engineering Works Ltd.",
+     "price": 725.3,
      "setups": [
       "trend",
       "longpat"
      ],
-     "tech_rank": 0.713,
+     "tech_rank": 0.816,
      "fundamentals": [
       "صورت مالی",
       "کن‌اسلیم",
       "بافت"
      ],
-     "quality": "⭐۳/۵",
-     "profit_streak": 1,
+     "quality": "⭐۳/۵ ⚠️رقیق‌شدن",
+     "profit_streak": 0,
      "profit_basis": "فصل‌به‌فصل",
      "profit_more": false,
-     "chart": "سرووشانه معکوس (شکست)",
-     "chart_score": 3.0,
+     "chart": "شکست سقف ۵۲ هفته",
+     "chart_score": 1.7,
+     "sec": null,
+     "k8": []
+    }
+   ],
+   "market_up50": true,
+   "cap": 8,
+   "dropped": {
+    "ext": 4,
+    "rsi": 0,
+    "earn": 0,
+    "fund": 14
+   }
+  },
+  "jp": {
+   "data_date": "2026-12-04",
+   "scored": 1500,
+   "technical": 140,
+   "checked": 14,
+   "signals": [
+    {
+     "ticker": "6869.T",
+     "name": "SYSMEX CORP",
+     "price": 2205.5,
+     "setups": [
+      "trend",
+      "longpat"
+     ],
+     "tech_rank": 0.895,
+     "fundamentals": [
+      "کیفیت رشد",
+      "سود پیاپی"
+     ],
+     "quality": "⭐۵/۵",
+     "profit_streak": 2,
+     "profit_basis": "فصل‌به‌فصل",
+     "profit_more": false,
+     "chart": "شکست سقف ۵۲ هفته",
+     "chart_score": 1.7,
+     "sec": null,
+     "k8": []
+    },
+    {
+     "ticker": "2801.T",
+     "name": "KIKKOMAN CORP",
+     "price": 1778.0,
+     "setups": [
+      "trend",
+      "longpat"
+     ],
+     "tech_rank": 0.73,
+     "fundamentals": [
+      "کیفیت رشد",
+      "سود پیاپی"
+     ],
+     "quality": "⭐۴/۵",
+     "profit_streak": 2,
+     "profit_basis": "فصل‌به‌فصل",
+     "profit_more": false,
+     "chart": "سقف دوقلو (هشدار)، مثلث صعودی",
+     "chart_score": 1.5,
      "sec": null,
      "k8": []
     }
@@ -379,36 +393,61 @@
    "cap": 2,
    "dropped": {
     "ext": 2,
-    "rsi": 0,
+    "rsi": 1,
     "earn": 0,
-    "fund": 15
+    "fund": 12
    }
   },
   "tw": {
-   "data_date": "2026-12-01",
+   "data_date": "2026-12-04",
    "scored": 1200,
    "technical": 24,
-   "checked": 6,
+   "checked": 3,
    "signals": [
     {
-     "ticker": "2413.TW",
-     "name": "UNIVERSAL MICROELECTRONICS",
-     "price": 59.6,
+     "ticker": "2480.TW",
+     "name": "STARK TECHNOLOGY",
+     "price": 207.0,
      "setups": [
       "breakout",
+      "trend",
       "longpat"
      ],
-     "tech_rank": 0.651,
+     "tech_rank": 0.618,
      "fundamentals": [
       "صورت مالی",
-      "کیفیت رشد"
+      "بافت"
      ],
-     "quality": "⭐۴/۵ (۱ نامعلوم)",
+     "quality": "⭐۲/۵",
      "profit_streak": 0,
      "profit_basis": "فصل‌به‌فصل",
      "profit_more": false,
-     "chart": "فنجان‌ودسته (نزدیک سقف)",
-     "chart_score": 2.0,
+     "chart": "فنجان‌ودسته (شکست سقف)، شکست سقف ۵۲ هفته",
+     "chart_score": 3.0,
+     "sec": null,
+     "k8": []
+    },
+    {
+     "ticker": "6782.TW",
+     "name": "VISCO VISION INC",
+     "price": 321.0,
+     "setups": [
+      "trend",
+      "longpat"
+     ],
+     "tech_rank": 0.971,
+     "fundamentals": [
+      "کن‌اسلیم",
+      "بافت",
+      "کیفیت رشد",
+      "سود پیاپی"
+     ],
+     "quality": "⭐۴/۵",
+     "profit_streak": 2,
+     "profit_basis": "فصل‌به‌فصل",
+     "profit_more": false,
+     "chart": "شکست سقف ۵۲ هفته",
+     "chart_score": 1.7,
      "sec": null,
      "k8": []
     }
@@ -416,17 +455,17 @@
    "market_up50": false,
    "cap": 2,
    "dropped": {
-    "ext": 10,
-    "rsi": 1,
+    "ext": 3,
+    "rsi": 0,
     "earn": 0,
-    "fund": 5
+    "fund": 1
    }
   },
   "kr": {
-   "data_date": "2026-12-01",
+   "data_date": "2026-12-04",
    "scored": 1200,
-   "technical": 28,
-   "checked": 16,
+   "technical": 25,
+   "checked": 14,
    "signals": [],
    "market_up50": false,
    "cap": 2,
@@ -434,79 +473,34 @@
     "ext": 9,
     "rsi": 0,
     "earn": 0,
-    "fund": 16
+    "fund": 14
    }
   },
   "hk": {
-   "data_date": "2026-12-01",
+   "data_date": "2026-12-04",
    "scored": 1000,
-   "technical": 19,
-   "checked": 15,
-   "signals": [],
-   "market_up50": false,
-   "cap": 2,
-   "dropped": {
-    "ext": 3,
-    "rsi": 1,
-    "earn": 0,
-    "fund": 15
-   }
-  },
-  "gb": {
-   "data_date": "2026-11-30",
-   "scored": 346,
-   "technical": 32,
-   "checked": 27,
-   "signals": [],
-   "market_up50": true,
-   "cap": 8,
-   "dropped": {
-    "ext": 1,
-    "rsi": 2,
-    "earn": 0,
-    "fund": 27
-   }
-  },
-  "de": {
-   "data_date": "2026-11-30",
-   "scored": 86,
-   "technical": 7,
-   "checked": 7,
-   "signals": [],
-   "market_up50": false,
-   "cap": 2,
-   "dropped": {
-    "ext": 0,
-    "rsi": 0,
-    "earn": 0,
-    "fund": 7
-   }
-  },
-  "ca": {
-   "data_date": "2026-12-01",
-   "scored": 541,
-   "technical": 48,
-   "checked": 24,
+   "technical": 18,
+   "checked": 11,
    "signals": [
     {
-     "ticker": "ATZ.TO",
-     "name": "ARITZIA INC",
-     "price": 164.96,
+     "ticker": "6160.HK",
+     "name": "",
+     "price": 265.8,
      "setups": [
       "trend",
       "longpat"
      ],
-     "tech_rank": 0.776,
+     "tech_rank": 0.425,
      "fundamentals": [
-      "کن‌اسلیم",
-      "کیفیت رشد"
+      "کیفیت رشد",
+      "سود پیاپی"
      ],
-     "quality": "⭐۴/۵ (۱ نامعلوم)",
-     "profit_streak": 1,
+     "quality": "⭐۴/۵ (۱ نامعلوم) ⚠️رقیق‌شدن",
+     "profit_streak": 3,
      "profit_basis": "فصل‌به‌فصل",
-     "profit_more": false,
-     "chart": "سرووشانه معکوس (شکست)، فنجان‌ودسته (نزدیک سقف)",
-     "chart_score": 3.0,
+     "profit_more": true,
+     "chart": "شکست سقف ۵۲ هفته",
+     "chart_score": 1.7,
      "sec": null,
      "k8": []
     }
@@ -514,22 +508,90 @@
    "market_up50": false,
    "cap": 2,
    "dropped": {
-    "ext": 4,
-    "rsi": 2,
+    "ext": 5,
+    "rsi": 1,
     "earn": 0,
-    "fund": 23
+    "fund": 10
    }
   },
-  "au": {
-   "data_date": "2026-12-02",
-   "scored": 454,
-   "technical": 36,
-   "checked": 27,
+  "gb": {
+   "data_date": "2026-12-04",
+   "scored": 347,
+   "technical": 50,
+   "checked": 29,
    "signals": [],
    "market_up50": true,
    "cap": 8,
    "dropped": {
     "ext": 1,
+    "rsi": 0,
+    "earn": 0,
+    "fund": 29
+   }
+  },
+  "de": {
+   "data_date": "2026-12-04",
+   "scored": 86,
+   "technical": 12,
+   "checked": 12,
+   "signals": [],
+   "market_up50": true,
+   "cap": 8,
+   "dropped": {
+    "ext": 0,
+    "rsi": 0,
+    "earn": 0,
+    "fund": 12
+   }
+  },
+  "ca": {
+   "data_date": "2026-12-04",
+   "scored": 583,
+   "technical": 54,
+   "checked": 20,
+   "signals": [
+    {
+     "ticker": "CGX.TO",
+     "name": "CINEPLEX INC.",
+     "price": 14.45,
+     "setups": [
+      "trend",
+      "longpat"
+     ],
+     "tech_rank": 0.569,
+     "fundamentals": [
+      "کیفیت رشد",
+      "سود پیاپی"
+     ],
+     "quality": "⭐۴/۵ (۱ نامعلوم)",
+     "profit_streak": 2,
+     "profit_basis": "فصل‌به‌فصل",
+     "profit_more": false,
+     "chart": "شکست سقف ۵۲ هفته",
+     "chart_score": 1.7,
+     "sec": null,
+     "k8": []
+    }
+   ],
+   "market_up50": false,
+   "cap": 2,
+   "dropped": {
+    "ext": 7,
+    "rsi": 1,
+    "earn": 0,
+    "fund": 19
+   }
+  },
+  "au": {
+   "data_date": "2026-12-04",
+   "scored": 465,
+   "technical": 43,
+   "checked": 27,
+   "signals": [],
+   "market_up50": true,
+   "cap": 8,
+   "dropped": {
+    "ext": 2,
     "rsi": 1,
     "earn": 0,
     "fund": 27
