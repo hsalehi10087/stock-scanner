@@ -1,0 +1,1060 @@
+{
+ "updated": "2026-12-05T17:29:11+00:00",
+ "lookback_years": 3.0,
+ "threshold_pct": 120.0,
+ "ranked": [
+  "17e3424e9b-ema9-daily-close-2-below",
+  "40492f9dff-meta-stochastic-momentum",
+  "e4eeca06e0-btc-prudential-signal",
+  "0d0247425f-btc-ema11-29-spread",
+  "88c6119200-qqq-sma200-tqqq-exit",
+  "4de4edd9c2-spy-10month-ma",
+  "4119030b0f-spy-sma200-band-2pct",
+  "e0e70d9a66-spy-sma200-trend-filter",
+  "b651b12620-crypto-ts-momentum-28d",
+  "03d7549868-fslr-4-down-days",
+  "80b25d437a-spy-sma200-band-4-3",
+  "bc4a9b4d86-sp500-sma200-month-end",
+  "43c28f72f0-gold-swing-breakout",
+  "c2271322da-qqq-acceleration-bands-dip",
+  "b4b0adc14c-qqq-rsi30-dip",
+  "800ed263aa-eth-weekend-drift",
+  "6d26f491e2-ema9-21-rsi-macd-1h-stocks",
+  "3786ced011-spy-triple-rsi",
+  "277a1cce48-fxi-ibs-short",
+  "9fa43b3d67-btc-golden-cross-textbook",
+  "6d26f491e2-ema9-21-rsi-macd-1h-btc"
+ ],
+ "results": {
+  "03d7549868-fslr-4-down-days": {
+   "name_fa": "خرید FSLR بعد از ۴ روز نزولی پشت سر هم، با توقف زمانی ۱۰ روزه",
+   "symbols": [
+    "FSLR"
+   ],
+   "asset_class": "stock",
+   "timeframe": "1d",
+   "window": "2023-12-05 → 2026-12-04",
+   "strategy": {
+    "cagr": 13.38,
+    "sharpe": 0.98,
+    "max_dd": -19.9,
+    "total": 45.53,
+    "yearly": {
+     "2023": 2.96,
+     "2024": 24.92,
+     "2025": 13.69,
+     "2026": -0.48
+    }
+   },
+   "buyhold": {
+    "cagr": -2.12,
+    "sharpe": 0.24,
+    "max_dd": -59.97,
+    "total": -6.19,
+    "yearly": {
+     "2023": 7.99,
+     "2024": 2.3,
+     "2025": 48.22,
+     "2026": -42.71
+    }
+   },
+   "exposure": 0.07,
+   "per_symbol": {
+    "FSLR": {
+     "total": 45.53,
+     "cagr": 13.38,
+     "max_dd": -19.9,
+     "buyhold_total": -6.19
+    }
+   },
+   "above_threshold": "False",
+   "symbols_above_threshold": []
+  },
+  "0d0247425f-btc-ema11-29-spread": {
+   "name_fa": "نگه‌داشتن بیت‌کوین با فاصله‌ی دو میانگین نمایی ۱۱ و ۲۹",
+   "symbols": [
+    "BTC-USD"
+   ],
+   "asset_class": "crypto",
+   "timeframe": "1d",
+   "window": "2023-12-06 → 2026-12-05",
+   "strategy": {
+    "cagr": 17.02,
+    "sharpe": 0.64,
+    "max_dd": -33.17,
+    "total": 60.33,
+    "yearly": {
+     "2023": -4.12,
+     "2024": 71.63,
+     "2025": -3.2,
+     "2026": 0.66
+    }
+   },
+   "buyhold": {
+    "cagr": 0.15,
+    "sharpe": 0.24,
+    "max_dd": -64.51,
+    "total": 0.44,
+    "yearly": {
+     "2023": -4.12,
+     "2024": 121.05,
+     "2025": -6.34,
+     "2026": -49.41
+    }
+   },
+   "exposure": 0.55,
+   "per_symbol": {
+    "BTC-USD": {
+     "total": 60.33,
+     "cagr": 17.02,
+     "max_dd": -33.17,
+     "buyhold_total": 0.44
+    }
+   },
+   "above_threshold": "False",
+   "symbols_above_threshold": []
+  },
+  "17e3424e9b-ema9-daily-close-2-below": {
+   "name_fa": "ورود با بسته‌شدن روزانه بالای EMA9، خروج با دو بسته‌شدن زیر آن",
+   "symbols": [
+    "NVDA",
+    "MU",
+    "LRCX",
+    "MRVL",
+    "INTC",
+    "GOOGL",
+    "AVGO",
+    "KLAC",
+    "AMAT",
+    "ARM",
+    "TSM",
+    "STX",
+    "QQQ",
+    "SMH",
+    "SOXX"
+   ],
+   "asset_class": "stock",
+   "timeframe": "1d",
+   "window": "2023-12-05 → 2026-12-04",
+   "strategy": {
+    "cagr": 35.6,
+    "sharpe": 1.24,
+    "max_dd": -30.02,
+    "total": 148.44,
+    "yearly": {
+     "2023": 10.74,
+     "2024": 7.81,
+     "2025": 50.41,
+     "2026": 38.34
+    }
+   },
+   "buyhold": {
+    "cagr": 53.72,
+    "sharpe": 1.23,
+    "max_dd": -45.05,
+    "total": 261.36,
+    "yearly": {
+     "2023": 12.39,
+     "2024": 34.32,
+     "2025": 70.16,
+     "2026": 40.68
+    }
+   },
+   "exposure": 0.97,
+   "per_symbol": {
+    "NVDA": {
+     "total": 34.72,
+     "cagr": 10.49,
+     "max_dd": -49.04,
+     "buyhold_total": 206.41
+    },
+    "MU": {
+     "total": 804.16,
+     "cagr": 108.94,
+     "max_dd": -41.99,
+     "buyhold_total": 888.15
+    },
+    "LRCX": {
+     "total": 109.58,
+     "cagr": 28.1,
+     "max_dd": -41.72,
+     "buyhold_total": 184.17
+    },
+    "MRVL": {
+     "total": 93.44,
+     "cagr": 24.71,
+     "max_dd": -41.51,
+     "buyhold_total": 194.53
+    },
+    "INTC": {
+     "total": 131.24,
+     "cagr": 32.38,
+     "max_dd": -48.17,
+     "buyhold_total": 40.01
+    },
+    "GOOGL": {
+     "total": 82.35,
+     "cagr": 22.27,
+     "max_dd": -28.32,
+     "buyhold_total": 122.87
+    },
+    "AVGO": {
+     "total": 32.87,
+     "cagr": 9.98,
+     "max_dd": -51.05,
+     "buyhold_total": 254.6
+    },
+    "KLAC": {
+     "total": 29.78,
+     "cagr": 9.12,
+     "max_dd": -48.64,
+     "buyhold_total": 176.09
+    },
+    "AMAT": {
+     "total": 85.88,
+     "cagr": 23.06,
+     "max_dd": -41.31,
+     "buyhold_total": 121.9
+    },
+    "ARM": {
+     "total": 174.85,
+     "cagr": 40.26,
+     "max_dd": -46.03,
+     "buyhold_total": 160.6
+    },
+    "TSM": {
+     "total": 77.81,
+     "cagr": 21.24,
+     "max_dd": -41.57,
+     "buyhold_total": 284.52
+    },
+    "STX": {
+     "total": 648.74,
+     "cagr": 96.16,
+     "max_dd": -50.56,
+     "buyhold_total": 633.6
+    },
+    "QQQ": {
+     "total": 29.16,
+     "cagr": 8.94,
+     "max_dd": -19.67,
+     "buyhold_total": 72.28
+    },
+    "SMH": {
+     "total": 79.95,
+     "cagr": 21.73,
+     "max_dd": -46.24,
+     "buyhold_total": 181.39
+    },
+    "SOXX": {
+     "total": 44.5,
+     "cagr": 13.11,
+     "max_dd": -46.79,
+     "buyhold_total": 146.86
+    }
+   },
+   "above_threshold": "True",
+   "symbols_above_threshold": [
+    "ARM",
+    "INTC",
+    "MU",
+    "STX"
+   ]
+  },
+  "277a1cce48-fxi-ibs-short": {
+   "name_fa": "فروش استقراضی FXI با نسبت IBS",
+   "symbols": [
+    "FXI"
+   ],
+   "asset_class": "etf",
+   "timeframe": "1d",
+   "window": "2023-12-05 → 2026-12-04",
+   "strategy": {
+    "cagr": -2.49,
+    "sharpe": -0.04,
+    "max_dd": -27.37,
+    "total": -7.26,
+    "yearly": {
+     "2023": -4.16,
+     "2024": -7.84,
+     "2025": 8.52,
+     "2026": -3.24
+    }
+   },
+   "buyhold": {
+    "cagr": 11.33,
+    "sharpe": 0.53,
+    "max_dd": -24.23,
+    "total": 37.82,
+    "yearly": {
+     "2023": 1.39,
+     "2024": 28.98,
+     "2025": 28.95,
+     "2026": -18.27
+    }
+   },
+   "exposure": 0.68,
+   "per_symbol": {
+    "FXI": {
+     "total": -7.26,
+     "cagr": -2.49,
+     "max_dd": -27.37,
+     "buyhold_total": 37.82
+    }
+   },
+   "above_threshold": "False",
+   "symbols_above_threshold": []
+  },
+  "3786ced011-spy-triple-rsi": {
+   "name_fa": "استراتژی سه‌گانه‌ی RSI روی SPY",
+   "symbols": [
+    "SPY"
+   ],
+   "asset_class": "etf",
+   "timeframe": "1d",
+   "window": "2023-12-05 → 2026-12-04",
+   "strategy": {
+    "cagr": 0.56,
+    "sharpe": 0.12,
+    "max_dd": -11.2,
+    "total": 1.68,
+    "yearly": {
+     "2023": 0.0,
+     "2024": 6.51,
+     "2025": -1.86,
+     "2026": -2.72
+    }
+   },
+   "buyhold": {
+    "cagr": 18.32,
+    "sharpe": 1.13,
+    "max_dd": -18.76,
+    "total": 65.31,
+    "yearly": {
+     "2023": 4.5,
+     "2024": 24.89,
+     "2025": 17.72,
+     "2026": 7.6
+    }
+   },
+   "exposure": 0.1,
+   "per_symbol": {
+    "SPY": {
+     "total": 1.68,
+     "cagr": 0.56,
+     "max_dd": -11.2,
+     "buyhold_total": 65.31
+    }
+   },
+   "above_threshold": "False",
+   "symbols_above_threshold": []
+  },
+  "40492f9dff-meta-stochastic-momentum": {
+   "name_fa": "مومنتوم استوکاستیک روی META",
+   "symbols": [
+    "META"
+   ],
+   "asset_class": "stock",
+   "timeframe": "1d",
+   "window": "2023-12-05 → 2026-12-04",
+   "strategy": {
+    "cagr": 23.5,
+    "sharpe": 0.84,
+    "max_dd": -30.88,
+    "total": 87.91,
+    "yearly": {
+     "2023": 10.91,
+     "2024": 28.02,
+     "2025": 4.51,
+     "2026": 26.63
+    }
+   },
+   "buyhold": {
+    "cagr": 25.56,
+    "sharpe": 0.77,
+    "max_dd": -34.15,
+    "total": 97.39,
+    "yearly": {
+     "2023": 10.61,
+     "2024": 66.05,
+     "2025": 13.09,
+     "2026": -4.97
+    }
+   },
+   "exposure": 0.58,
+   "per_symbol": {
+    "META": {
+     "total": 87.91,
+     "cagr": 23.5,
+     "max_dd": -30.88,
+     "buyhold_total": 97.39
+    }
+   },
+   "above_threshold": "False",
+   "symbols_above_threshold": []
+  },
+  "4119030b0f-spy-sma200-band-2pct": {
+   "name_fa": "زمان‌بندی با باند ‎±۲٪‎ دور میانگین ۲۰۰ روزه‌ی SPY",
+   "symbols": [
+    "SPY"
+   ],
+   "asset_class": "etf",
+   "timeframe": "1d",
+   "window": "2023-12-05 → 2026-12-04",
+   "strategy": {
+    "cagr": 14.4,
+    "sharpe": 1.12,
+    "max_dd": -11.46,
+    "total": 49.5,
+    "yearly": {
+     "2023": 4.5,
+     "2024": 24.89,
+     "2025": 12.98,
+     "2026": 1.39
+    }
+   },
+   "buyhold": {
+    "cagr": 18.32,
+    "sharpe": 1.13,
+    "max_dd": -18.76,
+    "total": 65.31,
+    "yearly": {
+     "2023": 4.5,
+     "2024": 24.89,
+     "2025": 17.72,
+     "2026": 7.6
+    }
+   },
+   "exposure": 0.93,
+   "per_symbol": {
+    "SPY": {
+     "total": 49.5,
+     "cagr": 14.4,
+     "max_dd": -11.46,
+     "buyhold_total": 65.31
+    }
+   },
+   "above_threshold": "False",
+   "symbols_above_threshold": []
+  },
+  "43c28f72f0-gold-swing-breakout": {
+   "name_fa": "شکست سقف نوسانی طلا (بازسازی Gold Reaper)",
+   "symbols": [
+    "GC=F"
+   ],
+   "asset_class": "etf",
+   "timeframe": "1d",
+   "window": "2023-12-05 → 2026-12-04",
+   "strategy": {
+    "cagr": 9.65,
+    "sharpe": 0.9,
+    "max_dd": -12.52,
+    "total": 31.78,
+    "yearly": {
+     "2023": 0.23,
+     "2024": 5.96,
+     "2025": 18.55,
+     "2026": 4.67
+    }
+   },
+   "buyhold": {
+    "cagr": 22.85,
+    "sharpe": 1.03,
+    "max_dd": -33.9,
+    "total": 85.26,
+    "yearly": {
+     "2023": 1.45,
+     "2024": 27.47,
+     "2025": 64.37,
+     "2026": -12.85
+    }
+   },
+   "exposure": 0.36,
+   "per_symbol": {
+    "GC=F": {
+     "total": 31.78,
+     "cagr": 9.65,
+     "max_dd": -12.52,
+     "buyhold_total": 85.26
+    }
+   },
+   "above_threshold": "False",
+   "symbols_above_threshold": []
+  },
+  "4de4edd9c2-spy-10month-ma": {
+   "name_fa": "زمان‌بندی با میانگین متحرک ۱۰ ماهه",
+   "symbols": [
+    "SPY"
+   ],
+   "asset_class": "etf",
+   "timeframe": "1d",
+   "window": "2023-12-05 → 2026-12-04",
+   "strategy": {
+    "cagr": 14.43,
+    "sharpe": 1.15,
+    "max_dd": -11.12,
+    "total": 49.6,
+    "yearly": {
+     "2023": 4.5,
+     "2024": 24.89,
+     "2025": 10.4,
+     "2026": 3.83
+    }
+   },
+   "buyhold": {
+    "cagr": 18.32,
+    "sharpe": 1.13,
+    "max_dd": -18.76,
+    "total": 65.31,
+    "yearly": {
+     "2023": 4.5,
+     "2024": 24.89,
+     "2025": 17.72,
+     "2026": 7.6
+    }
+   },
+   "exposure": 0.93,
+   "per_symbol": {
+    "SPY": {
+     "total": 49.6,
+     "cagr": 14.43,
+     "max_dd": -11.12,
+     "buyhold_total": 65.31
+    }
+   },
+   "above_threshold": "False",
+   "symbols_above_threshold": []
+  },
+  "6d26f491e2-ema9-21-rsi-macd-1h-btc": {
+   "name_fa": "تقاطع EMA 9/21 با فیلتر RSI و MACD روی کندل ساعتی بیت‌کوین",
+   "symbols": [
+    "BTC-USD"
+   ],
+   "asset_class": "crypto",
+   "timeframe": "1h",
+   "window": "2024-12-07 → 2026-12-05",
+   "strategy": {
+    "cagr": -13.83,
+    "sharpe": -0.91,
+    "max_dd": -28.53,
+    "total": -25.66,
+    "yearly": {
+     "2024": 0.0,
+     "2025": -25.02,
+     "2026": -0.85
+    }
+   },
+   "buyhold": {
+    "cagr": -33.65,
+    "sharpe": -0.67,
+    "max_dd": -67.31,
+    "total": -55.85,
+    "yearly": {
+     "2024": -7.0,
+     "2025": -6.33,
+     "2026": -49.31
+    }
+   },
+   "exposure": 0.16,
+   "per_symbol": {
+    "BTC-USD": {
+     "total": -25.66,
+     "cagr": -13.83,
+     "max_dd": -28.53,
+     "buyhold_total": -55.85
+    }
+   },
+   "above_threshold": "False",
+   "symbols_above_threshold": []
+  },
+  "6d26f491e2-ema9-21-rsi-macd-1h-stocks": {
+   "name_fa": "تقاطع EMA 9/21 با فیلتر RSI و MACD روی کندل ساعتی (انویدیا و SPY)",
+   "symbols": [
+    "NVDA",
+    "SPY"
+   ],
+   "asset_class": "stock",
+   "timeframe": "1h",
+   "window": "2024-01-10 → 2026-12-04",
+   "strategy": {
+    "cagr": 2.62,
+    "sharpe": 0.39,
+    "max_dd": -11.77,
+    "total": 7.71,
+    "yearly": {
+     "2024": 0.84,
+     "2025": 9.18,
+     "2026": -2.17
+    }
+   },
+   "buyhold": {
+    "cagr": 29.68,
+    "sharpe": 0.98,
+    "max_dd": -31.95,
+    "total": 110.94,
+    "yearly": {
+     "2024": 79.08,
+     "2025": 29.33,
+     "2026": -8.92
+    }
+   },
+   "exposure": 0.37,
+   "per_symbol": {
+    "NVDA": {
+     "total": 17.19,
+     "cagr": 5.68,
+     "max_dd": -16.89,
+     "buyhold_total": 156.02
+    },
+    "SPY": {
+     "total": -2.25,
+     "cagr": -0.79,
+     "max_dd": -7.79,
+     "buyhold_total": 53.39
+    }
+   },
+   "above_threshold": "False",
+   "symbols_above_threshold": []
+  },
+  "800ed263aa-eth-weekend-drift": {
+   "name_fa": "خرید اتریوم جمعه شب و فروش یکشنبه شب (فصلی‌بودن آخر هفته)",
+   "symbols": [
+    "ETH-USD"
+   ],
+   "asset_class": "crypto",
+   "timeframe": "1d",
+   "window": "2023-12-06 → 2026-12-05",
+   "strategy": {
+    "cagr": 3.56,
+    "sharpe": 0.34,
+    "max_dd": -20.59,
+    "total": 11.08,
+    "yearly": {
+     "2023": -5.01,
+     "2024": 18.49,
+     "2025": -8.85,
+     "2026": 8.28
+    }
+   },
+   "buyhold": {
+    "cagr": -16.05,
+    "sharpe": 0.07,
+    "max_dd": -71.92,
+    "total": -40.86,
+    "yearly": {
+     "2023": -0.54,
+     "2024": 46.07,
+     "2025": -10.97,
+     "2026": -54.28
+    }
+   },
+   "exposure": 0.18,
+   "per_symbol": {
+    "ETH-USD": {
+     "total": 11.08,
+     "cagr": 3.56,
+     "max_dd": -20.59,
+     "buyhold_total": -40.86
+    }
+   },
+   "above_threshold": "False",
+   "symbols_above_threshold": []
+  },
+  "80b25d437a-spy-sma200-band-4-3": {
+   "name_fa": "زمان‌بندی با باند ‎+۴٪/−۳٪‎ دور میانگین ۲۰۰ روزه‌ی SPY",
+   "symbols": [
+    "SPY"
+   ],
+   "asset_class": "etf",
+   "timeframe": "1d",
+   "window": "2023-12-05 → 2026-12-04",
+   "strategy": {
+    "cagr": 11.82,
+    "sharpe": 0.95,
+    "max_dd": -11.46,
+    "total": 39.64,
+    "yearly": {
+     "2023": 4.5,
+     "2024": 24.89,
+     "2025": 8.72,
+     "2026": -1.59
+    }
+   },
+   "buyhold": {
+    "cagr": 18.32,
+    "sharpe": 1.13,
+    "max_dd": -18.76,
+    "total": 65.31,
+    "yearly": {
+     "2023": 4.5,
+     "2024": 24.89,
+     "2025": 17.72,
+     "2026": 7.6
+    }
+   },
+   "exposure": 0.9,
+   "per_symbol": {
+    "SPY": {
+     "total": 39.64,
+     "cagr": 11.82,
+     "max_dd": -11.46,
+     "buyhold_total": 65.31
+    }
+   },
+   "above_threshold": "False",
+   "symbols_above_threshold": []
+  },
+  "88c6119200-qqq-sma200-tqqq-exit": {
+   "name_fa": "زمان‌بندی TQQQ با میانگین ۲۰۰ روزه‌ی QQQ",
+   "symbols": [
+    "QQQ"
+   ],
+   "asset_class": "etf",
+   "timeframe": "1d",
+   "window": "2023-12-05 → 2026-12-04",
+   "strategy": {
+    "cagr": 15.87,
+    "sharpe": 0.93,
+    "max_dd": -14.82,
+    "total": 55.28,
+    "yearly": {
+     "2023": 6.27,
+     "2024": 25.58,
+     "2025": 12.84,
+     "2026": 3.11
+    }
+   },
+   "buyhold": {
+    "cagr": 19.97,
+    "sharpe": 0.94,
+    "max_dd": -22.77,
+    "total": 72.28,
+    "yearly": {
+     "2023": 6.27,
+     "2024": 25.58,
+     "2025": 20.77,
+     "2026": 6.89
+    }
+   },
+   "exposure": 0.91,
+   "per_symbol": {
+    "QQQ": {
+     "total": 55.28,
+     "cagr": 15.87,
+     "max_dd": -14.82,
+     "buyhold_total": 72.28
+    }
+   },
+   "above_threshold": "False",
+   "symbols_above_threshold": []
+  },
+  "9fa43b3d67-btc-golden-cross-textbook": {
+   "name_fa": "تقاطع طلایی کتابی روی بیت‌کوین",
+   "symbols": [
+    "BTC-USD"
+   ],
+   "asset_class": "crypto",
+   "timeframe": "1d",
+   "window": "2023-12-06 → 2026-12-05",
+   "strategy": {
+    "cagr": -8.75,
+    "sharpe": -0.04,
+    "max_dd": -63.75,
+    "total": -24.03,
+    "yearly": {
+     "2023": -4.12,
+     "2024": 92.33,
+     "2025": -28.71,
+     "2026": -42.21
+    }
+   },
+   "buyhold": {
+    "cagr": 0.18,
+    "sharpe": 0.24,
+    "max_dd": -64.47,
+    "total": 0.55,
+    "yearly": {
+     "2023": -4.12,
+     "2024": 121.05,
+     "2025": -6.34,
+     "2026": -49.35
+    }
+   },
+   "exposure": 0.62,
+   "per_symbol": {
+    "BTC-USD": {
+     "total": -24.03,
+     "cagr": -8.75,
+     "max_dd": -63.75,
+     "buyhold_total": 0.55
+    }
+   },
+   "above_threshold": "False",
+   "symbols_above_threshold": []
+  },
+  "b4b0adc14c-qqq-rsi30-dip": {
+   "name_fa": "خرید افت QQQ وقتی RSI چهارده‌روزه زیر ۳۰ می‌رود",
+   "symbols": [
+    "QQQ"
+   ],
+   "asset_class": "etf",
+   "timeframe": "1d",
+   "window": "2023-12-05 → 2026-12-04",
+   "strategy": {
+    "cagr": 4.73,
+    "sharpe": 0.63,
+    "max_dd": -2.72,
+    "total": 14.8,
+    "yearly": {
+     "2023": 0.0,
+     "2024": 0.73,
+     "2025": 12.95,
+     "2026": 0.89
+    }
+   },
+   "buyhold": {
+    "cagr": 19.97,
+    "sharpe": 0.94,
+    "max_dd": -22.77,
+    "total": 72.28,
+    "yearly": {
+     "2023": 6.27,
+     "2024": 25.58,
+     "2025": 20.77,
+     "2026": 6.89
+    }
+   },
+   "exposure": 0.02,
+   "per_symbol": {
+    "QQQ": {
+     "total": 14.8,
+     "cagr": 4.73,
+     "max_dd": -2.72,
+     "buyhold_total": 72.28
+    }
+   },
+   "above_threshold": "False",
+   "symbols_above_threshold": []
+  },
+  "b651b12620-crypto-ts-momentum-28d": {
+   "name_fa": "مومنتوم خودِ دارایی ۲۸ روزه در کریپتو",
+   "symbols": [
+    "BTC-USD"
+   ],
+   "asset_class": "crypto",
+   "timeframe": "1d",
+   "window": "2023-12-06 → 2026-12-05",
+   "strategy": {
+    "cagr": 13.42,
+    "sharpe": 0.55,
+    "max_dd": -35.7,
+    "total": 45.96,
+    "yearly": {
+     "2023": -4.12,
+     "2024": 53.82,
+     "2025": -5.67,
+     "2026": 4.91
+    }
+   },
+   "buyhold": {
+    "cagr": 0.18,
+    "sharpe": 0.24,
+    "max_dd": -64.47,
+    "total": 0.55,
+    "yearly": {
+     "2023": -4.12,
+     "2024": 121.05,
+     "2025": -6.34,
+     "2026": -49.35
+    }
+   },
+   "exposure": 0.6,
+   "per_symbol": {
+    "BTC-USD": {
+     "total": 45.96,
+     "cagr": 13.42,
+     "max_dd": -35.7,
+     "buyhold_total": 0.55
+    }
+   },
+   "above_threshold": "False",
+   "symbols_above_threshold": []
+  },
+  "bc4a9b4d86-sp500-sma200-month-end": {
+   "name_fa": "میانگین ۲۰۰ روزه روی S&P 500 با بررسی آخر ماه",
+   "symbols": [
+    "^GSPC"
+   ],
+   "asset_class": "etf",
+   "timeframe": "1d",
+   "window": "2023-12-05 → 2026-12-04",
+   "strategy": {
+    "cagr": 11.0,
+    "sharpe": 0.87,
+    "max_dd": -11.62,
+    "total": 36.59,
+    "yearly": {
+     "2023": 4.38,
+     "2024": 23.31,
+     "2025": 9.27,
+     "2026": -2.87
+    }
+   },
+   "buyhold": {
+    "cagr": 16.96,
+    "sharpe": 1.08,
+    "max_dd": -18.9,
+    "total": 59.68,
+    "yearly": {
+     "2023": 4.38,
+     "2024": 23.31,
+     "2025": 16.39,
+     "2026": 6.6
+    }
+   },
+   "exposure": 0.92,
+   "per_symbol": {
+    "^GSPC": {
+     "total": 36.59,
+     "cagr": 11.0,
+     "max_dd": -11.62,
+     "buyhold_total": 59.68
+    }
+   },
+   "above_threshold": "False",
+   "symbols_above_threshold": []
+  },
+  "c2271322da-qqq-acceleration-bands-dip": {
+   "name_fa": "خرید QQQ زیر باند پایینی «باندهای شتاب» و فروش در اولین برگشت",
+   "symbols": [
+    "QQQ"
+   ],
+   "asset_class": "etf",
+   "timeframe": "1d",
+   "window": "2023-12-05 → 2026-12-04",
+   "strategy": {
+    "cagr": 6.19,
+    "sharpe": 0.58,
+    "max_dd": -7.73,
+    "total": 19.64,
+    "yearly": {
+     "2023": 0.0,
+     "2024": 0.74,
+     "2025": 16.22,
+     "2026": 2.19
+    }
+   },
+   "buyhold": {
+    "cagr": 19.97,
+    "sharpe": 0.94,
+    "max_dd": -22.77,
+    "total": 72.28,
+    "yearly": {
+     "2023": 6.27,
+     "2024": 25.58,
+     "2025": 20.77,
+     "2026": 6.89
+    }
+   },
+   "exposure": 0.09,
+   "per_symbol": {
+    "QQQ": {
+     "total": 19.64,
+     "cagr": 6.19,
+     "max_dd": -7.73,
+     "buyhold_total": 72.28
+    }
+   },
+   "above_threshold": "False",
+   "symbols_above_threshold": []
+  },
+  "e0e70d9a66-spy-sma200-trend-filter": {
+   "name_fa": "فیلتر روند میانگین ۲۰۰ روزه روی SPY",
+   "symbols": [
+    "SPY"
+   ],
+   "asset_class": "etf",
+   "timeframe": "1d",
+   "window": "2023-12-05 → 2026-12-04",
+   "strategy": {
+    "cagr": 13.71,
+    "sharpe": 1.11,
+    "max_dd": -10.86,
+    "total": 46.81,
+    "yearly": {
+     "2023": 4.5,
+     "2024": 24.89,
+     "2025": 10.73,
+     "2026": 1.59
+    }
+   },
+   "buyhold": {
+    "cagr": 18.32,
+    "sharpe": 1.13,
+    "max_dd": -18.76,
+    "total": 65.31,
+    "yearly": {
+     "2023": 4.5,
+     "2024": 24.89,
+     "2025": 17.72,
+     "2026": 7.6
+    }
+   },
+   "exposure": 0.93,
+   "per_symbol": {
+    "SPY": {
+     "total": 46.81,
+     "cagr": 13.71,
+     "max_dd": -10.86,
+     "buyhold_total": 65.31
+    }
+   },
+   "above_threshold": "False",
+   "symbols_above_threshold": []
+  },
+  "e4eeca06e0-btc-prudential-signal": {
+   "name_fa": "سیگنال محتاط بیت‌کوین (میانگین ۲۰۰، RSI و حجم؛ خروج با دو بسته‌شدن زیر میانگین ۵۰)",
+   "symbols": [
+    "BTC-USD"
+   ],
+   "asset_class": "crypto",
+   "timeframe": "1d",
+   "window": "2023-12-06 → 2026-12-05",
+   "strategy": {
+    "cagr": 21.15,
+    "sharpe": 0.78,
+    "max_dd": -30.3,
+    "total": 77.9,
+    "yearly": {
+     "2023": -4.12,
+     "2024": 64.39,
+     "2025": -3.38,
+     "2026": 16.82
+    }
+   },
+   "buyhold": {
+    "cagr": 0.18,
+    "sharpe": 0.24,
+    "max_dd": -64.47,
+    "total": 0.55,
+    "yearly": {
+     "2023": -4.12,
+     "2024": 121.05,
+     "2025": -6.34,
+     "2026": -49.35
+    }
+   },
+   "exposure": 0.46,
+   "per_symbol": {
+    "BTC-USD": {
+     "total": 77.9,
+     "cagr": 21.15,
+     "max_dd": -30.3,
+     "buyhold_total": 0.55
+    }
+   },
+   "above_threshold": "False",
+   "symbols_above_threshold": []
+  }
+ }
+}
