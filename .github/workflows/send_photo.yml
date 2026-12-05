@@ -1,0 +1,31 @@
+name: 📨 Send one photo to Telegram (manual)
+
+on:
+  workflow_dispatch:
+    inputs:
+      path:
+        description: 'مسیر تصویر داخل ریپو'
+        required: true
+      caption:
+        description: 'کپشن'
+        required: false
+        default: ''
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Send photo
+        env:
+          TG_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TG_CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TG_PATH: ${{ github.event.inputs.path }}
+          TG_CAPTION: ${{ github.event.inputs.caption }}
+        run: |
+          echo "::add-mask::$TG_TOKEN"
+          [ -f "$TG_PATH" ] || { echo "❌ فایل پیدا نشد: $TG_PATH"; exit 1; }
+          curl -sS -X POST "https://api.telegram.org/bot${TG_TOKEN}/sendPhoto" \
+            -F "chat_id=${TG_CHAT}" -F "caption=${TG_CAPTION}" -F "photo=@${TG_PATH}" \
+            -o resp.json -w "HTTP %{http_code}\n"
+          grep -q '"ok":true' resp.json && echo "✅ ارسال شد" || { cat resp.json; exit 1; }
