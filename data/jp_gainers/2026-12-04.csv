@@ -1,3 +1,3 @@
-ticker,name,price_chg,ni_growth,ni_cur_m,ni_prev_m,date,qs,qs_label
-4371,Core Concept Technologies Inc.,24.79338842975207,13.111968861673768,418.762,370.219,2026-12-04,,
-4498,"Cybertrust Japan Co.,Ltd.",22.3463687150838,36.08010714969067,341.376,250.864,2026-12-04,,
+ticker,name,price_chg,ni_growth,ni_cur_m,ni_prev_m,date,qs,qs_known,qs_label,qs_flags
+4371,Core Concept Technologies Inc.,24.79338842975207,13.111968861673768,418.762,370.219,2026-12-04,4,5,⭐۴/۵,"{'growth': False, 'cash': True, 'profit': True, 'momentum': True, 'analysts': True}"
+4498,"Cybertrust Japan Co.,Ltd.",22.3463687150838,36.08010714969067,341.376,250.864,2026-12-04,3,5,⭐۳/۵,"{'growth': True, 'cash': True, 'profit': True, 'momentum': False, 'analysts': False}"
