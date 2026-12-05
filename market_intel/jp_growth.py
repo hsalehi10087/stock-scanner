@@ -20,6 +20,7 @@ import gainers  # noqa: E402
 import summary as S  # noqa: E402
 from report import fa  # noqa: E402
 import quality as Q  # noqa: E402
+import table_image as TI  # noqa: E402
 
 ROOT = os.path.dirname(HERE)
 HIST_DIR = os.path.join(ROOT, 'data', 'jp_gainers')
@@ -101,20 +102,10 @@ def main():
     with open(os.path.join(HIST_DIR, 'diagnostics.txt'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(DIAG) + '\n')
 
-    lines = [f'<b>🇯🇵 بورس توکیو: رشد قیمت بیش از ۱۰٪ + رشد سود خالص بیش از ۱۰٪</b> — {date}',
-             f'<i>{len(rows)} سهم از {len(cands)} سهم با رشد قیمت بیش از ۱۰٪</i>', '']
-    for r in rows[:30]:
-        nm = fa(r['name']) or r['name']
-        lines.append(f"• <b>{r['ticker']}</b> ({html_escape(nm)}): قیمت +{r['price_chg']:.1f}٪ | سود +{r['ni_growth']:.1f}٪ {r.get('qs_label', '')}")
-    if not rows:
-        lines.append('امروز سهمی با هر دو شرط پیدا نشد.')
-    else:
-        lines += ['', Q.best_line(rows), Q.LEGEND]
-    text_chunks = S.chunks(lines)
-    ok = True
-    for cid in chat_ids:
-        for ch in text_chunks:
-            ok &= S.tg_post(token, cid, 'sendMessage', data={'chat_id': cid, 'text': ch, 'parse_mode': 'HTML'})
+    head = [f'<b>🇯🇵 بورس توکیو: رشد قیمت بیش از ۱۰٪ + رشد سود خالص بیش از ۱۰٪</b> — {date}',
+            f'<i>{len(rows)} سهم از {len(cands)} سهم با رشد قیمت بیش از ۱۰٪</i>']
+    ok = TI.send(S, Q, token, chat_ids, rows, head, f'JAPAN (TSE) — price > +10% & net profit > +10% — {date}',
+                 'PRICE (1D)', 'امروز سهمی با هر دو شرط پیدا نشد.')
     return 0 if ok else 2
 
 

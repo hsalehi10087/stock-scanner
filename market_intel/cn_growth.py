@@ -22,6 +22,7 @@ sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(HERE, '..', 'market_summary'))
 import gainers  # noqa: E402
 import jp_growth  # noqa: E402
+import table_image as TI  # noqa: E402
 import summary as S  # noqa: E402
 from report import fa  # noqa: E402
 
@@ -218,21 +219,13 @@ def main():
     pd.DataFrame(rows).to_csv(os.path.join(HIST_DIR, f'{date}.csv'), index=False, encoding='utf-8')
 
     week_from = cands[0][1]['from'] if cands else ''
-    lines = [f'<b>🇨🇳 بورس چین: رشد هفتگی قیمت بیش از ۸٪ + رشد سود خالص بیش از ۱۰٪</b> — {date}',
-             f'<i>{len(rows)} سهم از {len(cands)} سهم با رشد هفتگی بیش از ۸٪ (از {len(prices)} سهم بررسی‌شده)</i>',
-             f'<i>بازه‌ی قیمت: {week_from} تا {date} (۵ روز معاملاتی)</i>', '']
-    for r in rows[:30]:
-        nm = fa_name(r['ticker'])
-        label = f" ({html.escape(nm)})" if nm else ''
-        lines.append(f"• <b>{r['ticker']}</b>{label}: قیمت هفتگی +{r['price_chg']:.1f}٪ | سود +{r['ni_growth']:.1f}٪ {r.get('qs_label', '')}")
-    if not rows:
-        lines.append('امروز سهمی با هر دو شرط پیدا نشد.')
-    else:
-        lines += ['', Q.best_line(rows), Q.LEGEND]
-    ok = True
-    for cid in chat_ids:
-        for ch in S.chunks(lines):
-            ok &= S.tg_post(token, cid, 'sendMessage', data={'chat_id': cid, 'text': ch, 'parse_mode': 'HTML'})
+    for r in rows[:30]:   # نام انگلیسی (بدون حرف چینی) برای جدول تصویری
+        r['name'] = TI.en_name(r['ticker']) or r['ticker']
+    head = [f'<b>🇨🇳 بورس چین: رشد هفتگی قیمت بیش از ۸٪ + رشد سود خالص بیش از ۱۰٪</b> — {date}',
+            f'<i>{len(rows)} سهم از {len(cands)} سهم با رشد هفتگی بیش از ۸٪ (از {len(prices)} سهم بررسی‌شده)</i>',
+            f'<i>بازه‌ی قیمت: {week_from} تا {date} (۵ روز معاملاتی)</i>']
+    ok = TI.send(S, Q, token, chat_ids, rows, head, f'CHINA — weekly price > +8% & net profit > +10% — {date}',
+                 'PRICE (5D)', 'امروز سهمی با هر دو شرط پیدا نشد.')
     return 0 if ok else 2
 
 

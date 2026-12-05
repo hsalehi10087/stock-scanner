@@ -53,6 +53,7 @@ jobs:
           - {script: losers, data: 'data/losers data/losers_signal data/signal_tracker data/quality'}
           - {script: fund_decline, data: 'data/fund_decline data/fund_decline_signal data/signal_tracker data/quality'}
           - {script: jp_growth, data: 'data/jp_gainers data/quality'}
+          - {script: in_growth, data: 'data/in_gainers data/quality'}
           - {script: cn_growth, data: 'data/cn_gainers data/quality'}
           - {script: tw_growth, data: 'data/tw_gainers data/quality'}
           - {script: polymarket, data: 'data/polymarket'}
