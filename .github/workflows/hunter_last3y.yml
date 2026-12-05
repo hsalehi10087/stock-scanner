@@ -1,0 +1,44 @@
+name: 📅 Strategy Hunter — last 3 years
+
+on:
+  workflow_dispatch:
+    inputs:
+      years:
+        description: 'چند سال اخیر'
+        required: false
+        default: '3'
+      threshold:
+        description: 'آستانه‌ی سود کل (درصد)'
+        required: false
+        default: '120'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hunter-data
+  cancel-in-progress: false
+
+jobs:
+  last3y:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q yfinance pandas numpy pyyaml
+      - run: python3 strategy_hunter/last3y.py
+        env:
+          LOOKBACK_YEARS: ${{ github.event.inputs.years || '3' }}
+          THRESHOLD_PCT: ${{ github.event.inputs.threshold || '120' }}
+      - name: Save
+        if: always()
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "Strategy Hunter"
+          git add -f data/strategy_hunter/last3y.json || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "📅 hunter last-3y $(date -u +%F_%H%M)"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 10; done
