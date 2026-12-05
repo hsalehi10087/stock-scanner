@@ -1,14 +1,14 @@
 {
- "date": "2026-12-04",
- "split": "2021-05-11",
+ "date": "2026-12-05",
+ "split": "2021-05-18",
  "rules": {
   "follow_flow": {
    "train": {
-    "cagr": -0.9,
+    "cagr": -1.0,
     "max_dd": -17.6,
     "sharpe": -0.17,
-    "weeks": 675,
-    "hit": 48.9
+    "weeks": 676,
+    "hit": 48.8
    },
    "test": {
     "cagr": -1.4,
@@ -21,7 +21,7 @@
     "cagr": -1.1,
     "max_dd": -22.4,
     "sharpe": -0.22,
-    "weeks": 964,
+    "weeks": 965,
     "hit": 47.9
    }
   },
@@ -30,22 +30,22 @@
     "cagr": -0.9,
     "max_dd": -17.7,
     "sharpe": -0.15,
-    "weeks": 675,
-    "hit": 47.4
+    "weeks": 676,
+    "hit": 47.3
    },
    "test": {
-    "cagr": 1.0,
+    "cagr": 1.1,
     "max_dd": -8.8,
-    "sharpe": 0.3,
+    "sharpe": 0.31,
     "weeks": 289,
-    "hit": 51.2
+    "hit": 51.6
    },
    "full": {
     "cagr": -0.3,
     "max_dd": -18.8,
     "sharpe": -0.04,
-    "weeks": 964,
-    "hit": 48.5
+    "weeks": 965,
+    "hit": 48.6
    }
   },
   "contrarian_extreme": {
@@ -53,7 +53,7 @@
     "cagr": -0.1,
     "max_dd": -4.3,
     "sharpe": -0.09,
-    "weeks": 675,
+    "weeks": 676,
     "hit": 15.1
    },
    "test": {
@@ -67,7 +67,7 @@
     "cagr": -0.0,
     "max_dd": -4.3,
     "sharpe": -0.01,
-    "weeks": 964,
+    "weeks": 965,
     "hit": 16.0
    }
   },
@@ -76,8 +76,8 @@
     "cagr": -1.3,
     "max_dd": -21.1,
     "sharpe": -0.26,
-    "weeks": 675,
-    "hit": 47.3
+    "weeks": 676,
+    "hit": 47.2
    },
    "test": {
     "cagr": -0.6,
@@ -90,7 +90,7 @@
     "cagr": -1.1,
     "max_dd": -22.4,
     "sharpe": -0.23,
-    "weeks": 964,
+    "weeks": 965,
     "hit": 47.3
    }
   },
@@ -99,22 +99,22 @@
     "cagr": 0.4,
     "max_dd": -31.2,
     "sharpe": 0.09,
-    "weeks": 675,
+    "weeks": 676,
     "hit": 50.1
    },
    "test": {
-    "cagr": -2.4,
+    "cagr": -2.5,
     "max_dd": -18.9,
-    "sharpe": -0.33,
+    "sharpe": -0.35,
     "weeks": 289,
-    "hit": 46.4
+    "hit": 46.0
    },
    "full": {
     "cagr": -0.5,
     "max_dd": -34.0,
     "sharpe": -0.03,
-    "weeks": 964,
-    "hit": 49.0
+    "weeks": 965,
+    "hit": 48.9
    }
   }
  },
