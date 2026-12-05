@@ -1,16 +1,16 @@
 {
  "market": "cn",
- "date": "2026-11-28",
- "scored": 1962,
- "no_data": 38,
+ "date": "2026-12-05",
+ "scored": 2000,
+ "no_data": 0,
  "universe": 5224,
  "liquid": 2000,
  "distribution": {
-  "0": 255,
-  "1": 765,
-  "2": 648,
-  "3": 237,
-  "4": 48,
+  "0": 260,
+  "1": 773,
+  "2": 661,
+  "3": 246,
+  "4": 51,
   "5": 9
  },
  "fives": [
@@ -99,6 +99,24 @@
    }
   },
   {
+   "ticker": "601083.SS",
+   "name": "SHANGHAI JINJIANG SHIPPING (GP)",
+   "date": "2026-12-05",
+   "score": 5,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": true,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": 0.0,
+    "peg": 1.43
+   }
+  },
+  {
    "ticker": "300012.SZ",
    "name": "CTI",
    "date": "2026-11-28",
@@ -168,23 +186,6 @@
    "badges": {
     "dilution_pct": 0.0,
     "peg": 23.31
-   }
-  },
-  {
-   "ticker": "601083.SS",
-   "name": "SHANGHAI JINJIANG SHIPPING (GP)",
-   "date": "2026-11-21",
-   "score": 5,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": true,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": 0.0
    }
   },
   {
@@ -332,6 +333,24 @@
    }
   },
   {
+   "ticker": "688449.SS",
+   "name": "MAXIO TECHNOLOGY (HANGZHOU) CO",
+   "date": "2026-12-05",
+   "score": 4,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": false,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": 0.0,
+    "peg": 0.3
+   }
+  },
+  {
    "ticker": "603259.SS",
    "name": "WUXI APPTEC CO LTD",
    "date": "2026-11-28",
@@ -365,24 +384,6 @@
    "badges": {
     "dilution_pct": 8.1,
     "peg": 0.38
-   }
-  },
-  {
-   "ticker": "600487.SS",
-   "name": "HENGTONG OPTIC-ELECTRIC CO.LTD",
-   "date": "2026-11-28",
-   "score": 4,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": false,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": 0.0,
-    "peg": 0.42
    }
   }
  ]
