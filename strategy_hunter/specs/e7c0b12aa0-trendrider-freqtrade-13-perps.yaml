@@ -1,0 +1,12 @@
+id: e7c0b12aa0-trendrider-freqtrade-13-perps
+name: TrendRider Freqtrade 13 perps
+name_fa: ربات TrendRider (امتیازدهی چند اندیکاتوری روی ۱۳ ارز دیجیتال)
+source: github/trading-strategy
+source_url: https://github.com/darkvolg/Trading
+claim: "«استراتژی ترکیبی چند اندیکاتوری با پارامترهای بهینه‌شده؛ از ۱ آوریل ۲۰۲۶ معامله‌ی کاغذی با ۵۰۰ دلار؛ ۱۳ روز سربه‌سر و یک اصلاح که ‎-0.06‎ دلار را به ‎+6.42‎ دلار رساند»"
+claimed_return: "+$6.42 after fix (paper trading, no return % given)"
+added: 2026-12-06
+status: not_testable
+asset_class: crypto
+symbols: [BTC-USD]
+reason_not_testable: "ورود با جمع امتیاز ۸ اندیکاتور و یک طبقه‌بند رژیم است و آستانه‌ها در متن نیامده (با بهینه‌سازی مدام عوض می‌شوند)؛ خروج هم پلکانی و زمانی پیچیده است؛ عدد سود واقعی هم گفته نشده"

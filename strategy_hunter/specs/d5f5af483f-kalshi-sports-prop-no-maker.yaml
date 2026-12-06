@@ -1,0 +1,12 @@
+id: d5f5af483f-kalshi-sports-prop-no-maker
+name: Kalshi sports prop NO maker
+name_fa: سفارش‌گذاری NO روی بازارهای ورزشی Kalshi
+source: github/backtesting
+source_url: https://github.com/akilatrades/sports-market-maker
+claim: "«گذاشتن سفارش NO روی پراپ‌های بازیکنان NBA در ۲۰۲۵–۲۶ بدون مدل ‎+1.65‎ سنت و با فیلتر مدل ‎+2.93‎ سنت برای هر قرارداد سود داد؛ نقل‌قول دو طرف در اسپردهای ۵ سنت به بالا ‎+2.44‎ سنت در ۷۶٬۶۹۴ پرشدن شبیه‌سازی‌شده (درون‌نمونه)»"
+claimed_return: "+1.65 to +2.93 cents per contract (simulated, in-sample)"
+added: 2026-12-06
+status: not_testable
+asset_class: stock
+symbols: [SPY]
+reason_not_testable: "معامله روی بازارهای پیش‌بینی ورزشی Kalshi با سفارش محدود؛ داده‌ی دفتر سفارش و قیمت قراردادهای Kalshi در دسترس نیست و با داده‌ی روزانه‌ی Yahoo قابل آزمون نیست"
