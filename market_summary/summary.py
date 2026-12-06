@@ -199,7 +199,19 @@ def _digest_record(cid, method, kw):
 def tg_post(token, cid, method, **kw):
     if os.getenv('DIGEST_DIR'):
         return _digest_record(cid, method, kw)
-    r = requests.post(f'https://api.telegram.org/bot{token}/{method}', timeout=60, **kw)
+    import time
+    for i in range(3):                      # قطعی کوتاه تلگرام (Connection reset) نباید کل گزارش را از بین ببرد
+        try:
+            for f in (kw.get('files') or {}).values():
+                f.seek(0)
+            r = requests.post(f'https://api.telegram.org/bot{token}/{method}', timeout=60, **kw)
+            if r.status_code < 500 and r.status_code != 429:
+                break
+        except requests.exceptions.ConnectionError as ex:
+            if i == 2:
+                print(f'❌ {cid} {method}: {ex}', file=sys.stderr)
+                return False
+        time.sleep(5 * (i + 1))
     if r.status_code != 200 or '"ok":true' not in r.text:
         print(f'❌ {cid} {method}: {r.status_code} {r.text[:200]}', file=sys.stderr)
         return False

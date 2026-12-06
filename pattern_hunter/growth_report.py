@@ -125,6 +125,11 @@ def main():
     chats = [c.strip() for c in os.getenv('TELEGRAM_CHAT_ID', '').split(',') if c.strip() and c.strip() != 'none']
     ok = True
     charts = build_charts(today)
+    if os.getenv('DIGEST_DIR'):
+        try:
+            write_visual(today, items, drops)
+        except Exception as ex:
+            print('⚠️ visual', ex, file=sys.stderr)
     for cid in chats:
         for ch in S.chunks(msg.split('\n')):
             ok &= S.tg_post(tok, cid, 'sendMessage', data={'chat_id': cid, 'text': ch, 'parse_mode': 'HTML'})
@@ -133,6 +138,58 @@ def main():
                 ok &= S.tg_post(tok, cid, 'sendPhoto', data={'chat_id': cid, 'caption': cap, 'parse_mode': 'HTML'},
                                 files={'photo': f})
     return 0 if ok else 2
+
+
+def write_visual(today, items, drops):
+    """داده‌ی ساخت‌یافته + کارت تصویری هر سهم برای گزارش تصویری (market_summary/visual.py)."""
+    import shutil
+    import visual as V
+    out_dir = os.getenv('DIGEST_DIR')
+    os.makedirs(out_dir, exist_ok=True)
+    rows, others = [], []
+    for m, cfg in MARKETS.items():
+        for s in (today['markets'].get(m) or {}).get('signals', []):
+            a = s.get('_a')
+            if not a or not s.get('_png'):
+                others.append(f"{FLAG.get(m, '')} {s['ticker']}")
+                continue
+            q = re.search(r'⭐(\S)', s.get('quality') or '')
+            trend = ('full' if a['price'] > a['s50'] > a['s150'] > a['s200'] else
+                     'part' if a['price'] > a['s200'] else 'weak')
+            iv = s.get('iv') or {}
+            sec = s.get('sec') or {}
+            rows.append({'market': m, 'market_fa': cfg['fa'], 'flag': FLAG.get(m, ''), 'ticker': s['ticker'],
+                         'name': CJK.sub('', s.get('name') or '').strip(' -,'), 'price': s['price'],
+                         'setups_fa': [SETUP_FA[x] for x in s['setups']], 'funds': s['fundamentals'],
+                         'stars': int(q.group(1).translate(str.maketrans('۰۱۲۳۴۵', '012345'))) if q else None,
+                         'dilution': 'رقیق' in (s.get('quality') or ''),
+                         'iv_ratio': iv.get('ratio') if iv.get('iv') else None,
+                         'profit_streak': s.get('profit_streak'),
+                         'sec_sales': sec.get('revenue_yoy'), 'sec_profit': sec.get('net_income_yoy'),
+                         'a': {'stop': a['stop'], 'risk_pct': a['risk_pct'], 'pivot': a['pivot'], 'low20': a['low20'],
+                               'hi52': a['hi52'], 'rsi': a['rsi'], 'trend': trend}, '_png': s['_png']})
+    n = len(rows)
+    for i, r in enumerate(rows, 1):
+        card = f'growth_card_{i}.png'
+        try:
+            V.stock_card(r, r.pop('_png'), os.path.join(out_dir, card), i, n)
+            r['card'], r['caption'] = card, V.short_caption(r, i, n)
+        except Exception as ex:
+            print('⚠️ card', r['ticker'], ex, file=sys.stderr)
+    tr = {}
+    if items:
+        ranked = sorted(items, key=lambda x: x['ret_pct'], reverse=True)
+        tr = {'n': len(items), 'avg': sum(x['ret_pct'] for x in items) / len(items),
+              'beat_pct': round(sum(1 for x in items if x['index_pct'] is not None and x['ret_pct'] > x['index_pct'])
+                                / len(items) * 100),
+              'started': sum(1 for x in items if x['max_pct'] >= 10), 'stopped': sum(1 for x in items if x.get('stopped')),
+              'best': [{'ticker': x['ticker'], 'ret': x['ret_pct']} for x in ranked[:3]],
+              'worst': [{'ticker': x['ticker'], 'ret': x['ret_pct']} for x in ranked[::-1][:3]]}
+    g = {'date': today['date'], 'scored': sum(v['scored'] for v in today['markets'].values()),
+         'n_markets': len(today['markets']), 'total': sum(len(v['signals']) for v in today['markets'].values()),
+         'weak_markets': [MARKETS[m]['fa'] for m, d in today['markets'].items() if m in MARKETS and not d.get('market_up50', True)],
+         'rows': rows, 'others': others, 'track': tr, 'dropped': drops}
+    json.dump(g, open(os.path.join(out_dir, 'growth_visual.json'), 'w', encoding='utf-8'), ensure_ascii=False, default=float)
 
 
 def build_charts(today):
@@ -163,6 +220,7 @@ def build_charts(today):
             a = TC.analyze(d)
             png = os.path.join(tmp, s['ticker'].replace('.', '_') + '.png')
             TC.render(d, s, a, png)
+            s['_a'], s['_png'] = a, png
             n = len(today['markets'][m]['signals'])
             head = [f"{FLAG.get(m, '')} <b>{MARKETS[m]['fa']}</b> — سهم برتر {fa(i)} از {fa(n)}"] + entry_lines(i, s)
             tech = ['', '<b>🔍 تحلیل تکنیکال</b>'] + TC.caption(s, a).split('\n')[1:]

@@ -86,6 +86,15 @@ def render(d, s, a, path):
     import matplotlib
     matplotlib.use('Agg')
     import matplotlib.pyplot as plt
+    try:                                   # برچسب‌های فارسی با فونت وزیرمتن (market_summary/visual.py)
+        import sys
+        import os
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'market_summary'))
+        import visual as V
+        T = V.t
+    except Exception:
+        V, T = None, None
+    L = (lambda fa_, en: T(fa_)) if T else (lambda fa_, en: en)
     c = d.Close
     sma = {n: c.rolling(n).mean() for n in (50, 150, 200)}
     d = d.tail(252)
@@ -98,10 +107,10 @@ def render(d, s, a, path):
     ax.bar(x, (d.Close - d.Open).abs().clip(lower=d.Close * 0.0008), bottom=np.minimum(d.Open, d.Close),
            color=col, width=0.7)
     for n, cl in ((50, '#2563eb'), (150, '#f59e0b'), (200, '#7c3aed')):
-        ax.plot(x, sma[n].reindex(d.index).values, color=cl, linewidth=1.2, label=f'SMA{n}')
+        ax.plot(x, sma[n].reindex(d.index).values, color=cl, linewidth=1.2, label=L(f'میانگین {fa(n)} روزه', f'SMA{n}'))
     last = len(d) - 1
-    lv = [(a['hi52'], '#6b7280', '52w high', ':'), (a['pivot'], '#dc2626', 'Resistance', '--'),
-          (a['low20'], '#16a34a', 'Support (20d low)', '--'), (a['stop'], '#111827', 'Stop', '-.')]
+    lv = [(a['hi52'], '#6b7280', L('سقف ۵۲ هفته', '52w high'), ':'), (a['pivot'], '#dc2626', L('مقاومت', 'Resistance'), '--'),
+          (a['low20'], '#16a34a', L('حمایت (کف ۲۰ روزه)', 'Support (20d low)'), '--'), (a['stop'], '#111827', L('حد ضرر', 'Stop'), '-.')]
     merged = []
     for y, cl, lab, ls in sorted(lv, key=lambda z: -z[0]):
         if merged and abs(merged[-1][0] / y - 1) < 0.004:      # یک سطح با دو نام
@@ -119,16 +128,20 @@ def render(d, s, a, path):
     # بازه‌ی پایه (۵۰ روز قبل از امروز) سایه‌دار
     ax.axvspan(last - 50, last - 1, color='#3b82f6', alpha=0.05)
     ax.scatter([last], [a['price']], s=60, color='#f59e0b', zorder=5, edgecolor='k')
-    setups = ', '.join({'breakout': 'Volume breakout', 'trend': 'Stage-2 trend', 'vcp': 'Tight near high (VCP)',
-                        'pullback': 'Pullback to SMA50'}.get(z, z) for z in s['setups'])
-    ax.set_title(f"{s['ticker']}  {(s.get('name') or '')[:30]}  |  {setups}  |  RSI {a['rsi']:.0f}",
-                 fontsize=10.5, loc='left')
+    if T:
+        ax.set_title(T('نمودار روزانه‌ی ۱۲ ماه — ناحیه‌ی آبی: ۵۰ روز اخیر (پایه‌ی شکست) — نقطه‌ی نارنجی: قیمت امروز'),
+                     fontsize=10, loc='right', color='#4b5563')
+    else:
+        setups = ', '.join({'breakout': 'Volume breakout', 'trend': 'Stage-2 trend', 'vcp': 'Tight near high (VCP)',
+                            'pullback': 'Pullback to SMA50'}.get(z, z) for z in s['setups'])
+        ax.set_title(f"{s['ticker']}  {(s.get('name') or '')[:30]}  |  {setups}  |  RSI {a['rsi']:.0f}",
+                     fontsize=10.5, loc='left')
     ax.legend(loc='upper left', fontsize=8, frameon=False)
     ax.grid(alpha=0.2)
     ax.set_xlim(-2, last + 62)
     axv.bar(x, d.Volume, color=col, width=0.7, alpha=0.6)
     axv.plot(x, d.Volume.rolling(50).mean().values, color='#111827', linewidth=1)
-    axv.set_ylabel('Vol', fontsize=8)
+    axv.set_ylabel(L('حجم', 'Vol'), fontsize=8)
     axv.grid(alpha=0.2)
     axv.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(
         lambda y, _: f'{y / 1e6:.1f}M' if y >= 1e6 else f'{y / 1e3:.0f}K'))

@@ -274,6 +274,16 @@ def report():
                       'برای اجرا روی حساب آزمایشی OANDA، کلید API لازم است.') + ' صرفاً آزمایشی؛ توصیه‌ی معامله نیست.</i>')
     msg = '\n'.join(L)
     print(msg)
+    if os.getenv('DIGEST_DIR'):             # داده‌ی ساخت‌یافته برای نمودار گزارش تصویری
+        os.makedirs(os.getenv('DIGEST_DIR'), exist_ok=True)
+        vis = {'date': sig['cot_date'], 'currencies': [
+            {'code': cur, 'name': FA_CUR[cur].split(' ', 1)[1], 'net': c['lev_net_pct'], 'd4': c['d4_pct'],
+             'position': c['position']} for cur, c in sig['currencies'].items()],
+            'note': ('قاعده‌ی معاملاتی آزمون جدا را قبول شد.' if bt['verdict'] == 'قبول' else
+                     'هیچ قاعده‌ای آزمون جدا را قبول نکرد؛ فقط برای اطلاع، بدون معامله.') +
+                    f" دفتر آزمایشی: {fa(f'{led['equity']:,.0f}')} دلار از ۱۰٬۰۰۰"}
+        json.dump(vis, open(os.path.join(os.getenv('DIGEST_DIR'), 'cot_visual.json'), 'w', encoding='utf-8'),
+                  ensure_ascii=False)
     tok = os.getenv('TELEGRAM_BOT_TOKEN', '')
     for cid in [c.strip() for c in os.getenv('TELEGRAM_CHAT_ID', '').split(',') if c.strip() and c.strip() != 'none']:
         S.tg_post(tok, cid, 'sendMessage', data={'chat_id': cid, 'text': msg, 'parse_mode': 'HTML'})
