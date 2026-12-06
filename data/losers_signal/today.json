@@ -1,115 +1,133 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "markets": {
   "us": {
    "signals": [
     {
-     "ticker": "RETO",
-     "name": "ReTo Eco-Solutions, Inc. - Class A Shares",
-     "price": 10.37,
-     "chg": -66.54
+     "ticker": "FRHC",
+     "name": "Freedom Holding Corp. - Common Stock",
+     "price": 131.01,
+     "chg": -25.4
     },
     {
-     "ticker": "BNAI",
-     "name": "Brand Engagement Network Inc. - Common Stock",
+     "ticker": "CBRS",
+     "name": "Cerebras Systems Inc. - Class A Common Stock",
+     "price": 105.36,
+     "chg": -17.71
+    },
+    {
+     "ticker": "UMAC",
+     "name": "Unusual Machines, Inc. Common Stock",
+     "price": 11.57,
+     "chg": -16.52
+    },
+    {
+     "ticker": "BOT",
+     "name": "RoboStrategy, Inc. - Common Stock",
+     "price": 19.57,
+     "chg": -14.84
+    },
+    {
+     "ticker": "ALMU",
+     "name": "Aeluma, Inc. - Common Stock",
+     "price": 5.56,
+     "chg": -14.72
+    },
+    {
+     "ticker": "WULF",
+     "name": "TeraWulf Inc. - Common Stock",
+     "price": 11.03,
+     "chg": -14.5
+    },
+    {
+     "ticker": "METC",
+     "name": "Ramaco Resources, Inc. - Class A Common Stock",
+     "price": 6.38,
+     "chg": -14.13
+    },
+    {
+     "ticker": "NNE",
+     "name": "Nano Nuclear Energy Inc. - common stock",
+     "price": 8.57,
+     "chg": -13.96
+    },
+    {
+     "ticker": "HQ",
+     "name": "Horizon Quantum Holdings Ltd. - Class A Ordinary Shares",
+     "price": 10.32,
+     "chg": -13.71
+    },
+    {
+     "ticker": "SHAZ",
+     "name": "SharonAI Holdings, Inc. - Class A Common Stock",
+     "price": 23.07,
+     "chg": -13.6
+    },
+    {
+     "ticker": "FGC",
+     "name": "FG Communities Holdings Inc. - Common Stock",
+     "price": 5.1,
+     "chg": -13.27
+    },
+    {
+     "ticker": "SATS",
+     "name": "Strive, Inc. - 15.00% Series A Perpetual SATS Preferred Stock",
+     "price": 72.49,
+     "chg": -13.14
+    },
+    {
+     "ticker": "OKLO",
+     "name": "Oklo Inc. Class A common stock",
+     "price": 19.76,
+     "chg": -13.03
+    },
+    {
+     "ticker": "BETR",
+     "name": "Better Home & Finance Holding Company - Class A Common Stock",
+     "price": 10.71,
+     "chg": -12.93
+    },
+    {
+     "ticker": "MARA",
+     "name": "MARA Holdings, Inc. - Common Stock",
+     "price": 5.08,
+     "chg": -12.71
+    },
+    {
+     "ticker": "CRWV",
+     "name": "CoreWeave, Inc. - Class A Common Stock",
+     "price": 47.94,
+     "chg": -12.23
+    },
+    {
+     "ticker": "SECZ",
+     "name": "Securitize Corp. Common Stock",
+     "price": 5.69,
+     "chg": -12.06
+    },
+    {
+     "ticker": "GLXY",
+     "name": "Galaxy Digital Inc. - Class A common stock",
      "price": 10.36,
-     "chg": -36.01
+     "chg": -12.05
     },
     {
-     "ticker": "AI",
-     "name": "C3.ai, Inc. Class A Common Stock",
-     "price": 7.19,
-     "chg": -34.46
+     "ticker": "CII",
+     "name": "BlackRock Enhanced Large Cap Core Fund, Inc. Common Stock",
+     "price": 20.35,
+     "chg": -11.9
     },
     {
-     "ticker": "BBW",
-     "name": "Build-A-Bear Workshop, Inc. Common Stock",
-     "price": 17.81,
-     "chg": -33.74
-    },
-    {
-     "ticker": "HOVNP",
-     "name": "Hovnanian Enterprises Inc - Depositary Share representing 1/1000th of 7.625% Series A Preferred Stock",
-     "price": 7.12,
-     "chg": -31.14
-    },
-    {
-     "ticker": "VSXY",
-     "name": "Victorias Secret & Co. Common Stock ",
-     "price": 69.26,
-     "chg": -28.32
-    },
-    {
-     "ticker": "BLBD",
-     "name": "Blue Bird Corporation - Common Stock",
-     "price": 43.78,
-     "chg": -24.22
+     "ticker": "AEVA",
+     "name": "Aeva Technologies, Inc. - Common Stock",
+     "price": 10.82,
+     "chg": -11.82
     },
     {
      "ticker": "ASST",
      "name": "Strive, Inc. - Class A Common Stock",
-     "price": 11.73,
-     "chg": -19.88
-    },
-    {
-     "ticker": "LE",
-     "name": "Lands' End, Inc. - Common Stock",
-     "price": 7.16,
-     "chg": -19.82
-    },
-    {
-     "ticker": "PHR",
-     "name": "Phreesia, Inc. Common Stock",
-     "price": 10.31,
-     "chg": -17.52
-    },
-    {
-     "ticker": "QSPC",
-     "name": "Quantum Space, Inc. Class A-1 Common Stock",
-     "price": 5.11,
-     "chg": -16.78
-    },
-    {
-     "ticker": "GLSI",
-     "name": "Greenwich LifeSciences, Inc. - Common stock",
-     "price": 20.03,
-     "chg": -16.68
-    },
-    {
-     "ticker": "DXCM",
-     "name": "DexCom, Inc. - Common Stock",
-     "price": 71.54,
-     "chg": -15.92
-    },
-    {
-     "ticker": "ABTC",
-     "name": "American Bitcoin Corp. - Class A Common Stock",
-     "price": 5.01,
-     "chg": -15.51
-    },
-    {
-     "ticker": "MSTR",
-     "name": "Strategy Inc - Class A Common Stock",
-     "price": 70.96,
-     "chg": -15.49
-    },
-    {
-     "ticker": "JAGX",
-     "name": "Jaguar Health, Inc. - Common Stock",
-     "price": 5.25,
-     "chg": -12.79
-    },
-    {
-     "ticker": "BLSH",
-     "name": "Bullish Ordinary Shares",
-     "price": 17.38,
-     "chg": -12.66
-    },
-    {
-     "ticker": "CBIO",
-     "name": "Crescent Biopharma, Inc. - Common Stock",
-     "price": 23.27,
-     "chg": -12.12
+     "price": 10.345,
+     "chg": -11.81
     },
     {
      "ticker": "BDJ",
@@ -118,34 +136,16 @@
      "chg": -11.73
     },
     {
-     "ticker": "URGN",
-     "name": "UroGen Pharma Ltd. - Ordinary Shares",
-     "price": 29.91,
-     "chg": -11.64
+     "ticker": "ACCV",
+     "name": "Accelevation Holdings Corp. - Class A ordinary shares",
+     "price": 11.29,
+     "chg": -11.52
     },
     {
-     "ticker": "HRL",
-     "name": "Hormel Foods Corporation Common Stock",
-     "price": 19.51,
-     "chg": -11.6
-    },
-    {
-     "ticker": "SLGL",
-     "name": "Sol-Gel Technologies Ltd. - Ordinary Shares",
-     "price": 213.99,
-     "chg": -11.56
-    },
-    {
-     "ticker": "SDGR",
-     "name": "Schrodinger, Inc. - Common Stock",
-     "price": 25.5,
+     "ticker": "NBIS",
+     "name": "Nebius Group N.V. - Class A Ordinary Shares",
+     "price": 101.65,
      "chg": -11.49
-    },
-    {
-     "ticker": "BGIN",
-     "name": "Bgin Blockchain Limited - Class A Ordinary Shares",
-     "price": 5.4,
-     "chg": -11.18
     }
    ]
   }
