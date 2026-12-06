@@ -7,6 +7,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'market_summary'))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import summary as S  # noqa: E402
 
 P = os.path.join(ROOT, 'data', 'ai_stocks', 'latest.json')
@@ -160,7 +161,20 @@ def main():
     if not token or not chats:
         return 0
     ok = True
+    png = None
+    try:   # کارت تصویری؛ اگر ساخته نشد فقط متن می‌رود
+        import tempfile
+        import ai_card
+        png = os.path.join(tempfile.mkdtemp(), 'ai_card.png')
+        ai_card.render(v, ms, png)
+    except Exception as ex:
+        print(f'card failed: {ex}', file=sys.stderr)
+        png = None
     for cid in chats:
+        if png:
+            with open(png, 'rb') as f:
+                ok &= S.tg_post(token, cid, 'sendPhoto', data={'chat_id': cid, 'caption': f"<b>🤖 سهام هوش مصنوعی</b> — {v['date'].replace('-', '/').translate(D)}",
+                                                              'parse_mode': 'HTML'}, files={'photo': f})
         for ch in S.chunks(msg.split('\n')):
             ok &= S.tg_post(token, cid, 'sendMessage', data={'chat_id': cid, 'text': ch, 'parse_mode': 'HTML',
                                                             'disable_web_page_preview': 'true'})
