@@ -34,18 +34,18 @@
     "hit": 47.3
    },
    "test": {
-    "cagr": 1.1,
+    "cagr": 1.0,
     "max_dd": -8.8,
     "sharpe": 0.31,
     "weeks": 289,
-    "hit": 51.6
+    "hit": 51.2
    },
    "full": {
     "cagr": -0.3,
     "max_dd": -18.8,
     "sharpe": -0.04,
     "weeks": 965,
-    "hit": 48.6
+    "hit": 48.5
    }
   },
   "contrarian_extreme": {
@@ -89,7 +89,7 @@
    "full": {
     "cagr": -1.1,
     "max_dd": -22.4,
-    "sharpe": -0.23,
+    "sharpe": -0.24,
     "weeks": 965,
     "hit": 47.3
    }
@@ -103,16 +103,16 @@
     "hit": 50.1
    },
    "test": {
-    "cagr": -2.6,
+    "cagr": -2.5,
     "max_dd": -18.9,
-    "sharpe": -0.36,
+    "sharpe": -0.35,
     "weeks": 289,
     "hit": 46.0
    },
    "full": {
     "cagr": -0.5,
     "max_dd": -34.0,
-    "sharpe": -0.04,
+    "sharpe": -0.03,
     "weeks": 965,
     "hit": 48.9
    }
