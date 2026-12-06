@@ -1,6 +1,6 @@
 {
  "cot_date": "2026-12-01",
- "rule": "follow_flow",
+ "rule": "contrarian_extreme",
  "verdict": "رد",
  "currencies": {
   "AUD": {
@@ -8,49 +8,49 @@
    "am_net_pct": -27.9,
    "z": 0.08,
    "d4_pct": -13.3,
-   "position": -1
+   "position": 0
   },
   "CAD": {
    "lev_net_pct": -18.2,
    "am_net_pct": -7.9,
    "z": 0.45,
    "d4_pct": 6.6,
-   "position": 1
+   "position": 0
   },
   "CHF": {
    "lev_net_pct": -8.7,
    "am_net_pct": -10.5,
    "z": -0.28,
    "d4_pct": 4.0,
-   "position": 1
+   "position": 0
   },
   "EUR": {
    "lev_net_pct": -6.9,
    "am_net_pct": 20.6,
    "z": -1.64,
    "d4_pct": 2.1,
-   "position": 1
+   "position": 0
   },
   "GBP": {
    "lev_net_pct": 7.3,
    "am_net_pct": -33.5,
    "z": -0.97,
    "d4_pct": -3.5,
-   "position": -1
+   "position": 0
   },
   "JPY": {
    "lev_net_pct": -5.6,
    "am_net_pct": 11.6,
    "z": 0.71,
    "d4_pct": -1.7,
-   "position": -1
+   "position": 0
   },
   "NZD": {
    "lev_net_pct": -11.3,
    "am_net_pct": -29.8,
    "z": -0.41,
    "d4_pct": 6.2,
-   "position": 1
+   "position": 0
   }
  }
 }
