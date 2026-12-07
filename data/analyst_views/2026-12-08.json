@@ -1,16 +1,16 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-07T15:26:02+00:00",
- "articles_read": 155,
- "method": "۱۵۵ خبر یکتا؛ متن حدود ۶۲ خبر مرتبط خوانده شد و خبرهای تبلیغاتی یا بی‌ربط کنار رفت. WebFetch در این اجرا در دسترس نبود، پس خبرهای بدون متن در stories و views نیامدند.",
- "full_read": 62,
+ "generated_at": "2026-12-07T23:53:43+00:00",
+ "articles_read": 125,
+ "method": "۱۲۵ خبر یکتا؛ متن 32 خبر برچسب‌خورده خوانده شد. WebFetch در دسترس نبود و خبرهای تبلیغاتی یا بی‌ربط کنار رفت.",
+ "full_read": 32,
  "assets": {
   "gold": {
    "stance": "دوگانه",
    "counts": {
     "bull": 5,
     "bear": 2,
-    "neutral": 3
+    "neutral": 2
    },
    "confidence": "متوسط",
    "summary_fa": "طلا بعد از گزارش ضعیف اشتغال آمریکا به حدود ۳٬۸۰۰ دلار برگشت، چون بازار یک افزایش نرخ کمتر در ۲۰۲۷ را قیمت‌گذاری کرد. با این حال بانک‌ها هنوز محتاط‌اند و همه چیز به پیش‌بینی‌های نرخ بهره‌ی فدرال رزرو در روز چهارشنبه بستگی دارد.",
@@ -23,11 +23,11 @@
      "url": "https://www.fxleaders.com/news/2026/12/07/gold-price-forecast-xau-usd-holds-3726-as-2027-fed-dots-test-the-nfp-rally/"
     },
     {
-     "id": "68c941798551",
-     "title_fa": "UBS هدف پایان ۲۰۲۶ را کم کرد ولی مسیر بلندمدت را حفظ کرد",
-     "understood_fa": "UBS هدف طلا برای پایان ۲۰۲۶ را از ۴٬۵۰۰ به ۴٬۲۵۰ دلار و میانگین ۲۰۲۷ را از ۴٬۸۰۰ به ۴٬۶۰۰ دلار کاهش داد، ولی هدف پایان ۲۰۲۷ را ۵٬۰۰۰ دلار نگه داشت. دلیل: نرخ واقعی بالا، دلار قوی و فروش طلا برای تأمین نقدینگی. برای کوتاه‌مدت UBS دوره‌ی تثبیت انتظار دارد.",
-     "publisher": "Limapagi",
-     "url": "https://www.limapagi.id/en/bangladesh-gold-prices-ubs-forecasts"
+     "id": "3d9f48c4265f",
+     "title_fa": "چند مؤسسه برای ۲۰۲۷ طلای ۵٬۰۰۰ دلاری می‌بینند",
+     "understood_fa": "طبق Livemint، Morgan Stanley هدف ۵٬۰۰۰ دلار، CIBC تا ۵٬۲۰۰ دلار و TD Securities بازه‌ی ۵٬۰۰۰ تا ۵٬۳۵۰ دلار را برای ۲۰۲۷ مطرح کرده‌اند. UBS هم سناریوی ۴٬۶۰۰ تا ۵٬۰۰۰ دلار دارد. کارشناسان احتیاط امروز بازار را به انتظار برای تصمیم فدرال رزرو نسبت می‌دهند.",
+     "publisher": "Livemint",
+     "url": "https://www.livemint.com/market/stock-market-news/gold-price-prediction-2027-morgan-stanley-ubs-cibc-td-securities-expect-gold-rate-in-india-to-touch-rs-1-60-lakh-11796622730224.html"
     },
     {
      "id": "6d4f7ee6112c",
@@ -39,9 +39,9 @@
    ],
    "views": [
     {
-     "who": "UBS",
-     "view_fa": "هدف طلا برای پایان ۲۰۲۶ را به ۴٬۲۵۰ دلار (از ۴٬۵۰۰) کاهش داد و هدف پایان ۲۰۲۷ یعنی ۵٬۰۰۰ دلار را حفظ کرد؛ برای کوتاه‌مدت دوره‌ی تثبیت انتظار دارد.",
-     "url": "https://www.limapagi.id/en/bangladesh-gold-prices-ubs-forecasts"
+     "who": "Morgan Stanley",
+     "view_fa": "هدف ۵٬۰۰۰ دلار برای طلا در ۲۰۲۷ دارد.",
+     "url": "https://www.livemint.com/market/stock-market-news/gold-price-prediction-2027-morgan-stanley-ubs-cibc-td-securities-expect-gold-rate-in-india-to-touch-rs-1-60-lakh-11796622730224.html"
     },
     {
      "who": "Citi",
@@ -53,14 +53,14 @@
    "change_fa": ""
   },
   "silver": {
-   "stance": "صعودی",
+   "stance": "دوگانه",
    "counts": {
-    "bull": 3,
-    "bear": 0,
-    "neutral": 0
+    "bull": 2,
+    "bear": 1,
+    "neutral": 1
    },
    "confidence": "متوسط",
-   "summary_fa": "نقره هفته‌ی گذشته بیش از ۶ درصد رشد کرد و حدود ۴۶ دلار بسته شد؛ نسبت طلا به نقره پایین آمد، یعنی نقره از طلا بهتر عمل کرده است. مانع مهم، محدوده‌ی ۴۷ تا ۵۰ دلار است.",
+   "summary_fa": "نقره هفته‌ی گذشته بیش از ۶ درصد برگشت و حدود ۴۶ دلار بسته شد. اما هنوز بیش از ۶۰ درصد زیر قله است و ادامه‌ی مسیر به عبور از ۴۷ دلار و لحن فدرال رزرو بستگی دارد.",
    "stories": [
     {
      "id": "ba993789cd39",
@@ -70,22 +70,16 @@
      "url": "https://www.fxempire.com/forecasts/article/silver-price-forecast-gold-to-silver-ratio-backs-recovery-outlook-1650075"
     }
    ],
-   "views": [
-    {
-     "who": "J.P. Morgan Global Research",
-     "view_fa": "میانگین قیمت نقره در ۲۰۲۷ را حدود ۶۳ دلار پیش‌بینی کرده، با فرض کاهش تنگنای بازار فیزیکی.",
-     "url": "https://theopenpress.in/article/gold-silver-price-today-2026-2027-forecast"
-    }
-   ],
+   "views": [],
    "prev_stance": "دوگانه",
-   "change_fa": "از «دوگانه» به «صعودی»"
+   "change_fa": ""
   },
   "bitcoin": {
    "stance": "نزولی",
    "counts": {
     "bull": 0,
-    "bear": 4,
-    "neutral": 6
+    "bear": 3,
+    "neutral": 5
    },
    "confidence": "متوسط",
    "summary_fa": "بیت‌کوین پس از افت به حدود ۴۱ هزار دلار بر اثر ترس از خطر هوش مصنوعی و رایانش کوانتومی برای رمزنگاری، به حدود ۴۸ هزار دلار برگشت؛ اما خروج بی‌سابقه از ETFها و روند نزولی بزرگ‌تر هنوز پابرجاست.",
@@ -153,7 +147,7 @@
    "stance": "دوگانه",
    "counts": {
     "bull": 2,
-    "bear": 4,
+    "bear": 1,
     "neutral": 3
    },
    "confidence": "متوسط",
@@ -167,11 +161,18 @@
      "url": "https://wisevoter.com/world/2026/12/07/brent-crude-rises-above-92-barrel"
     },
     {
-     "id": "823a4de42c2d",
-     "title_fa": "تحلیلگران هند: نفت زیر فشار مازاد عرضه",
-     "understood_fa": "بازار نفت در اکتبر برای اولین بار از آغاز جنگ به مازاد عرضه رفته و موجودی آمریکا بالاست. اجیت میشرا از Religare Broking دیدگاه نزدیک‌مدت را کمی نزولی می‌داند و ۹۰ دلار را حمایت مهم برنت می‌شمارد؛ اما اختلال تازه در هرمز می‌تواند قیمت را شدید بالا ببرد.",
-     "publisher": "Free Press Journal",
-     "url": "https://www.freepressjournal.in/business/crude-oil-prices-face-bearish-outlook-can-strait-of-hormuz-tensions-reverse-the-trend"
+     "id": "b689880f74b5",
+     "title_fa": "عربستان قیمت فروش به آسیا را کمتر از انتظار کم کرد",
+     "understood_fa": "آرامکو قیمت ژانویه برای آسیا را فقط ۱ دلار پایین آورد، در حالی که معامله‌گران ۵ دلار انتظار داشتند. حدود شش حمله‌ی احتمالی به نفتکش‌ها نزدیک امارات هم گزارش شد. در مقابل، موجودی نفت آمریکا ۳٫۳ میلیون بشکه بالا رفت که بر قیمت فشار می‌آورد.",
+     "publisher": "FXEmpire",
+     "url": "https://www.fxempire.com/forecasts/article/natural-gas-and-oil-forecast-brent-clears-92-50-as-saudi-trims-asia-prices-by-just-1-1650120"
+    },
+    {
+     "id": "d3baf89e24f6",
+     "title_fa": "بازگشت اندک نفت با حمله به نفتکش‌ها",
+     "understood_fa": "برنت حدود ۹۳ دلار معامله شد، پس از چند روز افت. صادرات خاورمیانه در نوامبر حدود ۸۰ درصد سطح پیش از جنگ بود و آژانس بین‌المللی انرژی بازگشت مازاد عرضه را پیش‌بینی می‌کند. تیم واترر از KCM Trade می‌گوید بخش زیادی از خطر جنگ در قیمت لحاظ شده است.",
+     "publisher": "oilprice",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Higher-as-Fresh-Tanker-Attacks-Rattle-Markets.html"
     }
    ],
    "views": [
@@ -181,9 +182,9 @@
      "url": "https://wisevoter.com/world/2026/12/07/brent-crude-rises-above-92-barrel"
     },
     {
-     "who": "Religare Broking",
-     "view_fa": "اجیت میشرا چشم‌انداز نزدیک‌مدت را کمی نزولی می‌بیند و ۹۰ دلار را حمایت مهم برنت می‌داند.",
-     "url": "https://www.freepressjournal.in/business/crude-oil-prices-face-bearish-outlook-can-strait-of-hormuz-tensions-reverse-the-trend"
+     "who": "KCM Trade",
+     "view_fa": "تیم واترر می‌گوید توجه بازار به رسیدن عرضه به تقاضاست و بخش زیادی از خطر خاورمیانه در قیمت لحاظ شده است.",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Higher-as-Fresh-Tanker-Attacks-Rattle-Markets.html"
     }
    ],
    "prev_stance": "نزولی",
@@ -192,7 +193,7 @@
   "rates": {
    "stance": "صعودی",
    "counts": {
-    "bull": 6,
+    "bull": 4,
     "bear": 0,
     "neutral": 3
    },
@@ -212,6 +213,13 @@
      "understood_fa": "تورستن اسلوک از Apollo می‌گوید تورم احتمالاً به اوج رسیده و فدرال رزرو نباید به افزایش متعهد شود. ران بروکس هم هشدار می‌دهد نرخ واقعی بالا می‌تواند اقتصاد را به رکود ببرد. اد یاردنی در مقابل، افزایش بیشتر را بیمه در برابر مارپیچ دستمزد-قیمت می‌داند.",
      "publisher": "www.tokenpost.com",
      "url": "https://www.tokenpost.com/news/regulation/70013"
+    },
+    {
+     "id": "c1b357858854",
+     "title_fa": "کانادا هم احتمالاً نرخ را بالا می‌برد",
+     "understood_fa": "انتظار می‌رود بانک مرکزی کانادا چهارشنبه برای دومین بار پیاپی نرخ را افزایش دهد. دلیل، خطر تورم ناشی از شوک انرژی است، هرچند قیمت نفت در یک ماه اخیر پایین آمده. بازارها یک چرخه‌ی ملایم افزایش نرخ را انتظار دارند.",
+     "publisher": "The Globe and Mail",
+     "url": "https://www.theglobeandmail.com/business/article-bank-of-canada-set-for-second-consecutive-interest-rate-hike/"
     }
    ],
    "views": [
@@ -238,11 +246,6 @@
    "label": "neutral"
   },
   {
-   "id": "21d5f517d9ce",
-   "asset": "bitcoin",
-   "label": "neutral"
-  },
-  {
    "id": "225a69ed6f6c",
    "asset": "bitcoin",
    "label": "neutral"
@@ -251,11 +254,6 @@
    "id": "353a6062f826",
    "asset": "bitcoin",
    "label": "neutral"
-  },
-  {
-   "id": "356f57af520f",
-   "asset": "bitcoin",
-   "label": "bear"
   },
   {
    "id": "6e3fce6fd053",
@@ -291,11 +289,6 @@
    "id": "3d9f48c4265f",
    "asset": "gold",
    "label": "bull"
-  },
-  {
-   "id": "68c941798551",
-   "asset": "gold",
-   "label": "neutral"
   },
   {
    "id": "69fa72a0e9fa",
@@ -338,19 +331,9 @@
    "label": "bull"
   },
   {
-   "id": "058932f07a95",
-   "asset": "oil",
-   "label": "bear"
-  },
-  {
    "id": "69e04419a568",
    "asset": "oil",
    "label": "neutral"
-  },
-  {
-   "id": "823a4de42c2d",
-   "asset": "oil",
-   "label": "bear"
   },
   {
    "id": "9cac21f3c946",
@@ -378,11 +361,6 @@
    "label": "bear"
   },
   {
-   "id": "fc30b81231b8",
-   "asset": "oil",
-   "label": "bear"
-  },
-  {
    "id": "19733285690e",
    "asset": "rates",
    "label": "bull"
@@ -393,22 +371,12 @@
    "label": "neutral"
   },
   {
-   "id": "1ca54be4cc91",
-   "asset": "rates",
-   "label": "bull"
-  },
-  {
    "id": "225e7037ca4f",
    "asset": "rates",
    "label": "bull"
   },
   {
    "id": "5f45bc9070ce",
-   "asset": "rates",
-   "label": "bull"
-  },
-  {
-   "id": "8fd6035e2890",
    "asset": "rates",
    "label": "bull"
   },
@@ -433,12 +401,17 @@
    "label": "bull"
   },
   {
-   "id": "ba993789cd39",
+   "id": "6d4f7ee6112c",
    "asset": "silver",
-   "label": "bull"
+   "label": "bear"
   },
   {
-   "id": "f06486e9ed62",
+   "id": "7e31e9401296",
+   "asset": "silver",
+   "label": "neutral"
+  },
+  {
+   "id": "ba993789cd39",
    "asset": "silver",
    "label": "bull"
   }
