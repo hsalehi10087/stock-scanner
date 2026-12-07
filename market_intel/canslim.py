@@ -416,8 +416,8 @@ def main():
     chat_ids = [c.strip() for c in os.getenv('TELEGRAM_CHAT_ID', '').split(',') if c.strip()]
     ok = True
     for cid in chat_ids:
-        for ch in S.chunks(lines):
-            ok &= S.tg_post(token, cid, 'sendMessage', data={'chat_id': cid, 'text': ch, 'parse_mode': 'HTML'})
+        import text_card as TC
+        ok &= TC.send_card(token, cid, '\n'.join(lines), 'CAN SLIM', post=S.tg_post)
     return 0 if ok else 2
 
 

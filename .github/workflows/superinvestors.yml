@@ -39,7 +39,7 @@ jobs:
           python-version: '3.12'
 
       - name: Install requests
-        run: pip install -q requests deep-translator
+        run: pip install -q requests deep-translator matplotlib arabic-reshaper python-bidi
 
       - name: Run
         env:

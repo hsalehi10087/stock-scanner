@@ -24,7 +24,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install -q pandas numpy pyyaml requests
+      - run: pip install -q pandas numpy pyyaml requests matplotlib arabic-reshaper python-bidi
       - name: Backtest on Alpaca data + Telegram
         env:
           ALPACA_KEY: ${{ secrets.ALPACA_KEY }}

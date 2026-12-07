@@ -219,14 +219,11 @@ def main():
                '<i>داده‌های لحظه‌ی آخر بازار</i>\n'
                '<b>📊 قیمت‌ها</b>\n'
                '<i>GOLD=طلا  SILVER=نقره  COPPER=مس  BTC=بیت‌کوین  WTI=نفت</i>')
-    text_chunks = chunks(build_text(prices))
     ok = True
     for cid in chat_ids:
         with open(png, 'rb') as f:
             ok &= tg_post(token, cid, 'sendPhoto', data={'chat_id': cid, 'caption': caption, 'parse_mode': 'HTML'},
                           files={'photo': f})
-        for ch in text_chunks:
-            ok &= tg_post(token, cid, 'sendMessage', data={'chat_id': cid, 'text': ch, 'parse_mode': 'HTML'})
     return 0 if ok else 2
 
 

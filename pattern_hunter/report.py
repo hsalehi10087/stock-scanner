@@ -75,8 +75,8 @@ def main():
     chats = [c.strip() for c in os.getenv('TELEGRAM_CHAT_ID', '').split(',') if c.strip() and c.strip() != 'none']
     ok = True
     for cid in chats:
-        for ch in S.chunks(msg.split('\n')):
-            ok &= S.tg_post(tok, cid, 'sendMessage', data={'chat_id': cid, 'text': ch, 'parse_mode': 'HTML'})
+        import text_card as TC
+        ok &= TC.send_card(tok, cid, msg, 'Pattern Hunter', post=S.tg_post)
     return 0 if ok else 2
 
 

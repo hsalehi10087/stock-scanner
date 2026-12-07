@@ -162,7 +162,7 @@ def main():
         return 0
     ok = True
     png = None
-    try:   # کارت تصویری؛ اگر ساخته نشد فقط متن می‌رود
+    try:   # کارت تصویری (متن دیگر فرستاده نمی‌شود)
         import tempfile
         import ai_card
         png = os.path.join(tempfile.mkdtemp(), 'ai_card.png')
@@ -175,9 +175,8 @@ def main():
             with open(png, 'rb') as f:
                 ok &= S.tg_post(token, cid, 'sendPhoto', data={'chat_id': cid, 'caption': f"<b>🤖 سهام هوش مصنوعی</b> — {v['date'].replace('-', '/').translate(D)}",
                                                               'parse_mode': 'HTML'}, files={'photo': f})
-        for ch in S.chunks(msg.split('\n')):
-            ok &= S.tg_post(token, cid, 'sendMessage', data={'chat_id': cid, 'text': ch, 'parse_mode': 'HTML',
-                                                            'disable_web_page_preview': 'true'})
+        if not png:      # فقط گزارش تصویری فرستاده می‌شود؛ اگر کارت ساخته نشد، متن جایگزین نمی‌رود
+            ok = False
     if ok:
         json.dump({'date': v['date'], 'sent_at': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')},
                   open(SENT, 'w', encoding='utf-8'))

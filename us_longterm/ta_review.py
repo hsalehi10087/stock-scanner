@@ -62,7 +62,6 @@ msg = (f"🤖 بررسی TradingAgents ({date})\n"
 print('=== MESSAGE ===\n' + msg + '\n=== END ===')
 if dry or not token:
     print('dry-run: not sent'); sys.exit(0)
-for i in range(0, len(msg), 3800):
-    r = requests.post(f'https://api.telegram.org/bot{token}/sendMessage',
-                      data={'chat_id': chat, 'text': msg[i:i+3800]}, timeout=30)
-    print('telegram', r.status_code)
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'market_summary'))
+import text_card as TC
+print('telegram card sent:', TC.send_card(token, chat, msg, 'بررسی TradingAgents'))

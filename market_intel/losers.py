@@ -17,6 +17,7 @@ import yfinance as yf
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'market_summary'))
 import summary as S  # noqa: E402
+import text_card as TC  # noqa: E402
 import signal_tracker as T  # noqa: E402
 import quality as Q  # noqa: E402
 
@@ -179,14 +180,9 @@ def main():
                 ok &= S.tg_post(token, cid, 'sendPhoto', data={'chat_id': cid, 'caption': '\n'.join(head) + more,
                                                               'parse_mode': 'HTML'}, files={'photo': f})
     else:
-        ok = True
-        for cid in chat_ids:
-            ok &= S.tg_post(token, cid, 'sendMessage', data={'chat_id': cid, 'parse_mode': 'HTML',
-                                                            'text': '\n'.join(head) + '\nامروز سهمی بیش از ۱۰٪ افت نکرد.'})
+        ok = TC.send_cards(token, chat_ids, '\n'.join(head) + '\nامروز سهمی بیش از ۱۰٪ افت نکرد.', 'سهام افت‌کرده', post=S.tg_post)
     if track_msg:
-        for cid in chat_ids:
-            for part in S.chunks(track_msg.split('\n')):
-                ok &= S.tg_post(token, cid, 'sendMessage', data={'chat_id': cid, 'parse_mode': 'HTML', 'text': part})
+        ok &= TC.send_cards(token, chat_ids, track_msg, 'پیگیری سیگنال‌های قبلی', post=S.tg_post)
     return 0 if ok else 2
 
 

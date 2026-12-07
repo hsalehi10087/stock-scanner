@@ -64,10 +64,8 @@ def send(S, Q, token, chat_ids, rows, head_lines, title, chg_label, empty_text, 
     """rows خالی → همان پیام متنی قبلی؛ وگرنه عکس جدول + پیام متنی راهنمای کیفیت."""
     ok = True
     if not rows:
-        for cid in chat_ids:
-            ok &= S.tg_post(token, cid, 'sendMessage', data={'chat_id': cid, 'parse_mode': 'HTML',
-                                                            'text': '\n'.join(head_lines + ['', empty_text])})
-        return ok
+        import text_card as TC
+        return TC.send_cards(token, chat_ids, '\n'.join(head_lines + ['', empty_text]), 'گزارش بازار', post=S.tg_post)
     png = os.path.join(tempfile.mkdtemp(), 'table.png')
     render(rows[:limit], png, title, chg_label)
     more = f'\nبقیه در فایل تاریخچه‌ی ریپو ثبت شده است.' if len(rows) > limit else ''
@@ -75,6 +73,4 @@ def send(S, Q, token, chat_ids, rows, head_lines, title, chg_label, empty_text, 
         with open(png, 'rb') as f:
             ok &= S.tg_post(token, cid, 'sendPhoto', data={'chat_id': cid, 'caption': '\n'.join(head_lines) + more,
                                                           'parse_mode': 'HTML'}, files={'photo': f})
-        ok &= S.tg_post(token, cid, 'sendMessage', data={'chat_id': cid, 'parse_mode': 'HTML',
-                                                        'text': '\n'.join([Q.best_line(rows), Q.LEGEND])})
     return ok

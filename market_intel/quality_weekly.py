@@ -157,8 +157,8 @@ def report():
     tok = os.getenv('TELEGRAM_BOT_TOKEN', '')
     chats = [c.strip() for c in os.getenv('TELEGRAM_CHAT_ID', '').split(',') if c.strip() and c.strip() != 'none']
     for cid in chats:
-        for ch in S.chunks(msg.split('\n')):
-            S.tg_post(tok, cid, 'sendMessage', data={'chat_id': cid, 'text': ch, 'parse_mode': 'HTML'})
+        import text_card as TC
+        TC.send_card(tok, cid, msg, 'امتیاز کیفیت هفتگی', post=S.tg_post)
 
 
 if __name__ == '__main__':

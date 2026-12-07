@@ -8,6 +8,7 @@ import tempfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'market_summary'))
 import summary as S  # noqa: E402
+import text_card as TC  # noqa: E402
 
 OUT = os.path.join(ROOT, 'data', 'strategy_hunter')
 FA = str.maketrans('0123456789.-', '۰۱۲۳۴۵۶۷۸۹٫−')
@@ -119,7 +120,7 @@ def main():
                                 files={'photo': f})
     else:
         for cid in chats:
-            ok &= S.tg_post(token, cid, 'sendMessage', data={'chat_id': cid, 'text': caption, 'parse_mode': 'HTML'})
+            ok &= TC.send_card(token, cid, caption, 'Strategy Hunter', post=S.tg_post)
     return 0 if ok else 2
 
 

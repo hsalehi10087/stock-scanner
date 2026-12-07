@@ -10,6 +10,7 @@ from common import MARKETS, ROOT, fa_digits as fa  # noqa: E402
 from growth_signal import OUT, SETUP_FA  # noqa: E402
 sys.path.insert(0, os.path.join(ROOT, 'market_summary'))
 import summary as S  # noqa: E402
+import text_card as TC  # noqa: E402
 sys.path.insert(0, os.path.join(ROOT, 'market_intel'))
 import intrinsic as IV  # noqa: E402
 import sec_check as SC  # noqa: E402
@@ -126,8 +127,8 @@ def main():
     ok = True
     charts = build_charts(today)
     for cid in chats:
-        for ch in S.chunks(msg.split('\n')):
-            ok &= S.tg_post(tok, cid, 'sendMessage', data={'chat_id': cid, 'text': ch, 'parse_mode': 'HTML'})
+        if not charts:                              # بدون نمودار: خلاصه به صورت کارت تصویری می‌رود (متن نه)
+            ok &= TC.send_card(tok, cid, msg, 'سیگنال‌های رشد', post=S.tg_post)
         for png, cap in charts:                     # هر نمودار جدا، با شرح کامل همان سهم در کپشن، به ترتیب فهرست
             with open(png, 'rb') as f:
                 ok &= S.tg_post(tok, cid, 'sendPhoto', data={'chat_id': cid, 'caption': cap, 'parse_mode': 'HTML'},

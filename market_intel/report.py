@@ -316,14 +316,11 @@ def main():
     png = os.path.join(tempfile.mkdtemp(), 'table.png')
     S.render_table_png(prices, png)
     caption = '<b>🧭 گزارش هوشمند بازار</b>\n<i>قیمت‌ها و نگاه اخبار</i>'
-    smart_chunks = S.chunks(build_lines(prices, cls, len(news), view))
     ok = True
     for cid in chat_ids:
         with open(png, 'rb') as f:
             ok &= S.tg_post(token, cid, 'sendPhoto', data={'chat_id': cid, 'caption': caption, 'parse_mode': 'HTML'},
                             files={'photo': f})
-        for ch in smart_chunks:
-            ok &= S.tg_post(token, cid, 'sendMessage', data={'chat_id': cid, 'text': ch, 'parse_mode': 'HTML'})
     return 0 if ok else 2
 
 

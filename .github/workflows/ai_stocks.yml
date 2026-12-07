@@ -33,7 +33,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install -q yfinance pandas requests
+      - run: pip install -q yfinance pandas requests matplotlib arabic-reshaper python-bidi
       - name: Metrics
         if: github.event.schedule == '23 21 * * *' || (github.event_name == 'workflow_dispatch' && github.event.inputs.step == 'metrics')
         env:

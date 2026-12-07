@@ -154,48 +154,16 @@ class CodalTelegramReport:
         return all(results)
 
     def _send_one(self, chat_id: str, message: str) -> bool:
-        """ارسال به یک چت مشخص"""
-        logger.info(f"📤 ارسال به Chat ID: {chat_id}")
+        """ارسال کارت تصویری خلاصه به یک چت (پیام متنی دیگر فرستاده نمی‌شود)"""
+        logger.info(f"📤 ارسال کارت تصویری به Chat ID: {chat_id}")
         try:
-            url = f"https://api.telegram.org/bot{self.telegram_token}/sendMessage"
-            data = {
-                'chat_id': chat_id,
-                'text': message,
-                'parse_mode': 'HTML'
-            }
-
-            logger.info(f"📤 فرستادن به Telegram...")
-            logger.info(f"   URL: {url[:50]}...")
-            logger.info(f"   Chat ID: {self.telegram_chat_id}")
-            logger.info(f"   Message length: {len(message)}")
-
-            # Try with retries
-            max_retries = 3
-            for attempt in range(1, max_retries + 1):
-                try:
-                    response = requests.post(url, data=data, timeout=15)
-
-                    if response.status_code == 200:
-                        logger.info("✅ پیام ارسال شد")
-                        return True
-                    else:
-                        logger.error(f"❌ HTTP {response.status_code}: {response.text[:100]}")
-                        if attempt < max_retries:
-                            logger.info(f"   تلاش دوباره {attempt}/{max_retries}...")
-                            continue
-                        return False
-
-                except requests.exceptions.Timeout:
-                    logger.warning(f"⏱️ Timeout (تلاش {attempt}/{max_retries})")
-                    if attempt < max_retries:
-                        continue
-                    raise
-                except requests.exceptions.ConnectionError as ce:
-                    logger.warning(f"🌐 Connection error (تلاش {attempt}/{max_retries}): {ce}")
-                    if attempt < max_retries:
-                        continue
-                    raise
-
+            import os
+            import sys
+            sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'market_summary'))
+            import text_card as TC
+            ok = TC.send_card(self.telegram_token, chat_id, message, 'گزارش کدال')
+            logger.info("✅ کارت ارسال شد" if ok else "❌ ارسال کارت ناموفق")
+            return ok
         except Exception as e:
             logger.error(f"❌ خطا نهایی: {type(e).__name__}: {str(e)[:200]}")
             return False

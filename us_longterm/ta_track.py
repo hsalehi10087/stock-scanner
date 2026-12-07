@@ -40,5 +40,6 @@ df.to_csv('data/ta_review/track.csv', index=False)
 msg = "\n".join(lines); print(msg)
 chat = os.getenv('TELEGRAM_CHAT_ID', '75439320'); tok = os.getenv('TELEGRAM_BOT_TOKEN', '')
 if chat != 'none' and tok:
-    r = requests.post(f'https://api.telegram.org/bot{tok}/sendMessage', data={'chat_id': chat, 'text': msg}, timeout=30)
-    print('telegram', r.status_code)
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'market_summary'))
+    import text_card as TC
+    print('telegram card sent:', TC.send_card(tok, chat, msg, 'عملکرد TradingAgents'))

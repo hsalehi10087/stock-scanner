@@ -61,10 +61,9 @@ def tg(text):
         return True
     ok = True
     for c in chats:
-        r = requests.post(f'https://api.telegram.org/bot{tok}/sendMessage',
-                          data={'chat_id': c, 'text': text, 'parse_mode': 'HTML', 'disable_web_page_preview': 'true'}, timeout=20)
-        print('telegram', c[-4:], r.status_code)
-        ok = ok and r.ok
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'market_summary'))
+        import text_card as TC
+        ok = TC.send_card(tok, c, text, 'اسکن درون‌روزی آمریکا') and ok
     return ok
 
 

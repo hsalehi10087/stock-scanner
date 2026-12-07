@@ -71,9 +71,6 @@ def main(d, slot='morning'):
                                 files=files)
             for f in files.values():
                 f.close()
-        for ch in S.chunks(lines, limit=3900):
-            ok &= S.tg_post(tok, cid, 'sendMessage', data={'chat_id': cid, 'text': ch, 'parse_mode': 'HTML',
-                                                           'disable_web_page_preview': 'true'})
     return 0 if ok else 2
 
 

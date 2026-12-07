@@ -91,8 +91,8 @@ def main():
     print(msg)
     tok = os.getenv('TELEGRAM_BOT_TOKEN', '')
     for cid in [c.strip() for c in os.getenv('TELEGRAM_CHAT_ID', '').split(',') if c.strip() and c.strip() != 'none']:
-        for ch in S.chunks(msg.split('\n')):
-            S.tg_post(tok, cid, 'sendMessage', data={'chat_id': cid, 'text': ch, 'parse_mode': 'HTML'})
+        import text_card as TC
+        TC.send_card(tok, cid, msg, 'بازبینی سیگنال‌های رشد', post=S.tg_post)
     return 0
 
 

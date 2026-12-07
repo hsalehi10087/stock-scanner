@@ -20,7 +20,7 @@ jobs:
           python-version: "3.11"
 
       - name: Install dependencies
-        run: pip install requests pytz
+        run: pip install requests pytz matplotlib arabic-reshaper python-bidi
 
       - name: Run Iran Bottom-10 YTD Agent
         env:

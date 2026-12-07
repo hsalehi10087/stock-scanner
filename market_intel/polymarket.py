@@ -303,9 +303,8 @@ def main():
     tok = os.getenv('TELEGRAM_BOT_TOKEN', '')
     ok = True
     for cid in [c.strip() for c in os.getenv('TELEGRAM_CHAT_ID', '').split(',') if c.strip() and c.strip() != 'none']:
-        for ch in S.chunks(text.split('\n'), limit=3900):
-            ok &= S.tg_post(tok, cid, 'sendMessage', data={'chat_id': cid, 'text': ch, 'parse_mode': 'HTML',
-                                                           'disable_web_page_preview': 'true'})
+        import text_card as TC
+        ok &= TC.send_card(tok, cid, text, 'پیش‌بینی Polymarket', post=S.tg_post)
     return 0 if ok else 2
 
 

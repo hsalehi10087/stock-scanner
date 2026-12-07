@@ -162,18 +162,11 @@ def send(text_chunks, token, chat_ids):
     if os.getenv('DIGEST_DIR'):                       # گزارش میان‌صبح: به‌جای ارسال، برای ادغام ذخیره می‌شود
         sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'market_summary'))
         import summary as S
-        for cid in chat_ids:
-            for ch in text_chunks:
-                ok &= S.tg_post(token, cid, 'sendMessage', data={'chat_id': cid, 'text': ch, 'parse_mode': 'HTML'})
-        return ok
-    for cid in chat_ids:
-        for ch in text_chunks:
-            r = requests.post(f'https://api.telegram.org/bot{token}/sendMessage',
-                              data={'chat_id': cid, 'text': ch, 'parse_mode': 'HTML'}, timeout=20)
-            if r.status_code != 200 or '"ok":true' not in r.text:
-                print(f'❌ ارسال به {cid} ناموفق: {r.status_code} {r.text[:200]}', file=sys.stderr)
-                ok = False
-    return ok
+        import text_card as TC
+        return TC.send_cards(token, chat_ids, '\n'.join(text_chunks), 'سرمایه‌گذاران بزرگ', post=S.tg_post)
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'market_summary'))
+    import text_card as TC
+    return TC.send_cards(token, chat_ids, '\n'.join(text_chunks), 'سرمایه‌گذاران بزرگ')
 
 
 def main():

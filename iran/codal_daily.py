@@ -199,10 +199,10 @@ def send_telegram(text):
         return False
     ok = True
     for cid in [c.strip() for c in chat.split(',') if c.strip()]:
-        r = requests.post(f'https://api.telegram.org/bot{token}/sendMessage',
-                          data={'chat_id': cid, 'text': text}, timeout=30)
-        ok &= r.ok
-        print('telegram', cid, r.status_code)
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'market_summary'))
+        import text_card as TC
+        ok &= TC.send_card(token, cid, text, 'کدال: صورت‌های مالی تازه')
+        print('telegram card', cid)
     return ok
 
 

@@ -34,7 +34,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install packages
-        run: pip install -q yfinance pandas numpy requests matplotlib deep-translator openpyxl xlrd
+        run: pip install -q yfinance pandas numpy requests matplotlib deep-translator openpyxl xlrd arabic-reshaper python-bidi
       - name: Run CAN SLIM
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}

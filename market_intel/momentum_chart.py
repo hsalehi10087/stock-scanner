@@ -217,7 +217,9 @@ def main():
                    f'({now[leader]:+.1f}٪) از <b>{ASSETS[prev][1]}</b> ({now.get(prev, float("nan")):+.1f}٪) بالاتر رفت.\n'
                    f'یعنی در ۳ ماه گذشته الان {ASSETS[leader][1]} جلوتر از بقیه است.\n\n'
                    f'<i>این هشدار تغییر رتبه است، نه توصیه‌ی خرید. قبل از تصمیم، ریسک و نظر تحلیلگران را هم ببین.</i>')
-            ok &= send(token, c, 'sendMessage', data={'chat_id': c, 'text': msg, 'parse_mode': 'HTML'})
+            sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'market_summary'))
+            import text_card as TC
+            ok &= TC.send_card(token, c, msg, 'هشدار: رتبه‌ی اول عوض شد')
     return 0 if ok else 2
 
 

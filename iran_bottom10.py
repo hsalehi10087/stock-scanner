@@ -298,20 +298,13 @@ def send_telegram(message: str) -> bool:
     if not TELEGRAM_BOT_TOKEN or not TELEGRAM_CHAT_ID:
         print("ERROR: TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID not set.")
         return False
-    url     = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
-    payload = {
-        "chat_id":                  TELEGRAM_CHAT_ID,
-        "text":                     message,
-        "parse_mode":               "Markdown",
-        "disable_web_page_preview": True,
-    }
     try:
-        r = requests.post(url, json=payload, timeout=15)
-        r.raise_for_status()
-        if r.json().get("ok"):
-            print("✅ Telegram message sent.")
+        import sys, os
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'market_summary'))
+        import text_card as TC
+        if TC.send_card(TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, message, '۱۰ سهم ضعیف بورس ایران'):
+            print("✅ Telegram image card sent.")
             return True
-        print(f"❌ Telegram error: {r.json()}")
         return False
     except Exception as e:
         print(f"❌ Telegram send failed: {e}")
