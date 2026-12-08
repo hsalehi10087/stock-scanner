@@ -1,5 +1,5 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "split": "2021-05-18",
  "rules": {
   "follow_flow": {
@@ -13,7 +13,7 @@
    "test": {
     "cagr": -1.5,
     "max_dd": -10.7,
-    "sharpe": -0.4,
+    "sharpe": -0.41,
     "weeks": 289,
     "hit": 45.7
    },
@@ -82,7 +82,7 @@
    "test": {
     "cagr": -0.7,
     "max_dd": -7.0,
-    "sharpe": -0.17,
+    "sharpe": -0.18,
     "weeks": 289,
     "hit": 47.4
    },
