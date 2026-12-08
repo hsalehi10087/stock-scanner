@@ -171,6 +171,23 @@
 "profit": false
 }
 },
+"AGXI": {
+"count": 1,
+"events": [
+"2026-12-04"
+],
+"first_date": "2026-12-04",
+"first_price": 21.2,
+"last_date": "2026-12-04",
+"qs": 0,
+"qs_flags": {
+"analysts": null,
+"cash": false,
+"growth": false,
+"momentum": false,
+"profit": false
+}
+},
 "AI": {
 "count": 1,
 "events": [
@@ -1727,6 +1744,23 @@
 "first_price": 104.94,
 "last_date": "2026-11-19"
 },
+"NTH": {
+"count": 1,
+"events": [
+"2026-12-04"
+],
+"first_date": "2026-12-04",
+"first_price": 6.73,
+"last_date": "2026-12-04",
+"qs": 0,
+"qs_flags": {
+"analysts": null,
+"cash": false,
+"growth": null,
+"momentum": null,
+"profit": null
+}
+},
 "NTNX": {
 "count": 1,
 "events": [
@@ -2220,13 +2254,14 @@
 }
 },
 "SLQT": {
-"count": 1,
+"count": 2,
 "events": [
-"2026-11-19"
+"2026-11-19",
+"2026-12-04"
 ],
 "first_date": "2026-11-19",
 "first_price": 5.35,
-"last_date": "2026-11-19"
+"last_date": "2026-12-04"
 },
 "SLS": {
 "count": 1,
@@ -2287,6 +2322,23 @@
 "growth": false,
 "momentum": false,
 "profit": true
+}
+},
+"SWMR": {
+"count": 1,
+"events": [
+"2026-12-04"
+],
+"first_date": "2026-12-04",
+"first_price": 7.37,
+"last_date": "2026-12-04",
+"qs": 0,
+"qs_flags": {
+"analysts": null,
+"cash": false,
+"growth": false,
+"momentum": null,
+"profit": false
 }
 },
 "TCX": {

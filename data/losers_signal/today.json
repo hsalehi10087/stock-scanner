@@ -4,6 +4,18 @@
   "us": {
    "signals": [
     {
+     "ticker": "AGXI",
+     "name": "Ace Green Holdings, Inc. - Common stock",
+     "price": 21.2,
+     "chg": -41.32
+    },
+    {
+     "ticker": "NTH",
+     "name": "Nth Cycle Holdings, Inc. Common Stock",
+     "price": 6.73,
+     "chg": -35.9
+    },
+    {
      "ticker": "FRHC",
      "name": "Freedom Holding Corp. - Common Stock",
      "price": 131.01,
@@ -52,22 +64,10 @@
      "chg": -13.96
     },
     {
-     "ticker": "HQ",
-     "name": "Horizon Quantum Holdings Ltd. - Class A Ordinary Shares",
-     "price": 10.32,
-     "chg": -13.71
-    },
-    {
      "ticker": "SHAZ",
      "name": "SharonAI Holdings, Inc. - Class A Common Stock",
      "price": 23.07,
      "chg": -13.6
-    },
-    {
-     "ticker": "FGC",
-     "name": "FG Communities Holdings Inc. - Common Stock",
-     "price": 5.1,
-     "chg": -13.27
     },
     {
      "ticker": "SATS",
@@ -86,6 +86,12 @@
      "name": "Better Home & Finance Holding Company - Class A Common Stock",
      "price": 10.71,
      "chg": -12.93
+    },
+    {
+     "ticker": "SLQT",
+     "name": "SelectQuote, Inc. Common Stock",
+     "price": 7.39,
+     "chg": -12.85
     },
     {
      "ticker": "MARA",
@@ -130,12 +136,6 @@
      "chg": -11.81
     },
     {
-     "ticker": "BDJ",
-     "name": "Blackrock Enhanced Equity Dividend Trust",
-     "price": 8.58,
-     "chg": -11.73
-    },
-    {
      "ticker": "ACCV",
      "name": "Accelevation Holdings Corp. - Class A ordinary shares",
      "price": 11.29,
@@ -146,6 +146,12 @@
      "name": "Nebius Group N.V. - Class A Ordinary Shares",
      "price": 101.65,
      "chg": -11.49
+    },
+    {
+     "ticker": "SWMR",
+     "name": "Swarmer, Inc - common stock",
+     "price": 7.37,
+     "chg": -11.42
     }
    ]
   }

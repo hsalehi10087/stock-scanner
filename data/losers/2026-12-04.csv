@@ -1,51 +1,48 @@
-ticker,name,price,chg,volume,date,qs,qs_label,qs_known,qs_flags
-RACC,Research Alliance Corporation III - Class A Ordinary Shares,10.3100004196167,-35.56249737739563,2158100.0,2026-12-04,,,,
-FRHC,Freedom Holding Corp. - Common Stock,131.00999450683594,-25.40143597008089,1428100.0,2026-12-04,2.0,⭐۲/۵,5.0,"{'growth': True, 'cash': True, 'profit': False, 'momentum': False, 'analysts': False}"
-CBRS,Cerebras Systems Inc. - Class A Common Stock,105.36000061035156,-17.706786210335544,14704900.0,2026-12-04,2.0,⭐۲/۵ (۱ نامعلوم),4.0,"{'growth': True, 'cash': False, 'profit': False, 'momentum': None, 'analysts': True}"
-UMAC,"Unusual Machines, Inc. Common Stock",11.569999694824219,-16.52236665640744,3840700.0,2026-12-04,2.0,⭐۲/۵ ⚠️رقیق‌شدن,5.0,"{'growth': True, 'cash': False, 'profit': False, 'momentum': False, 'analysts': True}"
-BOT,"RoboStrategy, Inc. - Common Stock",19.56999969482422,-14.838990058048807,416700.0,2026-12-04,0.0,⭐۰/۵ (۴ نامعلوم) ⚠️رقیق‌شدن,1.0,"{'growth': None, 'cash': False, 'profit': None, 'momentum': None, 'analysts': None}"
-ALMU,"Aeluma, Inc. - Common Stock",5.559999942779541,-14.723927008517467,367800.0,2026-12-04,0.0,⭐۰/۵ ⚠️رقیق‌شدن,5.0,"{'growth': False, 'cash': False, 'profit': False, 'momentum': False, 'analysts': False}"
-WULF,TeraWulf Inc. - Common Stock,11.029999732971191,-14.496123572538021,64196600.0,2026-12-04,1.0,⭐۱/۵ ⚠️رقیق‌شدن,5.0,"{'growth': True, 'cash': False, 'profit': False, 'momentum': False, 'analysts': False}"
-METC,"Ramaco Resources, Inc. - Class A Common Stock",6.380000114440918,-14.131894187842652,2696900.0,2026-12-04,2.0,⭐۲/۵ ⚠️رقیق‌شدن,5.0,"{'growth': True, 'cash': True, 'profit': False, 'momentum': False, 'analysts': False}"
-NNE,Nano Nuclear Energy Inc. - common stock,8.569999694824219,-13.955826686737238,2631700.0,2026-12-04,1.0,⭐۱/۵ ⚠️رقیق‌شدن,5.0,"{'growth': False, 'cash': False, 'profit': False, 'momentum': False, 'analysts': True}"
-HQ,Horizon Quantum Holdings Ltd. - Class A Ordinary Shares,10.319999694824219,-13.71237740879513,127700.0,2026-12-04,1.0,⭐۱/۵ (۲ نامعلوم),3.0,"{'growth': False, 'cash': False, 'profit': None, 'momentum': None, 'analysts': True}"
-SHAZ,"SharonAI Holdings, Inc. - Class A Common Stock",23.06999969482422,-13.595509229924085,3267600.0,2026-12-04,2.0,⭐۲/۵ (۱ نامعلوم),4.0,"{'growth': True, 'cash': False, 'profit': False, 'momentum': None, 'analysts': True}"
-FGC,FG Communities Holdings Inc. - Common Stock,5.099999904632568,-13.26530943243891,138200.0,2026-12-04,1.0,⭐۱/۵ ⚠️رقیق‌شدن,5.0,"{'growth': False, 'cash': False, 'profit': False, 'momentum': False, 'analysts': True}"
-SATS,"Strive, Inc. - 15.00% Series A Perpetual SATS Preferred Stock",72.48999786376953,-13.144022694752277,504300.0,2026-12-04,1.0,⭐۱/۵ (۲ نامعلوم) ⚠️رقیق‌شدن,3.0,"{'growth': True, 'cash': False, 'profit': False, 'momentum': None, 'analysts': None}"
-OKLO,Oklo Inc. Class A common stock,19.760000228881836,-13.028165378212886,9172900.0,2026-12-04,1.0,⭐۱/۵ ⚠️رقیق‌شدن,5.0,"{'growth': False, 'cash': False, 'profit': False, 'momentum': False, 'analysts': True}"
-BETR,Better Home & Finance Holding Company - Class A Common Stock,10.710000038146973,-12.926830308389581,331500.0,2026-12-04,0.0,⭐۰/۵ ⚠️رقیق‌شدن,5.0,"{'growth': False, 'cash': False, 'profit': False, 'momentum': False, 'analysts': False}"
-MARA,"MARA Holdings, Inc. - Common Stock",5.079999923706055,-12.714780517679635,32929000.0,2026-12-04,0.0,⭐۰/۵ ⚠️رقیق‌شدن,5.0,"{'growth': False, 'cash': False, 'profit': False, 'momentum': False, 'analysts': False}"
-CRWV,"CoreWeave, Inc. - Class A Common Stock",47.939998626708984,-12.229953196275678,53440200.0,2026-12-04,3.0,⭐۳/۵ ⚠️رقیق‌شدن,5.0,"{'growth': True, 'cash': True, 'profit': False, 'momentum': False, 'analysts': True}"
-SECZ,Securitize Corp. Common Stock,5.690000057220459,-12.055637685702102,2318900.0,2026-12-04,1.0,⭐۱/۵ (۱ نامعلوم),4.0,"{'growth': True, 'cash': False, 'profit': False, 'momentum': None, 'analysts': False}"
-GLXY,Galaxy Digital Inc. - Class A common stock,10.359999656677246,-12.05433029272054,12188300.0,2026-12-04,1.0,⭐۱/۵ ⚠️رقیق‌شدن,5.0,"{'growth': False, 'cash': False, 'profit': False, 'momentum': False, 'analysts': True}"
-CII,"BlackRock Enhanced Large Cap Core Fund, Inc. Common Stock",20.350000381469727,-11.904761708168564,164200.0,2026-12-04,1.0,⭐۱/۵ (۱ نامعلوم),4.0,"{'growth': False, 'cash': False, 'profit': True, 'momentum': False, 'analysts': None}"
-AEVA,"Aeva Technologies, Inc. - Common Stock",10.819999694824219,-11.817446689840871,1439900.0,2026-12-04,1.0,⭐۱/۵ ⚠️رقیق‌شدن,5.0,"{'growth': True, 'cash': False, 'profit': False, 'momentum': False, 'analysts': False}"
-ASST,"Strive, Inc. - Class A Common Stock",10.345000267028809,-11.807325910120781,21928000.0,2026-12-04,2.0,⭐۲/۵ ⚠️رقیق‌شدن,5.0,"{'growth': True, 'cash': False, 'profit': False, 'momentum': False, 'analysts': True}"
-BDJ,Blackrock Enhanced Equity Dividend Trust,8.579999923706055,-11.728398271651763,1194200.0,2026-12-04,1.0,⭐۱/۵ (۱ نامعلوم),4.0,"{'growth': False, 'cash': False, 'profit': True, 'momentum': False, 'analysts': None}"
-ACCV,Accelevation Holdings Corp. - Class A ordinary shares,11.289999961853027,-11.520378061604664,894700.0,2026-12-04,1.0,⭐۱/۵ (۱ نامعلوم),4.0,"{'growth': True, 'cash': False, 'profit': False, 'momentum': None, 'analysts': False}"
-NBIS,Nebius Group N.V. - Class A Ordinary Shares,101.6500015258789,-11.493249563443841,28159300.0,2026-12-04,3.0,⭐۳/۵ ⚠️رقیق‌شدن,5.0,"{'growth': True, 'cash': True, 'profit': False, 'momentum': False, 'analysts': True}"
-SWMR,"Swarmer, Inc - common stock",7.369999885559082,-11.41826735710244,551500.0,2026-12-04,,,,
-AXTI,AXT Inc - Common Stock,36.70000076293945,-11.288369082712357,9326100.0,2026-12-04,,,,
-RGTI,"Rigetti Computing, Inc.  - Common stock",10.675000190734863,-11.263504341755027,44864200.0,2026-12-04,,,,
-ELVR,Elevra Lithium Limited - American Depository Shares,20.700000762939453,-11.196905889321574,141900.0,2026-12-04,,,,
-IREN,IREN Limited - Ordinary Shares,14.479999542236328,-11.165642822155297,76819600.0,2026-12-04,,,,
-IPX,IperionX Limited - American Depositary Share,12.829999923706055,-10.96460749782594,282400.0,2026-12-04,,,,
-TTMI,"TTM Technologies, Inc. - Common Stock",65.43000030517578,-10.95536565595191,3102800.0,2026-12-04,,,,
-CLS,"Celestica, Inc. Common Stock",205.10000610351562,-10.899689852636918,2939100.0,2026-12-04,,,,
-AIP,"Arteris, Inc.  - Common Stock",18.010000228881836,-10.841586392786517,483900.0,2026-12-04,,,,
-QBTS,D-Wave Quantum Inc. - Common Stock,9.510000228881836,-10.620301484765093,36479400.0,2026-12-04,,,,
-MEI,"Methode Electronics, Inc. Common Stock",10.140000343322754,-10.582008757656725,536300.0,2026-12-04,,,,
-DNA,"Ginkgo Bioworks Holdings, Inc. Class A Common Stock",7.269999980926514,-10.578107274400017,1215800.0,2026-12-04,,,,
-IONQ,"IonQ, Inc. Common Stock",30.989999771118164,-10.536950585573656,73460700.0,2026-12-04,,,,
-AUC,ATIF Holdings Limited - Ordinary Shares,6.900000095367432,-10.505835781736483,116300.0,2026-12-04,,,,
-LE,"Lands' End, Inc. - Common Stock",6.409999847412109,-10.474860558426935,964400.0,2026-12-04,,,,
-FN,Fabrinet Ordinary Shares,323.1300048828125,-10.467983263403035,738400.0,2026-12-04,,,,
-BLSM,"BlossomHill Therapeutics, Inc. - Common Stock",14.380000114440918,-10.404979451734098,115700.0,2026-12-04,,,,
-APLD,Applied Digital Corporation - Common Stock,14.489999771118164,-10.389612227885813,26295800.0,2026-12-04,,,,
-WYFI,"WhiteFiber, Inc. - Ordinary Shares",10.029999732971191,-10.366397595274757,2129900.0,2026-12-04,,,,
-VICR,Vicor Corporation - Common Stock,140.75,-10.344611073901266,780800.0,2026-12-04,,,,
-AAOI,"Applied Optoelectronics, Inc. - Common Stock",39.25,-10.244682344232247,10915900.0,2026-12-04,,,,
-ARM,Arm Holdings plc - American Depositary Shares,161.38999938964844,-10.154208649642648,8618600.0,2026-12-04,,,,
-HOVNP,Hovnanian Enterprises Inc - Depositary Share representing 1/1000th of 7.625% Series A Preferred Stock,6.400000095367432,-10.112356766352871,164100.0,2026-12-04,,,,
-AEHR,Aehr Test Systems - Common Stock,51.43000030517578,-10.05596356997488,1699200.0,2026-12-04,,,,
-WHR,Whirlpool Corporation Common Stock,24.3700008392334,-10.040602798205045,6626200.0,2026-12-04,,,,
+ticker,name,price,chg,volume,date,qs,qs_known,qs_label,qs_flags
+AGXI,"Ace Green Holdings, Inc. - Common stock",21.200000762939453,-41.32299989980217,104404.0,2026-12-04,0.0,4.0,⭐۰/۵ (۱ نامعلوم),"{'growth': False, 'cash': False, 'profit': False, 'momentum': False, 'analysts': None}"
+NTH,"Nth Cycle Holdings, Inc. Common Stock",6.730000019073486,-35.90476172310966,254023.0,2026-12-07,0.0,1.0,⭐۰/۵ (۴ نامعلوم),"{'growth': None, 'cash': False, 'profit': None, 'momentum': None, 'analysts': None}"
+FRHC,Freedom Holding Corp. - Common Stock,131.00999450683594,-25.40143597008089,519772.0,2026-12-04,2.0,5.0,⭐۲/۵,"{'growth': True, 'cash': True, 'profit': False, 'momentum': False, 'analysts': False}"
+CBRS,Cerebras Systems Inc. - Class A Common Stock,105.36000061035156,-17.706786210335544,8104339.0,2026-12-04,2.0,4.0,⭐۲/۵ (۱ نامعلوم),"{'growth': True, 'cash': False, 'profit': False, 'momentum': None, 'analysts': True}"
+UMAC,"Unusual Machines, Inc. Common Stock",11.569999694824219,-16.52236665640744,2950721.0,2026-12-04,2.0,5.0,⭐۲/۵ ⚠️رقیق‌شدن,"{'growth': True, 'cash': False, 'profit': False, 'momentum': False, 'analysts': True}"
+BOT,"RoboStrategy, Inc. - Common Stock",19.56999969482422,-14.838990058048807,175483.0,2026-12-04,0.0,1.0,⭐۰/۵ (۴ نامعلوم) ⚠️رقیق‌شدن,"{'growth': None, 'cash': False, 'profit': None, 'momentum': None, 'analysts': None}"
+ALMU,"Aeluma, Inc. - Common Stock",5.559999942779541,-14.723927008517467,368333.0,2026-12-04,0.0,5.0,⭐۰/۵ ⚠️رقیق‌شدن,"{'growth': False, 'cash': False, 'profit': False, 'momentum': False, 'analysts': False}"
+WULF,TeraWulf Inc. - Common Stock,11.029999732971191,-14.496123572538021,44716208.0,2026-12-04,1.0,5.0,⭐۱/۵ ⚠️رقیق‌شدن,"{'growth': True, 'cash': False, 'profit': False, 'momentum': False, 'analysts': False}"
+METC,"Ramaco Resources, Inc. - Class A Common Stock",6.380000114440918,-14.131894187842652,2121196.0,2026-12-04,2.0,5.0,⭐۲/۵ ⚠️رقیق‌شدن,"{'growth': True, 'cash': True, 'profit': False, 'momentum': False, 'analysts': False}"
+NNE,Nano Nuclear Energy Inc. - common stock,8.569999694824219,-13.955826686737238,2991167.0,2026-12-04,1.0,5.0,⭐۱/۵ ⚠️رقیق‌شدن,"{'growth': False, 'cash': False, 'profit': False, 'momentum': False, 'analysts': True}"
+SHAZ,"SharonAI Holdings, Inc. - Class A Common Stock",23.06999969482422,-13.595509229924085,1792998.0,2026-12-04,2.0,4.0,⭐۲/۵ (۱ نامعلوم),"{'growth': True, 'cash': False, 'profit': False, 'momentum': None, 'analysts': True}"
+SATS,"Strive, Inc. - 15.00% Series A Perpetual SATS Preferred Stock",72.48999786376953,-13.144022694752277,437014.0,2026-12-04,1.0,3.0,⭐۱/۵ (۲ نامعلوم) ⚠️رقیق‌شدن,"{'growth': True, 'cash': False, 'profit': False, 'momentum': None, 'analysts': None}"
+OKLO,Oklo Inc. Class A common stock,19.760000228881836,-13.028165378212886,9457312.0,2026-12-04,1.0,5.0,⭐۱/۵ ⚠️رقیق‌شدن,"{'growth': False, 'cash': False, 'profit': False, 'momentum': False, 'analysts': True}"
+BETR,Better Home & Finance Holding Company - Class A Common Stock,10.710000038146973,-12.926830308389581,388097.0,2026-12-04,0.0,5.0,⭐۰/۵ ⚠️رقیق‌شدن,"{'growth': False, 'cash': False, 'profit': False, 'momentum': False, 'analysts': False}"
+SLQT,"SelectQuote, Inc. Common Stock",7.389999866485596,-12.853770455078116,164562.0,2026-12-04,1.0,4.0,⭐۱/۵ (۱ نامعلوم),"{'growth': False, 'cash': False, 'profit': True, 'momentum': False, 'analysts': None}"
+MARA,"MARA Holdings, Inc. - Common Stock",5.079999923706055,-12.714780517679635,43745135.0,2026-12-04,0.0,5.0,⭐۰/۵ ⚠️رقیق‌شدن,"{'growth': False, 'cash': False, 'profit': False, 'momentum': False, 'analysts': False}"
+CRWV,"CoreWeave, Inc. - Class A Common Stock",47.939998626708984,-12.229953196275678,58548061.0,2026-12-04,3.0,5.0,⭐۳/۵ ⚠️رقیق‌شدن,"{'growth': True, 'cash': True, 'profit': False, 'momentum': False, 'analysts': True}"
+SECZ,Securitize Corp. Common Stock,5.690000057220459,-12.055637685702102,2169574.0,2026-12-04,1.0,4.0,⭐۱/۵ (۱ نامعلوم),"{'growth': True, 'cash': False, 'profit': False, 'momentum': None, 'analysts': False}"
+GLXY,Galaxy Digital Inc. - Class A common stock,10.359999656677246,-12.05433029272054,7869893.0,2026-12-04,1.0,5.0,⭐۱/۵ ⚠️رقیق‌شدن,"{'growth': False, 'cash': False, 'profit': False, 'momentum': False, 'analysts': True}"
+CII,"BlackRock Enhanced Large Cap Core Fund, Inc. Common Stock",20.350000381469727,-11.904761708168564,161126.0,2026-12-04,1.0,4.0,⭐۱/۵ (۱ نامعلوم),"{'growth': False, 'cash': False, 'profit': True, 'momentum': False, 'analysts': None}"
+AEVA,"Aeva Technologies, Inc. - Common Stock",10.819999694824219,-11.817446689840871,1385079.0,2026-12-04,1.0,5.0,⭐۱/۵ ⚠️رقیق‌شدن,"{'growth': True, 'cash': False, 'profit': False, 'momentum': False, 'analysts': False}"
+ASST,"Strive, Inc. - Class A Common Stock",10.345000267028809,-11.807325910120781,12372524.0,2026-12-04,2.0,5.0,⭐۲/۵ ⚠️رقیق‌شدن,"{'growth': True, 'cash': False, 'profit': False, 'momentum': False, 'analysts': True}"
+ACCV,Accelevation Holdings Corp. - Class A ordinary shares,11.289999961853027,-11.520378061604664,813051.0,2026-12-04,1.0,4.0,⭐۱/۵ (۱ نامعلوم),"{'growth': True, 'cash': False, 'profit': False, 'momentum': None, 'analysts': False}"
+NBIS,Nebius Group N.V. - Class A Ordinary Shares,101.6500015258789,-11.493249563443841,20698698.0,2026-12-04,3.0,5.0,⭐۳/۵ ⚠️رقیق‌شدن,"{'growth': True, 'cash': True, 'profit': False, 'momentum': False, 'analysts': True}"
+SWMR,"Swarmer, Inc - common stock",7.369999885559082,-11.41826735710244,920158.0,2026-12-04,0.0,3.0,⭐۰/۵ (۲ نامعلوم),"{'growth': False, 'cash': False, 'profit': False, 'momentum': None, 'analysts': None}"
+AXTI,AXT Inc - Common Stock,36.70000076293945,-11.288369082712357,6698193.0,2026-12-04,,,,
+RGTI,"Rigetti Computing, Inc.  - Common stock",10.675000190734863,-11.263504341755027,25981694.0,2026-12-04,,,,
+IREN,IREN Limited - Ordinary Shares,14.479999542236328,-11.165642822155297,57407727.0,2026-12-04,,,,
+IPX,IperionX Limited - American Depositary Share,12.829999923706055,-10.96460749782594,256184.0,2026-12-04,,,,
+TTMI,"TTM Technologies, Inc. - Common Stock",65.43000030517578,-10.95536565595191,2854927.0,2026-12-04,,,,
+CLS,"Celestica, Inc. Common Stock",205.10000610351562,-10.899689852636918,3946699.0,2026-12-04,,,,
+AIP,"Arteris, Inc.  - Common Stock",18.010000228881836,-10.841586392786517,482413.0,2026-12-04,,,,
+QBTS,D-Wave Quantum Inc. - Common Stock,9.510000228881836,-10.620301484765093,27571994.0,2026-12-04,,,,
+MEI,"Methode Electronics, Inc. Common Stock",10.140000343322754,-10.582008757656725,721613.0,2026-12-04,,,,
+DNA,"Ginkgo Bioworks Holdings, Inc. Class A Common Stock",7.269999980926514,-10.578107274400017,1694079.0,2026-12-04,,,,
+IONQ,"IonQ, Inc. Common Stock",30.989999771118164,-10.536950585573656,47302799.0,2026-12-04,,,,
+AUC,ATIF Holdings Limited - Ordinary Shares,6.900000095367432,-10.505835781736483,163758.0,2026-12-04,,,,
+LE,"Lands' End, Inc. - Common Stock",6.409999847412109,-10.474860558426935,592342.0,2026-12-04,,,,
+FN,Fabrinet Ordinary Shares,323.1300048828125,-10.467983263403035,1251586.0,2026-12-04,,,,
+BLSM,"BlossomHill Therapeutics, Inc. - Common Stock",14.380000114440918,-10.404979451734098,1148726.0,2026-12-04,,,,
+APLD,Applied Digital Corporation - Common Stock,14.489999771118164,-10.389612227885813,31207014.0,2026-12-04,,,,
+WYFI,"WhiteFiber, Inc. - Ordinary Shares",10.029999732971191,-10.366397595274757,1377203.0,2026-12-04,,,,
+VICR,Vicor Corporation - Common Stock,140.75,-10.344611073901266,580798.0,2026-12-04,,,,
+AAOI,"Applied Optoelectronics, Inc. - Common Stock",39.25,-10.244682344232247,8041741.0,2026-12-04,,,,
+ARM,Arm Holdings plc - American Depositary Shares,161.38999938964844,-10.154208649642648,4896988.0,2026-12-04,,,,
+AEHR,Aehr Test Systems - Common Stock,51.43000030517578,-10.05596356997488,1588662.0,2026-12-04,,,,
+WHR,Whirlpool Corporation Common Stock,24.3700008392334,-10.040602798205045,5230265.0,2026-12-04,,,,
