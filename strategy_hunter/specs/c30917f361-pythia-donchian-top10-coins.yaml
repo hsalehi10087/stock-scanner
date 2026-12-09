@@ -1,0 +1,10 @@
+id: c30917f361-pythia-donchian-top10-coins
+name: Pythia Donchian breakout top-10 coins
+name_fa: شکست کانال دانچیان روی ۱۰ رمزارز پرحجم (Pythia)
+source: github/algorithmic-trading
+source_url: https://github.com/SenseiIssei/Pythia
+claim: "«بهترین سبد، شکست کانال دانچیان روی ده رمزارز پرحجم است: شارپ ۱٫۱۷ از ۲۰۲۴ تا حالا، در برابر ۰٫۷۴ برای نگه‌داشتن BTC. هنوز از آزمون کاهش شارپ (deflation) رد نمی‌شود.» — خود ریپو می‌گوید «هیچ استراتژی در اینجا سودده شناخته نشده است»."
+claimed_return: "Sharpe 1.17 since 2024 (vs 0.74 BTC buy-and-hold)"
+added: 2026-12-09
+status: not_testable
+reason_not_testable: "اطلاعات ناکافی: README طول کانال دانچیان، قانون خروج، نحوه‌ی انتخاب ۱۰ رمزارز و وزن‌دهی را نگفته است"
