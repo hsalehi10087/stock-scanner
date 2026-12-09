@@ -730,6 +730,23 @@
 "profit": false
 }
 },
+"IOT": {
+"count": 1,
+"events": [
+"CY2026Q3"
+],
+"first_date": "2026-12-09",
+"first_price": 42.15,
+"last_date": "2026-12-09",
+"qs": 4,
+"qs_flags": {
+"analysts": true,
+"cash": true,
+"growth": true,
+"momentum": false,
+"profit": true
+}
+},
 "IR": {
 "count": 1,
 "events": [
