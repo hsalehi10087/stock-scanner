@@ -1,0 +1,12 @@
+id: 38dba28a40-qqe-ssl-wae-btc-4h
+name: QQE MOD + SSL Hybrid + WAE BTC 4H
+name_fa: ترکیب QQE MOD و SSL Hybrid و WAE روی بیت‌کوین
+source: dev.to/trading
+source_url: https://dev.to/moonthetrain/tradingview-qqe-mod-ssl-hybrid-wae-strategy-backtest-25f
+claim: "«روی BTC در ۱ ساعته ضریب سود ۰٫۹۸ با ۵۸٪ برد؛ در ۴ ساعته ضریب سود ۱٫۴۲، ۶۷٪ برد، سرمایه ×۵٫۸۳ و بیشترین افت ۲۱٪ (۲۰۱۷ تا ۲۰۲۶)؛ روزانه ضریب سود ۱٫۳۵ و ×۱٫۳۰. لبه‌ی ۴ ساعته روی ۸ کوین دیگر به میانه‌ی ۱٫۰۱ رسید»"
+claimed_return: "PF 1.42, x5.83 on BTC 4H (PF 0.98 on 1H)"
+added: 2026-12-10
+status: not_testable
+asset_class: crypto
+symbols: [BTC-USD]
+reason_not_testable: "اندیکاتورهای QQE MOD، خط پایه‌ی SSL Hybrid (HMA) و Waddah Attar Explosion در موتور آزمون نیستند؛ لبه‌ی اصلی هم در تایم‌فریم ۴ ساعته است"
