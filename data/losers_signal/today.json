@@ -1,73 +1,55 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "markets": {
   "us": {
    "signals": [
     {
-     "ticker": "BKV",
-     "name": "BKV Corporation Common Stock",
-     "price": 11.44,
-     "chg": -35.77
+     "ticker": "TANH",
+     "name": "Tantech Holdings Ltd. - Class A Common Shares",
+     "price": 17.5,
+     "chg": -43.91
     },
     {
-     "ticker": "AUC",
-     "name": "ATIF Holdings Limited - Ordinary Shares",
-     "price": 5.17,
-     "chg": -25.07
+     "ticker": "COGT",
+     "name": "Cogent Biosciences, Inc. - Common Stock",
+     "price": 26.2,
+     "chg": -31.89
     },
     {
-     "ticker": "CHPT",
-     "name": "ChargePoint Holdings, Inc. Common Stock",
-     "price": 7.46,
-     "chg": -20.64
+     "ticker": "ELRY",
+     "name": "Elroy Air, Inc. - Common Stock",
+     "price": 5.13,
+     "chg": -26.19
     },
     {
-     "ticker": "BLSM",
-     "name": "BlossomHill Therapeutics, Inc. - Common Stock",
-     "price": 11.49,
-     "chg": -20.1
+     "ticker": "MBX",
+     "name": "MBX Biosciences, Inc. - Common Stock",
+     "price": 48.99,
+     "chg": -15.64
     },
     {
-     "ticker": "BHF",
-     "name": "Brighthouse Financial, Inc. - Common Stock",
-     "price": 35.76,
-     "chg": -18.32
+     "ticker": "KRSA",
+     "name": "Korsana Biosciences, Inc. - Ordinary Shares",
+     "price": 37.22,
+     "chg": -14.87
     },
     {
-     "ticker": "IMUX",
-     "name": "Immunic, Inc.  - Common Stock",
-     "price": 7.7,
-     "chg": -15.48
+     "ticker": "ARVN",
+     "name": "Arvinas, Inc. - Common Stock",
+     "price": 7.15,
+     "chg": -14.37
+    },
+    {
+     "ticker": "AVZO",
+     "name": "Avenzo Therapeutics, Inc. - Common Stock",
+     "price": 6.51,
+     "chg": -13.77
     },
     {
      "ticker": "RNAC",
      "name": "Cartesian Therapeutics, Inc. - Common Stock",
-     "price": 6.18,
-     "chg": -15.11
-    },
-    {
-     "ticker": "ETON",
-     "name": "Eton Pharmaceuticals, Inc. - Common Stock",
-     "price": 61.54,
-     "chg": -14.72
-    },
-    {
-     "ticker": "SCTX",
-     "name": "Scribe Therapeutics Inc. - Common Stock",
-     "price": 13.74,
-     "chg": -14.55
-    },
-    {
-     "ticker": "ETRA",
-     "name": "Electra Therapeutics, Inc. - Common stock",
-     "price": 8.72,
-     "chg": -13.75
-    },
-    {
-     "ticker": "EIKN",
-     "name": "Eikon Therapeutics, Inc. - Common Stock",
-     "price": 5.04,
-     "chg": -13.55
+     "price": 5.36,
+     "chg": -13.27
     },
     {
      "ticker": "CYTK",
@@ -76,82 +58,64 @@
      "chg": -13.27
     },
     {
+     "ticker": "BNAI",
+     "name": "Brand Engagement Network Inc. - Common Stock",
+     "price": 12.34,
+     "chg": -12.67
+    },
+    {
+     "ticker": "STRO",
+     "name": "Sutro Biopharma, Inc. - Common Stock",
+     "price": 9.67,
+     "chg": -12.57
+    },
+    {
+     "ticker": "LTGO",
+     "name": "Latigo Biotherapeutics, Inc. - Common Stock",
+     "price": 12.62,
+     "chg": -11.93
+    },
+    {
      "ticker": "ARQQ",
      "name": "Arqit Quantum Inc. - Ordinary Shares",
-     "price": 20.77,
-     "chg": -13.17
+     "price": 18.42,
+     "chg": -11.31
     },
     {
-     "ticker": "XE",
-     "name": "X-Energy, Inc. - Class A Common Stock",
-     "price": 7.41,
-     "chg": -13.13
+     "ticker": "CTNM",
+     "name": "Contineum Therapeutics, Inc. - Common stock",
+     "price": 10.15,
+     "chg": -11.28
     },
     {
-     "ticker": "PBLS",
-     "name": "Parabilis Medicines, Inc. - Common Stock",
-     "price": 36.56,
-     "chg": -12.7
-    },
-    {
-     "ticker": "FTH",
-     "name": "Faeth Therapeutics, Inc.  - Common Stock",
-     "price": 8.19,
-     "chg": -12.12
-    },
-    {
-     "ticker": "MWH",
-     "name": "SOLV Energy, Inc. - Class A common stock",
-     "price": 27.89,
-     "chg": -11.6
-    },
-    {
-     "ticker": "SNDK",
-     "name": "Sandisk Corporation - Common Stock When-Issued",
-     "price": 90.83,
-     "chg": -11.35
-    },
-    {
-     "ticker": "METC",
-     "name": "Ramaco Resources, Inc. - Class A Common Stock",
-     "price": 5.66,
-     "chg": -11.29
-    },
-    {
-     "ticker": "KRUS",
-     "name": "Kura Sushi USA, Inc. - Class A Common Stock",
-     "price": 20.75,
-     "chg": -11.21
-    },
-    {
-     "ticker": "RGNX",
-     "name": "REGENXBIO Inc. - Common Stock",
-     "price": 6.99,
-     "chg": -11.18
-    },
-    {
-     "ticker": "WW",
-     "name": "WW International, Inc.  - Common Stock",
-     "price": 7.98,
-     "chg": -10.94
-    },
-    {
-     "ticker": "SWMR",
-     "name": "Swarmer, Inc - common stock",
-     "price": 6.57,
-     "chg": -10.85
-    },
-    {
-     "ticker": "VSTM",
-     "name": "Verastem, Inc. - Common Stock",
-     "price": 8.1,
+     "ticker": "SIND",
+     "name": "Sinda Ltd. Common Stock",
+     "price": 10.17,
      "chg": -10.79
     },
     {
-     "ticker": "USAR",
-     "name": "USA Rare Earth, Inc. - Common Stock",
-     "price": 6.7,
-     "chg": -10.79
+     "ticker": "SSMR",
+     "name": "Sunshine Silver Mining & Refining Company Common Stock",
+     "price": 12.99,
+     "chg": -10.41
+    },
+    {
+     "ticker": "SMMT",
+     "name": "Summit Therapeutics Inc.  - Common Stock",
+     "price": 25.54,
+     "chg": -10.35
+    },
+    {
+     "ticker": "SCTX",
+     "name": "Scribe Therapeutics Inc. - Common Stock",
+     "price": 12.33,
+     "chg": -10.26
+    },
+    {
+     "ticker": "ANRO",
+     "name": "Alto Neuroscience, Inc. Common Stock",
+     "price": 28.5,
+     "chg": -10.01
     }
    ]
   }

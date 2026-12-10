@@ -291,6 +291,23 @@
 "profit": false
 }
 },
+"ANRO": {
+"count": 1,
+"events": [
+"2026-12-08"
+],
+"first_date": "2026-12-08",
+"first_price": 28.5,
+"last_date": "2026-12-08",
+"qs": 0,
+"qs_flags": {
+"analysts": null,
+"cash": false,
+"growth": false,
+"momentum": false,
+"profit": null
+}
+},
 "AOSL": {
 "count": 2,
 "events": [
@@ -361,14 +378,15 @@
 }
 },
 "ARQQ": {
-"count": 2,
+"count": 3,
 "events": [
 "2026-11-24",
-"2026-12-07"
+"2026-12-07",
+"2026-12-08"
 ],
 "first_date": "2026-11-24",
 "first_price": 9.95,
-"last_date": "2026-12-07",
+"last_date": "2026-12-08",
 "qs": 0,
 "qs_flags": {
 "analysts": null,
@@ -376,6 +394,23 @@
 "growth": false,
 "momentum": false,
 "profit": false
+}
+},
+"ARVN": {
+"count": 1,
+"events": [
+"2026-12-08"
+],
+"first_date": "2026-12-08",
+"first_price": 7.15,
+"last_date": "2026-12-08",
+"qs": 0,
+"qs_flags": {
+"analysts": null,
+"cash": false,
+"growth": false,
+"momentum": false,
+"profit": null
 }
 },
 "ASST": {
@@ -411,6 +446,23 @@
 "growth": false,
 "momentum": false,
 "profit": false
+}
+},
+"AVZO": {
+"count": 1,
+"events": [
+"2026-12-08"
+],
+"first_date": "2026-12-08",
+"first_price": 6.51,
+"last_date": "2026-12-08",
+"qs": 0,
+"qs_flags": {
+"analysts": null,
+"cash": false,
+"growth": null,
+"momentum": false,
+"profit": null
 }
 },
 "AXTI": {
@@ -636,13 +688,14 @@
 }
 },
 "BNAI": {
-"count": 1,
+"count": 2,
 "events": [
-"2026-12-03"
+"2026-12-03",
+"2026-12-08"
 ],
 "first_date": "2026-12-03",
 "first_price": 10.36,
-"last_date": "2026-12-03",
+"last_date": "2026-12-08",
 "qs": 2,
 "qs_flags": {
 "analysts": true,
@@ -823,6 +876,23 @@
 "profit": false
 }
 },
+"COGT": {
+"count": 1,
+"events": [
+"2026-12-08"
+],
+"first_date": "2026-12-08",
+"first_price": 26.2,
+"last_date": "2026-12-08",
+"qs": 0,
+"qs_flags": {
+"analysts": null,
+"cash": false,
+"growth": false,
+"momentum": false,
+"profit": null
+}
+},
 "CPAC": {
 "count": 1,
 "events": [
@@ -900,6 +970,23 @@
 "first_price": 19.03,
 "last_date": "2026-11-19"
 },
+"CTNM": {
+"count": 1,
+"events": [
+"2026-12-08"
+],
+"first_date": "2026-12-08",
+"first_price": 10.15,
+"last_date": "2026-12-08",
+"qs": 0,
+"qs_flags": {
+"analysts": null,
+"cash": false,
+"growth": false,
+"momentum": false,
+"profit": null
+}
+},
 "CUE": {
 "count": 1,
 "events": [
@@ -935,13 +1022,14 @@
 }
 },
 "CYTK": {
-"count": 1,
+"count": 2,
 "events": [
-"2026-12-07"
+"2026-12-07",
+"2026-12-08"
 ],
 "first_date": "2026-12-07",
 "first_price": 52.24,
-"last_date": "2026-12-07",
+"last_date": "2026-12-08",
 "qs": 2,
 "qs_flags": {
 "analysts": true,
@@ -1067,6 +1155,23 @@
 "analysts": true,
 "cash": false,
 "growth": false,
+"momentum": null,
+"profit": false
+}
+},
+"ELRY": {
+"count": 1,
+"events": [
+"2026-12-08"
+],
+"first_date": "2026-12-08",
+"first_price": 5.13,
+"last_date": "2026-12-08",
+"qs": 0,
+"qs_flags": {
+"analysts": null,
+"cash": false,
+"growth": null,
 "momentum": null,
 "profit": false
 }
@@ -1645,6 +1750,23 @@
 "profit": false
 }
 },
+"KRSA": {
+"count": 1,
+"events": [
+"2026-12-08"
+],
+"first_date": "2026-12-08",
+"first_price": 37.22,
+"last_date": "2026-12-08",
+"qs": 0,
+"qs_flags": {
+"analysts": null,
+"cash": false,
+"growth": null,
+"momentum": false,
+"profit": null
+}
+},
 "KRUS": {
 "count": 1,
 "events": [
@@ -1688,6 +1810,23 @@
 "first_price": 33.03,
 "last_date": "2026-11-19"
 },
+"LTGO": {
+"count": 1,
+"events": [
+"2026-12-08"
+],
+"first_date": "2026-12-08",
+"first_price": 12.62,
+"last_date": "2026-12-08",
+"qs": 0,
+"qs_flags": {
+"analysts": null,
+"cash": false,
+"growth": false,
+"momentum": null,
+"profit": null
+}
+},
 "LUXE": {
 "count": 1,
 "events": [
@@ -1730,6 +1869,23 @@
 "growth": false,
 "momentum": false,
 "profit": false
+}
+},
+"MBX": {
+"count": 1,
+"events": [
+"2026-12-08"
+],
+"first_date": "2026-12-08",
+"first_price": 48.99,
+"last_date": "2026-12-08",
+"qs": 0,
+"qs_flags": {
+"analysts": null,
+"cash": false,
+"growth": false,
+"momentum": false,
+"profit": null
 }
 },
 "MDB": {
@@ -2285,13 +2441,14 @@
 "last_date": "2026-11-19"
 },
 "RNAC": {
-"count": 1,
+"count": 2,
 "events": [
-"2026-12-07"
+"2026-12-07",
+"2026-12-08"
 ],
 "first_date": "2026-12-07",
 "first_price": 6.18,
-"last_date": "2026-12-07",
+"last_date": "2026-12-08",
 "qs": 1,
 "qs_flags": {
 "analysts": true,
@@ -2372,14 +2529,15 @@
 "last_date": "2026-11-19"
 },
 "SCTX": {
-"count": 2,
+"count": 3,
 "events": [
 "2026-11-18",
-"2026-12-07"
+"2026-12-07",
+"2026-12-08"
 ],
 "first_date": "2026-11-18",
 "first_price": 14.05,
-"last_date": "2026-12-07",
+"last_date": "2026-12-08",
 "qs": 1,
 "qs_flags": {
 "analysts": true,
@@ -2460,14 +2618,15 @@
 }
 },
 "SIND": {
-"count": 2,
+"count": 3,
 "events": [
 "2026-11-20",
-"2026-11-23"
+"2026-11-23",
+"2026-12-08"
 ],
 "first_date": "2026-11-20",
 "first_price": 9.09,
-"last_date": "2026-11-23",
+"last_date": "2026-12-08",
 "qs": 0,
 "qs_flags": {
 "analysts": false,
@@ -2547,6 +2706,23 @@
 "first_price": 14.86,
 "last_date": "2026-11-19"
 },
+"SMMT": {
+"count": 1,
+"events": [
+"2026-12-08"
+],
+"first_date": "2026-12-08",
+"first_price": 25.54,
+"last_date": "2026-12-08",
+"qs": 0,
+"qs_flags": {
+"analysts": null,
+"cash": false,
+"growth": false,
+"momentum": false,
+"profit": null
+}
+},
 "SMTC": {
 "count": 1,
 "events": [
@@ -2599,6 +2775,40 @@
 "first_price": 6.68,
 "last_date": "2026-11-19"
 },
+"SSMR": {
+"count": 1,
+"events": [
+"2026-12-08"
+],
+"first_date": "2026-12-08",
+"first_price": 12.99,
+"last_date": "2026-12-08",
+"qs": 0,
+"qs_flags": {
+"analysts": null,
+"cash": false,
+"growth": false,
+"momentum": null,
+"profit": false
+}
+},
+"STRO": {
+"count": 1,
+"events": [
+"2026-12-08"
+],
+"first_date": "2026-12-08",
+"first_price": 9.67,
+"last_date": "2026-12-08",
+"qs": 0,
+"qs_flags": {
+"analysts": null,
+"cash": false,
+"growth": false,
+"momentum": false,
+"profit": null
+}
+},
 "SVCO": {
 "count": 1,
 "events": [
@@ -2631,6 +2841,23 @@
 "cash": false,
 "growth": false,
 "momentum": null,
+"profit": false
+}
+},
+"TANH": {
+"count": 1,
+"events": [
+"2026-12-08"
+],
+"first_date": "2026-12-08",
+"first_price": 17.5,
+"last_date": "2026-12-08",
+"qs": 0,
+"qs_flags": {
+"analysts": null,
+"cash": false,
+"growth": null,
+"momentum": false,
 "profit": false
 }
 },
