@@ -1,8 +1,9 @@
 name: Iran Bottom-10 YTD Daily Report
 
 on:
-  schedule:
-    - cron: "30 16 * * *"   # 20:00 Tehran = 16:30 UTC
+  # schedule disabled: tsetmc blocks non-Iranian IPs (run via cron on an Iranian server instead)
+  # schedule:
+  #   - cron: "30 16 * * *"
   workflow_dispatch:
 
 jobs:
