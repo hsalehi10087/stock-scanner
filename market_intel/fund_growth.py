@@ -210,6 +210,9 @@ def render_png(rows, path):
                 txt.set_color('#15803d')
             if j == 6:
                 txt.set_color('#15803d' if not txt.get_text().startswith('-') else '#b91c1c')
+    sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+    import report_fonts
+    report_fonts.apply(fig)
     fig.savefig(path, dpi=160, bbox_inches='tight', facecolor='white')
     plt.close(fig)
 
