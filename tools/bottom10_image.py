@@ -61,11 +61,43 @@ td.n{{color:#9fb0c4;width:26px}}td.y{{font-weight:700;font-size:18px}}td.y.bad b
 نمادی که چند روز اخیر بدون معامله بوده (قیمت راکد) ممکن است عدد واقعی بازار را نشان ندهد.</div></body></html>"""
 
 
+def build_blocks(d, font_dir):
+    font = pathlib.Path(font_dir).resolve().as_uri()
+    cards = ""
+    for i, r in enumerate(d["rows"], 1):
+        prem = r["prem"]
+        pr = ("هم‌قیمت بازار" if abs(prem) < 0.05 else
+              f'قیمت بلوک {pct(abs(prem), False)} {"بالاتر" if prem > 0 else "پایین‌تر"} از بازار')
+        line = (f'{num(r["nt"])} معامله عمده در {num(r["days"])} روز، مجموع {num(r["valB"])} میلیارد تومان '
+                f'(بزرگ‌ترین {num(r["maxB"])}). {pr}. سهم پایه ({esc(r["base"])}): هفته {pct(r["wk"])}، ماه {pct(r["mo"])}، '
+                f'بالای میانگین ۲۰ روزه؛ روند صعودی.')
+        cards += (f'<div class="bc"><div class="top"><span class="n">{num(i)}</span><b>{esc(r["sym"])}</b>'
+                  f'<small>{esc(r["name"])}</small><span class="v">{num(r["valB"])} <i>میلیارد تومان</i></span></div>'
+                  f'<div class="ln">{line}</div></div>')
+    if not cards:
+        cards = '<div class="box">این هفته سهم در حال رشدی با معامله عمده نبود.</div>'
+    return f"""<!doctype html><html lang="fa" dir="rtl"><meta charset="utf-8"><style>
+@font-face{{font-family:V;src:url({font}/Vazirmatn-Regular.ttf)}}
+@font-face{{font-family:V;font-weight:700;src:url({font}/Vazirmatn-Bold.ttf)}}
+body{{margin:0;width:760px;background:#0f1722;color:#e8eef6;font-family:V;padding:28px;box-sizing:border-box}}
+h1{{margin:0;font-size:28px}}.sub{{color:#9fb0c4;font-size:15px;margin:4px 0 16px}}
+.bc{{background:#1a2635;border-radius:14px;padding:12px 16px;margin-bottom:10px;border-right:4px solid #2fbf71}}
+.top{{display:flex;align-items:baseline;gap:10px}}.top b{{font-size:21px}}.top small{{color:#9fb0c4;flex:1}}
+.n{{color:#9fb0c4}}.v{{font-weight:700;font-size:19px;color:#5fe09b}}.v i{{font-size:12px;color:#9fb0c4;font-style:normal;font-weight:400}}
+.ln{{margin-top:6px;font-size:14px;line-height:1.9;color:#cfd9e6}}.up{{color:#5fe09b}}.dn{{color:#ff6b6b}}
+.box{{background:#1a2635;border-radius:14px;padding:12px 16px}}.foot{{font-size:12.5px;color:#9fb0c4;margin-top:14px;line-height:1.9}}
+</style><body><h1>🏦 معاملات عمده‌ی سهام در حال رشد</h1>
+<div class="sub">{esc(d["date"])} — ۵ روز معاملاتی اخیر، نمادهای بازار عمده (۲ و ۴)</div>
+{cards}
+<div class="foot">«در حال رشد»: سهم پایه در هفته و ماه اخیر مثبت و بالای میانگین ۲۰ روزه است. مبلغ‌ها با قیمت واقعی معاملات بلوک محاسبه شده.<br>
+منبع: tsetmc. صرفاً اطلاع‌رسانی است و توصیه‌ی سرمایه‌گذاری نیست.</div></body></html>"""
+
+
 def main():
     font_dir, out = sys.argv[1], pathlib.Path(sys.argv[2]).resolve()
     data = json.loads(os.environ["BOTTOM10_DATA"])
     page_file = out.with_suffix(".html")
-    page_file.write_text(build(data, font_dir), encoding="utf-8")
+    page_file.write_text((build_blocks if "rows" in data else build)(data, font_dir), encoding="utf-8")
     with sync_playwright() as p:
         b = p.chromium.launch()
         pg = b.new_page(viewport={"width": 760, "height": 900}, device_scale_factor=2, java_script_enabled=False)
