@@ -4,7 +4,7 @@ async () => {
  const START=20250321;
  const MW='https://cdn.tsetmc.com/api/ClosingPrice/GetMarketWatch?market=0&paperTypes%5B0%5D=1&paperTypes%5B1%5D=2&paperTypes%5B2%5D=3&paperTypes%5B3%5D=4&paperTypes%5B4%5D=5&paperTypes%5B5%5D=6&paperTypes%5B6%5D=7&paperTypes%5B7%5D=8&paperTypes%5B8%5D=9&showTraded=false&withBestLimits=false';
  const mw=(await (await fetch(MW)).json()).marketwatch;
- const stocks=mw.filter(x=>/^IRO1/.test(x.insID||'')&&!/ح$/.test(x.lva||'')&&!(x.lvc||'').includes('اختيار'));
+ const stocks=mw.filter(x=>/^IRO1/.test(x.insID||'')&&!/ح$/.test(x.lva||'')&&!/[0-9۰-۹]$/.test((x.lva||'').trim())&&!(x.lvc||'').includes('اختيار'));
  const R=[];let idx=0;
  const worker=async()=>{while(idx<stocks.length){const s=stocks[idx++];try{
   const j=await (await fetch(`https://cdn.tsetmc.com/api/ClosingPrice/GetClosingPriceDailyList/${s.insCode}/520`)).json();
