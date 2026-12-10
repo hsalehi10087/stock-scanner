@@ -1,0 +1,48 @@
+name: 🖼 Send Bottom-10 Image
+
+on:
+  workflow_dispatch:
+    inputs:
+      data:
+        description: 'JSON گزارش (ساختار در tools/bottom10_image.py)'
+        required: true
+      caption:
+        description: 'متن کوتاه زیر عکس (حداکثر ۱۰۲۴ نویسه)'
+        required: false
+        default: '📑 کم‌بازده‌ترین سهام'
+
+permissions:
+  contents: read
+
+jobs:
+  send:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install renderer
+        run: |
+          pip install -q playwright==1.56.0
+          playwright install --with-deps chromium
+          mkdir -p /tmp/font && cd /tmp/font
+          npm pack vazirmatn@33.0.3 --silent
+          tar xzf vazirmatn-33.0.3.tgz
+      - name: Render image
+        env:
+          BOTTOM10_DATA: ${{ github.event.inputs.data }}
+        run: python tools/bottom10_image.py /tmp/font/package/fonts/ttf /tmp/b10.png
+      - name: Send photo to private chat
+        env:
+          TG_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TG_CHAT: '75439320'
+          TG_CAPTION: ${{ github.event.inputs.caption }}
+        run: |
+          curl -sS -X POST "https://api.telegram.org/bot${TG_TOKEN}/sendPhoto" \
+            --form-string "chat_id=${TG_CHAT}" \
+            --form-string "caption=${TG_CAPTION}" \
+            -F "photo=@/tmp/b10.png" \
+            -o /tmp/resp.json -w "HTTP %{http_code}\n"
+          grep -q '"ok":true' /tmp/resp.json || { cat /tmp/resp.json; exit 1; }
