@@ -1,120 +1,120 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "split": "2021-05-18",
  "rules": {
   "follow_flow": {
    "train": {
-    "cagr": -1.0,
-    "max_dd": -17.6,
-    "sharpe": -0.17,
+    "cagr": -1.3,
+    "max_dd": -22.0,
+    "sharpe": -0.3,
     "weeks": 676,
-    "hit": 48.8
+    "hit": 47.6
    },
    "test": {
-    "cagr": -1.5,
-    "max_dd": -10.7,
-    "sharpe": -0.41,
+    "cagr": -1.8,
+    "max_dd": -11.5,
+    "sharpe": -0.59,
     "weeks": 289,
-    "hit": 45.7
+    "hit": 41.9
    },
    "full": {
-    "cagr": -1.1,
-    "max_dd": -22.4,
-    "sharpe": -0.23,
+    "cagr": -1.5,
+    "max_dd": -27.6,
+    "sharpe": -0.37,
     "weeks": 965,
-    "hit": 47.9
+    "hit": 45.9
    }
   },
   "follow_net": {
    "train": {
-    "cagr": -0.9,
-    "max_dd": -17.7,
-    "sharpe": -0.15,
+    "cagr": -1.2,
+    "max_dd": -19.5,
+    "sharpe": -0.26,
     "weeks": 676,
-    "hit": 47.3
+    "hit": 45.6
    },
    "test": {
-    "cagr": 1.1,
-    "max_dd": -8.8,
-    "sharpe": 0.33,
+    "cagr": 1.2,
+    "max_dd": -6.0,
+    "sharpe": 0.43,
     "weeks": 289,
-    "hit": 51.6
+    "hit": 52.6
    },
    "full": {
-    "cagr": -0.3,
-    "max_dd": -18.8,
-    "sharpe": -0.04,
+    "cagr": -0.5,
+    "max_dd": -19.7,
+    "sharpe": -0.1,
     "weeks": 965,
-    "hit": 48.6
+    "hit": 47.7
    }
   },
   "contrarian_extreme": {
    "train": {
     "cagr": -0.1,
-    "max_dd": -4.3,
+    "max_dd": -4.5,
     "sharpe": -0.09,
     "weeks": 676,
-    "hit": 15.1
+    "hit": 14.5
    },
    "test": {
-    "cagr": 0.2,
-    "max_dd": -1.4,
-    "sharpe": 0.32,
+    "cagr": 0.3,
+    "max_dd": -0.7,
+    "sharpe": 0.52,
     "weeks": 289,
-    "hit": 18.0
+    "hit": 16.3
    },
    "full": {
-    "cagr": -0.0,
-    "max_dd": -4.3,
-    "sharpe": -0.01,
+    "cagr": 0.0,
+    "max_dd": -4.5,
+    "sharpe": 0.03,
     "weeks": 965,
-    "hit": 16.0
+    "hit": 15.0
    }
   },
   "flow_unless_extreme": {
    "train": {
-    "cagr": -1.3,
-    "max_dd": -21.1,
-    "sharpe": -0.26,
+    "cagr": -1.5,
+    "max_dd": -24.2,
+    "sharpe": -0.37,
     "weeks": 676,
-    "hit": 47.2
+    "hit": 46.7
    },
    "test": {
-    "cagr": -0.7,
-    "max_dd": -7.0,
-    "sharpe": -0.18,
+    "cagr": -1.2,
+    "max_dd": -8.0,
+    "sharpe": -0.37,
     "weeks": 289,
-    "hit": 47.4
+    "hit": 43.9
    },
    "full": {
-    "cagr": -1.1,
-    "max_dd": -22.4,
-    "sharpe": -0.24,
+    "cagr": -1.4,
+    "max_dd": -26.8,
+    "sharpe": -0.37,
     "weeks": 965,
-    "hit": 47.3
+    "hit": 45.9
    }
   },
   "_buy_all_vs_usd": {
    "train": {
-    "cagr": 0.4,
-    "max_dd": -31.2,
-    "sharpe": 0.09,
+    "cagr": 0.3,
+    "max_dd": -28.2,
+    "sharpe": 0.08,
     "weeks": 676,
-    "hit": 50.1
+    "hit": 50.3
    },
    "test": {
     "cagr": -2.6,
     "max_dd": -18.9,
-    "sharpe": -0.35,
+    "sharpe": -0.37,
     "weeks": 289,
-    "hit": 46.0
+    "hit": 44.3
    },
    "full": {
-    "cagr": -0.5,
-    "max_dd": -34.0,
-    "sharpe": -0.03,
+    "cagr": -0.6,
+    "max_dd": -32.6,
+    "sharpe": -0.05,
     "weeks": 965,
-    "hit": 48.9
+    "hit": 48.5
    }
   }
  },
