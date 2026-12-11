@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:44:12+00:00",
+ "updated": "2026-12-11T13:58:39+00:00",
  "results": {
   "0268bc9aff-spx-0dte-iron-butterfly-250pm": {
    "name": "SPX 0DTE iron butterfly 2:50pm",
@@ -167,16 +167,16 @@
     "total": 155.71
    },
    "buyhold_full": {
-    "cagr": 51.91,
+    "cagr": 51.92,
     "sharpe": 0.97,
     "max_dd": -83.4,
-    "total": 14706.33
+    "total": 14728.26
    },
    "buyhold_out_sample": {
-    "cagr": 16.62,
+    "cagr": 16.67,
     "sharpe": 0.56,
     "max_dd": -65.52,
-    "total": 73.58
+    "total": 73.84
    },
    "trades": 55,
    "win_rate": 47.3,
@@ -541,16 +541,16 @@
    "status": "implemented",
    "reason_not_testable": null,
    "full": {
-    "cagr": -5.13,
-    "sharpe": -0.12,
-    "max_dd": -83.49,
-    "total": -68.86
+    "cagr": -5.06,
+    "sharpe": -0.11,
+    "max_dd": -83.22,
+    "total": -68.36
    },
    "in_sample": {
-    "cagr": -8.52,
-    "sharpe": -0.26,
-    "max_dd": -78.96,
-    "total": -74.83
+    "cagr": -8.42,
+    "sharpe": -0.25,
+    "max_dd": -78.62,
+    "total": -74.42
    },
    "out_sample": {
     "cagr": 3.61,
@@ -570,8 +570,8 @@
     "max_dd": -60.81,
     "total": -7.29
    },
-   "trades": 637,
-   "win_rate": 53.8,
+   "trades": 636,
+   "win_rate": 53.9,
    "avg_trade_pct": -0.07,
    "exposure": 0.7,
    "period": "2004-10-08 → 2026-12-10",
@@ -849,16 +849,16 @@
    "status": "implemented",
    "reason_not_testable": null,
    "full": {
-    "cagr": 10.72,
-    "sharpe": 0.51,
+    "cagr": 11.02,
+    "sharpe": 0.52,
     "max_dd": -66.12,
-    "total": 312.32
+    "total": 328.55
    },
    "in_sample": {
-    "cagr": 6.82,
-    "sharpe": 0.38,
+    "cagr": 7.24,
+    "sharpe": 0.4,
     "max_dd": -49.5,
-    "total": 90.1
+    "total": 97.58
    },
    "out_sample": {
     "cagr": 20.2,
@@ -878,10 +878,10 @@
     "max_dd": -36.62,
     "total": 380.58
    },
-   "trades": 95,
-   "win_rate": 70.5,
-   "avg_trade_pct": 1.85,
-   "exposure": 0.46,
+   "trades": 96,
+   "win_rate": 70.8,
+   "avg_trade_pct": 1.88,
+   "exposure": 0.47,
    "period": "2013-01-02 → 2026-12-10",
    "oos_start": "2022-09-30",
    "forward_days": 34,
@@ -1005,16 +1005,16 @@
     "total": 26.89
    },
    "buyhold_full": {
-    "cagr": 7.34,
+    "cagr": 7.41,
     "sharpe": 0.5,
     "max_dd": -44.36,
-    "total": 231.36
+    "total": 235.22
    },
    "buyhold_out_sample": {
-    "cagr": 14.68,
-    "sharpe": 0.8,
+    "cagr": 14.94,
+    "sharpe": 0.81,
     "max_dd": -33.9,
-    "total": 100.38
+    "total": 102.71
    },
    "trades": 186,
    "win_rate": 40.9,
@@ -1130,7 +1130,7 @@
     "cagr": 10.1,
     "sharpe": 0.84,
     "max_dd": -24.43,
-    "total": 165.63
+    "total": 165.64
    },
    "buyhold_full": {
     "cagr": 10.47,
@@ -1470,16 +1470,16 @@
     "total": -10.53
    },
    "buyhold_full": {
-    "cagr": -31.92,
+    "cagr": -31.87,
     "sharpe": -0.61,
     "max_dd": -67.31,
-    "total": -53.51
+    "total": -53.44
    },
    "buyhold_out_sample": {
-    "cagr": -60.32,
-    "sharpe": -1.75,
+    "cagr": -60.52,
+    "sharpe": -1.76,
     "max_dd": -52.67,
-    "total": -42.44
+    "total": -42.62
    },
    "trades": 123,
    "win_rate": 30.1,
@@ -1487,7 +1487,7 @@
    "exposure": 0.16,
    "period": "2024-12-13 → 2026-12-11",
    "oos_start": "2026-05-07",
-   "forward_days": 751,
+   "forward_days": 757,
    "forward_usd": 989.18,
    "verdict": "رد: در آزمون خارج از نمونه زیان‌ده"
   },
@@ -1760,16 +1760,16 @@
     "total": 24.1
    },
    "buyhold_full": {
-    "cagr": 17.94,
+    "cagr": 17.99,
     "sharpe": 0.62,
     "max_dd": -93.96,
-    "total": 348.54
+    "total": 350.15
    },
    "buyhold_out_sample": {
-    "cagr": -27.9,
+    "cagr": -27.8,
     "sharpe": -0.14,
     "max_dd": -72.52,
-    "total": -59.03
+    "total": -58.89
    },
    "trades": 221,
    "win_rate": 51.6,
@@ -1815,7 +1815,7 @@
     "cagr": 9.29,
     "sharpe": 0.79,
     "max_dd": -20.16,
-    "total": 1915.5
+    "total": 1915.49
    },
    "in_sample": {
     "cagr": 8.75,
@@ -1915,7 +1915,7 @@
     "cagr": 7.19,
     "sharpe": 0.5,
     "max_dd": -54.29,
-    "total": 585.1
+    "total": 585.09
    },
    "in_sample": {
     "cagr": 4.85,
@@ -2200,16 +2200,16 @@
     "total": -54.62
    },
    "buyhold_full": {
-    "cagr": 8.04,
+    "cagr": 8.07,
     "sharpe": 0.42,
     "max_dd": -76.63,
-    "total": 58.42
+    "total": 58.65
    },
    "buyhold_out_sample": {
-    "cagr": -28.49,
+    "cagr": -28.43,
     "sharpe": -0.49,
     "max_dd": -65.52,
-    "total": -45.06
+    "total": -44.98
    },
    "trades": 6,
    "win_rate": 50.0,
@@ -2446,7 +2446,7 @@
     "cagr": 3.92,
     "sharpe": 0.5,
     "max_dd": -18.15,
-    "total": 110.69
+    "total": 110.68
    },
    "out_sample": {
     "cagr": 2.97,
@@ -2509,16 +2509,16 @@
     "total": 133.38
    },
    "buyhold_full": {
-    "cagr": 45.87,
+    "cagr": 45.89,
     "sharpe": 0.9,
     "max_dd": -83.4,
-    "total": 10074.88
+    "total": 10089.74
    },
    "buyhold_out_sample": {
-    "cagr": 13.05,
+    "cagr": 13.09,
     "sharpe": 0.5,
     "max_dd": -65.52,
-    "total": 56.93
+    "total": 57.16
    },
    "trades": 170,
    "win_rate": 40.0,
@@ -3084,7 +3084,7 @@
     "cagr": 7.52,
     "sharpe": 0.66,
     "max_dd": -28.57,
-    "total": 1060.47
+    "total": 1060.48
    },
    "in_sample": {
     "cagr": 6.46,
@@ -3218,16 +3218,16 @@
     "total": 156.75
    },
    "buyhold_full": {
-    "cagr": 56.62,
+    "cagr": 56.64,
     "sharpe": 1.01,
     "max_dd": -83.4,
-    "total": 16579.7
+    "total": 16604.06
    },
    "buyhold_out_sample": {
-    "cagr": 13.01,
-    "sharpe": 0.49,
+    "cagr": 13.06,
+    "sharpe": 0.5,
     "max_dd": -65.52,
-    "total": 51.97
+    "total": 52.19
    },
    "trades": 40,
    "win_rate": 52.5,
@@ -3452,6 +3452,22 @@
    "status": "not_testable",
    "reason_not_testable": "ورودها دستی و بر اساس تحلیل شخصی است، قانون منتشر نشده و روی کندل ۱۵ دقیقه‌ای است",
    "verdict": "غیرقابل آزمون: ورودها دستی و بر اساس تحلیل شخصی است، قانون منتشر نشده و روی کندل ۱۵ دقیقه‌ای است"
+  },
+  "fcfdd069d2-veles-hnt-bot-10x": {
+   "name": "Veles bot HNT 10x",
+   "name_fa": "ربات Veles روی HNT با اهرم ۱۰ برابر",
+   "source": "medium/algorithmic-trading",
+   "source_url": "https://medium.com/@velesfinance/growing-a-100-usdt-deposit-an-experiment-with-a-trading-bot-on-hnt-a8f3641ade12",
+   "claim": "«در ۳۱ اوت یک ربات Veles را روی HNT با ۱۰۰ USDT و اهرم ۱۰ برابر راه انداختیم. چطور ‎+326%‎ سود داد و چه ریسک‌هایی دارد»",
+   "claimed_return": "+326%",
+   "asset_class": "crypto",
+   "symbols": [
+    "HNT-USD"
+   ],
+   "added": "2026-12-11",
+   "status": "not_testable",
+   "reason_not_testable": "فقط خلاصه‌ی تبلیغاتی پست در دسترس است؛ شرط ورود، تنظیمات ربات (پله‌های خرید، حد سود و ضرر) و تایم‌فریم گفته نشده؛ اطلاعات کافی نیست",
+   "verdict": "غیرقابل آزمون: فقط خلاصه‌ی تبلیغاتی پست در دسترس است؛ شرط ورود، تنظیمات ربات (پله‌های خرید، حد سود و ضرر) و تایم‌فریم گفته نشده؛ اطلاعات کافی نیست"
   }
  }
 }
