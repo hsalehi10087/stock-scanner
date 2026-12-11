@@ -1,11 +1,10 @@
 {
  "date": "2026-12-11",
- "built_at": "2026-12-11T04:21:32+00:00",
- "count": 79,
+ "built_at": "2026-12-11T10:58:00+00:00",
+ "count": 78,
  "from_news": [
   "AVGO",
-  "C",
-  "OXBR"
+  "C"
  ],
  "rules": {
   "max_cap_b": 20,
@@ -43,7 +42,6 @@
   "KSCP",
   "NVTS",
   "OKLO",
-  "OXBR",
   "PDYN",
   "POET",
   "QBTS",
@@ -1240,8 +1238,8 @@
    "ret_6m_pct": -78.2,
    "ret_12m_pct": -78.5,
    "from_52w_high_pct": -86.5,
-   "analyst_target": 7.3793073,
-   "analyst_upside_pct": 278.4,
+   "analyst_target": 7.393362,
+   "analyst_upside_pct": 279.1,
    "analysts": 15,
    "recommendation": "buy",
    "next_earnings": "2027-03-16",
@@ -1303,11 +1301,11 @@
    "market_cap_b": 0.85,
    "revenue_ttm_b": 0.21,
    "revenue_growth_pct": -29.1,
-   "gross_margin_pct": 24.7,
+   "gross_margin_pct": 24.6,
    "operating_margin_pct": -208.0,
    "cash_b": 0.64,
-   "debt_b": 0.05,
-   "fcf_b": 0.054,
+   "debt_b": 0.06,
+   "fcf_b": 0.048,
    "ps_ratio": 4.0,
    "ret_6m_pct": -53.1,
    "ret_12m_pct": -66.6,
@@ -2857,7 +2855,7 @@
    "operating_margin_pct": 51.7,
    "cash_b": 28.62,
    "debt_b": 57.22,
-   "fcf_b": 23.958,
+   "fcf_b": 32.388,
    "ps_ratio": 14.5,
    "ret_6m_pct": -16.0,
    "ret_12m_pct": -21.3,
@@ -2918,44 +2916,6 @@
     "profit": false,
     "momentum": false,
     "analysts": true
-   }
-  },
-  "OXBR": {
-   "name": "Oxbridge Re Holdings Limited",
-   "segment": "from-news",
-   "price": 0.63,
-   "market_cap_b": 0.01,
-   "revenue_ttm_b": 0.002,
-   "revenue_growth_pct": -59.5,
-   "gross_margin_pct": 74.0,
-   "operating_margin_pct": -21.6,
-   "cash_b": 0.0,
-   "debt_b": 0.01,
-   "fcf_b": -0.009,
-   "ps_ratio": 2.2,
-   "ret_6m_pct": -27.8,
-   "ret_12m_pct": -54.9,
-   "from_52w_high_pct": -66.0,
-   "analyst_target": 3.0,
-   "analyst_upside_pct": 374.7,
-   "analysts": 1,
-   "recommendation": "none",
-   "next_earnings": "2027-03-30",
-   "data_flags": [
-    "revenue_tiny"
-   ],
-   "suspect": true,
-   "quant_score": null,
-   "eligible": false,
-   "eligible_new": false,
-   "cash_covers_burn": false,
-   "quality_score": 0,
-   "quality_flags": {
-    "growth": false,
-    "cash": false,
-    "profit": false,
-    "momentum": false,
-    "analysts": false
    }
   }
  }
