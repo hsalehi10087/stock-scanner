@@ -1,121 +1,115 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "markets": {
   "us": {
    "signals": [
     {
-     "ticker": "TANH",
-     "name": "Tantech Holdings Ltd. - Class A Common Shares",
-     "price": 17.5,
-     "chg": -43.91
+     "ticker": "AGXI",
+     "name": "Ace Green Holdings, Inc. - Common stock",
+     "price": 32.5,
+     "chg": -56.67
     },
     {
-     "ticker": "COGT",
-     "name": "Cogent Biosciences, Inc. - Common Stock",
-     "price": 26.2,
-     "chg": -31.89
+     "ticker": "JILL",
+     "name": "J. Jill, Inc. Common Stock",
+     "price": 13.46,
+     "chg": -25.18
     },
     {
-     "ticker": "ELRY",
-     "name": "Elroy Air, Inc. - Common Stock",
-     "price": 5.13,
-     "chg": -26.19
+     "ticker": "MAMA",
+     "name": "Mama's Creations, Inc. - Common Stock",
+     "price": 9.05,
+     "chg": -23.82
     },
     {
-     "ticker": "MBX",
-     "name": "MBX Biosciences, Inc. - Common Stock",
-     "price": 48.99,
-     "chg": -15.64
+     "ticker": "PLAB",
+     "name": "Photronics, Inc. - Common Stock",
+     "price": 19.5,
+     "chg": -22.92
     },
     {
-     "ticker": "KRSA",
-     "name": "Korsana Biosciences, Inc. - Ordinary Shares",
-     "price": 37.22,
-     "chg": -14.87
+     "ticker": "CHRN",
+     "name": "ChronoScale Holdings Corporation - Common Stock",
+     "price": 9.22,
+     "chg": -18.04
     },
     {
-     "ticker": "ARVN",
-     "name": "Arvinas, Inc. - Common Stock",
-     "price": 7.15,
-     "chg": -14.37
+     "ticker": "EGAN",
+     "name": "eGain Corporation - Common Stock",
+     "price": 5.07,
+     "chg": -13.18
     },
     {
-     "ticker": "AVZO",
-     "name": "Avenzo Therapeutics, Inc. - Common Stock",
-     "price": 6.51,
-     "chg": -13.77
+     "ticker": "ADRX",
+     "name": "ADARx Pharmaceuticals, Inc. - Common stock",
+     "price": 14.22,
+     "chg": -13.13
     },
     {
-     "ticker": "RNAC",
-     "name": "Cartesian Therapeutics, Inc. - Common Stock",
-     "price": 5.36,
-     "chg": -13.27
+     "ticker": "RPD",
+     "name": "Rapid7, Inc. - Common Stock",
+     "price": 16.85,
+     "chg": -12.92
     },
     {
-     "ticker": "CYTK",
-     "name": "Cytokinetics, Incorporated - Common Stock",
-     "price": 52.24,
-     "chg": -13.27
+     "ticker": "BHFAN",
+     "name": "Brighthouse Financial, Inc. - depositary shares, each representing a 1/1,000th interest in a share of 5.375% Non-Cumulative Preferred Stock, Series C",
+     "price": 9.6,
+     "chg": -12.09
     },
     {
-     "ticker": "BNAI",
-     "name": "Brand Engagement Network Inc. - Common Stock",
-     "price": 12.34,
-     "chg": -12.67
+     "ticker": "BHFAP",
+     "name": "Brighthouse Financial, Inc. - Depositary Shares 6.6% Non-Cumulative Preferred Stock, Series A",
+     "price": 11.64,
+     "chg": -12.02
     },
     {
-     "ticker": "STRO",
-     "name": "Sutro Biopharma, Inc. - Common Stock",
-     "price": 9.67,
-     "chg": -12.57
+     "ticker": "ALMR",
+     "name": "Alamar Biosciences, Inc. - Class A common stock",
+     "price": 27.51,
+     "chg": -11.88
     },
     {
-     "ticker": "LTGO",
-     "name": "Latigo Biotherapeutics, Inc. - Common Stock",
-     "price": 12.62,
-     "chg": -11.93
+     "ticker": "BHFAO",
+     "name": "Brighthouse Financial, Inc. - Depositary Shares, each representing a 1/1,000th interest in a share of 6.750% Non-Cumulative Preferred Stock, Series B",
+     "price": 11.9,
+     "chg": -11.72
     },
     {
-     "ticker": "ARQQ",
-     "name": "Arqit Quantum Inc. - Ordinary Shares",
-     "price": 18.42,
-     "chg": -11.31
+     "ticker": "FUBO",
+     "name": "FuboTV Inc. Class A Common Stock",
+     "price": 5.17,
+     "chg": -11.17
     },
     {
-     "ticker": "CTNM",
-     "name": "Contineum Therapeutics, Inc. - Common stock",
-     "price": 10.15,
-     "chg": -11.28
+     "ticker": "YEXT",
+     "name": "Yext, Inc. Common Stock",
+     "price": 7.82,
+     "chg": -11.14
     },
     {
-     "ticker": "SIND",
-     "name": "Sinda Ltd. Common Stock",
-     "price": 10.17,
-     "chg": -10.79
+     "ticker": "ULH",
+     "name": "Universal Logistics Holdings, Inc. - Common Stock",
+     "price": 25.33,
+     "chg": -10.75
     },
     {
-     "ticker": "SSMR",
-     "name": "Sunshine Silver Mining & Refining Company Common Stock",
-     "price": 12.99,
+     "ticker": "TRLN",
+     "name": "Treeline Biosciences, Inc.  - Common Stock",
+     "price": 26.52,
      "chg": -10.41
     },
     {
-     "ticker": "SMMT",
-     "name": "Summit Therapeutics Inc.  - Common Stock",
-     "price": 25.54,
+     "ticker": "SENS",
+     "name": "Senseonics Holdings, Inc. - Common Stock",
+     "price": 10.83,
      "chg": -10.35
     },
     {
-     "ticker": "SCTX",
-     "name": "Scribe Therapeutics Inc. - Common Stock",
-     "price": 12.33,
-     "chg": -10.26
-    },
-    {
-     "ticker": "ANRO",
-     "name": "Alto Neuroscience, Inc. Common Stock",
-     "price": 28.5,
-     "chg": -10.01
+     "ticker": "EZGO",
+     "name": "EZGO Technologies Ltd. - Ordinary Shares",
+     "price": 5.72,
+     "chg": -10.34
     }
    ]
   }
