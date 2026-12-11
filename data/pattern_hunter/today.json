@@ -1,19 +1,19 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "markets": {
   "us": {
-   "data_date": "2026-12-10",
-   "scored": 1477,
+   "data_date": "2026-12-11",
+   "scored": 1475,
    "picks": [
     {
      "ticker": "RSI",
      "name": "Rush Street Interactive, Inc.",
-     "price": 12.73,
-     "prob": 0.91,
+     "price": 12.8,
+     "prob": 0.932,
      "rank": 1,
-     "r6m": -56.6,
-     "from_hi": -63.1,
-     "volu_ratio": 0.88,
+     "r6m": -56.8,
+     "from_hi": -62.9,
+     "volu_ratio": 0.9,
      "passed": [
       "صورت مالی"
      ],
@@ -25,12 +25,12 @@
     {
      "ticker": "FORM",
      "name": "FormFactor, Inc.",
-     "price": 73.435,
-     "prob": 0.901,
+     "price": 76.67,
+     "prob": 0.894,
      "rank": 2,
-     "r6m": -43.6,
-     "from_hi": -54.1,
-     "volu_ratio": 0.77,
+     "r6m": -44.9,
+     "from_hi": -52.1,
+     "volu_ratio": 0.78,
      "passed": [
       "بافت"
      ],
@@ -38,292 +38,138 @@
      "canslim": "2/7",
      "buffett": "5/5",
      "quality": "⭐۴/۵"
-    },
-    {
-     "ticker": "CDE",
-     "name": "Coeur Mining",
-     "price": 12.67,
-     "prob": 0.883,
-     "rank": 3,
-     "r6m": -22.6,
-     "from_hi": -53.2,
-     "volu_ratio": 0.99,
-     "passed": [
-      "صورت مالی"
-     ],
-     "health": "5/5",
-     "canslim": "2/7",
-     "buffett": "3/5",
-     "quality": "⭐۲/۵ ⚠️رقیق‌شدن"
     }
    ],
    "checked": 40,
-   "dropped": 37,
+   "dropped": 38,
    "market_up": false,
    "median_prob": 0.391
   },
   "cn": {
-   "data_date": "2026-12-09",
+   "data_date": "2026-12-11",
    "scored": 1500,
-   "picks": [
-    {
-     "ticker": "300964.SZ",
-     "name": "ALLFAVOR",
-     "price": 58.55,
-     "prob": 0.715,
-     "rank": 1,
-     "r6m": -27.9,
-     "from_hi": -32.1,
-     "volu_ratio": 0.87,
-     "passed": [
-      "صورت مالی"
-     ],
-     "health": "5/5",
-     "canslim": "2/7",
-     "buffett": "2/5",
-     "quality": "⭐۱/۵ (۱ نامعلوم)"
-    },
-    {
-     "ticker": "300491.SZ",
-     "name": "TONHE TECH.",
-     "price": 19.07,
-     "prob": 0.704,
-     "rank": 2,
-     "r6m": -40.7,
-     "from_hi": -55.0,
-     "volu_ratio": 0.62,
-     "passed": [
-      "صورت مالی"
-     ],
-     "health": "5/5",
-     "canslim": "2/7",
-     "buffett": "2/5",
-     "quality": "⭐۲/۵"
-    },
-    {
-     "ticker": "688332.SS",
-     "name": "SHENZHEN BLUETRUM TECHNOLOGY CO",
-     "price": 54.18,
-     "prob": 0.695,
-     "rank": 3,
-     "r6m": -38.2,
-     "from_hi": -65.6,
-     "volu_ratio": 0.74,
-     "passed": [
-      "صورت مالی",
-      "بافت"
-     ],
-     "health": "5/5",
-     "canslim": "1/7",
-     "buffett": "4/5",
-     "quality": "⭐۲/۵ (۱ نامعلوم)"
-    },
-    {
-     "ticker": "301150.SZ",
-     "name": "ZHONGYI",
-     "price": 25.69,
-     "prob": 0.682,
-     "rank": 4,
-     "r6m": -37.2,
-     "from_hi": -63.2,
-     "volu_ratio": 0.61,
-     "passed": [
-      "صورت مالی"
-     ],
-     "health": "5/5",
-     "canslim": "1/7",
-     "buffett": "2/5",
-     "quality": "⭐۳/۵"
-    },
-    {
-     "ticker": "301607.SZ",
-     "name": "EVTECH",
-     "price": 27.75,
-     "prob": 0.673,
-     "rank": 5,
-     "r6m": -34.8,
-     "from_hi": -51.6,
-     "volu_ratio": 0.7,
-     "passed": [
-      "بافت"
-     ],
-     "health": "4/5",
-     "canslim": "2/7",
-     "buffett": "4/5",
-     "quality": "⭐۲/۵"
-    }
-   ],
-   "checked": 18,
-   "dropped": 13,
+   "picks": [],
+   "checked": 40,
+   "dropped": 40,
    "market_up": false,
-   "median_prob": 0.33
+   "median_prob": 0.326
   },
   "in": {
-   "data_date": "2026-12-09",
+   "data_date": "2026-12-10",
    "scored": 718,
    "picks": [
     {
-     "ticker": "ELLEN.NS",
-     "name": "Ellenbarrie Industrial Gases Ltd.",
-     "price": 278.4,
-     "prob": 0.592,
-     "rank": 1,
-     "r6m": 6.4,
-     "from_hi": -26.8,
-     "volu_ratio": 0.45,
-     "passed": [
-      "صورت مالی"
-     ],
-     "health": "5/5",
-     "canslim": "2/7",
-     "buffett": "3/5",
-     "quality": "⭐۲/۵"
-    },
-    {
-     "ticker": "STLTECH.NS",
-     "name": "Sterlite Technologies Ltd.",
-     "price": 618.3,
-     "prob": 0.542,
-     "rank": 2,
-     "r6m": 5.1,
-     "from_hi": -39.2,
-     "volu_ratio": 1.25,
-     "passed": [
-      "صورت مالی"
-     ],
-     "health": "5/5",
-     "canslim": "4/7",
-     "buffett": "4/5",
-     "quality": "⭐۴/۵"
-    },
-    {
-     "ticker": "PGIL.NS",
-     "name": "Pearl Global Industries Ltd.",
-     "price": 1539.3,
-     "prob": 0.462,
-     "rank": 3,
-     "r6m": 89.9,
-     "from_hi": -0.4,
-     "volu_ratio": 0.82,
-     "passed": [
-      "صورت مالی"
-     ],
-     "health": "5/5",
-     "canslim": "5/7",
-     "buffett": "2/5",
-     "quality": "⭐۴/۵"
-    },
-    {
-     "ticker": "AEGISVOPAK.NS",
-     "name": "Aegis Vopak Terminals Ltd.",
-     "price": 309.65,
-     "prob": 0.461,
-     "rank": 4,
-     "r6m": 68.2,
-     "from_hi": -2.7,
-     "volu_ratio": 0.53,
-     "passed": [
-      "کن‌اسلیم"
-     ],
-     "health": "4/5",
-     "canslim": "5/7",
-     "buffett": "1/5",
-     "quality": "⭐۲/۵"
-    },
-    {
      "ticker": "MBAPL.NS",
      "name": "Madhya Bharat Agro Products Ltd.",
-     "price": 193.2,
-     "prob": 0.439,
-     "rank": 5,
-     "r6m": 77.0,
-     "from_hi": -2.9,
-     "volu_ratio": 0.79,
+     "price": 192.96,
+     "prob": 0.424,
+     "rank": 1,
+     "r6m": 74.3,
+     "from_hi": -3.0,
+     "volu_ratio": 0.77,
      "passed": [
       "کن‌اسلیم"
      ],
-     "health": "3/5",
+     "health": "2/5",
      "canslim": "5/7",
      "buffett": "2/5",
      "quality": "⭐۲/۵ (۱ نامعلوم)"
     }
    ],
-   "checked": 18,
-   "dropped": 13,
+   "checked": 40,
+   "dropped": 39,
    "market_up": true,
    "median_prob": 0.129
   },
   "jp": {
-   "data_date": "2026-12-10",
-   "scored": 1,
+   "data_date": "2026-12-11",
+   "scored": 1498,
    "picks": [],
-   "checked": 1,
-   "dropped": 1,
-   "market_up": true,
-   "median_prob": 0.449
+   "checked": 40,
+   "dropped": 40,
+   "market_up": false,
+   "median_prob": 0.259
   },
   "tw": {
-   "data_date": "2026-12-10",
-   "scored": 3,
-   "picks": [],
-   "checked": 3,
-   "dropped": 3,
-   "market_up": true,
-   "median_prob": 0.281
+   "data_date": "2026-12-11",
+   "scored": 1200,
+   "picks": [
+    {
+     "ticker": "6782.TW",
+     "name": "",
+     "price": 337.5,
+     "prob": 0.611,
+     "rank": 1,
+     "r6m": 81.4,
+     "from_hi": -0.9,
+     "volu_ratio": 1.74,
+     "passed": [
+      "کن‌اسلیم"
+     ],
+     "health": "4/5",
+     "canslim": "5/7",
+     "buffett": "3/5",
+     "quality": "⭐۴/۵"
+    }
+   ],
+   "checked": 40,
+   "dropped": 39,
+   "market_up": false,
+   "median_prob": 0.416
   },
   "kr": {
-   "data_date": "2026-12-10",
-   "scored": 1,
+   "data_date": "2026-12-11",
+   "scored": 1200,
    "picks": [],
-   "checked": 1,
-   "dropped": 1,
+   "checked": 40,
+   "dropped": 40,
    "market_up": false,
-   "median_prob": 0.032
+   "median_prob": 0.532
   },
   "hk": {
-   "data_date": "2026-12-09",
+   "data_date": "2026-12-11",
    "scored": 1000,
    "picks": [],
    "checked": 40,
    "dropped": 40,
    "market_up": false,
-   "median_prob": 0.355
+   "median_prob": 0.345
   },
   "gb": {
-   "data_date": "2026-12-10",
+   "data_date": "2026-12-11",
    "scored": 346,
    "picks": [],
    "checked": 40,
    "dropped": 40,
    "market_up": true,
-   "median_prob": 0.024
+   "median_prob": 0.025
   },
   "de": {
-   "data_date": "2026-12-10",
+   "data_date": "2026-12-11",
    "scored": 86,
    "picks": [],
    "checked": 40,
    "dropped": 40,
    "market_up": true,
-   "median_prob": 0.004
+   "median_prob": 0.003
   },
   "ca": {
-   "data_date": "2026-12-10",
-   "scored": 566,
+   "data_date": "2026-12-11",
+   "scored": 560,
    "picks": [],
    "checked": 40,
    "dropped": 40,
    "market_up": false,
-   "median_prob": 0.139
+   "median_prob": 0.148
   },
   "au": {
-   "data_date": "2026-12-10",
+   "data_date": "2026-12-11",
    "scored": 465,
    "picks": [],
    "checked": 40,
    "dropped": 40,
    "market_up": true,
-   "median_prob": 0.181
+   "median_prob": 0.185
   }
  }
 }

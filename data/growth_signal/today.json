@@ -1,90 +1,89 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "markets": {
   "us": {
-   "data_date": "2026-12-10",
-   "scored": 1477,
-   "technical": 114,
-   "checked": 11,
+   "data_date": "2026-12-11",
+   "scored": 1475,
+   "technical": 104,
+   "checked": 9,
    "signals": [
     {
-     "ticker": "VAC",
-     "name": "Marriott Vacations Worldwide",
-     "price": 125.43,
+     "ticker": "LIVN",
+     "name": "LivaNova",
+     "price": 98.61,
      "setups": [
-      "breakout",
       "trend",
+      "vcp",
       "longpat"
      ],
-     "tech_rank": 0.729,
+     "tech_rank": 0.606,
      "fundamentals": [
       "کیفیت رشد",
       "سود پیاپی (SEC)"
      ],
      "quality": "⭐۴/۵",
+     "profit_streak": 3,
+     "profit_basis": "گزارش رسمی SEC، نسبت به همان فصل سال قبل",
+     "profit_more": true,
+     "chart": "شکست سقف ۵۲ هفته",
+     "chart_score": 1.7,
+     "sec": {
+      "date": "2026-12-11",
+      "period_end": "2026-09-30",
+      "stale": false,
+      "derived": false,
+      "revenue_yoy": 9.9,
+      "net_income_yoy": 28.0,
+      "eps_yoy": -77.6,
+      "profit_streak_yoy": 3,
+      "revenue_streak_yoy": 8,
+      "operating_margin": 7.2,
+      "margin_up": false,
+      "net_margin": 8.7,
+      "one_off": true,
+      "revenue_ttm": 1506914000,
+      "net_income_ttm": 196063000,
+      "eps_ttm": 3.01
+     },
+     "k8": []
+    },
+    {
+     "ticker": "LYV",
+     "name": "Live Nation Entertainment",
+     "price": 195.93,
+     "setups": [
+      "breakout",
+      "trend",
+      "longpat"
+     ],
+     "tech_rank": 0.141,
+     "fundamentals": [
+      "کیفیت رشد",
+      "سود پیاپی (SEC)"
+     ],
+     "quality": "⭐۵/۵",
      "profit_streak": 2,
      "profit_basis": "گزارش رسمی SEC، نسبت به همان فصل سال قبل",
      "profit_more": false,
      "chart": "شکست سقف ۵۲ هفته",
      "chart_score": 1.7,
      "sec": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "period_end": "2026-09-30",
       "stale": false,
       "derived": false,
-      "revenue_yoy": 8.4,
-      "net_income_yoy": 4200.0,
-      "eps_yoy": 3300.0,
+      "revenue_yoy": 18.9,
+      "net_income_yoy": 3.8,
+      "eps_yoy": 131.5,
       "profit_streak_yoy": 2,
-      "revenue_streak_yoy": 3,
-      "operating_margin": null,
-      "margin_up": false,
-      "net_margin": 6.4,
-      "one_off": false,
-      "revenue_ttm": 4896000000,
-      "net_income_ttm": -250000000,
-      "eps_ttm": -7.0
-     },
-     "k8": []
-    },
-    {
-     "ticker": "QNST",
-     "name": "QuinStreet, Inc.",
-     "price": 21.41,
-     "setups": [
-      "trend",
-      "longpat"
-     ],
-     "tech_rank": 0.961,
-     "fundamentals": [
-      "صورت مالی",
-      "کن‌اسلیم",
-      "کیفیت رشد",
-      "سود پیاپی (SEC)"
-     ],
-     "quality": "⭐۵/۵",
-     "profit_streak": 7,
-     "profit_basis": "گزارش رسمی SEC، نسبت به همان فصل سال قبل",
-     "profit_more": true,
-     "chart": "سقف دوقلو (هشدار)، مثلث صعودی، شکست سقف ۵۲ هفته",
-     "chart_score": 2.2,
-     "sec": {
-      "date": "2026-12-10",
-      "period_end": "2026-09-30",
-      "stale": false,
-      "derived": false,
-      "revenue_yoy": 45.8,
-      "net_income_yoy": 275.3,
-      "eps_yoy": 262.5,
-      "profit_streak_yoy": 7,
-      "revenue_streak_yoy": 8,
-      "operating_margin": 5.6,
+      "revenue_streak_yoy": 6,
+      "operating_margin": 8.8,
       "margin_up": true,
-      "net_margin": 4.1,
+      "net_margin": 4.4,
       "one_off": false,
-      "revenue_ttm": 1424511000,
-      "net_income_ttm": 93720000,
-      "eps_ttm": 1.61
+      "revenue_ttm": 27878427000,
+      "net_income_ttm": 151077000,
+      "eps_ttm": -0.17
      },
      "k8": []
     }
@@ -95,101 +94,50 @@
     "ext": 0,
     "rsi": 1,
     "earn": 0,
-    "fund": 7,
+    "fund": 5,
     "sec": 2
    }
   },
   "cn": {
-   "data_date": "2026-12-09",
+   "data_date": "2026-12-11",
    "scored": 1500,
-   "technical": 21,
-   "checked": 13,
-   "signals": [
-    {
-     "ticker": "688018.SS",
-     "name": "ESPRESSIF SYSTEMS (SHANGHAI) CO",
-     "price": 152.65,
-     "setups": [
-      "trend",
-      "longpat"
-     ],
-     "tech_rank": 0.215,
-     "fundamentals": [
-      "صورت مالی",
-      "کن‌اسلیم",
-      "سود پیاپی"
-     ],
-     "quality": "⭐۳/۵ ⚠️رقیق‌شدن",
-     "profit_streak": 3,
-     "profit_basis": "فصل‌به‌فصل",
-     "profit_more": true,
-     "chart": "فنجان‌ودسته (نزدیک سقف)",
-     "chart_score": 2.0,
-     "sec": null,
-     "k8": []
-    }
-   ],
+   "technical": 25,
+   "checked": 16,
+   "signals": [],
    "market_up50": false,
    "cap": 2,
    "dropped": {
-    "ext": 4,
-    "rsi": 0,
+    "ext": 5,
+    "rsi": 1,
     "earn": 0,
-    "fund": 12
+    "fund": 16
    }
   },
   "in": {
-   "data_date": "2026-12-09",
+   "data_date": "2026-12-10",
    "scored": 718,
-   "technical": 104,
-   "checked": 17,
+   "technical": 99,
+   "checked": 14,
    "signals": [
     {
-     "ticker": "NYKAA.NS",
-     "name": "FSN E-Commerce Ventures Ltd.",
-     "price": 381.4,
+     "ticker": "SKYGOLD.NS",
+     "name": "SKY GOLD AND DIAMONDS Ltd.",
+     "price": 921.85,
      "setups": [
-      "breakout",
       "trend",
-      "longpat"
+      "pullback"
      ],
-     "tech_rank": 0.292,
+     "tech_rank": 0.838,
      "fundamentals": [
-      "صورت مالی",
       "کن‌اسلیم",
       "سود پیاپی"
      ],
-     "quality": "⭐۳/۵",
+     "quality": "⭐۱/۵ (۱ نامعلوم) ⚠️رقیق‌شدن",
      "profit_streak": 4,
      "profit_basis": "فصل‌به‌فصل",
      "profit_more": true,
-     "chart": "شکست سقف ۵۲ هفته",
-     "chart_score": 1.7,
-     "sec": null,
-     "k8": []
-    },
-    {
-     "ticker": "LALPATHLAB.NS",
-     "name": "Dr. Lal Path Labs Ltd.",
-     "price": 2045.9,
-     "setups": [
-      "breakout",
-      "trend",
-      "longpat"
-     ],
-     "tech_rank": 0.233,
-     "fundamentals": [
-      "صورت مالی",
-      "بافت",
-      "کیفیت رشد",
-      "سود پیاپی"
-     ],
-     "quality": "⭐۴/۵",
-     "profit_streak": 3,
-     "profit_basis": "فصل‌به‌فصل",
-     "profit_more": true,
-     "chart": "شکست سقف ۵۲ هفته",
-     "chart_score": 1.7,
+     "chart": "روند صعودی",
+     "chart_score": 1.0,
      "sec": null,
      "k8": []
     }
@@ -197,130 +145,153 @@
    "market_up50": true,
    "cap": 8,
    "dropped": {
-    "ext": 4,
+    "ext": 5,
     "rsi": 0,
     "earn": 0,
-    "fund": 15
+    "fund": 13
    }
   },
   "jp": {
-   "data_date": "2026-12-10",
-   "scored": 1,
-   "technical": 0,
-   "checked": 0,
+   "data_date": "2026-12-11",
+   "scored": 1498,
+   "technical": 96,
+   "checked": 22,
    "signals": [],
    "market_up50": false,
    "cap": 2,
    "dropped": {
-    "ext": 0,
-    "rsi": 0,
+    "ext": 3,
+    "rsi": 1,
     "earn": 0,
-    "fund": 0
+    "fund": 22
    }
   },
   "tw": {
-   "data_date": "2026-12-10",
-   "scored": 3,
-   "technical": 0,
-   "checked": 0,
-   "signals": [],
-   "market_up50": true,
-   "cap": 8,
+   "data_date": "2026-12-11",
+   "scored": 1200,
+   "technical": 20,
+   "checked": 8,
+   "signals": [
+    {
+     "ticker": "3029.TW",
+     "name": "",
+     "price": 145.0,
+     "setups": [
+      "trend",
+      "longpat"
+     ],
+     "tech_rank": 0.656,
+     "fundamentals": [
+      "کن‌اسلیم",
+      "سود پیاپی"
+     ],
+     "quality": "⭐۲/۵ (۱ نامعلوم)",
+     "profit_streak": 3,
+     "profit_basis": "فصل‌به‌فصل",
+     "profit_more": true,
+     "chart": "فنجان‌ودسته (شکست سقف)",
+     "chart_score": 2.5,
+     "sec": null,
+     "k8": []
+    }
+   ],
+   "market_up50": false,
+   "cap": 2,
    "dropped": {
-    "ext": 0,
-    "rsi": 0,
+    "ext": 9,
+    "rsi": 1,
     "earn": 0,
-    "fund": 0
+    "fund": 7
    }
   },
   "kr": {
-   "data_date": "2026-12-10",
-   "scored": 1,
-   "technical": 0,
-   "checked": 0,
+   "data_date": "2026-12-11",
+   "scored": 1200,
+   "technical": 25,
+   "checked": 13,
    "signals": [],
    "market_up50": false,
    "cap": 2,
    "dropped": {
-    "ext": 0,
+    "ext": 9,
     "rsi": 0,
     "earn": 0,
-    "fund": 0
+    "fund": 13
    }
   },
   "hk": {
-   "data_date": "2026-12-09",
+   "data_date": "2026-12-11",
    "scored": 1000,
-   "technical": 22,
-   "checked": 18,
+   "technical": 20,
+   "checked": 16,
    "signals": [],
    "market_up50": false,
    "cap": 2,
    "dropped": {
-    "ext": 2,
+    "ext": 3,
     "rsi": 1,
     "earn": 0,
-    "fund": 18
+    "fund": 16
    }
   },
   "gb": {
-   "data_date": "2026-12-10",
+   "data_date": "2026-12-11",
    "scored": 346,
-   "technical": 39,
-   "checked": 29,
-   "signals": [],
-   "market_up50": true,
-   "cap": 8,
-   "dropped": {
-    "ext": 0,
-    "rsi": 1,
-    "earn": 0,
-    "fund": 29
-   }
-  },
-  "de": {
-   "data_date": "2026-12-10",
-   "scored": 86,
-   "technical": 10,
-   "checked": 10,
-   "signals": [],
-   "market_up50": false,
-   "cap": 2,
-   "dropped": {
-    "ext": 0,
-    "rsi": 0,
-    "earn": 0,
-    "fund": 10
-   }
-  },
-  "ca": {
-   "data_date": "2026-12-10",
-   "scored": 566,
-   "technical": 37,
-   "checked": 24,
-   "signals": [],
-   "market_up50": false,
-   "cap": 2,
-   "dropped": {
-    "ext": 2,
-    "rsi": 1,
-    "earn": 0,
-    "fund": 24
-   }
-  },
-  "au": {
-   "data_date": "2026-12-10",
-   "scored": 465,
-   "technical": 39,
+   "technical": 44,
    "checked": 27,
    "signals": [],
    "market_up50": true,
    "cap": 8,
    "dropped": {
-    "ext": 1,
-    "rsi": 2,
+    "ext": 0,
+    "rsi": 3,
     "earn": 0,
     "fund": 27
+   }
+  },
+  "de": {
+   "data_date": "2026-12-11",
+   "scored": 86,
+   "technical": 8,
+   "checked": 8,
+   "signals": [],
+   "market_up50": false,
+   "cap": 2,
+   "dropped": {
+    "ext": 0,
+    "rsi": 0,
+    "earn": 0,
+    "fund": 8
+   }
+  },
+  "ca": {
+   "data_date": "2026-12-11",
+   "scored": 560,
+   "technical": 38,
+   "checked": 23,
+   "signals": [],
+   "market_up50": false,
+   "cap": 2,
+   "dropped": {
+    "ext": 3,
+    "rsi": 1,
+    "earn": 0,
+    "fund": 23
+   }
+  },
+  "au": {
+   "data_date": "2026-12-11",
+   "scored": 465,
+   "technical": 34,
+   "checked": 29,
+   "signals": [],
+   "market_up50": false,
+   "cap": 2,
+   "dropped": {
+    "ext": 1,
+    "rsi": 0,
+    "earn": 0,
+    "fund": 29
    }
   }
  }
