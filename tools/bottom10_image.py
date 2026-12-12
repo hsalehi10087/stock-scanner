@@ -20,14 +20,16 @@ def pct(v, color=True):
     return f'<bdi dir="ltr" class="{cls if color else ""}">{s.replace(".", "٫")}</bdi>'
 
 
-def table(rows, ytd_cls, h=None):
+def table(rows, ytd_cls, h=None, sort=False):
     h = h or {}
+    if sort:
+        rows = sorted(rows, key=lambda r: r["ytd"])
     out = ""
     for i, r in enumerate(rows, 1):
         out += (f'<tr><td class="n">{num(i)}</td><td class="s">{esc(r["sym"])}<small>{esc(r["name"])}</small></td>'
-                f'<td class="y {ytd_cls}">{pct(r["ytd"], False)}</td><td>{pct(r["r20"])}</td><td>{pct(r["r5"])}</td>'
+                f'<td class="y hl {ytd_cls}">{pct(r["ytd"], False)}</td><td>{pct(r["r20"])}</td><td>{pct(r["r5"])}</td>'
                 f'<td>{num(r["last"])}</td></tr>')
-    return (f'<table><tr><th></th><th>نماد</th><th>{h.get("ytd","از ۱۴۰۴")}</th><th>{h.get("r20","۲۰ روز")}</th><th>{h.get("r5","۵ روز")}</th><th>قیمت (ریال)</th></tr>'
+    return (f'<table><tr><th></th><th>نماد</th><th class="hl">{h.get("ytd","از ۱۴۰۴")} ▲</th><th>{h.get("r20","۲۰ روز")}</th><th>{h.get("r5","۵ روز")}</th><th>قیمت (ریال)</th></tr>'
             + out + "</table>")
 
 
@@ -49,13 +51,13 @@ h1{{margin:0;font-size:28px}}.sub{{color:#9fb0c4;font-size:15px;margin:4px 0 6px
 table{{width:100%;border-collapse:collapse;font-size:16px;background:#1a2635;border-radius:14px;overflow:hidden}}
 td,th{{padding:8px 10px;border-bottom:1px solid #263548;text-align:center}}th{{color:#9fb0c4;font-weight:400;font-size:13px}}
 td.s{{text-align:right;font-weight:700;font-size:18px}}td.s small{{display:block;font-weight:400;color:#9fb0c4;font-size:12px}}
-td.n{{color:#9fb0c4;width:26px}}td.y{{font-weight:700;font-size:18px}}td.y.bad bdi{{color:#ff6b6b}}td.y.ok bdi{{color:#e8eef6}}
+td.n{{color:#9fb0c4;width:26px}}th.hl{{color:#ffd166;font-weight:700}}td.hl{{background:#223247}}td.y{{font-weight:700;font-size:18px}}td.y.bad bdi{{color:#ff6b6b}}td.y.ok bdi{{color:#e8eef6}}
 .up{{color:#5fe09b}}.dn{{color:#ff6b6b}}.box{{background:#1a2635;border-radius:14px;padding:12px 16px;font-size:15px}}
 .foot{{font-size:12.5px;color:#9fb0c4;margin-top:18px;line-height:1.9}}
 </style><body><h1>{esc(d.get("title","📉 کم‌بازده‌ترین سهام بورس"))}</h1>
 <div class="sub">{esc(d["date"])} — {esc(d.get("since","از ۱ فروردین ۱۴۰۴ تا امروز"))}، بین {num(d["n"])} نماد</div>
-<h2>{num(len(d["bottom"]))} سهم با کمترین بازده</h2><div class="hint">بازده با قیمت تعدیل‌شده (افزایش سرمایه و سود نقدی اثر داده شده)</div>
-{table(d["bottom"], "bad", h)}
+<h2>{num(len(d["bottom"]))} سهم با کمترین بازده</h2><div class="hint">مرتب‌شده بر اساس ستون «{esc((d.get("headers") or {}).get("ytd","از ۱۴۰۴"))}» از کمترین بازده به بالاتر. بازده با قیمت تعدیل‌شده (افزایش سرمایه و سود نقدی اثر داده شده)</div>
+{table(d["bottom"], "bad", h, True)}
 {turning}
 <div class="foot">منبع: tsetmc. صرفاً اطلاع‌رسانی است و توصیه‌ی سرمایه‌گذاری نیست.<br>
 نمادی که چند روز اخیر بدون معامله بوده (قیمت راکد) ممکن است عدد واقعی بازار را نشان ندهد.</div></body></html>"""
