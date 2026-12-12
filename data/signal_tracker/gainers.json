@@ -1840,6 +1840,23 @@
 "profit": true
 }
 },
+"FEIM": {
+"count": 1,
+"events": [
+"2026-12-10"
+],
+"first_date": "2026-12-10",
+"first_price": 78.63,
+"last_date": "2026-12-10",
+"qs": 2,
+"qs_flags": {
+"analysts": true,
+"cash": true,
+"growth": false,
+"momentum": false,
+"profit": false
+}
+},
 "FFIV": {
 "count": 1,
 "events": [
@@ -1942,6 +1959,23 @@
 "analysts": false,
 "cash": true,
 "growth": true,
+"momentum": false,
+"profit": false
+}
+},
+"FRNM": {
+"count": 1,
+"events": [
+"2026-12-10"
+],
+"first_date": "2026-12-10",
+"first_price": 9.31,
+"last_date": "2026-12-10",
+"qs": 1,
+"qs_flags": {
+"analysts": true,
+"cash": false,
+"growth": null,
 "momentum": false,
 "profit": false
 }
@@ -2115,6 +2149,23 @@
 "growth": true,
 "momentum": true,
 "profit": true
+}
+},
+"GLUE": {
+"count": 1,
+"events": [
+"2026-12-10"
+],
+"first_date": "2026-12-10",
+"first_price": 11.11,
+"last_date": "2026-12-10",
+"qs": 2,
+"qs_flags": {
+"analysts": true,
+"cash": false,
+"growth": true,
+"momentum": false,
+"profit": false
 }
 },
 "GMAB": {
@@ -2508,6 +2559,23 @@
 "cash": true,
 "growth": true,
 "momentum": null,
+"profit": false
+}
+},
+"JACK": {
+"count": 1,
+"events": [
+"2026-12-10"
+],
+"first_date": "2026-12-10",
+"first_price": 13.57,
+"last_date": "2026-12-10",
+"qs": 1,
+"qs_flags": {
+"analysts": false,
+"cash": true,
+"growth": false,
+"momentum": false,
 "profit": false
 }
 },
@@ -4312,13 +4380,14 @@
 }
 },
 "SPWR": {
-"count": 1,
+"count": 2,
 "events": [
-"2026-12-08"
+"2026-12-08",
+"2026-12-10"
 ],
 "first_date": "2026-12-08",
 "first_price": 5.28,
-"last_date": "2026-12-08",
+"last_date": "2026-12-10",
 "qs": 1,
 "qs_flags": {
 "analysts": false,
@@ -4738,6 +4807,40 @@
 "qs": 1,
 "qs_flags": {
 "analysts": false,
+"cash": false,
+"growth": false,
+"momentum": false,
+"profit": true
+}
+},
+"VNDA": {
+"count": 1,
+"events": [
+"2026-12-10"
+],
+"first_date": "2026-12-10",
+"first_price": 5.62,
+"last_date": "2026-12-10",
+"qs": 2,
+"qs_flags": {
+"analysts": true,
+"cash": false,
+"growth": false,
+"momentum": false,
+"profit": true
+}
+},
+"VRA": {
+"count": 1,
+"events": [
+"2026-12-10"
+],
+"first_date": "2026-12-10",
+"first_price": 6.11,
+"last_date": "2026-12-10",
+"qs": 2,
+"qs_flags": {
+"analysts": true,
 "cash": false,
 "growth": false,
 "momentum": false,
