@@ -22,5 +22,5 @@ async () => {
  await Promise.all(Array.from({length:6},worker));
  const maxD=Math.max(...R.map(x=>x.date));
  const live=R.filter(x=>maxD-x.date<=7&&x.td>=10).sort((p,q)=>p.ytd-q.ytd);
- return JSON.stringify({date:maxD,n:live.length,bottom:live.slice(0,10).map(({sym,name,ytd,r5,r20,last,vol})=>({sym,name,ytd,r5,r20,last,vol}))});
+ return JSON.stringify({date:maxD,n:live.length,bottom:live.slice(0,20).map(({sym,name,ytd,r5,r20,last,vol})=>({sym,name,ytd,r5,r20,last,vol}))});
 }

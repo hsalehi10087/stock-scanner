@@ -54,7 +54,7 @@ td.n{{color:#9fb0c4;width:26px}}td.y{{font-weight:700;font-size:18px}}td.y.bad b
 .foot{{font-size:12.5px;color:#9fb0c4;margin-top:18px;line-height:1.9}}
 </style><body><h1>{esc(d.get("title","📉 کم‌بازده‌ترین سهام بورس"))}</h1>
 <div class="sub">{esc(d["date"])} — {esc(d.get("since","از ۱ فروردین ۱۴۰۴ تا امروز"))}، بین {num(d["n"])} نماد</div>
-<h2>۱۰ سهم با کمترین بازده</h2><div class="hint">بازده با قیمت تعدیل‌شده (افزایش سرمایه و سود نقدی اثر داده شده)</div>
+<h2>{num(len(d["bottom"]))} سهم با کمترین بازده</h2><div class="hint">بازده با قیمت تعدیل‌شده (افزایش سرمایه و سود نقدی اثر داده شده)</div>
 {table(d["bottom"], "bad", h)}
 {turning}
 <div class="foot">منبع: tsetmc. صرفاً اطلاع‌رسانی است و توصیه‌ی سرمایه‌گذاری نیست.<br>
