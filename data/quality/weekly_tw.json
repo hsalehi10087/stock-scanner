@@ -1,25 +1,25 @@
 {
  "market": "tw",
- "date": "2026-12-05",
- "scored": 1875,
+ "date": "2026-12-12",
+ "scored": 1854,
  "no_data": 1,
  "universe": 1990,
- "liquid": 1876,
+ "liquid": 1855,
  "distribution": {
-  "0": 319,
-  "1": 751,
-  "2": 527,
-  "3": 216,
-  "4": 62,
+  "0": 237,
+  "1": 586,
+  "2": 580,
+  "3": 363,
+  "4": 88,
   "5": 0
  },
  "fives": [],
  "dropped": [],
  "top": [
   {
-   "ticker": "2408.TW",
-   "name": "NANYA TECHNOLOGY CORPORATION",
-   "date": "2026-11-28",
+   "ticker": "2101.TW",
+   "name": "NAN KANG RUBBER TIRE",
+   "date": "2026-12-12",
    "score": 4,
    "known": 5,
    "flags": {
@@ -30,14 +30,32 @@
     "analysts": true
    },
    "badges": {
-    "dilution_pct": -0.0,
-    "peg": 0.03
+    "dilution_pct": -0.8,
+    "peg": 0.06
    }
   },
   {
-   "ticker": "8046.TW",
-   "name": "NAN YA PRINTED CIRCUIT BOARD CO",
-   "date": "2026-11-28",
+   "ticker": "3006.TW",
+   "name": "ELITE SEMICONDUCTOR MICROELECTR",
+   "date": "2026-12-12",
+   "score": 4,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": false,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": -0.4,
+    "peg": 0.08
+   }
+  },
+  {
+   "ticker": "1268.TWO",
+   "name": "HI-LAI FOODS CO LTD",
+   "date": "2026-12-12",
    "score": 4,
    "known": 5,
    "flags": {
@@ -55,7 +73,7 @@
   {
    "ticker": "8096.TWO",
    "name": "COASIA ELECTRONICS CORP",
-   "date": "2026-11-28",
+   "date": "2026-12-12",
    "score": 4,
    "known": 5,
    "flags": {
@@ -67,31 +85,13 @@
    },
    "badges": {
     "dilution_pct": 0.0,
-    "peg": 0.11
-   }
-  },
-  {
-   "ticker": "2344.TW",
-   "name": "WINBOND ELECTRONIC CORP",
-   "date": "2026-11-28",
-   "score": 4,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": false,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": 0.0,
-    "peg": 0.14
+    "peg": 0.1
    }
   },
   {
    "ticker": "7711.TW",
    "name": "ASROCK RACK INCORPORATION",
-   "date": "2026-11-28",
+   "date": "2026-12-12",
    "score": 4,
    "known": 5,
    "flags": {
@@ -103,13 +103,49 @@
    },
    "badges": {
     "dilution_pct": 15.0,
+    "peg": 0.13
+   }
+  },
+  {
+   "ticker": "4541.TWO",
+   "name": "MAGNATE TECHNOLOGY CO LTD",
+   "date": "2026-12-12",
+   "score": 4,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": false,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": 0.0,
     "peg": 0.14
+   }
+  },
+  {
+   "ticker": "2344.TW",
+   "name": "WINBOND ELECTRONIC CORP",
+   "date": "2026-12-12",
+   "score": 4,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": false,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": 0.0,
+    "peg": 0.15
    }
   },
   {
    "ticker": "6442.TW",
    "name": "EZCONN CORPORATION",
-   "date": "2026-11-28",
+   "date": "2026-12-12",
    "score": 4,
    "known": 5,
    "flags": {
@@ -121,13 +157,13 @@
    },
    "badges": {
     "dilution_pct": 2.5,
-    "peg": 0.18
+    "peg": 0.19
    }
   },
   {
-   "ticker": "3006.TW",
-   "name": "ELITE SEMICONDUCTOR MICROELECTR",
-   "date": "2026-11-28",
+   "ticker": "2731.TW",
+   "name": "LION TRAVEL SERVICE CO LTD",
+   "date": "2026-12-12",
    "score": 4,
    "known": 5,
    "flags": {
@@ -138,32 +174,14 @@
     "analysts": true
    },
    "badges": {
-    "dilution_pct": -0.4,
-    "peg": 0.2
-   }
-  },
-  {
-   "ticker": "6166.TW",
-   "name": "ADLINK TECHNOLOGY INC",
-   "date": "2026-11-28",
-   "score": 4,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": false,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": 0.1,
+    "dilution_pct": 0.0,
     "peg": 0.21
    }
   },
   {
-   "ticker": "3702.TW",
-   "name": "WPG HOLDINGS LIMITED",
-   "date": "2026-11-28",
+   "ticker": "6951.TW",
+   "name": "CHIN HSIN ENVIRON ENGINEERING C",
+   "date": "2026-12-12",
    "score": 4,
    "known": 5,
    "flags": {
@@ -179,9 +197,9 @@
    }
   },
   {
-   "ticker": "4931.TWO",
-   "name": "STL TECHNOLOGY CO LTD",
-   "date": "2026-11-28",
+   "ticker": "3702.TW",
+   "name": "WPG HOLDINGS LIMITED",
+   "date": "2026-12-12",
    "score": 4,
    "known": 5,
    "flags": {
@@ -192,14 +210,32 @@
     "analysts": true
    },
    "badges": {
-    "dilution_pct": -0.1,
-    "peg": 0.27
+    "dilution_pct": 0.0,
+    "peg": 0.26
+   }
+  },
+  {
+   "ticker": "6166.TW",
+   "name": "ADLINK TECHNOLOGY INC",
+   "date": "2026-12-12",
+   "score": 4,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": false,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": 0.1,
+    "peg": 0.26
    }
   },
   {
    "ticker": "2421.TW",
    "name": "SUNONWEALTH ELECTRIC MACHINE IN",
-   "date": "2026-11-28",
+   "date": "2026-12-12",
    "score": 4,
    "known": 5,
    "flags": {
@@ -211,13 +247,13 @@
    },
    "badges": {
     "dilution_pct": -0.3,
-    "peg": 0.28
+    "peg": 0.27
    }
   },
   {
-   "ticker": "6944.TW",
-   "name": "MEGA UNION TECHNOLOGY INC",
-   "date": "2026-11-28",
+   "ticker": "4931.TWO",
+   "name": "STL TECHNOLOGY CO LTD",
+   "date": "2026-12-12",
    "score": 4,
    "known": 5,
    "flags": {
@@ -228,14 +264,14 @@
     "analysts": true
    },
    "badges": {
-    "dilution_pct": 11.0,
-    "peg": 0.28
+    "dilution_pct": -0.1,
+    "peg": 0.29
    }
   },
   {
-   "ticker": "3693.TWO",
-   "name": "AIC INC",
-   "date": "2026-11-28",
+   "ticker": "2610.TW",
+   "name": "CHINA AIR LINES",
+   "date": "2026-12-12",
    "score": 4,
    "known": 5,
    "flags": {
@@ -246,14 +282,14 @@
     "analysts": true
    },
    "badges": {
-    "dilution_pct": 0.0,
+    "dilution_pct": 0.5,
     "peg": 0.31
    }
   },
   {
    "ticker": "3036.TW",
    "name": "WT MICROELECTRONICS CO LTD",
-   "date": "2026-11-28",
+   "date": "2026-12-12",
    "score": 4,
    "known": 5,
    "flags": {
@@ -265,13 +301,67 @@
    },
    "badges": {
     "dilution_pct": 13.3,
+    "peg": 0.32
+   }
+  },
+  {
+   "ticker": "3693.TWO",
+   "name": "AIC INC",
+   "date": "2026-12-12",
+   "score": 4,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": false,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": 0.0,
+    "peg": 0.32
+   }
+  },
+  {
+   "ticker": "6944.TW",
+   "name": "MEGA UNION TECHNOLOGY INC",
+   "date": "2026-12-12",
+   "score": 4,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": false,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": 11.0,
+    "peg": 0.33
+   }
+  },
+  {
+   "ticker": "8432.TWO",
+   "name": "TSH BIOPHARM CORPORATION LIMITE",
+   "date": "2026-12-12",
+   "score": 4,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": false,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": 0.0,
     "peg": 0.33
    }
   },
   {
    "ticker": "2404.TW",
    "name": "UNITED INTEGRATION SERVICES CO",
-   "date": "2026-11-28",
+   "date": "2026-12-12",
    "score": 4,
    "known": 5,
    "flags": {
@@ -283,97 +373,7 @@
    },
    "badges": {
     "dilution_pct": 0.7,
-    "peg": 0.34
-   }
-  },
-  {
-   "ticker": "2327.TW",
-   "name": "YAGEO CORP",
-   "date": "2026-11-28",
-   "score": 4,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": false,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": 0.1,
     "peg": 0.35
-   }
-  },
-  {
-   "ticker": "6782.TW",
-   "name": "VISCO VISION INC",
-   "date": "2026-11-28",
-   "score": 4,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": false,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": 0.0,
-    "peg": 0.39
-   }
-  },
-  {
-   "ticker": "3147.TWO",
-   "name": "JETWELL COMPUTER CO",
-   "date": "2026-11-28",
-   "score": 4,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": false,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": 0.0,
-    "peg": 0.41
-   }
-  },
-  {
-   "ticker": "3017.TW",
-   "name": "ASIA VITAL COMPONENTS CO LTD",
-   "date": "2026-11-28",
-   "score": 4,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": false,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": 0.8,
-    "peg": 0.45
-   }
-  },
-  {
-   "ticker": "2337.TW",
-   "name": "MACRONIX INTERNATIONAL",
-   "date": "2026-11-28",
-   "score": 4,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": false,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": 0.1,
-    "peg": 0.46
    }
   }
  ]
