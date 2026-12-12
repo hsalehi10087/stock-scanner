@@ -1,31 +1,47 @@
 {
  "market": "jp",
- "date": "2026-12-05",
- "scored": 1997,
- "no_data": 3,
+ "date": "2026-12-12",
+ "scored": 1990,
+ "no_data": 10,
  "universe": 3590,
  "liquid": 2000,
  "distribution": {
-  "0": 232,
-  "1": 675,
-  "2": 732,
-  "3": 299,
-  "4": 54,
-  "5": 5
+  "0": 175,
+  "1": 527,
+  "2": 698,
+  "3": 431,
+  "4": 144,
+  "5": 15
  },
  "fives": [
-  "6098.T",
   "4578.T",
-  "3563.T",
+  "7550.T",
   "6869.T",
-  "6952.T"
+  "3774.T",
+  "7552.T",
+  "1980.T",
+  "8020.T",
+  "2121.T",
+  "3549.T",
+  "4258.T",
+  "9279.T",
+  "8163.T",
+  "7085.T",
+  "6062.T",
+  "3843.T"
  ],
- "dropped": [],
- "top": [
+ "dropped": [
   {
    "ticker": "6952.T",
    "name": "CASIO COMPUTER CO.,LTD.",
-   "date": "2026-11-28",
+   "score": 3
+  }
+ ],
+ "top": [
+  {
+   "ticker": "1980.T",
+   "name": "DAI-DAN CO.,LTD.",
+   "date": "2026-12-12",
    "score": 5,
    "known": 5,
    "flags": {
@@ -36,14 +52,104 @@
     "analysts": true
    },
    "badges": {
-    "dilution_pct": -1.4,
-    "peg": 0.7
+    "dilution_pct": 0.6,
+    "peg": 0.34
+   }
+  },
+  {
+   "ticker": "8020.T",
+   "name": "KANEMATSU CORPORATION",
+   "date": "2026-12-12",
+   "score": 5,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": true,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": 0.2,
+    "peg": 0.47
+   }
+  },
+  {
+   "ticker": "3843.T",
+   "name": "FreeBit Co.,Ltd.",
+   "date": "2026-12-12",
+   "score": 5,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": true,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": 8.1,
+    "peg": 0.51
+   }
+  },
+  {
+   "ticker": "6062.T",
+   "name": "CHARM CARE CORPORATION",
+   "date": "2026-12-12",
+   "score": 5,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": true,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": 0.0,
+    "peg": 0.58
+   }
+  },
+  {
+   "ticker": "7085.T",
+   "name": "CURVES HOLDINGS Co.,Ltd.",
+   "date": "2026-12-12",
+   "score": 5,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": true,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": -3.2,
+    "peg": 0.61
+   }
+  },
+  {
+   "ticker": "7552.T",
+   "name": "HAPPINET CORPORATION",
+   "date": "2026-12-12",
+   "score": 5,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": true,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": -1.3,
+    "peg": 0.76
    }
   },
   {
    "ticker": "4578.T",
    "name": "Otsuka Holdings Co.,Ltd.",
-   "date": "2026-11-28",
+   "date": "2026-12-12",
    "score": 5,
    "known": 5,
    "flags": {
@@ -55,13 +161,13 @@
    },
    "badges": {
     "dilution_pct": -1.7,
-    "peg": 0.77
+    "peg": 0.81
    }
   },
   {
-   "ticker": "6098.T",
-   "name": "Recruit Holdings Co.,Ltd.",
-   "date": "2026-11-28",
+   "ticker": "2121.T",
+   "name": "MIXI,Inc.",
+   "date": "2026-12-12",
    "score": 5,
    "known": 5,
    "flags": {
@@ -72,14 +178,14 @@
     "analysts": true
    },
    "badges": {
-    "dilution_pct": -4.8,
-    "peg": 1.53
+    "dilution_pct": -3.9,
+    "peg": 0.83
    }
   },
   {
-   "ticker": "3563.T",
-   "name": "FOOD & LIFE COMPANIES LTD.",
-   "date": "2026-11-28",
+   "ticker": "7550.T",
+   "name": "ZENSHO HOLDINGS CO.,LTD.",
+   "date": "2026-12-12",
    "score": 5,
    "known": 5,
    "flags": {
@@ -90,14 +196,104 @@
     "analysts": true
    },
    "badges": {
-    "dilution_pct": 0.1,
-    "peg": 1.94
+    "dilution_pct": -0.1,
+    "peg": 1.02
+   }
+  },
+  {
+   "ticker": "4258.T",
+   "name": "AMIYA Corporation",
+   "date": "2026-12-12",
+   "score": 5,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": true,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": 2.8,
+    "peg": 1.67
+   }
+  },
+  {
+   "ticker": "8163.T",
+   "name": "SRS HOLDINGS CO.,LTD.",
+   "date": "2026-12-12",
+   "score": 5,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": true,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": 0.0,
+    "peg": 1.7
+   }
+  },
+  {
+   "ticker": "3549.T",
+   "name": "KUSURI NO AOKI HOLDINGS CO.,LTD.",
+   "date": "2026-12-12",
+   "score": 5,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": true,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": -5.9,
+    "peg": 2.39
+   }
+  },
+  {
+   "ticker": "3774.T",
+   "name": "Internet Initiative Japan Inc.",
+   "date": "2026-12-12",
+   "score": 5,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": true,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": 0.2,
+    "peg": 3.0
+   }
+  },
+  {
+   "ticker": "9279.T",
+   "name": "GIFT HOLDINGS INC.",
+   "date": "2026-12-12",
+   "score": 5,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": true,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": 0.3,
+    "peg": 8.94
    }
   },
   {
    "ticker": "6869.T",
    "name": "SYSMEX CORPORATION",
-   "date": "2026-11-28",
+   "date": "2026-12-12",
    "score": 5,
    "known": 5,
    "flags": {
@@ -109,31 +305,13 @@
    },
    "badges": {
     "dilution_pct": -0.3,
-    "peg": 25.92
+    "peg": 27.01
    }
   },
   {
-   "ticker": "7752.T",
-   "name": "RICOH COMPANY,LTD.",
-   "date": "2026-11-28",
-   "score": 4,
-   "known": 5,
-   "flags": {
-    "growth": false,
-    "cash": true,
-    "profit": true,
-    "momentum": true,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": 0.0,
-    "peg": 0.07
-   }
-  },
-  {
-   "ticker": "5020.T",
-   "name": "ENEOS Holdings,Inc.",
-   "date": "2026-11-28",
+   "ticker": "3479.T",
+   "name": "TKP Corporation",
+   "date": "2026-12-12",
    "score": 4,
    "known": 5,
    "flags": {
@@ -144,14 +322,14 @@
     "analysts": true
    },
    "badges": {
-    "dilution_pct": -0.0,
-    "peg": 0.18
+    "dilution_pct": -5.2,
+    "peg": 0.04
    }
   },
   {
-   "ticker": "7762.T",
-   "name": "Citizen Watch Co.,Ltd.",
-   "date": "2026-11-28",
+   "ticker": "6588.T",
+   "name": "TOSHIBA TEC CORPORATION",
+   "date": "2026-12-12",
    "score": 4,
    "known": 5,
    "flags": {
@@ -163,13 +341,31 @@
    },
    "badges": {
     "dilution_pct": 0.1,
-    "peg": 0.19
+    "peg": 0.06
    }
   },
   {
-   "ticker": "4371.T",
-   "name": "Core Concept Technologies Inc.",
-   "date": "2026-12-05",
+   "ticker": "5889.T",
+   "name": "Japan Eyewear Holdings Co.,Ltd.",
+   "date": "2026-12-12",
+   "score": 4,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": false,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": 0.1,
+    "peg": 0.09
+   }
+  },
+  {
+   "ticker": "4228.T",
+   "name": "Sekisui Kasei Co.,Ltd.",
+   "date": "2026-12-12",
    "score": 4,
    "known": 5,
    "flags": {
@@ -180,206 +376,26 @@
     "analysts": true
    },
    "badges": {
-    "dilution_pct": -2.9,
-    "peg": 0.26
+    "dilution_pct": 0.3,
+    "peg": 0.09
    }
   },
   {
-   "ticker": "6777.T",
-   "name": "santec Holdings Corporation",
-   "date": "2026-11-28",
+   "ticker": "3989.T",
+   "name": "SHARINGTECHNOLOGY INC.",
+   "date": "2026-12-12",
    "score": 4,
    "known": 5,
    "flags": {
     "growth": true,
     "cash": true,
     "profit": true,
-    "momentum": false,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": -0.0,
-    "peg": 0.3
-   }
-  },
-  {
-   "ticker": "6871.T",
-   "name": "MICRONICS JAPAN CO.,LTD.",
-   "date": "2026-11-28",
-   "score": 4,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": false,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": 0.5,
-    "peg": 0.33
-   }
-  },
-  {
-   "ticker": "4461.T",
-   "name": "DKS Co.Ltd.",
-   "date": "2026-11-28",
-   "score": 4,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": false,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": 10.8,
-    "peg": 0.36
-   }
-  },
-  {
-   "ticker": "6627.T",
-   "name": "Tera Probe,Inc.",
-   "date": "2026-12-05",
-   "score": 4,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": false,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": -0.0,
-    "peg": 0.36
-   }
-  },
-  {
-   "ticker": "6227.T",
-   "name": "AIMECHATEC,Ltd.",
-   "date": "2026-11-28",
-   "score": 4,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": false,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": 1.3,
-    "peg": 0.37
-   }
-  },
-  {
-   "ticker": "7272.T",
-   "name": "Yamaha Motor Co.,Ltd.",
-   "date": "2026-11-28",
-   "score": 4,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": false,
     "momentum": true,
-    "analysts": true
+    "analysts": false
    },
    "badges": {
-    "dilution_pct": -0.7,
-    "peg": 0.39
-   }
-  },
-  {
-   "ticker": "6941.T",
-   "name": "YAMAICHI ELECTRONICS CO.,LTD.",
-   "date": "2026-11-28",
-   "score": 4,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": false,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": -4.9,
-    "peg": 0.39
-   }
-  },
-  {
-   "ticker": "5019.T",
-   "name": "Idemitsu Kosan Co.,Ltd.",
-   "date": "2026-11-28",
-   "score": 4,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": false,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": -0.5,
-    "peg": 0.48
-   }
-  },
-  {
-   "ticker": "1942.T",
-   "name": "KANDENKO CO.,LTD.",
-   "date": "2026-11-28",
-   "score": 4,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": false,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": -2.6,
-    "peg": 0.48
-   }
-  },
-  {
-   "ticker": "1802.T",
-   "name": "OBAYASHI CORPORATION",
-   "date": "2026-11-28",
-   "score": 4,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": false,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": -3.3,
-    "peg": 0.53
-   }
-  },
-  {
-   "ticker": "6855.T",
-   "name": "JAPAN ELECTRONIC MATERIALS CORPORATION",
-   "date": "2026-11-28",
-   "score": 4,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": false,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": 16.0,
-    "peg": 0.66
+    "dilution_pct": 3.0,
+    "peg": 0.11
    }
   }
  ]
