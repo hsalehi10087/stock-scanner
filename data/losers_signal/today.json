@@ -1,115 +1,157 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "markets": {
   "us": {
    "signals": [
     {
-     "ticker": "AGXI",
-     "name": "Ace Green Holdings, Inc. - Common stock",
-     "price": 32.5,
-     "chg": -56.67
+     "ticker": "LOVE",
+     "name": "The Lovesac Company - Common Stock",
+     "price": 5.83,
+     "chg": -50.26
     },
     {
-     "ticker": "JILL",
-     "name": "J. Jill, Inc. Common Stock",
-     "price": 13.46,
-     "chg": -25.18
+     "ticker": "RGT",
+     "name": "Royce Global Trust, Inc. Common Stock",
+     "price": 11.52,
+     "chg": -25.68
     },
     {
-     "ticker": "MAMA",
-     "name": "Mama's Creations, Inc. - Common Stock",
-     "price": 9.05,
-     "chg": -23.82
+     "ticker": "BIRK",
+     "name": "Birkenstock Holding plc Ordinary Shares",
+     "price": 25.01,
+     "chg": -23.05
     },
     {
-     "ticker": "PLAB",
-     "name": "Photronics, Inc. - Common Stock",
-     "price": 19.5,
-     "chg": -22.92
+     "ticker": "ALIT",
+     "name": "Alight, Inc. Class A Common Stock",
+     "price": 8.02,
+     "chg": -17.15
     },
     {
-     "ticker": "CHRN",
-     "name": "ChronoScale Holdings Corporation - Common Stock",
-     "price": 9.22,
-     "chg": -18.04
+     "ticker": "WGS",
+     "name": "GeneDx Holdings Corp. - Class A Common Stock",
+     "price": 52.9,
+     "chg": -16.54
     },
     {
-     "ticker": "EGAN",
-     "name": "eGain Corporation - Common Stock",
-     "price": 5.07,
-     "chg": -13.18
+     "ticker": "CAPL",
+     "name": "CrossAmerica Partners LP Common Units representing limited partner interests",
+     "price": 16.75,
+     "chg": -16.42
     },
     {
-     "ticker": "ADRX",
-     "name": "ADARx Pharmaceuticals, Inc. - Common stock",
-     "price": 14.22,
-     "chg": -13.13
+     "ticker": "UEC",
+     "name": "Uranium Energy Corp. Common Stock",
+     "price": 5.05,
+     "chg": -15.83
     },
     {
-     "ticker": "RPD",
-     "name": "Rapid7, Inc. - Common Stock",
-     "price": 16.85,
-     "chg": -12.92
+     "ticker": "CYPH",
+     "name": "Cypherpunk Technologies Inc. - Common Stock",
+     "price": 11.8,
+     "chg": -15.71
     },
     {
-     "ticker": "BHFAN",
-     "name": "Brighthouse Financial, Inc. - depositary shares, each representing a 1/1,000th interest in a share of 5.375% Non-Cumulative Preferred Stock, Series C",
-     "price": 9.6,
-     "chg": -12.09
+     "ticker": "EROC",
+     "name": "ERock, Inc. Class A Common Stock",
+     "price": 6.49,
+     "chg": -15.16
     },
     {
-     "ticker": "BHFAP",
-     "name": "Brighthouse Financial, Inc. - Depositary Shares 6.6% Non-Cumulative Preferred Stock, Series A",
-     "price": 11.64,
-     "chg": -12.02
+     "ticker": "BHFAM",
+     "name": "Brighthouse Financial, Inc. - Depositary shares each representing a 1/1,000th Interest in a Share of 4.625% Non-Cumulative Preferred Stock, Series D",
+     "price": 7.85,
+     "chg": -14.86
     },
     {
-     "ticker": "ALMR",
-     "name": "Alamar Biosciences, Inc. - Class A common stock",
-     "price": 27.51,
-     "chg": -11.88
+     "ticker": "SIND",
+     "name": "Sinda Ltd. Common Stock",
+     "price": 8.98,
+     "chg": -14.8
+    },
+    {
+     "ticker": "WNC",
+     "name": "Wabash National Corporation Common Stock",
+     "price": 10.16,
+     "chg": -14.62
+    },
+    {
+     "ticker": "HOFT",
+     "name": "Hooker Furnishings Corporation - Common Stock",
+     "price": 11.66,
+     "chg": -14.45
+    },
+    {
+     "ticker": "WEST",
+     "name": "Westrock Coffee Company - Common Stock",
+     "price": 7.34,
+     "chg": -14.45
     },
     {
      "ticker": "BHFAO",
      "name": "Brighthouse Financial, Inc. - Depositary Shares, each representing a 1/1,000th interest in a share of 6.750% Non-Cumulative Preferred Stock, Series B",
-     "price": 11.9,
-     "chg": -11.72
+     "price": 10.19,
+     "chg": -14.37
     },
     {
-     "ticker": "FUBO",
-     "name": "FuboTV Inc. Class A Common Stock",
-     "price": 5.17,
-     "chg": -11.17
+     "ticker": "BHFAP",
+     "name": "Brighthouse Financial, Inc. - Depositary Shares 6.6% Non-Cumulative Preferred Stock, Series A",
+     "price": 9.99,
+     "chg": -14.18
     },
     {
-     "ticker": "YEXT",
-     "name": "Yext, Inc. Common Stock",
-     "price": 7.82,
-     "chg": -11.14
+     "ticker": "BHFAN",
+     "name": "Brighthouse Financial, Inc. - depositary shares, each representing a 1/1,000th interest in a share of 5.375% Non-Cumulative Preferred Stock, Series C",
+     "price": 8.26,
+     "chg": -13.96
     },
     {
-     "ticker": "ULH",
-     "name": "Universal Logistics Holdings, Inc. - Common Stock",
-     "price": 25.33,
-     "chg": -10.75
+     "ticker": "RMT",
+     "name": "Royce Micro-Cap Trust, Inc. Common Stock",
+     "price": 10.62,
+     "chg": -13.45
     },
     {
-     "ticker": "TRLN",
-     "name": "Treeline Biosciences, Inc.  - Common Stock",
-     "price": 26.52,
-     "chg": -10.41
+     "ticker": "GRRR",
+     "name": "Gorilla Technology Group Inc. - Ordinary shares",
+     "price": 5.83,
+     "chg": -13.24
     },
     {
-     "ticker": "SENS",
-     "name": "Senseonics Holdings, Inc. - Common Stock",
-     "price": 10.83,
-     "chg": -10.35
+     "ticker": "BETR",
+     "name": "Better Home & Finance Holding Company - Class A Common Stock",
+     "price": 10.69,
+     "chg": -13.09
     },
     {
-     "ticker": "EZGO",
-     "name": "EZGO Technologies Ltd. - Ordinary Shares",
-     "price": 5.72,
-     "chg": -10.34
+     "ticker": "DAKT",
+     "name": "Daktronics, Inc. - Common Stock",
+     "price": 14.6,
+     "chg": -12.78
+    },
+    {
+     "ticker": "MEC",
+     "name": "Mayville Engineering Company, Inc. Common Stock",
+     "price": 10.27,
+     "chg": -12.67
+    },
+    {
+     "ticker": "DFH",
+     "name": "Dream Finders Homes, Inc. Class A Common Stock",
+     "price": 8.83,
+     "chg": -12.66
+    },
+    {
+     "ticker": "BDSX",
+     "name": "Biodesix, Inc. - Common Stock",
+     "price": 7.59,
+     "chg": -12.46
+    },
+    {
+     "ticker": "TEM",
+     "name": "Tempus AI, Inc. - Class A Common Stock",
+     "price": 54.55,
+     "chg": -12.37
     }
    ]
   }
