@@ -103,6 +103,9 @@ def render_table_png(rows, path):
             chg = data[i - 1][3]
             if j == 2 and chg is not None:
                 txt.set_color('#15803d' if chg > 0 else ('#b91c1c' if chg < 0 else '#374151'))
+    sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+    import report_fonts
+    report_fonts.apply(fig)
     fig.savefig(path, dpi=170, bbox_inches='tight', facecolor='white')
     plt.close(fig)
 

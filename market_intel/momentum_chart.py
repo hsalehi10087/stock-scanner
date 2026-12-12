@@ -154,6 +154,9 @@ def draw(r3, path, last_change=None):
     ax2.grid(color='#E5E7EB'); ax2.set_axisbelow(True)
     fig.text(0.5, 0.012, fa('فقط تاریخچه را نشان می‌دهد و توصیه‌ی خرید یا فروش نیست. «دلار» = شاخص دلار آمریکا.'),
              ha='center', fontsize=10.5, color=GREY)
+    sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+    import report_fonts
+    report_fonts.apply(fig)
     fig.savefig(path, facecolor='white'); plt.close(fig)
     return leader, now
 

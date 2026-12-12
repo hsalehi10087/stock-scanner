@@ -56,6 +56,9 @@ def render(rows, path, title, chg_label):
             cell.set_facecolor('#f3f4f6' if i % 2 else 'white')
             if j in (2, 3):
                 txt.set_color('#15803d')
+    sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+    import report_fonts
+    report_fonts.apply(fig)
     fig.savefig(path, dpi=160, bbox_inches='tight', facecolor='white')
     plt.close(fig)
 

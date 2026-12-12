@@ -103,6 +103,9 @@ def render(title, text, path, sub=None):
         ax.text(W - 50, y + 8, rtl('… ادامه‌ی گزارش در لاگ اجرا و فایل‌های داده‌ی ریپو ثبت شده است.'), fontsize=11,
                 color=BLUE, ha='right', va='center')
     ax.text(W / 2, H - 44, rtl('صرفاً اطلاع‌رسانی؛ توصیه‌ی مالی نیست.'), fontsize=10.5, color=MUTED, ha='center', va='center')
+    sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+    import report_fonts
+    report_fonts.apply(fig)
     fig.savefig(path, facecolor=BG)
     plt.close(fig)
 

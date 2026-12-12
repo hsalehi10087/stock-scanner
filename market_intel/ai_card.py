@@ -4,6 +4,8 @@
 اگر matplotlib با libraqm باشد فارسی را خودش درست رسم می‌کند؛ وگرنه arabic_reshaper + python-bidi به کار می‌رود.
 اگر چیزی خراب شد، render خطا می‌دهد و ai_report فقط متن را می‌فرستد.
 """
+import sys
+import os
 import datetime as dt
 import re
 import textwrap
@@ -131,5 +133,8 @@ def render(v, ms, path):
         T(W - 40, y, 'نامزدهای بعدی:  ' + '  ·  '.join(wl), 13, AMBER, 'right', True, True)
     T(W / 2, H - 38, 'پیش‌بینی قطعی و توصیه‌ی خرید نیست؛ فقط سهم‌هایی که شرایط رشد بیشتری دارند.',
       10.5, MUTED, 'center', fa=True)
+    sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+    import report_fonts
+    report_fonts.apply(fig)
     fig.savefig(path, facecolor=BG)
     plt.close(fig)
