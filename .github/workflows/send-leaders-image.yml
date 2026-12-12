@@ -1,0 +1,48 @@
+name: 🧭 Send Sector Leaders Image
+
+on:
+  workflow_dispatch:
+    inputs:
+      send:
+        description: 'yes = ارسال به تلگرام؛ هر مقدار دیگر فقط ساخت تصویر'
+        required: false
+        default: 'no'
+
+permissions:
+  contents: read
+
+jobs:
+  send:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install renderer and fonts
+        run: |
+          pip install -q playwright==1.56.0
+          playwright install --with-deps chromium
+          mkdir -p /tmp/font && cd /tmp/font
+          npm pack @raha.group/persian-fonts@1.0.3 --silent
+          tar xzf raha.group-persian-fonts-1.0.3.tgz
+      - name: Render image
+        run: python tools/leaders_image.py /tmp/font/package data/leaders/today.json /tmp/leaders.png
+      - uses: actions/upload-artifact@v4
+        with:
+          name: leaders-image
+          path: /tmp/leaders.png
+          retention-days: 3
+      - name: Send photo to private chat
+        if: github.event.inputs.send == 'yes'
+        env:
+          TG_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TG_CHAT: '75439320'
+        run: |
+          curl -sS -X POST "https://api.telegram.org/bot${TG_TOKEN}/sendPhoto" \
+            --form-string "chat_id=${TG_CHAT}" \
+            --form-string "caption=🧭 لیدر گروه‌ها و گروه‌های آماده‌ی حرکت" \
+            -F "photo=@/tmp/leaders.png" \
+            -o /tmp/resp.json -w "HTTP %{http_code}\n"
+          grep -q '"ok":true' /tmp/resp.json || { cat /tmp/resp.json; exit 1; }
