@@ -1,13 +1,19 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "markets": {
   "us": {
    "signals": [
     {
-     "ticker": "LOVE",
-     "name": "The Lovesac Company - Common Stock",
-     "price": 5.83,
-     "chg": -50.26
+     "ticker": "AGXI",
+     "name": "Ace Green Holdings, Inc. - Common stock",
+     "price": 21.74,
+     "chg": -36.06
+    },
+    {
+     "ticker": "JOUT",
+     "name": "Johnson Outdoors Inc. - Class A Common Stock",
+     "price": 30.38,
+     "chg": -27.79
     },
     {
      "ticker": "RGT",
@@ -16,46 +22,28 @@
      "chg": -25.68
     },
     {
-     "ticker": "BIRK",
-     "name": "Birkenstock Holding plc Ordinary Shares",
-     "price": 25.01,
-     "chg": -23.05
+     "ticker": "RH",
+     "name": "RH Common Stock",
+     "price": 64.46,
+     "chg": -22.61
     },
     {
-     "ticker": "ALIT",
-     "name": "Alight, Inc. Class A Common Stock",
-     "price": 8.02,
-     "chg": -17.15
+     "ticker": "GME",
+     "name": "GameStop Corporation Common Stock",
+     "price": 20.8,
+     "chg": -17.56
     },
     {
-     "ticker": "WGS",
-     "name": "GeneDx Holdings Corp. - Class A Common Stock",
-     "price": 52.9,
-     "chg": -16.54
-    },
-    {
-     "ticker": "CAPL",
-     "name": "CrossAmerica Partners LP Common Units representing limited partner interests",
-     "price": 16.75,
-     "chg": -16.42
-    },
-    {
-     "ticker": "UEC",
-     "name": "Uranium Energy Corp. Common Stock",
-     "price": 5.05,
-     "chg": -15.83
+     "ticker": "BHF",
+     "name": "Brighthouse Financial, Inc. - Common Stock",
+     "price": 26.835,
+     "chg": -15.9
     },
     {
      "ticker": "CYPH",
      "name": "Cypherpunk Technologies Inc. - Common Stock",
-     "price": 11.8,
-     "chg": -15.71
-    },
-    {
-     "ticker": "EROC",
-     "name": "ERock, Inc. Class A Common Stock",
-     "price": 6.49,
-     "chg": -15.16
+     "price": 10.03,
+     "chg": -15.0
     },
     {
      "ticker": "BHFAM",
@@ -64,28 +52,10 @@
      "chg": -14.86
     },
     {
-     "ticker": "SIND",
-     "name": "Sinda Ltd. Common Stock",
-     "price": 8.98,
-     "chg": -14.8
-    },
-    {
-     "ticker": "WNC",
-     "name": "Wabash National Corporation Common Stock",
-     "price": 10.16,
-     "chg": -14.62
-    },
-    {
-     "ticker": "HOFT",
-     "name": "Hooker Furnishings Corporation - Common Stock",
-     "price": 11.66,
-     "chg": -14.45
-    },
-    {
-     "ticker": "WEST",
-     "name": "Westrock Coffee Company - Common Stock",
-     "price": 7.34,
-     "chg": -14.45
+     "ticker": "HCAC",
+     "name": "Hall Chadwick Acquisition Corp. - Class A Ordinary Shares",
+     "price": 8.74,
+     "chg": -14.4
     },
     {
      "ticker": "BHFAO",
@@ -100,10 +70,22 @@
      "chg": -14.18
     },
     {
+     "ticker": "HPK",
+     "name": "HighPeak Energy, Inc. - Common Stock",
+     "price": 6.25,
+     "chg": -14.03
+    },
+    {
      "ticker": "BHFAN",
      "name": "Brighthouse Financial, Inc. - depositary shares, each representing a 1/1,000th interest in a share of 5.375% Non-Cumulative Preferred Stock, Series C",
      "price": 8.26,
      "chg": -13.96
+    },
+    {
+     "ticker": "EZGO",
+     "name": "EZGO Technologies Ltd. - Ordinary Shares",
+     "price": 5.38,
+     "chg": -13.5
     },
     {
      "ticker": "RMT",
@@ -112,46 +94,52 @@
      "chg": -13.45
     },
     {
-     "ticker": "GRRR",
-     "name": "Gorilla Technology Group Inc. - Ordinary shares",
-     "price": 5.83,
-     "chg": -13.24
+     "ticker": "IREN",
+     "name": "IREN Limited - Ordinary Shares",
+     "price": 12.06,
+     "chg": -12.23
     },
     {
-     "ticker": "BETR",
-     "name": "Better Home & Finance Holding Company - Class A Common Stock",
-     "price": 10.69,
-     "chg": -13.09
+     "ticker": "FIZZ",
+     "name": "National Beverage Corp. - Common Stock",
+     "price": 35.19,
+     "chg": -11.16
     },
     {
-     "ticker": "DAKT",
-     "name": "Daktronics, Inc. - Common Stock",
-     "price": 14.6,
-     "chg": -12.78
+     "ticker": "SPWR",
+     "name": "SunPower Inc. - Common Stock",
+     "price": 6.5,
+     "chg": -10.59
     },
     {
-     "ticker": "MEC",
-     "name": "Mayville Engineering Company, Inc. Common Stock",
-     "price": 10.27,
-     "chg": -12.67
+     "ticker": "TRXB",
+     "name": "TRex Bio, Inc. - Common stock",
+     "price": 18.31,
+     "chg": -10.55
     },
     {
-     "ticker": "DFH",
-     "name": "Dream Finders Homes, Inc. Class A Common Stock",
-     "price": 8.83,
-     "chg": -12.66
+     "ticker": "BLNK",
+     "name": "Blink Energy Co. - Common Stock",
+     "price": 5.38,
+     "chg": -10.33
     },
     {
-     "ticker": "BDSX",
-     "name": "Biodesix, Inc. - Common Stock",
-     "price": 7.59,
-     "chg": -12.46
+     "ticker": "CIFR",
+     "name": "Cipher Digital Inc. - Common Stock",
+     "price": 6.62,
+     "chg": -10.3
     },
     {
-     "ticker": "TEM",
-     "name": "Tempus AI, Inc. - Class A Common Stock",
-     "price": 54.55,
-     "chg": -12.37
+     "ticker": "HMH",
+     "name": "HMH Holding Inc. - Common Stock",
+     "price": 11.22,
+     "chg": -10.24
+    },
+    {
+     "ticker": "SSL",
+     "name": "Sasol Ltd. American Depositary Shares",
+     "price": 10.59,
+     "chg": -10.18
     }
    ]
   }
