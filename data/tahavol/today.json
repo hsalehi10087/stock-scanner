@@ -1,17 +1,17 @@
 {
- "date": "1405/09/21",
+ "date": "1405/09/22",
  "stats": {
-  "read": 6,
-  "incomplete": 0,
+  "read": 8,
+  "incomplete": 2,
   "mismatch": 0,
   "non_operating": [],
-  "pending": 99,
+  "pending": 97,
   "blocked": true
  },
  "cards": [
   {
-   "sym": "قهکمت",
-   "name": "قند هکمتان",
+   "sym": "وساپا",
+   "name": "گروه سرمایه گذاری سایپا",
    "market": "بورس",
    "kinds": [
     "جهش فروش و سود",
@@ -20,26 +20,49 @@
    "period": "1405/06/31",
    "audited": true,
    "consolidated": true,
-   "rev_cur": 31769050,
-   "rev_prev": 12980102,
-   "op_cur": 7429926,
-   "op_prev": 855064,
-   "np_cur": 6710230,
-   "np_prev": 1598846,
-   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=fAWhQLPcWpTQQQaQQQYOOObOOOqIGWq5Yg%3d%3d&rt=0&let=6&ct=0&ft=-1",
+   "rev_cur": 9825367,
+   "rev_prev": 2208405,
+   "op_cur": 8972351,
+   "op_prev": 1679292,
+   "np_cur": 9519197,
+   "np_prev": 1693481,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=TR0NQHQQQaQQQGRc7fHLDLq1domA%3d%3d&rt=2&let=6&ct=0&ft=-1",
    "months": 6,
-   "pe": 11.4,
-   "spe": 10.11,
-   "m1": 43.1,
-   "sector": "قند و شكر",
+   "pe": 3.7,
+   "spe": 5.03,
+   "m1": 43.9,
+   "sector": "سرمايه گذاريها",
    "caution": [
-    "قیمت در یک ماه اخیر خیلی بالا رفته",
-    "قیمت نسبت به سود گران‌تر از گروه است"
+    "قیمت در یک ماه اخیر خیلی بالا رفته"
    ]
   },
   {
-   "sym": "قرن",
-   "name": "پدیده شیمی قرن",
+   "sym": "طیور",
+   "name": "طیور دانه سلامت دزفول",
+   "market": "فرابورس",
+   "kinds": [
+    "جهش فروش و سود"
+   ],
+   "period": "1405/06/31",
+   "audited": true,
+   "consolidated": false,
+   "rev_cur": 9563285,
+   "rev_prev": 5222237,
+   "op_cur": 1914429,
+   "op_prev": 824342,
+   "np_cur": 1726587,
+   "np_prev": 704621,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=9HVyQOOdQ5AIQsyYaKXOOObOOOHA%3d%3d&rt=0&let=6&ct=0&ft=-1",
+   "months": 6,
+   "pe": null,
+   "spe": null,
+   "m1": null,
+   "sector": null,
+   "caution": []
+  },
+  {
+   "sym": "افق",
+   "name": "فروشگاه های زنجیره ای افق کوروش",
    "market": "بورس",
    "kinds": [
     "جهش فروش و سود"
@@ -47,74 +70,22 @@
    "period": "1405/06/31",
    "audited": true,
    "consolidated": true,
-   "rev_cur": 136827824,
-   "rev_prev": 65802493,
-   "op_cur": 34064798,
-   "op_prev": 15497193,
-   "np_cur": 35621095,
-   "np_prev": 13261517,
-   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=KIM4DyCOrAdK0opZKOOObOOOrc9g%3d%3d&rt=0&let=6&ct=0&ft=-1",
+   "rev_cur": 2224625021,
+   "rev_prev": 925101251,
+   "op_cur": 169918389,
+   "op_prev": 41891127,
+   "np_cur": 203273177,
+   "np_prev": 33649187,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=iqxiIUEBuLLLchmwmOrVdA%3d%3d&rt=0&let=6&ct=0&ft=-1",
    "months": 6,
-   "pe": 11.4,
-   "spe": 11.57,
-   "m1": 37.5,
-   "sector": "محصولات شيميايي",
+   "pe": 16.3,
+   "spe": 16.03,
+   "m1": 36.5,
+   "sector": "خرده فروشي،باستثناي وسايل نقليه موتوري",
    "caution": [
-    "قیمت در یک ماه اخیر خیلی بالا رفته"
-   ]
-  },
-  {
-   "sym": "تاپیکو",
-   "name": "سرمایه گذاری نفت و گاز و پتروشیمی تامین",
-   "market": "بورس",
-   "kinds": [
-    "جهش فروش و سود"
-   ],
-   "period": "1405/08/30",
-   "audited": false,
-   "consolidated": false,
-   "rev_cur": 103658804,
-   "rev_prev": 44143327,
-   "op_cur": 101009544,
-   "op_prev": 42810403,
-   "np_cur": 93278175,
-   "np_prev": 32803482,
-   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=47RZzChfpIxuPU2ChGv81g%3d%3d&rt=2&let=6&ct=0&ft=-1",
-   "months": 6,
-   "pe": 14.3,
-   "spe": 11.57,
-   "m1": 24,
-   "sector": "محصولات شيميايي",
-   "caution": [
-    "صورت مالی حسابرسی نشده است",
+    "سود سال قبل خیلی کم بوده و درصد رشد بزرگ دیده می‌شود",
+    "قیمت در یک ماه اخیر خیلی بالا رفته",
     "قیمت نسبت به سود گران‌تر از گروه است"
-   ]
-  },
-  {
-   "sym": "قپیرا",
-   "name": "فرآورده های غذایی و قند پیرانشهر",
-   "market": "بورس",
-   "kinds": [
-    "جهش فروش و سود"
-   ],
-   "period": "1405/07/30",
-   "audited": false,
-   "consolidated": false,
-   "rev_cur": 12951956,
-   "rev_prev": 3994007,
-   "op_cur": 2716584,
-   "op_prev": 1076042,
-   "np_cur": 3258906,
-   "np_prev": 852834,
-   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=wDPgUs8zN0UVz45iioBDVw%3d%3d&rt=0&let=6&ct=0&ft=-1",
-   "months": 3,
-   "pe": 8.7,
-   "spe": 10.11,
-   "m1": 42.6,
-   "sector": "قند و شكر",
-   "caution": [
-    "صورت مالی حسابرسی نشده است",
-    "قیمت در یک ماه اخیر خیلی بالا رفته"
    ]
   }
  ],
