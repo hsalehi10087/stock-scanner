@@ -1,17 +1,17 @@
 {
- "date": "1405/09/22",
+ "date": "1405/09/23",
  "stats": {
-  "read": 8,
-  "incomplete": 2,
+  "read": 3,
+  "incomplete": 0,
   "mismatch": 0,
   "non_operating": [],
-  "pending": 97,
+  "pending": 98,
   "blocked": true
  },
  "cards": [
   {
-   "sym": "وساپا",
-   "name": "گروه سرمایه گذاری سایپا",
+   "sym": "دفارا",
+   "name": "داروسازی فارابی",
    "market": "بورس",
    "kinds": [
     "جهش فروش و سود",
@@ -20,72 +20,74 @@
    "period": "1405/06/31",
    "audited": true,
    "consolidated": true,
-   "rev_cur": 9825367,
-   "rev_prev": 2208405,
-   "op_cur": 8972351,
-   "op_prev": 1679292,
-   "np_cur": 9519197,
-   "np_prev": 1693481,
-   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=TR0NQHQQQaQQQGRc7fHLDLq1domA%3d%3d&rt=2&let=6&ct=0&ft=-1",
+   "rev_cur": 39911022,
+   "rev_prev": 17927528,
+   "op_cur": 21432531,
+   "op_prev": 4400919,
+   "np_cur": 16592350,
+   "np_prev": 2806709,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=LrMmfkozXOJmBWi7IZJZVA%3d%3d&rt=0&let=6&ct=0&ft=-1",
    "months": 6,
-   "pe": 3.7,
-   "spe": 5.03,
-   "m1": 43.9,
-   "sector": "سرمايه گذاريها",
+   "pe": 10.5,
+   "spe": 13.18,
+   "m1": 38.2,
+   "sector": "مواد و محصولات دارويي",
    "caution": [
     "قیمت در یک ماه اخیر خیلی بالا رفته"
    ]
   },
   {
-   "sym": "طیور",
-   "name": "طیور دانه سلامت دزفول",
+   "sym": "پارتا",
+   "name": "مجتمع صنعتی ارتا ویل تایر",
    "market": "فرابورس",
    "kinds": [
-    "جهش فروش و سود"
-   ],
-   "period": "1405/06/31",
-   "audited": true,
-   "consolidated": false,
-   "rev_cur": 9563285,
-   "rev_prev": 5222237,
-   "op_cur": 1914429,
-   "op_prev": 824342,
-   "np_cur": 1726587,
-   "np_prev": 704621,
-   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=9HVyQOOdQ5AIQsyYaKXOOObOOOHA%3d%3d&rt=0&let=6&ct=0&ft=-1",
-   "months": 6,
-   "pe": null,
-   "spe": null,
-   "m1": null,
-   "sector": null,
-   "caution": []
-  },
-  {
-   "sym": "افق",
-   "name": "فروشگاه های زنجیره ای افق کوروش",
-   "market": "بورس",
-   "kinds": [
-    "جهش فروش و سود"
+    "جهش فروش و سود",
+    "جهش حاشیه سود"
    ],
    "period": "1405/06/31",
    "audited": true,
    "consolidated": true,
-   "rev_cur": 2224625021,
-   "rev_prev": 925101251,
-   "op_cur": 169918389,
-   "op_prev": 41891127,
-   "np_cur": 203273177,
-   "np_prev": 33649187,
-   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=iqxiIUEBuLLLchmwmOrVdA%3d%3d&rt=0&let=6&ct=0&ft=-1",
+   "rev_cur": 123511733,
+   "rev_prev": 58865923,
+   "op_cur": 36217609,
+   "op_prev": 6384985,
+   "np_cur": 27399983,
+   "np_prev": 4042916,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=6MvUCahisKlFOQhHesOOObOOOa9Q%3d%3d&rt=0&let=6&ct=0&ft=-1",
    "months": 6,
-   "pe": 16.3,
-   "spe": 16.03,
-   "m1": 36.5,
-   "sector": "خرده فروشي،باستثناي وسايل نقليه موتوري",
+   "pe": 25.3,
+   "spe": 12.08,
+   "m1": 43.4,
+   "sector": "لاستيك و پلاستيك",
    "caution": [
-    "سود سال قبل خیلی کم بوده و درصد رشد بزرگ دیده می‌شود",
     "قیمت در یک ماه اخیر خیلی بالا رفته",
     "قیمت نسبت به سود گران‌تر از گروه است"
+   ]
+  },
+  {
+   "sym": "وصنعت",
+   "name": "سرمایه گذاری توسعه صنعت و تجارت",
+   "market": "بورس",
+   "kinds": [
+    "جهش فروش و سود"
+   ],
+   "period": "1405/08/30",
+   "audited": false,
+   "consolidated": false,
+   "rev_cur": 19166603,
+   "rev_prev": 2565339,
+   "op_cur": 18732925,
+   "op_prev": 2377064,
+   "np_cur": 18592516,
+   "np_prev": 2270089,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=9gue4ITdNG0Cwzfmhcm7kQ%3d%3d&rt=2&let=6&ct=0&ft=-1",
+   "months": 3,
+   "pe": 2.6,
+   "spe": 4.96,
+   "m1": 17.9,
+   "sector": "سرمايه گذاريها",
+   "caution": [
+    "صورت مالی حسابرسی نشده است"
    ]
   }
  ],
