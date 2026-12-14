@@ -1,8 +1,9 @@
 {
- "date": "2026-12-13",
- "built_at": "2026-12-13T09:11:40+00:00",
- "count": 77,
+ "date": "2026-12-14",
+ "built_at": "2026-12-14T09:34:56+00:00",
+ "count": 78,
  "from_news": [
+  "ANT",
   "DELL"
  ],
  "rules": {
@@ -33,6 +34,7 @@
  "suspect": [
   "ABSI",
   "ACHR",
+  "ANT",
   "ARBE",
   "AUR",
   "CIFR",
@@ -1236,8 +1238,8 @@
    "ret_6m_pct": -77.0,
    "ret_12m_pct": -77.9,
    "from_52w_high_pct": -85.9,
-   "analyst_target": 7.38417,
-   "analyst_upside_pct": 262.0,
+   "analyst_target": 7.366626,
+   "analyst_upside_pct": 261.1,
    "analysts": 15,
    "recommendation": "buy",
    "next_earnings": "2027-03-16",
@@ -2182,8 +2184,8 @@
    "ret_6m_pct": -62.5,
    "ret_12m_pct": -79.8,
    "from_52w_high_pct": -82.7,
-   "analyst_target": 14.17059,
-   "analyst_upside_pct": 363.1,
+   "analyst_target": 13.95882,
+   "analyst_upside_pct": 356.2,
    "analysts": 17,
    "recommendation": "strong_buy",
    "next_earnings": "2027-03-23",
@@ -2365,8 +2367,8 @@
    "ret_6m_pct": -14.1,
    "ret_12m_pct": -21.9,
    "from_52w_high_pct": -30.0,
-   "analyst_target": 408.23373,
-   "analyst_upside_pct": 16.9,
+   "analyst_target": 406.72208,
+   "analyst_upside_pct": 16.5,
    "analysts": 43,
    "recommendation": "buy",
    "next_earnings": "2027-01-27",
@@ -2840,6 +2842,44 @@
     "profit": false,
     "momentum": false,
     "analysts": true
+   }
+  },
+  "ANT": {
+   "name": "Anthropic, PBC",
+   "segment": "from-news",
+   "price": 121.64,
+   "market_cap_b": 1625.92,
+   "revenue_ttm_b": 35.282,
+   "revenue_growth_pct": 1126.9,
+   "gross_margin_pct": 22.3,
+   "operating_margin_pct": -11.6,
+   "cash_b": 131.84,
+   "debt_b": 134.99,
+   "fcf_b": null,
+   "ps_ratio": 46.1,
+   "ret_6m_pct": null,
+   "ret_12m_pct": null,
+   "from_52w_high_pct": -5.2,
+   "analyst_target": 134.828,
+   "analyst_upside_pct": 10.8,
+   "analysts": 20,
+   "recommendation": "buy",
+   "next_earnings": null,
+   "data_flags": [
+    "growth_from_tiny_base"
+   ],
+   "suspect": true,
+   "quant_score": null,
+   "eligible": false,
+   "eligible_new": false,
+   "cash_covers_burn": null,
+   "quality_score": 1,
+   "quality_flags": {
+    "growth": true,
+    "cash": false,
+    "profit": false,
+    "momentum": null,
+    "analysts": false
    }
   },
   "DELL": {
