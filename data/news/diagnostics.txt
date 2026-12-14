@@ -1,25 +1,25 @@
-2026-12-14 03:58 new=126 with_body=92 skipped={'dup_url': 241, 'dup_title': 17, 'blocked': 12} per_asset={'gold': 18, 'silver': 2, 'bitcoin': 22, 'copper': 1, 'oil': 35, 'ai': 29, 'rates': 29}
-200 finnhub/general n=100
-200 finnhub/forex n=1
-200 finnhub/crypto n=93
-200 forexlive len=136323
-200 oilprice len=16012
+2026-12-14 10:30 new=56 with_body=50 skipped={'dup_url': 267, 'dup_title': 19, 'blocked': 18} per_asset={'gold': 12, 'silver': 2, 'bitcoin': 6, 'copper': 1, 'oil': 9, 'ai': 20, 'rates': 20}
+ERR finnhub/general ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='finnhub.io', port=443): Read timed out. (read timeout=30)"))
+ERR finnhub/forex ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='finnhub.io', port=443): Read timed out. (read timeout=30)"))
+200 finnhub/crypto n=94
+200 forexlive len=133319
+200 oilprice len=16026
 429 coindesk len=25241
-200 cointelegraph len=52727
+200 cointelegraph len=52514
 200 mining.com len=227258
-200 investing-commodities len=4831
-200 investing-economy len=4732
-200 cnbc-markets len=20310
-200 marketwatch len=8237
+200 investing-commodities len=4853
+200 investing-economy len=4715
+200 cnbc-markets len=20265
+200 marketwatch len=8511
 200 fed-press len=14517
-200 googlenews-gold len=71735
-200 googlenews-silver len=47429
-200 googlenews-bitcoin len=59749
-200 googlenews-copper len=56666
-200 googlenews-oil len=70764
-200 googlenews-rates len=74448
-200 googlenews-ai len=65720
-200 googlenews-ai-small len=85047
-200 googlenews-ai-infra len=58989
-200 googlenews-ai-chips len=63840
-enrich tried=126 {'http_403': 23, 'ok': 92, 'http_401': 6, 'no_body': 2, 'http_429': 3}
+200 googlenews-gold len=74959
+200 googlenews-silver len=47732
+200 googlenews-bitcoin len=84994
+200 googlenews-copper len=50997
+429 googlenews-oil len=1103
+200 googlenews-rates len=77177
+200 googlenews-ai len=59070
+200 googlenews-ai-small len=85650
+200 googlenews-ai-infra len=58077
+200 googlenews-ai-chips len=72952
+enrich tried=56 {'ok': 50, 'http_403': 4, 'no_body': 1, 'http_429': 1}
