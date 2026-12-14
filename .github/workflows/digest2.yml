@@ -58,6 +58,10 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -q yfinance pandas numpy scikit-learn joblib requests matplotlib scipy deep-translator arabic-reshaper python-bidi
+      - name: PDF renderer for the AI report
+        if: matrix.name == 'ai'
+        continue-on-error: true
+        run: pip install -q playwright && playwright install --with-deps chromium
       - name: Build ${{ matrix.name }} (saved for the digest, not sent)
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}

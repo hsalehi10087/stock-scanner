@@ -26,7 +26,7 @@ FA = str.maketrans('0123456789', '۰۱۲۳۴۵۶۷۸۹')
 def main(d, slot='morning'):
     import datetime as dt
     title_main, order = SLOTS[slot]
-    photos, texts, have, missing = [], [], [], []
+    photos, texts, have, missing, docs = [], [], [], [], []
     for name, title in order:
         p = os.path.join(d, name + '.jsonl')
         if not os.path.exists(p):
@@ -39,6 +39,8 @@ def main(d, slot='morning'):
             body = r['data'].get('text') or r['data'].get('caption') or ''
             if r.get('photo'):
                 photos.append((os.path.join(d, r['photo']), title))
+            if r.get('document'):
+                docs.append((os.path.join(d, r['document']), body))
             if body.strip():
                 texts.append(body.strip())
     if not have:
@@ -71,6 +73,9 @@ def main(d, slot='morning'):
                                 files=files)
             for f in files.values():
                 f.close()
+        for path, caption in docs:
+            with open(path, 'rb') as f:
+                ok &= S.tg_post(tok, cid, 'sendDocument', data={'chat_id': cid, 'caption': caption}, files={'document': f})
     return 0 if ok else 2
 
 

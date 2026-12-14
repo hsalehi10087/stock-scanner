@@ -186,11 +186,14 @@ def _digest_record(cid, method, kw):
     rec = {'method': method, 'data': data}
     for key, f in (kw.get('files') or {}).items():
         n = len(os.listdir(d))
-        dst = os.path.join(d, f'{name}_{n}.png')
+        if key == 'document':   # فایل (مثل PDF) با نام خودش نگه داشته می‌شود
+            dst = os.path.join(d, os.path.basename(f.name))
+        else:
+            dst = os.path.join(d, f'{name}_{n}.png')
         f.seek(0)
         with open(dst, 'wb') as out:
             shutil.copyfileobj(f, out)
-        rec['photo'] = os.path.basename(dst)
+        rec['document' if key == 'document' else 'photo'] = os.path.basename(dst)
     with open(os.path.join(d, name + '.jsonl'), 'a', encoding='utf-8') as fh:
         fh.write(_json.dumps(rec, ensure_ascii=False) + '\n')
     return True

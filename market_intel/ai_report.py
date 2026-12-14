@@ -111,7 +111,8 @@ def main():
         sent = json.load(open(SENT, encoding='utf-8'))
     except Exception:
         sent = {}
-    if chats and token and sent.get('date') == v['date'] and os.getenv('FORCE_SEND') != '1':
+    pdf_only = os.getenv('PDF_ONLY') == '1'   # فقط PDF (مثلاً وقتی کارت امروز قبلاً رفته است)
+    if chats and token and not pdf_only and sent.get('date') == v['date'] and os.getenv('FORCE_SEND') != '1':
         print('already sent today; nothing sent')
         return 0
     try:
@@ -162,7 +163,9 @@ def main():
         return 0
     ok = True
     png = None
-    try:   # کارت تصویری (متن دیگر فرستاده نمی‌شود)
+    try:   # کارت تصویری (متن دیگر به‌صورت پیام فرستاده نمی‌شود)
+        if pdf_only:
+            raise RuntimeError('PDF_ONLY')
         import tempfile
         import ai_card
         png = os.path.join(tempfile.mkdtemp(), 'ai_card.png')
@@ -170,13 +173,29 @@ def main():
     except Exception as ex:
         print(f'card failed: {ex}', file=sys.stderr)
         png = None
+    pdf = None
+    try:   # متن کامل گزارش به‌صورت PDF با فونت B Titr و B Nazanin؛ خطای آن جلوی کارت را نمی‌گیرد
+        import ai_pdf
+        pdf = ai_pdf.render(L, v['date'])
+    except Exception as ex:
+        print(f'pdf failed: {ex}', file=sys.stderr)
     for cid in chats:
         if png:
             with open(png, 'rb') as f:
                 ok &= S.tg_post(token, cid, 'sendPhoto', data={'chat_id': cid, 'caption': f"<b>🤖 سهام هوش مصنوعی</b> — {v['date'].replace('-', '/').translate(D)}",
                                                               'parse_mode': 'HTML'}, files={'photo': f})
-        if not png:      # فقط گزارش تصویری فرستاده می‌شود؛ اگر کارت ساخته نشد، متن جایگزین نمی‌رود
+        elif not pdf_only:      # اگر کارت ساخته نشد، متن جایگزین نمی‌رود و گزارش «ارسال‌شده» ثبت نمی‌شود
             ok = False
+        if pdf:
+            with open(pdf, 'rb') as f:
+                sent_pdf = S.tg_post(token, cid, 'sendDocument', data={'chat_id': cid, 'caption': f"📄 گزارش سهام هوش مصنوعی — {v['date'].replace('-', '/').translate(D)}"},
+                                     files={'document': f})
+            if pdf_only:
+                ok &= sent_pdf
+        elif pdf_only:
+            ok = False
+    if pdf_only:
+        return 0 if ok else 2
     if ok:
         json.dump({'date': v['date'], 'sent_at': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')},
                   open(SENT, 'w', encoding='utf-8'))

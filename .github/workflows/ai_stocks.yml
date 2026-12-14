@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       step:
-        description: 'metrics یا report یا scorecard'
+        description: 'metrics یا report یا pdf یا scorecard'
         required: false
         default: 'metrics'
       chat_id:
@@ -45,9 +45,14 @@ jobs:
         if: github.event.schedule == '23 21 * * *' || (github.event_name == 'workflow_dispatch' && (github.event.inputs.step == 'metrics' || github.event.inputs.step == 'scorecard'))
         continue-on-error: true
         run: python3 market_intel/ai_scorecard.py
+      - name: PDF renderer
+        if: github.event_name == 'workflow_dispatch' && (github.event.inputs.step == 'report' || github.event.inputs.step == 'pdf')
+        continue-on-error: true
+        run: pip install -q playwright && playwright install --with-deps chromium
       - name: Report
-        if: github.event.schedule == '7 5 * * *' || (github.event_name == 'workflow_dispatch' && github.event.inputs.step == 'report')
+        if: github.event.schedule == '7 5 * * *' || (github.event_name == 'workflow_dispatch' && (github.event.inputs.step == 'report' || github.event.inputs.step == 'pdf'))
         env:
+          PDF_ONLY: ${{ github.event.inputs.step == 'pdf' && '1' || '' }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ github.event.inputs.chat_id || secrets.TELEGRAM_CHAT_ID }}
         run: |
