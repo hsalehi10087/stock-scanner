@@ -1,0 +1,67 @@
+name: ⚡ Send US intraday scan image (daily)
+
+on:
+  schedule:
+    - cron: '30 1 * * 2-6'   # ۰۵:۰۰ تهران، بعد از بسته شدن بازار آمریکا
+  workflow_dispatch:
+    inputs:
+      send:
+        description: 'yes = ارسال به تلگرام؛ هر مقدار دیگر فقط ساخت تصویر'
+        required: false
+        default: 'no'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: intraday-image
+
+jobs:
+  send:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install renderer and fonts
+        run: |
+          pip install -q playwright==1.56.0
+          playwright install --with-deps chromium
+          mkdir -p /tmp/font && cd /tmp/font
+          npm pack @raha.group/persian-fonts@1.0.3 --silent
+          tar xzf raha.group-persian-fonts-1.0.3.tgz
+      - name: Render image
+        run: python tools/intraday_image.py /tmp/font/package /tmp/intraday.png
+      - uses: actions/upload-artifact@v4
+        with:
+          name: intraday-image
+          path: /tmp/intraday.png
+          retention-days: 3
+      - name: Send photo
+        if: github.event_name == 'schedule' || github.event.inputs.send == 'yes'
+        env:
+          TG_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TG_CHATS: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          day=$(cat /tmp/intraday.day)
+          if [ "$(cat data/intraday/last_image.txt 2>/dev/null)" = "$day" ]; then echo "already sent for $day"; exit 0; fi
+          IFS=',' read -ra chats <<< "$TG_CHATS"
+          for c in "${chats[@]}"; do
+            c=$(echo "$c" | xargs)
+            [ -z "$c" ] || [ "$c" = "none" ] && continue
+            curl -sS -X POST "https://api.telegram.org/bot${TG_TOKEN}/sendPhoto" \
+              --form-string "chat_id=${c}" \
+              --form-string "caption=⚡ اسکن درون‌روزی آمریکا" \
+              -F "photo=@/tmp/intraday.png" \
+              -o /tmp/resp.json -w "HTTP %{http_code}\n"
+            grep -q '"ok":true' /tmp/resp.json || { cat /tmp/resp.json; exit 1; }
+          done
+          echo "$day" > data/intraday/last_image.txt
+          git config user.email "action@github.com"
+          git config user.name "Intraday Bot"
+          git add -f data/intraday/last_image.txt
+          git commit -qm "⚡ intraday image $day" && git pull --rebase -q && git push -q
