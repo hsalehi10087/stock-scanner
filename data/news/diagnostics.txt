@@ -1,25 +1,25 @@
-2026-12-14 10:30 new=56 with_body=50 skipped={'dup_url': 267, 'dup_title': 19, 'blocked': 18} per_asset={'gold': 12, 'silver': 2, 'bitcoin': 6, 'copper': 1, 'oil': 9, 'ai': 20, 'rates': 20}
-ERR finnhub/general ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='finnhub.io', port=443): Read timed out. (read timeout=30)"))
-ERR finnhub/forex ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='finnhub.io', port=443): Read timed out. (read timeout=30)"))
-200 finnhub/crypto n=94
-200 forexlive len=133319
-200 oilprice len=16026
+2026-12-14 21:31 new=143 with_body=89 skipped={'dup_url': 249, 'dup_title': 27, 'blocked': 26} per_asset={'gold': 26, 'silver': 6, 'bitcoin': 24, 'copper': 12, 'oil': 32, 'ai': 35, 'rates': 33}
+200 finnhub/general n=100
+200 finnhub/forex n=1
+200 finnhub/crypto n=93
+200 forexlive len=116964
+200 oilprice len=16033
 429 coindesk len=25241
-200 cointelegraph len=52514
-200 mining.com len=227258
-200 investing-commodities len=4853
-200 investing-economy len=4715
-200 cnbc-markets len=20265
-200 marketwatch len=8511
+200 cointelegraph len=52178
+200 mining.com len=234284
+200 investing-commodities len=4634
+200 investing-economy len=4779
+200 cnbc-markets len=20278
+200 marketwatch len=8192
 200 fed-press len=14517
-200 googlenews-gold len=74959
-200 googlenews-silver len=47732
-200 googlenews-bitcoin len=84994
-200 googlenews-copper len=50997
-429 googlenews-oil len=1103
-200 googlenews-rates len=77177
-200 googlenews-ai len=59070
-200 googlenews-ai-small len=85650
-200 googlenews-ai-infra len=58077
-200 googlenews-ai-chips len=72952
-enrich tried=56 {'ok': 50, 'http_403': 4, 'no_body': 1, 'http_429': 1}
+200 googlenews-gold len=77262
+200 googlenews-silver len=73325
+200 googlenews-bitcoin len=80437
+200 googlenews-copper len=60968
+200 googlenews-oil len=77068
+200 googlenews-rates len=81219
+200 googlenews-ai len=48261
+200 googlenews-ai-small len=93954
+200 googlenews-ai-infra len=58369
+200 googlenews-ai-chips len=70588
+enrich tried=143 {'http_401': 10, 'ok': 89, 'no_body': 3, 'http_403': 27, 'http_429': 14}
