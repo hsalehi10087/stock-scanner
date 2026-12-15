@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:08:53+00:00",
+ "updated": "2026-12-15T14:03:31+00:00",
  "results": {
   "0268bc9aff-spx-0dte-iron-butterfly-250pm": {
    "name": "SPX 0DTE iron butterfly 2:50pm",
@@ -134,6 +134,22 @@
    "reason_not_testable": "ورود دستی و بر اساس قضاوت روی نمودار، نگه‌داری چنددقیقه‌ای آپشن؛ قانون مشخص و داده‌ی تاریخی دقیقه‌ای آپشن نداریم",
    "verdict": "غیرقابل آزمون: ورود دستی و بر اساس قضاوت روی نمودار، نگه‌داری چنددقیقه‌ای آپشن؛ قانون مشخص و داده‌ی تاریخی دقیقه‌ای آپشن نداریم"
   },
+  "0caec3b0bd-qqq-0dte-keltner-ema30-options": {
+   "name": "QQQ 0DTE Keltner EMA30 option buying",
+   "name_fa": "خرید آپشن همان‌روزه‌ی QQQ با شکست کانال کلتنر روی EMA30",
+   "source": "github/trading-strategy",
+   "source_url": "https://github.com/Darthh/OptionsBacktests",
+   "claim": "«سه استراتژی برتر از ژانویه ۲۰۲۰ تا نوامبر ۲۰۲۶ بر حسب R در هر جایگاه: N149 (‎+519.4R‎)، N142 (‎+513.5R‎) و N115 (‎+511.2R‎)، همه شکست کانال کلتنر روی EMA30 با یک آپشن در هر لحظه… هر ۱۱ استراتژی در هر سال از ۲۰۲۰ تا ۲۰۲۶ سود می‌دهند.»",
+   "claimed_return": "+519.4R (N149, 2020–Nov 2026), every year positive",
+   "asset_class": "option",
+   "symbols": [
+    "QQQ"
+   ],
+   "added": "2026-12-15",
+   "status": "not_testable",
+   "reason_not_testable": "خرید آپشن همان‌روزه (0DTE) با ورود و خروج درون‌روز؛ به داده‌ی دقیقه‌ای QQQ و قیمت تاریخی آپشن نیاز دارد که در دسترس نیست",
+   "verdict": "غیرقابل آزمون: خرید آپشن همان‌روزه (0DTE) با ورود و خروج درون‌روز؛ به داده‌ی دقیقه‌ای QQQ و قیمت تاریخی آپشن نیاز دارد که در دسترس نیست"
+  },
   "0d0247425f-btc-ema11-29-spread": {
    "name": "BTC EMA 11/29 spread trend hold",
    "name_fa": "نگه‌داشتن بیت‌کوین با فاصله‌ی دو میانگین نمایی ۱۱ و ۲۹",
@@ -167,16 +183,16 @@
     "total": 155.71
    },
    "buyhold_full": {
-    "cagr": 51.55,
+    "cagr": 51.61,
     "sharpe": 0.96,
     "max_dd": -83.4,
-    "total": 14363.16
+    "total": 14431.72
    },
    "buyhold_out_sample": {
-    "cagr": 15.69,
-    "sharpe": 0.54,
+    "cagr": 15.84,
+    "sharpe": 0.55,
     "max_dd": -65.52,
-    "total": 68.77
+    "total": 69.57
    },
    "trades": 55,
    "win_rate": 47.3,
@@ -342,13 +358,13 @@
     "cagr": 13.07,
     "sharpe": 0.68,
     "max_dd": -43.52,
-    "total": 332.56
+    "total": 332.77
    },
    "in_sample": {
-    "cagr": 4.9,
+    "cagr": 4.91,
     "sharpe": 0.35,
     "max_dd": -43.52,
-    "total": 49.13
+    "total": 49.21
    },
    "out_sample": {
     "cagr": 34.57,
@@ -557,16 +573,16 @@
    "status": "implemented",
    "reason_not_testable": null,
    "full": {
-    "cagr": -5.18,
+    "cagr": -5.2,
     "sharpe": -0.12,
-    "max_dd": -83.41,
-    "total": -69.23
+    "max_dd": -83.49,
+    "total": -69.37
    },
    "in_sample": {
-    "cagr": -8.51,
+    "cagr": -8.54,
     "sharpe": -0.26,
-    "max_dd": -78.86,
-    "total": -74.81
+    "max_dd": -78.96,
+    "total": -74.93
    },
    "out_sample": {
     "cagr": 3.0,
@@ -586,7 +602,7 @@
     "max_dd": -60.81,
     "total": -4.6
    },
-   "trades": 637,
+   "trades": 638,
    "win_rate": 53.8,
    "avg_trade_pct": -0.07,
    "exposure": 0.7,
@@ -611,6 +627,60 @@
    "status": "not_testable",
    "reason_not_testable": "متن کامل مقاله در دسترس نبود؛ معیار قدرت و دوره‌ی بازچینی معلوم نیست، و روش رتبه‌بندی سبد سهام است که موتور تک‌دارایی آن را نمی‌آزماید",
    "verdict": "غیرقابل آزمون: متن کامل مقاله در دسترس نبود؛ معیار قدرت و دوره‌ی بازچینی معلوم نیست، و روش رتبه‌بندی سبد سهام است که موتور تک‌دارایی آن را نمی‌آزماید"
+  },
+  "29535145b6-btc-vault-ema20-50-leverage": {
+   "name": "BTC vault EMA20/50 leverage sleeve",
+   "name_fa": "اهرم بیت‌کوین بالای میانگین ۲۰ و ۵۰ روزه (Vault Strategy)",
+   "source": "github/trading-strategy",
+   "source_url": "https://github.com/arifintahu/vault-strategy",
+   "claim": "«وقتی قیمت بالای میانگین‌های ۲۰ و ۵۰ روزه‌اش است، بازتنظیم وام می‌گیرد تا BTC بیشتری بخرد، و وقتی زیر آن‌ها می‌افتد می‌فروشد و وام را برمی‌گرداند. اهرم بین ۱٫۰ برابر و سقف سطح ریسک (۱٫۱، ۱٫۳ یا ۱٫۵ برابر) می‌ماند.» — مدیریت اهرم «مبتنی بر EMA» برای دارندگان بیت‌کوین",
+   "claimed_return": "بدون عدد (ادعا: اهرم در روند صعودی، بازپرداخت بدهی در روند نزولی)",
+   "asset_class": "crypto",
+   "symbols": [
+    "BTC-USD"
+   ],
+   "added": "2026-12-15",
+   "status": "implemented",
+   "reason_not_testable": null,
+   "full": {
+    "cagr": 60.43,
+    "sharpe": 1.24,
+    "max_dd": -61.97,
+    "total": 28476.65
+   },
+   "in_sample": {
+    "cagr": 75.27,
+    "sharpe": 1.33,
+    "max_dd": -61.97,
+    "total": 10891.73
+   },
+   "out_sample": {
+    "cagr": 30.47,
+    "sharpe": 0.98,
+    "max_dd": -32.51,
+    "total": 159.98
+   },
+   "buyhold_full": {
+    "cagr": 51.61,
+    "sharpe": 0.96,
+    "max_dd": -83.4,
+    "total": 14431.72
+   },
+   "buyhold_out_sample": {
+    "cagr": 15.84,
+    "sharpe": 0.55,
+    "max_dd": -65.52,
+    "total": 69.57
+   },
+   "trades": 102,
+   "win_rate": 30.4,
+   "avg_trade_pct": 10.82,
+   "exposure": 0.58,
+   "period": "2015-01-01 → 2026-12-15",
+   "oos_start": "2023-05-15",
+   "forward_days": 0,
+   "forward_usd": 1000.0,
+   "verdict": "قبول"
   },
   "2dec8e53ae-12-coin-crypto-4h": {
    "name": "12-coin crypto 4h strategy",
@@ -765,16 +835,16 @@
    "status": "implemented",
    "reason_not_testable": null,
    "full": {
-    "cagr": 2.98,
-    "sharpe": 0.57,
+    "cagr": 3.16,
+    "sharpe": 0.61,
     "max_dd": -13.27,
-    "total": 170.44
+    "total": 186.82
    },
    "in_sample": {
-    "cagr": 3.46,
-    "sharpe": 0.68,
+    "cagr": 3.72,
+    "sharpe": 0.74,
     "max_dd": -13.27,
-    "total": 123.91
+    "total": 137.47
    },
    "out_sample": {
     "cagr": 1.88,
@@ -794,9 +864,9 @@
     "max_dd": -33.72,
     "total": 277.81
    },
-   "trades": 92,
-   "win_rate": 79.3,
-   "avg_trade_pct": 1.11,
+   "trades": 93,
+   "win_rate": 80.6,
+   "avg_trade_pct": 1.16,
    "exposure": 0.06,
    "period": "1993-02-01 → 2026-12-14",
    "oos_start": "2016-10-11",
@@ -865,16 +935,16 @@
    "status": "implemented",
    "reason_not_testable": null,
    "full": {
-    "cagr": 10.88,
+    "cagr": 10.84,
     "sharpe": 0.51,
     "max_dd": -66.12,
-    "total": 321.51
+    "total": 319.21
    },
    "in_sample": {
-    "cagr": 7.42,
+    "cagr": 7.36,
     "sharpe": 0.4,
     "max_dd": -49.5,
-    "total": 100.92
+    "total": 99.82
    },
    "out_sample": {
     "cagr": 19.74,
@@ -894,10 +964,10 @@
     "max_dd": -36.62,
     "total": 380.46
    },
-   "trades": 96,
-   "win_rate": 70.8,
-   "avg_trade_pct": 1.86,
-   "exposure": 0.47,
+   "trades": 95,
+   "win_rate": 70.5,
+   "avg_trade_pct": 1.87,
+   "exposure": 0.46,
    "period": "2013-01-02 → 2026-12-14",
    "oos_start": "2022-10-04",
    "forward_days": 36,
@@ -1021,16 +1091,16 @@
     "total": 26.11
    },
    "buyhold_full": {
-    "cagr": 7.37,
+    "cagr": 7.34,
     "sharpe": 0.5,
     "max_dd": -44.36,
-    "total": 232.87
+    "total": 231.69
    },
    "buyhold_out_sample": {
-    "cagr": 14.58,
-    "sharpe": 0.8,
+    "cagr": 14.5,
+    "sharpe": 0.79,
     "max_dd": -33.9,
-    "total": 99.61
+    "total": 98.9
    },
    "trades": 186,
    "win_rate": 40.9,
@@ -1480,22 +1550,22 @@
     "total": -16.49
    },
    "out_sample": {
-    "cagr": -17.44,
+    "cagr": -17.43,
     "sharpe": -1.59,
     "max_dd": -11.67,
     "total": -10.82
    },
    "buyhold_full": {
-    "cagr": -34.63,
-    "sharpe": -0.7,
+    "cagr": -34.47,
+    "sharpe": -0.69,
     "max_dd": -67.31,
-    "total": -57.13
+    "total": -56.92
    },
    "buyhold_out_sample": {
-    "cagr": -61.77,
-    "sharpe": -1.8,
+    "cagr": -61.61,
+    "sharpe": -1.79,
     "max_dd": -52.67,
-    "total": -43.71
+    "total": -43.58
    },
    "trades": 124,
    "win_rate": 30.6,
@@ -1503,7 +1573,7 @@
    "exposure": 0.16,
    "period": "2024-12-17 → 2026-12-15",
    "oos_start": "2026-05-11",
-   "forward_days": 852,
+   "forward_days": 854,
    "forward_usd": 991.04,
    "verdict": "رد: در آزمون خارج از نمونه زیان‌ده"
   },
@@ -1776,16 +1846,16 @@
     "total": 24.1
    },
    "buyhold_full": {
-    "cagr": 17.47,
+    "cagr": 17.52,
     "sharpe": 0.62,
     "max_dd": -93.96,
-    "total": 333.25
+    "total": 334.89
    },
    "buyhold_out_sample": {
-    "cagr": -27.38,
+    "cagr": -27.28,
     "sharpe": -0.13,
     "max_dd": -72.52,
-    "total": -58.3
+    "total": -58.14
    },
    "trades": 221,
    "win_rate": 51.6,
@@ -2232,16 +2302,16 @@
     "total": -59.22
    },
    "buyhold_full": {
-    "cagr": 7.6,
-    "sharpe": 0.41,
+    "cagr": 7.69,
+    "sharpe": 0.42,
     "max_dd": -76.63,
-    "total": 54.74
+    "total": 55.48
    },
    "buyhold_out_sample": {
-    "cagr": -33.48,
+    "cagr": -33.3,
     "sharpe": -0.66,
     "max_dd": -65.52,
-    "total": -51.77
+    "total": -51.54
    },
    "trades": 6,
    "win_rate": 50.0,
@@ -2478,7 +2548,7 @@
     "cagr": 3.91,
     "sharpe": 0.5,
     "max_dd": -18.15,
-    "total": 110.68
+    "total": 110.69
    },
    "out_sample": {
     "cagr": 2.97,
@@ -2541,16 +2611,16 @@
     "total": 127.65
    },
    "buyhold_full": {
-    "cagr": 45.54,
+    "cagr": 45.6,
     "sharpe": 0.9,
     "max_dd": -83.4,
-    "total": 9838.97
+    "total": 9886.32
    },
    "buyhold_out_sample": {
-    "cagr": 11.56,
+    "cagr": 11.71,
     "sharpe": 0.47,
     "max_dd": -65.52,
-    "total": 49.53
+    "total": 50.24
    },
    "trades": 170,
    "win_rate": 40.0,
@@ -2742,7 +2812,7 @@
     "cagr": 5.83,
     "sharpe": 0.58,
     "max_dd": -19.5,
-    "total": 380.49
+    "total": 380.48
    },
    "in_sample": {
     "cagr": 6.07,
@@ -3116,7 +3186,7 @@
     "cagr": 7.51,
     "sharpe": 0.66,
     "max_dd": -28.57,
-    "total": 1060.47
+    "total": 1060.48
    },
    "in_sample": {
     "cagr": 6.43,
@@ -3250,16 +3320,16 @@
     "total": 149.77
    },
    "buyhold_full": {
-    "cagr": 56.23,
+    "cagr": 56.29,
     "sharpe": 1.01,
     "max_dd": -83.4,
-    "total": 16192.97
+    "total": 16269.6
    },
    "buyhold_out_sample": {
-    "cagr": 11.32,
-    "sharpe": 0.46,
+    "cagr": 11.47,
+    "sharpe": 0.47,
     "max_dd": -65.52,
-    "total": 44.41
+    "total": 45.09
    },
    "trades": 40,
    "win_rate": 52.5,
