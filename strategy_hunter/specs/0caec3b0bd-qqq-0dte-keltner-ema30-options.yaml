@@ -1,0 +1,12 @@
+id: 0caec3b0bd-qqq-0dte-keltner-ema30-options
+name: QQQ 0DTE Keltner EMA30 option buying
+name_fa: خرید آپشن همان‌روزه‌ی QQQ با شکست کانال کلتنر روی EMA30
+source: github/trading-strategy
+source_url: https://github.com/Darthh/OptionsBacktests
+claim: "«سه استراتژی برتر از ژانویه ۲۰۲۰ تا نوامبر ۲۰۲۶ بر حسب R در هر جایگاه: N149 (‎+519.4R‎)، N142 (‎+513.5R‎) و N115 (‎+511.2R‎)، همه شکست کانال کلتنر روی EMA30 با یک آپشن در هر لحظه… هر ۱۱ استراتژی در هر سال از ۲۰۲۰ تا ۲۰۲۶ سود می‌دهند.»"
+claimed_return: "+519.4R (N149, 2020–Nov 2026), every year positive"
+added: '2026-12-15'
+status: not_testable
+asset_class: option
+symbols: [QQQ]
+reason_not_testable: "خرید آپشن همان‌روزه (0DTE) با ورود و خروج درون‌روز؛ به داده‌ی دقیقه‌ای QQQ و قیمت تاریخی آپشن نیاز دارد که در دسترس نیست"

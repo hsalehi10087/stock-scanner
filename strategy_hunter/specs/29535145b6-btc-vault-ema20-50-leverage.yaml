@@ -1,0 +1,28 @@
+id: 29535145b6-btc-vault-ema20-50-leverage
+name: BTC vault EMA20/50 leverage sleeve
+name_fa: اهرم بیت‌کوین بالای میانگین ۲۰ و ۵۰ روزه (Vault Strategy)
+source: github/trading-strategy
+source_url: https://github.com/arifintahu/vault-strategy
+claim: "«وقتی قیمت بالای میانگین‌های ۲۰ و ۵۰ روزه‌اش است، بازتنظیم وام می‌گیرد تا BTC بیشتری بخرد، و وقتی زیر آن‌ها می‌افتد می‌فروشد و وام را برمی‌گرداند. اهرم بین ۱٫۰ برابر و سقف سطح ریسک (۱٫۱، ۱٫۳ یا ۱٫۵ برابر) می‌ماند.» — مدیریت اهرم «مبتنی بر EMA» برای دارندگان بیت‌کوین"
+claimed_return: "بدون عدد (ادعا: اهرم در روند صعودی، بازپرداخت بدهی در روند نزولی)"
+added: '2026-12-15'
+status: implemented
+asset_class: crypto
+symbols: [BTC-USD]
+timeframe: 1d
+start: '2015-01-01'
+notes: >-
+  پروژه یک دموی قرارداد هوشمند است و عدد سود ندارد. خود ولت همیشه دست‌کم ۱ برابر BTC دارد؛ موتور ما اهرم ندارد،
+  پس اینجا فقط «بخش اهرمی» آزموده می‌شود: وقتی بسته شدن بالای هر دو میانگین ۲۰ و ۵۰ روزه است خرید، وقتی زیر هر دو رفت فروش.
+  توضیح پروژه می‌گوید «EMA-based» پس میانگین نمایی فرض شده. «زیر آن‌ها» به معنی زیر هر دو فرض شده.
+  محدودیت «حداکثر یک افزایش اهرم در ساعت»، حد سلامت ۱٫۵ و میانگین ۲۰۰ روزه (فقط برای نمایش) در نظر گرفته نشده.
+  نماد بیت‌کوین واقعی (BTC-USD) جای vBTC آزمایشی است. بدون حد ضرر، فقط خرید.
+indicators:
+  ema20: {fn: ema, n: 20}
+  ema50: {fn: ema, n: 50}
+entry: close > ema20 and close > ema50
+exit: close < ema20 and close < ema50
+side: long
+stop_loss_pct: null
+take_profit_pct: null
+max_hold_bars: null
