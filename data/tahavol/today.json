@@ -1,17 +1,129 @@
 {
- "date": "1405/09/24",
+ "date": "1405/09/25",
  "stats": {
-  "read": 4,
-  "incomplete": 0,
+  "read": 43,
+  "incomplete": 13,
   "mismatch": 0,
   "non_operating": [],
-  "pending": 0,
+  "pending": 56,
   "blocked": true
  },
  "cards": [
   {
-   "sym": "شبصیر",
-   "name": "تولیدات پتروشیمی قائد بصیر",
+   "sym": "پتروامید",
+   "name": "پترو امید آسیا",
+   "market": "فرابورس",
+   "kinds": [
+    "جهش فروش و سود",
+    "جهش حاشیه سود"
+   ],
+   "period": "1405/06/31",
+   "audited": false,
+   "consolidated": false,
+   "rev_cur": 46850043,
+   "rev_prev": 11800906,
+   "op_cur": 69183247,
+   "op_prev": 12116482,
+   "np_cur": 52464540,
+   "np_prev": 9090109,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=YkHdpBFiQQQaQQQwCCN4QyIOOObOOObNOg%3d%3d&rt=5&let=6&ct=0&ft=-1",
+   "months": 9,
+   "pe": null,
+   "spe": null,
+   "m1": null,
+   "sector": null,
+   "caution": [
+    "صورت مالی حسابرسی نشده است"
+   ]
+  },
+  {
+   "sym": "فنفت",
+   "name": "صنایع تجهیزات نفت",
+   "market": "فرابورس",
+   "kinds": [
+    "جهش فروش و سود",
+    "جهش حاشیه سود"
+   ],
+   "period": "1405/06/31",
+   "audited": true,
+   "consolidated": true,
+   "rev_cur": 12617819,
+   "rev_prev": 5144083,
+   "op_cur": 6057273,
+   "op_prev": 977919,
+   "np_cur": 4827172,
+   "np_prev": 700242,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=Y58VdZpQjnIKMLclJnwnxg%3d%3d&rt=2&let=6&ct=0&ft=-1",
+   "months": 6,
+   "pe": 18.1,
+   "spe": 8.93,
+   "m1": 46.6,
+   "sector": "فلزات اساسي",
+   "caution": [
+    "قیمت در یک ماه اخیر خیلی بالا رفته",
+    "قیمت نسبت به سود گران‌تر از گروه است"
+   ]
+  },
+  {
+   "sym": "خنور",
+   "name": "نور ایستا پلاستیک",
+   "market": "فرابورس",
+   "kinds": [
+    "جهش فروش و سود",
+    "جهش حاشیه سود"
+   ],
+   "period": "1405/06/31",
+   "audited": true,
+   "consolidated": true,
+   "rev_cur": 15096495,
+   "rev_prev": 6543705,
+   "op_cur": 7797589,
+   "op_prev": 2156299,
+   "np_cur": 6856613,
+   "np_prev": 1860425,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=O4aZdNpbYJQmVOOObOOOsKgKpfQg%3d%3d&rt=0&let=6&ct=0&ft=-1",
+   "months": 6,
+   "pe": 18.4,
+   "spe": 8.99,
+   "m1": 31.5,
+   "sector": "خودرو و ساخت قطعات",
+   "caution": [
+    "قیمت در یک ماه اخیر خیلی بالا رفته",
+    "قیمت نسبت به سود گران‌تر از گروه است"
+   ]
+  },
+  {
+   "sym": "ختور",
+   "name": "رادیاتور ایران",
+   "market": "بورس",
+   "kinds": [
+    "جهش فروش و سود",
+    "جهش حاشیه سود"
+   ],
+   "period": "1405/06/31",
+   "audited": true,
+   "consolidated": true,
+   "rev_cur": 21515284,
+   "rev_prev": 9957843,
+   "op_cur": 4949707,
+   "op_prev": 597504,
+   "np_cur": 3859432,
+   "np_prev": 179759,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=QQQaQQQXDXmBOOObOOOEIH74MWlV7B6J0Q%3d%3d&rt=0&let=6&ct=0&ft=-1",
+   "months": 6,
+   "pe": 6.2,
+   "spe": -26.55,
+   "m1": 50.2,
+   "sector": "خودرو و ساخت قطعات",
+   "caution": [
+    "سود سال قبل خیلی کم بوده و درصد رشد بزرگ دیده می‌شود",
+    "قیمت در یک ماه اخیر خیلی بالا رفته",
+    "قیمت نسبت به سود گران‌تر از گروه است"
+   ]
+  },
+  {
+   "sym": "امیران",
+   "name": "گروه سرمایه گذاری امیر",
    "market": "فرابورس",
    "kinds": [
     "جهش فروش و سود",
@@ -20,13 +132,13 @@
    "period": "1405/06/31",
    "audited": true,
    "consolidated": false,
-   "rev_cur": 50970714,
-   "rev_prev": 24614759,
-   "op_cur": 32540297,
-   "op_prev": 8439837,
-   "np_cur": 24061130,
-   "np_prev": 5699059,
-   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=bpjOOObOOO5S8markwNmSTBjRaUQ%3d%3d&rt=0&let=6&ct=0&ft=-1",
+   "rev_cur": 19011944,
+   "rev_prev": 794187,
+   "op_cur": 18774288,
+   "op_prev": 656173,
+   "np_cur": 18660490,
+   "np_prev": 657180,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=1Ki8OtBCZZFxgwgMDMqOOObOOO9A%3d%3d&rt=2&let=6&ct=0&ft=-1",
    "months": 6,
    "pe": null,
    "spe": null,
@@ -35,87 +147,46 @@
    "caution": []
   },
   {
-   "sym": "ثاخت",
-   "name": "بین المللی توسعه ساختمان",
+   "sym": "فخاس",
+   "name": "مجتمع فولاد خراسان",
    "market": "بورس",
    "kinds": [
     "جهش فروش و سود",
     "جهش حاشیه سود"
    ],
    "period": "1405/06/31",
-   "audited": false,
-   "consolidated": true,
-   "rev_cur": 46026092,
-   "rev_prev": 10605810,
-   "op_cur": 25785446,
-   "op_prev": 3458593,
-   "np_cur": 25508976,
-   "np_prev": 10967126,
-   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=N7zpOOObOOOHGQWr1P0L38UDAIWQ%3d%3d&rt=1&let=6&ct=0&ft=-1",
-   "months": 12,
-   "pe": 5.6,
-   "spe": 10.84,
-   "m1": 40.1,
-   "sector": "انبوه سازي، املاك و مستغلات",
-   "caution": [
-    "صورت مالی حسابرسی نشده است",
-    "قیمت در یک ماه اخیر خیلی بالا رفته"
-   ]
-  },
-  {
-   "sym": "مهرگان",
-   "name": "گروه مالی مهرگان تامین پارس",
-   "market": "بورس",
-   "kinds": [
-    "جهش فروش و سود"
-   ],
-   "period": "1405/06/31",
    "audited": true,
    "consolidated": true,
-   "rev_cur": 14316645,
-   "rev_prev": 3758084,
-   "op_cur": 13617791,
-   "op_prev": 3374002,
-   "np_cur": 14040208,
-   "np_prev": 3368851,
-   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=B9pPI7XsL6FvOgok9ovVuQ%3d%3d&rt=2&let=6&ct=0&ft=-1",
+   "rev_cur": 282303856,
+   "rev_prev": 128370842,
+   "op_cur": 60206487,
+   "op_prev": 8732287,
+   "np_cur": 39530617,
+   "np_prev": 2154506,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=BFf7z76HduEamTsyWSsJKA%3d%3d&rt=0&let=6&ct=0&ft=-1",
    "months": 6,
-   "pe": 10.4,
-   "spe": 4.95,
-   "m1": 33,
-   "sector": "سرمايه گذاريها",
+   "pe": 12.7,
+   "spe": 12.65,
+   "m1": 46.4,
+   "sector": "فلزات اساسي",
    "caution": [
-    "قیمت در یک ماه اخیر خیلی بالا رفته",
-    "قیمت نسبت به سود گران‌تر از گروه است"
-   ]
-  },
-  {
-   "sym": "خزامیا",
-   "name": "زامیاد",
-   "market": "بورس",
-   "kinds": [
-    "جهش فروش و سود"
-   ],
-   "period": "1405/06/31",
-   "audited": true,
-   "consolidated": true,
-   "rev_cur": 277103112,
-   "rev_prev": 119088872,
-   "op_cur": 33563854,
-   "op_prev": 12228206,
-   "np_cur": 20425449,
-   "np_prev": 6756956,
-   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=zGVMnvXTfrOOObOOOh9xQeTnT1YA%3d%3d&rt=0&let=6&ct=0&ft=-1",
-   "months": 6,
-   "pe": 12.9,
-   "spe": -25.89,
-   "m1": 42.2,
-   "sector": "خودرو و ساخت قطعات",
-   "caution": [
+    "سود سال قبل خیلی کم بوده و درصد رشد بزرگ دیده می‌شود",
     "قیمت در یک ماه اخیر خیلی بالا رفته",
     "قیمت نسبت به سود گران‌تر از گروه است"
    ]
   }
  ],
- "more": []
+ "more": [
+  "شتران",
+  "نیلپر",
+  "سرود",
+  "تایرا",
+  "کپرور",
+  "شپنا",
+  "کمنگنز",
+  "بیمیسکو",
+  "غمهرا",
+  "چدن",
+  "بکابل"
+ ]
 }
