@@ -80,9 +80,60 @@ def build_lines(text, max_lines=MAX_LINES):
     return lines, cut
 
 
+def _fonts():
+    """اگر PERSIAN_FONT_DIR تنظیم شده باشد: (تیتر B Titr، متن B Nazanin)؛ وگرنه None و فونت پیش‌فرض."""
+    d = os.getenv('PERSIAN_FONT_DIR', '')
+    t, n = os.path.join(d, 'Titr.bold.ttf'), os.path.join(d, 'Nazanin.regular.ttf')
+    if d and os.path.exists(t) and os.path.exists(n):
+        from matplotlib.font_manager import FontProperties
+        return FontProperties(fname=t), FontProperties(fname=n)
+    return None
+
+
+def render_html(title, text, path, sub=None):
+    """کارت با مرورگر (Playwright) و فونت‌های B Titr/B Nazanin؛ حروف لاتین و نمادها با فونت جایگزین."""
+    import pathlib
+    from playwright.sync_api import sync_playwright
+    d = pathlib.Path(os.environ['PERSIAN_FONT_DIR']).resolve().as_uri()
+    lines, cut = build_lines(text, 40)
+    def fix(ln):      # نماد، قیمت و درصد هر کدام جدا و چپ‌به‌راست تا ترتیبشان به‌هم نخورد
+        out = []
+        for tok in ln.split(' '):
+            e = html.escape(tok)
+            out.append(f'<bdi dir="ltr">{e}</bdi>' if re.search(r'[A-Za-z$▲▼]', tok) else e)
+        return ' '.join(out)
+    body = ''.join(f'<div class="l">{fix(ln)}</div>' if ln else '<div class="g"></div>' for ln in lines)
+    page = f'''<!doctype html><html lang="fa" dir="rtl"><meta charset="utf-8"><style>
+@font-face{{font-family:T;src:url({d}/Titr.bold.ttf)}}
+@font-face{{font-family:N;src:url({d}/Nazanin.regular.ttf)}}
+body{{margin:0;width:900px;padding:28px;box-sizing:border-box;background:{BG};font-family:N,'DejaVu Sans',sans-serif}}
+.c{{background:{CARD};border:1px solid #334155;border-radius:18px;padding:26px 30px}}
+h1{{font-family:T,'DejaVu Sans';font-weight:400;font-size:38px;color:{INK};margin:0 0 6px}}
+.s{{font-size:22px;color:{MUTED}}} hr{{border:0;border-top:1px solid #334155;margin:14px 0}}
+.l{{font-size:27px;line-height:1.65;color:{INK}}} .g{{height:14px}}
+.f{{font-size:20px;color:{MUTED};text-align:center;margin-top:16px}}
+</style><body><div class="c"><h1>{html.escape(title)}</h1>{('<div class="s">' + html.escape(sub) + '</div>') if sub else ''}<hr>{body}
+<div class="f">{'… ادامه‌ی گزارش در لاگ اجرا و فایل‌های داده‌ی ریپو ثبت شده است.<br>' if cut else ''}صرفاً اطلاع‌رسانی؛ توصیه‌ی مالی نیست.</div></div></body></html>'''
+    pg_path = pathlib.Path(path).with_suffix('.html')
+    pg_path.write_text(page, encoding='utf-8')
+    with sync_playwright() as p:
+        b = p.chromium.launch()
+        pg = b.new_page(viewport={'width': 900, 'height': 600}, device_scale_factor=2, java_script_enabled=False)
+        pg.goto(pg_path.as_uri(), wait_until='load')
+        pg.wait_for_timeout(600)
+        pg.screenshot(path=path, full_page=True)
+        b.close()
+
+
 def render(title, text, path, sub=None):
+    if _fonts():
+        try:
+            return render_html(title, text, path, sub)
+        except Exception as e:
+            print(f'⚠️ رندر مرورگری ناموفق، فونت پیش‌فرض: {e}', file=sys.stderr)
     lines, cut = build_lines(text)
-    lh = 31
+    fp = None
+    lh = 42 if fp else 31
     H = 150 + len(lines) * lh + (60 if cut else 20) + 60
     fig = plt.figure(figsize=(W / 125, H / 125), dpi=125, facecolor=BG)
     ax = fig.add_axes([0, 0, 1, 1])
@@ -90,14 +141,16 @@ def render(title, text, path, sub=None):
     ax.set_ylim(H, 0)
     ax.axis('off')
     ax.add_patch(FancyBboxPatch((24, 24), W - 48, H - 48, boxstyle='round,pad=0,rounding_size=18', fc=CARD, ec='#334155'))
-    ax.text(W - 50, 70, rtl(title), fontsize=19, color=INK, ha='right', va='center', fontweight='bold')
+    tk = {'fontproperties': fp[0], 'fontsize': 28} if fp else {'fontsize': 19, 'fontweight': 'bold'}
+    bk = {'fontproperties': fp[1], 'fontsize': 19} if fp else {'fontsize': 12.5}
+    ax.text(W - 50, 70, rtl(title), color=INK, ha='right', va='center', **tk)
     if sub:
         ax.text(W - 50, 104, rtl(sub), fontsize=12, color=MUTED, ha='right', va='center')
     ax.plot([50, W - 50], [128, 128], color='#334155', lw=1)
     y = 158
     for ln in lines:
         if ln:
-            ax.text(W - 50, y, rtl(ln), fontsize=12.5, color='#e2e8f0', ha='right', va='center')
+            ax.text(W - 50, y, rtl(ln), color='#f1f5f9' if fp else '#e2e8f0', ha='right', va='center', **bk)
         y += lh
     if cut:
         ax.text(W - 50, y + 8, rtl('… ادامه‌ی گزارش در لاگ اجرا و فایل‌های داده‌ی ریپو ثبت شده است.'), fontsize=11,
