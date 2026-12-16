@@ -1,196 +1,300 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-16",
  "markets": {
   "us": {
-   "data_date": "2026-12-11",
-   "scored": 1475,
-   "technical": 104,
-   "checked": 9,
+   "data_date": "2026-12-15",
+   "scored": 4,
+   "technical": 0,
+   "checked": 0,
+   "signals": [],
+   "market_up50": false,
+   "cap": 2,
+   "dropped": {
+    "ext": 0,
+    "rsi": 0,
+    "earn": 0,
+    "fund": 0
+   }
+  },
+  "cn": {
+   "data_date": "2026-12-15",
+   "scored": 1500,
+   "technical": 23,
+   "checked": 15,
    "signals": [
     {
-     "ticker": "LIVN",
-     "name": "LivaNova",
-     "price": 98.61,
+     "ticker": "000333.SZ",
+     "name": "MIDEA GROUP",
+     "price": 94.68,
      "setups": [
       "trend",
-      "vcp",
       "longpat"
      ],
-     "tech_rank": 0.606,
+     "tech_rank": 0.107,
      "fundamentals": [
-      "کیفیت رشد",
-      "سود پیاپی (SEC)"
+      "بافت",
+      "سود پیاپی"
      ],
-     "quality": "⭐۴/۵",
+     "quality": "⭐۳/۵",
      "profit_streak": 3,
-     "profit_basis": "گزارش رسمی SEC، نسبت به همان فصل سال قبل",
+     "profit_basis": "فصل‌به‌فصل",
      "profit_more": true,
      "chart": "شکست سقف ۵۲ هفته",
      "chart_score": 1.7,
-     "sec": {
-      "date": "2026-12-11",
-      "period_end": "2026-09-30",
-      "stale": false,
-      "derived": false,
-      "revenue_yoy": 9.9,
-      "net_income_yoy": 28.0,
-      "eps_yoy": -77.6,
-      "profit_streak_yoy": 3,
-      "revenue_streak_yoy": 8,
-      "operating_margin": 7.2,
-      "margin_up": false,
-      "net_margin": 8.7,
-      "one_off": true,
-      "revenue_ttm": 1506914000,
-      "net_income_ttm": 196063000,
-      "eps_ttm": 3.01
-     },
-     "k8": []
-    },
-    {
-     "ticker": "LYV",
-     "name": "Live Nation Entertainment",
-     "price": 195.93,
-     "setups": [
-      "breakout",
-      "trend",
-      "longpat"
-     ],
-     "tech_rank": 0.141,
-     "fundamentals": [
-      "کیفیت رشد",
-      "سود پیاپی (SEC)"
-     ],
-     "quality": "⭐۵/۵",
-     "profit_streak": 2,
-     "profit_basis": "گزارش رسمی SEC، نسبت به همان فصل سال قبل",
-     "profit_more": false,
-     "chart": "شکست سقف ۵۲ هفته",
-     "chart_score": 1.7,
-     "sec": {
-      "date": "2026-12-11",
-      "period_end": "2026-09-30",
-      "stale": false,
-      "derived": false,
-      "revenue_yoy": 18.9,
-      "net_income_yoy": 3.8,
-      "eps_yoy": 131.5,
-      "profit_streak_yoy": 2,
-      "revenue_streak_yoy": 6,
-      "operating_margin": 8.8,
-      "margin_up": true,
-      "net_margin": 4.4,
-      "one_off": false,
-      "revenue_ttm": 27878427000,
-      "net_income_ttm": 151077000,
-      "eps_ttm": -0.17
-     },
+     "sec": null,
      "k8": []
     }
    ],
    "market_up50": false,
    "cap": 2,
    "dropped": {
-    "ext": 0,
-    "rsi": 1,
+    "ext": 2,
+    "rsi": 0,
     "earn": 0,
-    "fund": 5,
-    "sec": 2
-   }
-  },
-  "cn": {
-   "data_date": "2026-12-11",
-   "scored": 1500,
-   "technical": 25,
-   "checked": 16,
-   "signals": [],
-   "market_up50": false,
-   "cap": 2,
-   "dropped": {
-    "ext": 5,
-    "rsi": 1,
-    "earn": 0,
-    "fund": 16
+    "fund": 14
    }
   },
   "in": {
-   "data_date": "2026-12-10",
+   "data_date": "2026-12-14",
    "scored": 718,
-   "technical": 99,
-   "checked": 14,
+   "technical": 91,
+   "checked": 16,
    "signals": [
     {
-     "ticker": "SKYGOLD.NS",
-     "name": "SKY GOLD AND DIAMONDS Ltd.",
-     "price": 921.85,
+     "ticker": "TANLA.NS",
+     "name": "Tanla Platforms Ltd.",
+     "price": 611.55,
+     "setups": [
+      "trend",
+      "pullback",
+      "longpat"
+     ],
+     "tech_rank": 0.698,
+     "fundamentals": [
+      "صورت مالی",
+      "بافت",
+      "کیفیت رشد",
+      "سود پیاپی"
+     ],
+     "quality": "⭐۴/۵",
+     "profit_streak": 4,
+     "profit_basis": "فصل‌به‌فصل",
+     "profit_more": true,
+     "chart": "کف دوقلو (شکست خط گردن)",
+     "chart_score": 2.5,
+     "sec": null,
+     "k8": []
+    },
+    {
+     "ticker": "MINDACORP.NS",
+     "name": "Minda Corporation Ltd.",
+     "price": 780.6,
+     "setups": [
+      "breakout",
+      "trend",
+      "longpat"
+     ],
+     "tech_rank": 0.645,
+     "fundamentals": [
+      "کن‌اسلیم",
+      "کیفیت رشد"
+     ],
+     "quality": "⭐۴/۵",
+     "profit_streak": 0,
+     "profit_basis": "فصل‌به‌فصل",
+     "profit_more": false,
+     "chart": "مثلث صعودی، شکست سقف ۵۲ هفته",
+     "chart_score": 2.7,
+     "sec": null,
+     "k8": []
+    },
+    {
+     "ticker": "MEDANTA.NS",
+     "name": "Global Health Ltd.",
+     "price": 1540.4,
+     "setups": [
+      "breakout",
+      "trend",
+      "longpat"
+     ],
+     "tech_rank": 0.364,
+     "fundamentals": [
+      "صورت مالی",
+      "بافت",
+      "سود پیاپی"
+     ],
+     "quality": "⭐۳/۵",
+     "profit_streak": 3,
+     "profit_basis": "فصل‌به‌فصل",
+     "profit_more": true,
+     "chart": "شکست سقف ۵۲ هفته",
+     "chart_score": 1.7,
+     "sec": null,
+     "k8": []
+    },
+    {
+     "ticker": "BANCOINDIA.NS",
+     "name": "Banco Products (India) Ltd.",
+     "price": 771.5,
+     "setups": [
+      "trend",
+      "longpat"
+     ],
+     "tech_rank": 0.962,
+     "fundamentals": [
+      "صورت مالی",
+      "بافت"
+     ],
+     "quality": "⭐۲/۵ (۱ نامعلوم)",
+     "profit_streak": 1,
+     "profit_basis": "فصل‌به‌فصل",
+     "profit_more": false,
+     "chart": "فنجان‌ودسته (نزدیک سقف)",
+     "chart_score": 2.0,
+     "sec": null,
+     "k8": []
+    },
+    {
+     "ticker": "ITCHOTELS.NS",
+     "name": "ITC Hotels Ltd.",
+     "price": 202.83,
+     "setups": [
+      "trend",
+      "longpat"
+     ],
+     "tech_rank": 0.857,
+     "fundamentals": [
+      "صورت مالی",
+      "کن‌اسلیم"
+     ],
+     "quality": "⭐۲/۵ (۱ نامعلوم)",
+     "profit_streak": 1,
+     "profit_basis": "فصل‌به‌فصل",
+     "profit_more": false,
+     "chart": "شکست سقف ۵۲ هفته",
+     "chart_score": 1.7,
+     "sec": null,
+     "k8": []
+    }
+   ],
+   "market_up50": true,
+   "cap": 8,
+   "dropped": {
+    "ext": 6,
+    "rsi": 0,
+    "earn": 0,
+    "fund": 11
+   }
+  },
+  "jp": {
+   "data_date": "2026-12-16",
+   "scored": 1499,
+   "technical": 100,
+   "checked": 19,
+   "signals": [
+    {
+     "ticker": "9513.T",
+     "name": "ELECTRIC POWER DEVELOPMENT",
+     "price": 4053.0,
+     "setups": [
+      "trend",
+      "pullback",
+      "longpat"
+     ],
+     "tech_rank": 0.263,
+     "fundamentals": [
+      "کیفیت رشد",
+      "سود پیاپی"
+     ],
+     "quality": "⭐۴/۵",
+     "profit_streak": 2,
+     "profit_basis": "فصل‌به‌فصل",
+     "profit_more": false,
+     "chart": "فنجان‌ودسته (نزدیک سقف)",
+     "chart_score": 2.0,
+     "sec": null,
+     "k8": []
+    },
+    {
+     "ticker": "4377.T",
+     "name": "ONE CAREER INC",
+     "price": 2510.0,
      "setups": [
       "trend",
       "pullback"
      ],
-     "tech_rank": 0.838,
+     "tech_rank": 0.807,
      "fundamentals": [
-      "کن‌اسلیم",
-      "سود پیاپی"
+      "صورت مالی",
+      "بافت"
      ],
-     "quality": "⭐۱/۵ (۱ نامعلوم) ⚠️رقیق‌شدن",
-     "profit_streak": 4,
+     "quality": "⭐۳/۵",
+     "profit_streak": 0,
      "profit_basis": "فصل‌به‌فصل",
-     "profit_more": true,
+     "profit_more": false,
      "chart": "روند صعودی",
      "chart_score": 1.0,
      "sec": null,
      "k8": []
     }
    ],
-   "market_up50": true,
-   "cap": 8,
-   "dropped": {
-    "ext": 5,
-    "rsi": 0,
-    "earn": 0,
-    "fund": 13
-   }
-  },
-  "jp": {
-   "data_date": "2026-12-11",
-   "scored": 1498,
-   "technical": 96,
-   "checked": 22,
-   "signals": [],
    "market_up50": false,
    "cap": 2,
    "dropped": {
-    "ext": 3,
-    "rsi": 1,
+    "ext": 0,
+    "rsi": 0,
     "earn": 0,
-    "fund": 22
+    "fund": 17
    }
   },
   "tw": {
-   "data_date": "2026-12-11",
+   "data_date": "2026-12-15",
    "scored": 1200,
-   "technical": 20,
-   "checked": 8,
+   "technical": 18,
+   "checked": 6,
    "signals": [
     {
-     "ticker": "3029.TW",
-     "name": "",
-     "price": 145.0,
+     "ticker": "4916.TW",
+     "name": "PARPRO CORPORATION",
+     "price": 107.0,
      "setups": [
       "trend",
       "longpat"
      ],
-     "tech_rank": 0.656,
+     "tech_rank": 0.428,
      "fundamentals": [
+      "صورت مالی",
       "کن‌اسلیم",
+      "بافت"
+     ],
+     "quality": "⭐۱/۵ (۱ نامعلوم) ⚠️رقیق‌شدن",
+     "profit_streak": 1,
+     "profit_basis": "فصل‌به‌فصل",
+     "profit_more": false,
+     "chart": "سرووشانه معکوس، مثلث صعودی",
+     "chart_score": 3.0,
+     "sec": null,
+     "k8": []
+    },
+    {
+     "ticker": "2412.TW",
+     "name": "CHUNGHWA TELECOM",
+     "price": 172.5,
+     "setups": [
+      "trend",
+      "longpat"
+     ],
+     "tech_rank": 0.005,
+     "fundamentals": [
+      "صورت مالی",
       "سود پیاپی"
      ],
      "quality": "⭐۲/۵ (۱ نامعلوم)",
      "profit_streak": 3,
      "profit_basis": "فصل‌به‌فصل",
      "profit_more": true,
-     "chart": "فنجان‌ودسته (شکست سقف)",
-     "chart_score": 2.5,
+     "chart": "شکست سقف ۵۲ هفته",
+     "chart_score": 1.7,
      "sec": null,
      "k8": []
     }
@@ -198,61 +302,31 @@
    "market_up50": false,
    "cap": 2,
    "dropped": {
-    "ext": 9,
+    "ext": 10,
     "rsi": 1,
     "earn": 0,
-    "fund": 7
+    "fund": 4
    }
   },
   "kr": {
-   "data_date": "2026-12-11",
-   "scored": 1200,
+   "data_date": "2026-12-16",
+   "scored": 1195,
    "technical": 25,
    "checked": 13,
    "signals": [],
-   "market_up50": false,
-   "cap": 2,
+   "market_up50": true,
+   "cap": 8,
    "dropped": {
     "ext": 9,
-    "rsi": 0,
+    "rsi": 1,
     "earn": 0,
     "fund": 13
    }
   },
   "hk": {
-   "data_date": "2026-12-11",
-   "scored": 1000,
-   "technical": 20,
-   "checked": 16,
-   "signals": [],
-   "market_up50": false,
-   "cap": 2,
-   "dropped": {
-    "ext": 3,
-    "rsi": 1,
-    "earn": 0,
-    "fund": 16
-   }
-  },
-  "gb": {
-   "data_date": "2026-12-11",
-   "scored": 346,
-   "technical": 44,
-   "checked": 27,
-   "signals": [],
-   "market_up50": true,
-   "cap": 8,
-   "dropped": {
-    "ext": 0,
-    "rsi": 3,
-    "earn": 0,
-    "fund": 27
-   }
-  },
-  "de": {
-   "data_date": "2026-12-11",
-   "scored": 86,
-   "technical": 8,
+   "data_date": "2026-12-16",
+   "scored": 324,
+   "technical": 9,
    "checked": 8,
    "signals": [],
    "market_up50": false,
@@ -264,34 +338,64 @@
     "fund": 8
    }
   },
-  "ca": {
-   "data_date": "2026-12-11",
-   "scored": 560,
-   "technical": 38,
-   "checked": 23,
+  "gb": {
+   "data_date": "2026-12-14",
+   "scored": 346,
+   "technical": 44,
+   "checked": 26,
+   "signals": [],
+   "market_up50": true,
+   "cap": 8,
+   "dropped": {
+    "ext": 1,
+    "rsi": 3,
+    "earn": 0,
+    "fund": 26
+   }
+  },
+  "de": {
+   "data_date": "2026-12-14",
+   "scored": 86,
+   "technical": 10,
+   "checked": 10,
    "signals": [],
    "market_up50": false,
    "cap": 2,
    "dropped": {
-    "ext": 3,
+    "ext": 0,
+    "rsi": 0,
+    "earn": 0,
+    "fund": 10
+   }
+  },
+  "ca": {
+   "data_date": "2026-12-15",
+   "scored": 564,
+   "technical": 39,
+   "checked": 21,
+   "signals": [],
+   "market_up50": false,
+   "cap": 2,
+   "dropped": {
+    "ext": 6,
     "rsi": 1,
     "earn": 0,
-    "fund": 23
+    "fund": 21
    }
   },
   "au": {
-   "data_date": "2026-12-11",
-   "scored": 465,
-   "technical": 34,
-   "checked": 29,
+   "data_date": "2026-12-16",
+   "scored": 462,
+   "technical": 30,
+   "checked": 28,
    "signals": [],
    "market_up50": false,
    "cap": 2,
    "dropped": {
-    "ext": 1,
+    "ext": 2,
     "rsi": 0,
     "earn": 0,
-    "fund": 29
+    "fund": 28
    }
   }
  }
