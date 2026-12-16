@@ -1,0 +1,14 @@
+id: e4af798afe-qqq-2x-vol-target
+name: Volatility-targeted 2x QQQ
+name_fa: QQQ با اهرم ۲ و هدف‌گذاری نوسان
+source: medium/backtesting
+source_url: https://medium.com/@testedalpha/15-9-cagr-25-7-max-drawdown-over-17-years-why-volatility-targeted-2x-qqq-crushes-200-sma-d58f6e45a75b
+claim: "«بازده سالانه‌ی ۱۵٫۹٪ و بیشترین افت ‎-۲۵٫۷٪ در ۱۷ سال: چرا QQQ با اهرم ۲ و هدف‌گذاری نوسان از روش میانگین ۲۰۰ روزه بهتر است»"
+claimed_return: "15.9% CAGR, -25.7% max drawdown"
+added: 2026-12-16
+status: not_testable
+asset_class: etf
+symbols: [QQQ]
+timeframe: 1d
+reason_not_testable: "متن کامل مقاله در دسترس نبود و قانون دقیق (بازه‌ی نوسان، نوسان هدف، سقف اهرم) معلوم نیست؛ موتور هم اندازه‌ی پوزیشن متغیر با نوسان و اهرم را پشتیبانی نمی‌کند"
+notes: "فقط عنوان مقاله در فید آمده بود. اگر بعداً قوانین دقیق پیدا شد، با پشتیبانی موتور از وزن پویا قابل آزمون است."
