@@ -1,0 +1,11 @@
+id: f04d27b6a1-nadaraya-watson-envelope-binary
+name: Nadaraya-Watson envelope repainting vs honest
+name_fa: پاکت نادارایا-واتسون؛ نسخه‌ی بازنقاش در برابر نسخه‌ی صادق
+source: medium/backtesting
+source_url: https://medium.com/@7trade/why-the-nadaraya-watson-envelope-shows-97-in-a-backtest-and-50-on-a-live-chart-e4e8d12b35b8
+claim: "«چرا پاکت نادارایا-واتسون در بک‌تست ۹۷٪ و روی نمودار زنده ۵۰٪ نشان می‌دهد. نسخه‌ی معروفِ بازنقاش و یک نسخه‌ی صادق را روی ۳٫۹ میلیون کندل PocketOption آزمودم.»"
+claimed_return: "97% win rate (repainting backtest) vs ~50% live"
+added: 2026-12-17
+status: not_testable
+asset_class: forex
+reason_not_testable: "روی کندل‌های کوتاه گزینه‌ی دودویی PocketOption آزموده شده و فقط خلاصه‌ی پست در دسترس است؛ قانون دقیق ورود و تایم‌فریم گفته نشده"

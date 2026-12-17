@@ -1,0 +1,12 @@
+id: a0175d54e5-polymarket-btc-5m-last-seconds
+name: Polymarket BTC 5-min up/down favorite buying
+name_fa: خرید گزینه‌ی محبوب در بازار ۵ دقیقه‌ای بالا/پایین بیت‌کوین در Polymarket
+source: github/trading-strategy
+source_url: https://github.com/polyticktape/polymarket-btc-5m-backtest
+claim: "«روش پیش‌فرض در ۶۳ روز (۱۸٬۱۴۴ دور): خرید گزینه‌ی محبوب با قیمت ۰٫۸۰ تا ۰٫۹۵ وقتی بیت‌کوین دست‌کم ۲۰ دلار از قیمت مبنا جلوتر است، ۱۸۰ تا ۲۸۵ ثانیه بعد از شروع دور. ۸۸٪ برد دارد و باز هم بعد از کارمزد و یک تیک لغزش ۳٪ ضرر می‌دهد.» حالت «ثانیه‌های آخر» (محبوب ۰٫۹۵ تا ۰٫۹۸۵، حرکت دست‌کم ۳۰ دلار، ثانیه‌ی ۲۷۰ تا ۲۹۵): ۱۳۷ معامله، ۹۸٫۵۴٪ برد، بازده ‎+1.13%‎"
+claimed_return: "98.54% win rate, +1.13% ROI (last-seconds); -3.07% ROI (default)"
+added: 2026-12-17
+status: not_testable
+asset_class: crypto
+symbols: [BTC-USD]
+reason_not_testable: "روی بازار پیش‌بینی Polymarket با داده‌ی ثانیه‌ای و قیمت سهم‌های بله/خیر کار می‌کند؛ این داده با کندل روزانه یا ساعتی Yahoo قابل بازسازی نیست"

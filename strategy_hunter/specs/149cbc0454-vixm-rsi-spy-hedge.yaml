@@ -1,0 +1,12 @@
+id: 149cbc0454-vixm-rsi-spy-hedge
+name: VIXM RSI timing as SPY crisis hedge
+name_fa: زمان‌بندی خرید یک‌روزه‌ی VIXM با RSI به‌عنوان پوشش ریسک کنار SPY
+source: quantpedia
+source_url: https://quantpedia.com/timing-volatility-with-rsi-a-potential-crisis-hedge-for-equities/
+claim: "«سیگنال‌های RSI روی نوسان میان‌مدت (VIXM) را با آستانه‌ها و دوره‌های مختلف برای ورود به معامله‌ی یک‌روزه‌ی خرید نوسان آزمودیم. روش به‌تنهایی از SPY بهتر نیست، ولی سبد ترکیبی با SPY بازده سالانه‌ی بالاتر، نسبت شارپ بهتر و افت سرمایه‌ی کمتر دارد.»"
+claimed_return: "higher annual return and Sharpe, lower max drawdown than SPY (combined)"
+added: 2026-12-17
+status: not_testable
+asset_class: etf
+symbols: [VIXM, SPY]
+reason_not_testable: "در خلاصه‌ی در دسترس، دوره‌ی RSI، آستانه‌ی انتخاب‌شده، جهت شرط و وزن ترکیب با SPY گفته نشده و متن کامل مقاله از این محیط خوانده نشد؛ اطلاعات کافی نیست"
