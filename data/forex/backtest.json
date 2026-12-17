@@ -1,21 +1,21 @@
 {
- "date": "2026-12-16",
- "split": "2021-05-18",
+ "date": "2026-12-17",
+ "split": "2021-05-25",
  "rules": {
   "follow_flow": {
    "train": {
-    "cagr": -1.0,
+    "cagr": -0.9,
     "max_dd": -17.6,
     "sharpe": -0.17,
-    "weeks": 676,
-    "hit": 48.8
+    "weeks": 677,
+    "hit": 48.9
    },
    "test": {
-    "cagr": -1.5,
+    "cagr": -1.6,
     "max_dd": -10.7,
-    "sharpe": -0.41,
-    "weeks": 290,
-    "hit": 45.5
+    "sharpe": -0.42,
+    "weeks": 289,
+    "hit": 45.3
    },
    "full": {
     "cagr": -1.1,
@@ -29,16 +29,16 @@
    "train": {
     "cagr": -0.9,
     "max_dd": -17.7,
-    "sharpe": -0.15,
-    "weeks": 676,
-    "hit": 47.3
+    "sharpe": -0.14,
+    "weeks": 677,
+    "hit": 47.4
    },
    "test": {
-    "cagr": 1.2,
+    "cagr": 1.1,
     "max_dd": -8.8,
-    "sharpe": 0.34,
-    "weeks": 290,
-    "hit": 51.7
+    "sharpe": 0.33,
+    "weeks": 289,
+    "hit": 51.6
    },
    "full": {
     "cagr": -0.3,
@@ -53,15 +53,15 @@
     "cagr": -0.1,
     "max_dd": -4.3,
     "sharpe": -0.09,
-    "weeks": 676,
+    "weeks": 677,
     "hit": 15.1
    },
    "test": {
     "cagr": 0.2,
     "max_dd": -1.4,
-    "sharpe": 0.31,
-    "weeks": 290,
-    "hit": 17.9
+    "sharpe": 0.32,
+    "weeks": 289,
+    "hit": 18.0
    },
    "full": {
     "cagr": -0.0,
@@ -76,15 +76,15 @@
     "cagr": -1.3,
     "max_dd": -21.1,
     "sharpe": -0.26,
-    "weeks": 676,
-    "hit": 47.2
+    "weeks": 677,
+    "hit": 47.3
    },
    "test": {
-    "cagr": -0.7,
+    "cagr": -0.8,
     "max_dd": -7.0,
-    "sharpe": -0.18,
-    "weeks": 290,
-    "hit": 47.2
+    "sharpe": -0.19,
+    "weeks": 289,
+    "hit": 47.1
    },
    "full": {
     "cagr": -1.1,
@@ -99,15 +99,15 @@
     "cagr": 0.4,
     "max_dd": -31.2,
     "sharpe": 0.09,
-    "weeks": 676,
+    "weeks": 677,
     "hit": 50.1
    },
    "test": {
     "cagr": -2.7,
     "max_dd": -18.9,
     "sharpe": -0.37,
-    "weeks": 290,
-    "hit": 45.9
+    "weeks": 289,
+    "hit": 46.0
    },
    "full": {
     "cagr": -0.6,
