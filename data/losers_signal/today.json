@@ -1,103 +1,121 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "markets": {
   "us": {
    "signals": [
     {
-     "ticker": "AGXI",
-     "name": "Ace Green Holdings, Inc. - Common stock",
-     "price": 14.5,
-     "chg": -33.3
-    },
-    {
-     "ticker": "AOMC",
-     "name": "American Ocean Minerals Corporation - Common Stock",
-     "price": 7.02,
-     "chg": -21.61
-    },
-    {
-     "ticker": "JOUT",
-     "name": "Johnson Outdoors Inc. - Class A Common Stock",
-     "price": 25.09,
-     "chg": -17.41
-    },
-    {
-     "ticker": "LYEL",
-     "name": "Lyell Immunopharma, Inc. - Common Stock",
-     "price": 13.12,
-     "chg": -15.68
-    },
-    {
-     "ticker": "USAR",
-     "name": "USA Rare Earth, Inc. - Common Stock",
-     "price": 5.41,
-     "chg": -15.2
-    },
-    {
-     "ticker": "IMNM",
-     "name": "Immunome, Inc. - Common Stock",
-     "price": 13.99,
-     "chg": -14.75
+     "ticker": "ABSI",
+     "name": "Absci Corporation - Common Stock",
+     "price": 6.855,
+     "chg": -33.32
     },
     {
      "ticker": "SLS",
      "name": "SELLAS Life Sciences Group, Inc.  - Common Stock",
-     "price": 14.16,
-     "chg": -14.49
+     "price": 11.38,
+     "chg": -19.63
+    },
+    {
+     "ticker": "AGXI",
+     "name": "Ace Green Holdings, Inc. - Common stock",
+     "price": 12.14,
+     "chg": -16.28
+    },
+    {
+     "ticker": "NREF",
+     "name": "NexPoint Real Estate Finance, Inc. Common Stock",
+     "price": 9.01,
+     "chg": -15.87
+    },
+    {
+     "ticker": "KMTS",
+     "name": "Kestra Medical Technologies, Ltd. - Common Stock",
+     "price": 24.54,
+     "chg": -14.23
+    },
+    {
+     "ticker": "ARCT",
+     "name": "Arcturus Therapeutics Holdings Inc. - Common Stock",
+     "price": 7.81,
+     "chg": -13.13
+    },
+    {
+     "ticker": "TOP",
+     "name": "TOP Financial Group Limited - Class A Ordinary Shares",
+     "price": 15.09,
+     "chg": -12.82
+    },
+    {
+     "ticker": "RICK",
+     "name": "RCI Hospitality Holdings, Inc. - Common Stock",
+     "price": 22.24,
+     "chg": -12.27
+    },
+    {
+     "ticker": "IAM",
+     "name": "Iambic Therapeutics, Inc. - Common Stock",
+     "price": 18.52,
+     "chg": -12.19
+    },
+    {
+     "ticker": "SGP",
+     "name": "SpyGlass Pharma, Inc. - Common Stock",
+     "price": 28.49,
+     "chg": -12.01
+    },
+    {
+     "ticker": "TTRX",
+     "name": "Turn Therapeutics Inc. - Common Stock",
+     "price": 5.56,
+     "chg": -11.61
+    },
+    {
+     "ticker": "ACI",
+     "name": "Albertsons Companies, Inc. Class A Common Stock",
+     "price": 10.58,
+     "chg": -11.24
+    },
+    {
+     "ticker": "GRAL",
+     "name": "GRAIL, Inc. - Common Stock",
+     "price": 87.0,
+     "chg": -11.19
+    },
+    {
+     "ticker": "ESOA",
+     "name": "Energy Services of America Corporation - Common Stock",
+     "price": 7.18,
+     "chg": -11.03
+    },
+    {
+     "ticker": "WRBY",
+     "name": "Warby Parker Inc. Class A Common Stock",
+     "price": 19.92,
+     "chg": -10.83
+    },
+    {
+     "ticker": "WQEY",
+     "name": "WISeQey Corp - Ordinary Shares",
+     "price": 8.65,
+     "chg": -10.82
+    },
+    {
+     "ticker": "VOGX",
+     "name": "Vogenx Inc - Common Stock",
+     "price": 13.14,
+     "chg": -10.67
     },
     {
      "ticker": "SPWR",
      "name": "SunPower Inc. - Common Stock",
-     "price": 5.64,
-     "chg": -13.23
+     "price": 5.04,
+     "chg": -10.64
     },
     {
-     "ticker": "RXST",
-     "name": "RxSight, Inc. - Common Stock",
-     "price": 6.77,
-     "chg": -13.21
-    },
-    {
-     "ticker": "XPRO",
-     "name": "Expro Ltd Ordinary Shares",
-     "price": 9.92,
-     "chg": -12.21
-    },
-    {
-     "ticker": "BIOA",
-     "name": "BioAge Labs, Inc. - Common Stock",
-     "price": 6.43,
-     "chg": -11.8
-    },
-    {
-     "ticker": "DFH",
-     "name": "Dream Finders Homes, Inc. Class A Common Stock",
-     "price": 7.8,
-     "chg": -11.76
-    },
-    {
-     "ticker": "KURA",
-     "name": "Kura Oncology, Inc. - Common Stock",
-     "price": 6.42,
-     "chg": -11.57
-    },
-    {
-     "ticker": "VOYG",
-     "name": "Voyager Technologies, Inc. Class A Common Stock",
-     "price": 19.02,
-     "chg": -10.91
-    },
-    {
-     "ticker": "VNDA",
-     "name": "Vanda Pharmaceuticals Inc. - Common Stock",
-     "price": 5.2,
-     "chg": -10.65
-    },
-    {
-     "ticker": "SHAZ",
-     "name": "SharonAI Holdings, Inc. - Class A Common Stock",
-     "price": 22.61,
-     "chg": -10.14
+     "ticker": "VIRT",
+     "name": "Virtu Financial, Inc. Class A Common Stock",
+     "price": 49.65,
+     "chg": -10.56
     }
    ]
   }
