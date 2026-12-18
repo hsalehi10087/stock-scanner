@@ -4,6 +4,8 @@
 سقف ۵۲ هفته، حمایت (کف ۲۰ روزه و میانگین ۵۰)، سطح ابطال (حد ضرر فرضی) و حجم با میانگین ۵۰ روزه.
 همه‌ی محاسبات فقط با داده تا امروز است.
 """
+import sys
+import os
 import datetime as dt
 
 import numpy as np
@@ -136,5 +138,8 @@ def render(d, s, a, path):
     axv.set_xticks(ticks)
     axv.set_xticklabels([d.index[i].strftime('%b %y') for i in ticks], fontsize=8)
     fig.text(0.99, 0.005, f'{dt.date.today()} • not investment advice', ha='right', fontsize=7, color='#9ca3af')
+    sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+    import report_fonts
+    report_fonts.apply(fig)
     fig.savefig(path, bbox_inches='tight')
     plt.close(fig)

@@ -20,6 +20,9 @@ import sys
 
 from playwright.sync_api import sync_playwright
 
+sys.path.append(str(pathlib.Path(__file__).resolve().parent.parent))
+import report_fonts  # noqa: E402
+
 FA = str.maketrans("0123456789,.", "۰۱۲۳۴۵۶۷۸۹٬٫")
 FLAGS = {"g", "w", "y", "q"}
 
@@ -47,6 +50,13 @@ def margin(a, b):
 
 def build(d, font_dir):
     font = pathlib.Path(font_dir).resolve().as_uri()
+    fonts = report_fonts.ensure()
+    faces = "" if fonts is None else (
+        f"@font-face{{font-family:BN;src:url({(fonts / 'Nazanin.regular.ttf').as_uri()})}}"
+        f"@font-face{{font-family:BT;font-weight:700;src:url({(fonts / 'Titr.bold.ttf').as_uri()})}}"
+        "body,.box,table{font-family:BN,V}h1,h2,h3,th,.rk{font-family:BT,V;font-weight:700}"
+        "body{zoom:1}.sub,.kv,table,.box{font-size:18px}.card small,.warn,.leg,.foot{font-size:15px}"
+    )
     cards = "".join(
         f'<div class="card"><div class="rk">{num(i)}</div><h3>{esc(t["symbol"])}</h3>'
         f'<small>{esc(t.get("name", ""))}</small>'
@@ -86,6 +96,7 @@ h1{{margin:0;font-size:28px}} .sub{{color:#9fb0c4;font-size:15px;margin:2px 0 18
 table{{width:100%;border-collapse:collapse;font-size:15px;background:#1a2635;border-radius:14px;overflow:hidden}}td,th{{padding:5px 14px;border-bottom:1px solid #263548;text-align:right}}th{{color:#9fb0c4;font-weight:400}}.p{{font-weight:700;color:#5fe09b}}
 i{{display:inline-block;width:10px;height:10px;border-radius:50%;margin-left:8px}}.g{{background:#2fbf71}}.w{{background:#f0a93a}}.y{{background:#5aa9f0}}.q{{background:#8795a8}}
 .leg{{font-size:12.5px;color:#9fb0c4;margin-top:8px;line-height:2}}.box{{background:#1a2635;border-radius:14px;padding:10px 16px;font-size:14.5px;line-height:2}}.foot{{font-size:12.5px;color:#9fb0c4;margin-top:16px;line-height:1.9}}
+{faces}
 </style><body><h1>📑 خلاصه‌ی گزارش کدال</h1><div class="sub">{esc(d["date"])} — {esc(d.get("summary", ""))}</div>
 <h2>سه سهم برتر امروز</h2>{top}
 <h2>سهم‌های رشد سود بالای ۴۰٪</h2>{table}

@@ -65,6 +65,9 @@ def render(rows, path):
             cell.set_facecolor('#f3f4f6' if i % 2 else 'white')
             if j == 7:
                 txt.set_color({'PASS': '#15803d', 'FAIL': '#b91c1c'}.get(txt.get_text(), '#6b7280'))
+    sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+    import report_fonts
+    report_fonts.apply(fig)
     fig.savefig(path, dpi=150, bbox_inches='tight', facecolor='white')
     plt.close(fig)
 
