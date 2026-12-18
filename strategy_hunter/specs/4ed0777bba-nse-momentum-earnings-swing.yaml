@@ -1,0 +1,12 @@
+id: 4ed0777bba-nse-momentum-earnings-swing
+name: NSE 12-1 momentum top-10 and earnings swing
+name_fa: ده سهم قوی‌تر بورس هند با مومنتوم ۱۲-۱ و سوئینگ بعد از گزارش سود
+source: github/backtesting
+source_url: https://github.com/tanmaykaper/Paper-Trading-Bot
+claim: "«۱۰ سهم قوی‌تر همه‌ی سهام NSE با مومنتوم ۱۲-۱، با بازچینی هر ۵ جلسه» — نتیجه‌ی کاغذی از ۵ اکتبر ۲۰۲۶: ‎−5.97%‎. «E1 در ۲۰۲۲–۲۶ خالص ‎+2.83%‎ در هر معامله ساخت ولی در آزمون تمیز ۲۰۱۴–۱۷ رد شد.»"
+claimed_return: "+2.83% net per trade (E1, 2022-26); momentum paper −5.97%"
+added: '2026-12-18'
+status: not_testable
+asset_class: stock
+symbols: ['^NSEI']
+reason_not_testable: "رتبه‌بندی همه‌ی سهام بورس هند است (سبد، نه یک نماد) و نسخه‌ی E1 به داده‌ی تاریخ و واکنش گزارش‌های سود نیاز دارد؛ موتور تک‌دارایی این را نمی‌آزماید"

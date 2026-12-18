@@ -1,0 +1,12 @@
+id: 6df64aa385-cost-4h-alma-averaging
+name: COST 4H ALMA averaging
+name_fa: استراتژی میانگین‌گیری ALMA روی کاستکو در تایم ۴ ساعته
+source: tradingview-ideas
+source_url: https://www.tradingview.com/chart/COST/SlmcIhu9-Costco-COST-LONG-4H-ALMA-Averaging-Setup-WR-81-avg-RR-2/
+claim: "«نتایج تاریخی استراتژی ۴ ساعته: ۲۰۴ معامله‌ی بسته · ۸۱٫۳۷٪ برد · میانگین RR برابر ۲٫۰ · میانگین معامله‌ی برنده ‎+7.95%‎ · میانگین معامله‌ی بازنده ‎−4.00%‎ · میانگین نگه‌داری حدود ۷۴ کندل ۴ ساعته» — ورود در ۴ پله، حد ضرر ۱۰٪ زیر میانگین ورود."
+claimed_return: "81% win rate, avg RR 2"
+added: '2026-12-18'
+status: not_testable
+asset_class: stock
+symbols: [COST]
+reason_not_testable: "شرط ورود پله‌ها و خروج گفته نشده؛ اندیکاتور ALMA در موتور نیست و ورود پله‌ای (۴ لات) را موتور پشتیبانی نمی‌کند؛ تایم ۴ ساعته"

@@ -1,0 +1,12 @@
+id: 89bdd14d6e-spy-gap-fill-fade
+name: SPY gap-fill fade
+name_fa: معامله‌ی خلاف گپ SPY تا پر شدن گپ
+source: dev.to/algotrading
+source_url: https://dev.to/sidechair/a-spy-gap-fill-strategy-won-52-of-its-trades-and-lost-76-the-arithmetic-413k
+claim: "«ده سال معامله‌ی خلاف گپ‌های SPY: ۱٬۷۷۰ معامله، ۵۲٪ برنده، خالص منفی ۷۶٪»"
+claimed_return: "52% win rate, −76% net"
+added: '2026-12-18'
+status: not_testable
+asset_class: etf
+symbols: [SPY]
+reason_not_testable: "متن کامل از این محیط باز نشد؛ اندازه‌ی گپ، حد ضرر و زمان خروج معلوم نیست؛ ورود در بازگشایی همان روز گپ است که موتور (ورود در کندل بعد از سیگنال) نمی‌سازد"
