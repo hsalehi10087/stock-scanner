@@ -1,28 +1,28 @@
 {
- "date": "2026-12-18",
- "split": "2021-05-25",
+ "date": "2026-12-19",
+ "split": "2021-06-01",
  "rules": {
   "follow_flow": {
    "train": {
     "cagr": -0.9,
     "max_dd": -17.6,
     "sharpe": -0.17,
-    "weeks": 677,
-    "hit": 48.9
+    "weeks": 678,
+    "hit": 48.8
    },
    "test": {
-    "cagr": -1.6,
+    "cagr": -1.5,
     "max_dd": -10.7,
-    "sharpe": -0.42,
+    "sharpe": -0.41,
     "weeks": 289,
-    "hit": 45.3
+    "hit": 45.7
    },
    "full": {
     "cagr": -1.1,
     "max_dd": -22.4,
     "sharpe": -0.23,
-    "weeks": 966,
-    "hit": 47.8
+    "weeks": 967,
+    "hit": 47.9
    }
   },
   "follow_net": {
@@ -30,22 +30,22 @@
     "cagr": -0.9,
     "max_dd": -17.7,
     "sharpe": -0.14,
-    "weeks": 677,
-    "hit": 47.4
+    "weeks": 678,
+    "hit": 47.3
    },
    "test": {
     "cagr": 1.1,
     "max_dd": -8.8,
-    "sharpe": 0.33,
+    "sharpe": 0.32,
     "weeks": 289,
     "hit": 51.6
    },
    "full": {
     "cagr": -0.3,
     "max_dd": -18.8,
-    "sharpe": -0.03,
-    "weeks": 966,
-    "hit": 48.7
+    "sharpe": -0.04,
+    "weeks": 967,
+    "hit": 48.6
    }
   },
   "contrarian_extreme": {
@@ -53,8 +53,8 @@
     "cagr": -0.1,
     "max_dd": -4.3,
     "sharpe": -0.09,
-    "weeks": 677,
-    "hit": 15.1
+    "weeks": 678,
+    "hit": 15.0
    },
    "test": {
     "cagr": 0.2,
@@ -67,7 +67,7 @@
     "cagr": -0.0,
     "max_dd": -4.3,
     "sharpe": -0.01,
-    "weeks": 966,
+    "weeks": 967,
     "hit": 15.9
    }
   },
@@ -76,22 +76,22 @@
     "cagr": -1.3,
     "max_dd": -21.1,
     "sharpe": -0.26,
-    "weeks": 677,
-    "hit": 47.3
+    "weeks": 678,
+    "hit": 47.2
    },
    "test": {
-    "cagr": -0.8,
+    "cagr": -0.7,
     "max_dd": -7.0,
     "sharpe": -0.19,
     "weeks": 289,
-    "hit": 47.1
+    "hit": 47.4
    },
    "full": {
     "cagr": -1.1,
     "max_dd": -22.4,
     "sharpe": -0.24,
-    "weeks": 966,
-    "hit": 47.2
+    "weeks": 967,
+    "hit": 47.3
    }
   },
   "_buy_all_vs_usd": {
@@ -99,22 +99,22 @@
     "cagr": 0.4,
     "max_dd": -31.2,
     "sharpe": 0.09,
-    "weeks": 677,
+    "weeks": 678,
     "hit": 50.1
    },
    "test": {
-    "cagr": -2.7,
-    "max_dd": -18.9,
-    "sharpe": -0.37,
+    "cagr": -2.8,
+    "max_dd": -18.6,
+    "sharpe": -0.39,
     "weeks": 289,
-    "hit": 46.0
+    "hit": 45.7
    },
    "full": {
     "cagr": -0.6,
     "max_dd": -34.0,
     "sharpe": -0.04,
-    "weeks": 966,
-    "hit": 48.9
+    "weeks": 967,
+    "hit": 48.8
    }
   }
  },
