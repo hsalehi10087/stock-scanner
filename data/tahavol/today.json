@@ -1,39 +1,65 @@
 {
- "date": "1405/09/26",
+ "date": "1405/09/28",
  "stats": {
-  "read": 1,
-  "incomplete": 0,
+  "read": 6,
+  "incomplete": 2,
   "mismatch": 0,
   "non_operating": [],
-  "pending": 56,
+  "pending": 0,
   "blocked": true
  },
  "cards": [
   {
-   "sym": "ثاخت",
-   "name": "بین المللی توسعه ساختمان",
+   "sym": "چافست",
+   "name": "افست",
    "market": "بورس",
    "kinds": [
-    "جهش فروش و سود",
-    "جهش حاشیه سود"
+    "جهش فروش و سود"
+   ],
+   "period": "1405/06/31",
+   "audited": false,
+   "consolidated": true,
+   "rev_cur": 23021325,
+   "rev_prev": 13267650,
+   "op_cur": 8030811,
+   "op_prev": 3736165,
+   "np_cur": 12584971,
+   "np_prev": 5194352,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=s6UEshXOFepQQQaQQQBFVx17WzCw%3d%3d&rt=0&let=6&ct=0&ft=-1",
+   "months": 12,
+   "pe": 6.4,
+   "spe": 6.43,
+   "m1": 25.6,
+   "sector": "انتشار، چاپ و تکثير",
+   "caution": [
+    "صورت مالی حسابرسی نشده است"
+   ]
+  },
+  {
+   "sym": "فولاژ",
+   "name": "فولاد آلیاژی ایران",
+   "market": "بورس",
+   "kinds": [
+    "جهش فروش و سود"
    ],
    "period": "1405/06/31",
    "audited": true,
    "consolidated": true,
-   "rev_cur": 46026092,
-   "rev_prev": 10605810,
-   "op_cur": 25085446,
-   "op_prev": 3458593,
-   "np_cur": 24808975,
-   "np_prev": 10967126,
-   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=5Bc7pOAQb2o62tRIR8fqgw%3d%3d&rt=1&let=6&ct=0&ft=-1",
-   "months": 12,
-   "pe": 5.8,
-   "spe": 11.04,
-   "m1": 40,
-   "sector": "انبوه سازي، املاك و مستغلات",
+   "rev_cur": 344074033,
+   "rev_prev": 105001617,
+   "op_cur": 18616715,
+   "op_prev": 7707335,
+   "np_cur": 26921219,
+   "np_prev": 6315726,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=3EqKAOOObOOOOOObOOOwiucNQfQQQaQQQmJH73VA%3d%3d&rt=0&let=6&ct=0&ft=-1",
+   "months": 6,
+   "pe": 14.6,
+   "spe": 13,
+   "m1": 45.3,
+   "sector": "فلزات اساسي",
    "caution": [
-    "قیمت در یک ماه اخیر خیلی بالا رفته"
+    "قیمت در یک ماه اخیر خیلی بالا رفته",
+    "قیمت نسبت به سود گران‌تر از گروه است"
    ]
   }
  ],

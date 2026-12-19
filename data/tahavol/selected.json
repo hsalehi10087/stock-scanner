@@ -1,35 +1,56 @@
 {
  "sel": [
   {
-   "id": "1657216",
-   "sym": "ثاخت",
-   "name": "بین المللی توسعه ساختمان",
-   "title": "صورت‌های مالی تلفیقی سال مالی منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی شده)",
-   "pub": "1405/09/26 14:35:20",
-   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=5Bc7pOAQb2o62tRIR8fqgw%3d%3d&rt=1&let=6&ct=0&ft=-1",
+   "id": "1657298",
+   "sym": "چافست",
+   "name": "افست",
+   "title": "صورت‌های مالی تلفیقی سال مالی منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
+   "pub": "1405/09/28 13:58:06",
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=s6UEshXOFepQQQaQQQBFVx17WzCw%3d%3d&rt=0&let=6&ct=0&ft=-1",
+   "market": "بورس",
+   "period": "1405/06/31",
+   "consolidated": true,
+   "audited": false,
+   "np_cur": 12584971,
+   "np_prev": 5194352,
+   "np_pct": 142,
+   "rev_cur": 23021325,
+   "rev_prev": 13267650,
+   "op_cur": 8030811,
+   "op_prev": 3736165,
+   "kinds": [
+    "جهش فروش و سود"
+   ]
+  },
+  {
+   "id": "1648934",
+   "sym": "فولاژ",
+   "name": "فولاد آلیاژی ایران",
+   "title": "اطلاعات و صورت‌های مالی میاندوره‌ای تلفیقی دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی شده)",
+   "pub": "1405/09/28 19:33:20",
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=3EqKAOOObOOOOOObOOOwiucNQfQQQaQQQmJH73VA%3d%3d&rt=0&let=6&ct=0&ft=-1",
    "market": "بورس",
    "period": "1405/06/31",
    "consolidated": true,
    "audited": true,
-   "np_cur": 24808975,
-   "np_prev": 10967126,
-   "np_pct": 126,
-   "rev_cur": 46026092,
-   "rev_prev": 10605810,
-   "op_cur": 25085446,
-   "op_prev": 3458593,
+   "np_cur": 26921219,
+   "np_prev": 6315726,
+   "np_pct": 326,
+   "rev_cur": 344074033,
+   "rev_prev": 105001617,
+   "op_cur": 18616715,
+   "op_prev": 7707335,
    "kinds": [
-    "جهش فروش و سود",
-    "جهش حاشیه سود"
+    "جهش فروش و سود"
    ]
   }
  ],
  "stats": {
-  "read": 1,
-  "incomplete": 0,
+  "read": 6,
+  "incomplete": 2,
   "mismatch": 0,
   "non_operating": [],
-  "pending": 56,
+  "pending": 0,
   "blocked": true
  }
 }
