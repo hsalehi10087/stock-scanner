@@ -1,36 +1,19 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "markets": {
   "us": {
-   "data_date": "2026-12-17",
+   "data_date": "2026-12-18",
    "scored": 1475,
    "picks": [
     {
-     "ticker": "RSI",
-     "name": "Rush Street Interactive, Inc.",
-     "price": 13.22,
-     "prob": 0.926,
-     "rank": 1,
-     "r6m": -54.6,
-     "from_hi": -61.7,
-     "volu_ratio": 0.94,
-     "passed": [
-      "صورت مالی"
-     ],
-     "health": "5/5",
-     "canslim": "3/7",
-     "buffett": "3/5",
-     "quality": "⭐۳/۵ ⚠️رقیق‌شدن"
-    },
-    {
      "ticker": "FORM",
      "name": "FormFactor, Inc.",
-     "price": 84.26,
-     "prob": 0.914,
-     "rank": 2,
-     "r6m": -43.7,
-     "from_hi": -47.3,
-     "volu_ratio": 0.81,
+     "price": 84.2,
+     "prob": 0.905,
+     "rank": 1,
+     "r6m": -46.3,
+     "from_hi": -47.4,
+     "volu_ratio": 0.84,
      "passed": [
       "بافت"
      ],
@@ -41,13 +24,13 @@
     }
    ],
    "checked": 40,
-   "dropped": 38,
+   "dropped": 39,
    "market_up": false,
-   "median_prob": 0.392
+   "median_prob": 0.393
   },
   "cn": {
    "data_date": "2026-12-18",
-   "scored": 1499,
+   "scored": 1500,
    "picks": [
     {
      "ticker": "301607.SZ",
@@ -143,7 +126,7 @@
   },
   "in": {
    "data_date": "2026-12-18",
-   "scored": 716,
+   "scored": 718,
    "picks": [
     {
      "ticker": "ELLEN.NS",
@@ -318,7 +301,7 @@
   },
   "tw": {
    "data_date": "2026-12-18",
-   "scored": 1198,
+   "scored": 1200,
    "picks": [
     {
      "ticker": "6782.TW",
@@ -414,13 +397,13 @@
   },
   "kr": {
    "data_date": "2026-12-18",
-   "scored": 1196,
+   "scored": 1200,
    "picks": [
     {
      "ticker": "417970.KQ",
      "name": "Model Solution",
      "price": 9560.0,
-     "prob": 0.781,
+     "prob": 0.773,
      "rank": 1,
      "r6m": -31.8,
      "from_hi": -66.7,
@@ -441,7 +424,7 @@
   },
   "hk": {
    "data_date": "2026-12-18",
-   "scored": 993,
+   "scored": 1000,
    "picks": [],
    "checked": 40,
    "dropped": 40,
@@ -455,7 +438,7 @@
    "checked": 40,
    "dropped": 40,
    "market_up": true,
-   "median_prob": 0.02
+   "median_prob": 0.022
   },
   "de": {
    "data_date": "2026-12-18",
@@ -464,12 +447,12 @@
     {
      "ticker": "G24.DE",
      "name": "Scout24",
-     "price": 87.2,
-     "prob": 0.007,
+     "price": 88.55,
+     "prob": 0.006,
      "rank": 1,
-     "r6m": 21.7,
-     "from_hi": -4.4,
-     "volu_ratio": 0.61,
+     "r6m": 23.6,
+     "from_hi": -3.0,
+     "volu_ratio": 0.67,
      "passed": [
       "کن‌اسلیم"
      ],
@@ -485,22 +468,22 @@
    "median_prob": 0.003
   },
   "ca": {
-   "data_date": "2026-12-17",
+   "data_date": "2026-12-18",
    "scored": 582,
    "picks": [],
    "checked": 40,
    "dropped": 40,
    "market_up": false,
-   "median_prob": 0.134
+   "median_prob": 0.136
   },
   "au": {
    "data_date": "2026-12-18",
-   "scored": 461,
+   "scored": 464,
    "picks": [],
    "checked": 40,
    "dropped": 40,
    "market_up": false,
-   "median_prob": 0.16
+   "median_prob": 0.162
   }
  }
 }
