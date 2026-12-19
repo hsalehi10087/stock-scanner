@@ -1,33 +1,27 @@
 {
  "market": "cn",
- "date": "2026-12-12",
- "scored": 1961,
- "no_data": 39,
- "universe": 5224,
+ "date": "2026-12-19",
+ "scored": 1996,
+ "no_data": 4,
+ "universe": 5223,
  "liquid": 2000,
  "distribution": {
-  "0": 267,
-  "1": 846,
-  "2": 655,
-  "3": 160,
-  "4": 28,
-  "5": 5
+  "0": 278,
+  "1": 894,
+  "2": 646,
+  "3": 149,
+  "4": 25,
+  "5": 4
  },
  "fives": [
   "300012.SZ",
   "688617.SS",
   "600428.SS",
-  "002832.SZ",
-  "601083.SS"
+  "002832.SZ"
  ],
  "dropped": [
   {
-   "ticker": "300613.SZ",
-   "name": "",
-   "score": 2
-  },
-  {
-   "ticker": "601225.SS",
+   "ticker": "601083.SS",
    "name": "",
    "score": 3
   }
@@ -35,7 +29,7 @@
  "top": [
   {
    "ticker": "600428.SS",
-   "name": "COSCO SHIPPING SPECIALIZED CARR",
+   "name": "",
    "date": "2026-12-12",
    "score": 5,
    "known": 5,
@@ -53,7 +47,7 @@
   },
   {
    "ticker": "688617.SS",
-   "name": "APT MEDICAL INC",
+   "name": "",
    "date": "2026-12-12",
    "score": 5,
    "known": 5,
@@ -70,26 +64,8 @@
    }
   },
   {
-   "ticker": "601083.SS",
-   "name": "SHANGHAI JINJIANG SHIPPING (GP)",
-   "date": "2026-12-05",
-   "score": 5,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": true,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": 0.0,
-    "peg": 1.43
-   }
-  },
-  {
    "ticker": "300012.SZ",
-   "name": "CTI",
+   "name": "",
    "date": "2026-12-12",
    "score": 5,
    "known": 5,
@@ -107,7 +83,7 @@
   },
   {
    "ticker": "002832.SZ",
-   "name": "BIEM",
+   "name": "",
    "date": "2026-12-12",
    "score": 5,
    "known": 5,
@@ -125,7 +101,7 @@
   },
   {
    "ticker": "688578.SS",
-   "name": "SHANGHAI ALLIST PHARMACEUTICALS",
+   "name": "",
    "date": "2026-12-12",
    "score": 4,
    "known": 5,
@@ -143,7 +119,7 @@
   },
   {
    "ticker": "600961.SS",
-   "name": "ZHUZHOU SMELTER GROUP CO. LTD.",
+   "name": "",
    "date": "2026-12-12",
    "score": 4,
    "known": 5,
@@ -160,26 +136,8 @@
    }
   },
   {
-   "ticker": "688449.SS",
-   "name": "MAXIO TECHNOLOGY (HANGZHOU) CO",
-   "date": "2026-12-05",
-   "score": 4,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": false,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": 0.0,
-    "peg": 0.3
-   }
-  },
-  {
    "ticker": "300483.SZ",
-   "name": "SINO PRIMA GAS",
+   "name": "",
    "date": "2026-12-12",
    "score": 4,
    "known": 5,
@@ -197,7 +155,7 @@
   },
   {
    "ticker": "301031.SZ",
-   "name": "SINOFUSE ELECTRIC",
+   "name": "",
    "date": "2026-12-12",
    "score": 4,
    "known": 5,
@@ -215,7 +173,7 @@
   },
   {
    "ticker": "000833.SZ",
-   "name": "YUEGUI",
+   "name": "",
    "date": "2026-12-12",
    "score": 4,
    "known": 5,
@@ -233,7 +191,7 @@
   },
   {
    "ticker": "000973.SZ",
-   "name": "FSPG",
+   "name": "",
    "date": "2026-12-12",
    "score": 4,
    "known": 5,
@@ -251,7 +209,7 @@
   },
   {
    "ticker": "603129.SS",
-   "name": "ZHEJIANG CF MOTO POWER CO LTD",
+   "name": "",
    "date": "2026-12-12",
    "score": 4,
    "known": 5,
@@ -269,7 +227,7 @@
   },
   {
    "ticker": "002920.SZ",
-   "name": "DESAY SV",
+   "name": "",
    "date": "2026-12-12",
    "score": 4,
    "known": 5,
@@ -287,7 +245,7 @@
   },
   {
    "ticker": "603939.SS",
-   "name": "YIFENG PHARMACY CHAIN CO LTD",
+   "name": "",
    "date": "2026-12-12",
    "score": 4,
    "known": 5,
@@ -305,7 +263,7 @@
   },
   {
    "ticker": "002130.SZ",
-   "name": "WOER",
+   "name": "",
    "date": "2026-12-12",
    "score": 4,
    "known": 5,
@@ -323,7 +281,7 @@
   },
   {
    "ticker": "601886.SS",
-   "name": "JANGHO GROUP CO LTD",
+   "name": "",
    "date": "2026-12-12",
    "score": 4,
    "known": 5,
@@ -341,7 +299,7 @@
   },
   {
    "ticker": "600079.SS",
-   "name": "HUMANWELL HEALTHCARE (GROUP) CO",
+   "name": "",
    "date": "2026-12-12",
    "score": 4,
    "known": 5,
@@ -359,7 +317,7 @@
   },
   {
    "ticker": "603444.SS",
-   "name": "G-BITS NETWORK TECHNOLOGY (XIAM",
+   "name": "",
    "date": "2026-12-12",
    "score": 4,
    "known": 5,
@@ -377,7 +335,7 @@
   },
   {
    "ticker": "688615.SS",
-   "name": "INTSIG INFORMATION CO LTD",
+   "name": "",
    "date": "2026-12-12",
    "score": 4,
    "known": 5,
@@ -391,6 +349,42 @@
    "badges": {
     "dilution_pct": 0.0,
     "peg": 1.68
+   }
+  },
+  {
+   "ticker": "002653.SZ",
+   "name": "",
+   "date": "2026-12-12",
+   "score": 4,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": false,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": 0.0,
+    "peg": 2.4
+   }
+  },
+  {
+   "ticker": "600189.SS",
+   "name": "",
+   "date": "2026-12-12",
+   "score": 4,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": false,
+    "momentum": true,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": 0.0,
+    "peg": 2.41
    }
   }
  ]
