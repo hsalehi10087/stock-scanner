@@ -1,42 +1,33 @@
 {
  "market": "jp",
- "date": "2026-12-12",
- "scored": 1990,
- "no_data": 10,
+ "date": "2026-12-19",
+ "scored": 1992,
+ "no_data": 8,
  "universe": 3590,
  "liquid": 2000,
  "distribution": {
-  "0": 175,
-  "1": 527,
-  "2": 698,
-  "3": 431,
-  "4": 144,
-  "5": 15
+  "0": 190,
+  "1": 565,
+  "2": 691,
+  "3": 410,
+  "4": 124,
+  "5": 12
  },
  "fives": [
   "4578.T",
-  "7550.T",
   "6869.T",
   "3774.T",
-  "7552.T",
   "1980.T",
   "8020.T",
   "2121.T",
   "3549.T",
   "4258.T",
-  "9279.T",
   "8163.T",
-  "7085.T",
   "6062.T",
+  "7085.T",
   "3843.T"
  ],
- "dropped": [
-  {
-   "ticker": "6952.T",
-   "name": "CASIO COMPUTER CO.,LTD.",
-   "score": 3
-  }
- ],
+ "dropped": [],
  "top": [
   {
    "ticker": "1980.T",
@@ -129,24 +120,6 @@
    }
   },
   {
-   "ticker": "7552.T",
-   "name": "HAPPINET CORPORATION",
-   "date": "2026-12-12",
-   "score": 5,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": true,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": -1.3,
-    "peg": 0.76
-   }
-  },
-  {
    "ticker": "4578.T",
    "name": "Otsuka Holdings Co.,Ltd.",
    "date": "2026-12-12",
@@ -180,24 +153,6 @@
    "badges": {
     "dilution_pct": -3.9,
     "peg": 0.83
-   }
-  },
-  {
-   "ticker": "7550.T",
-   "name": "ZENSHO HOLDINGS CO.,LTD.",
-   "date": "2026-12-12",
-   "score": 5,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": true,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": -0.1,
-    "peg": 1.02
    }
   },
   {
@@ -273,24 +228,6 @@
    }
   },
   {
-   "ticker": "9279.T",
-   "name": "GIFT HOLDINGS INC.",
-   "date": "2026-12-12",
-   "score": 5,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": true,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": 0.3,
-    "peg": 8.94
-   }
-  },
-  {
    "ticker": "6869.T",
    "name": "SYSMEX CORPORATION",
    "date": "2026-12-12",
@@ -324,24 +261,6 @@
    "badges": {
     "dilution_pct": -5.2,
     "peg": 0.04
-   }
-  },
-  {
-   "ticker": "6588.T",
-   "name": "TOSHIBA TEC CORPORATION",
-   "date": "2026-12-12",
-   "score": 4,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": false,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": 0.1,
-    "peg": 0.06
    }
   },
   {
@@ -396,6 +315,78 @@
    "badges": {
     "dilution_pct": 3.0,
     "peg": 0.11
+   }
+  },
+  {
+   "ticker": "3093.T",
+   "name": "Treasure Factory Co.,LTD.",
+   "date": "2026-12-12",
+   "score": 4,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": false,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": 0.0,
+    "peg": 0.15
+   }
+  },
+  {
+   "ticker": "8154.T",
+   "name": "KAGA ELECTRONICS CO.,LTD.",
+   "date": "2026-12-12",
+   "score": 4,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": false,
+    "profit": true,
+    "momentum": true,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": -9.3,
+    "peg": 0.16
+   }
+  },
+  {
+   "ticker": "2767.T",
+   "name": "TSUBURAYA FIELDS HOLDINGS INC.",
+   "date": "2026-12-12",
+   "score": 4,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": false,
+    "profit": true,
+    "momentum": true,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": 0.1,
+    "peg": 0.18
+   }
+  },
+  {
+   "ticker": "5137.T",
+   "name": "SmartDrive inc.",
+   "date": "2026-12-12",
+   "score": 4,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": false,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": -0.1,
+    "peg": 0.18
    }
   }
  ]
