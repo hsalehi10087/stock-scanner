@@ -156,9 +156,31 @@ def report():
     print(msg)
     tok = os.getenv('TELEGRAM_BOT_TOKEN', '')
     chats = [c.strip() for c in os.getenv('TELEGRAM_CHAT_ID', '').split(',') if c.strip() and c.strip() != 'none']
-    for cid in chats:
+    sent = False
+    fd = os.getenv('PERSIAN_FONT_DIR', '')
+    if fd:   # تصویر رنگی با فونت B Titr / B Nazanin، برای هر بازار یک عکس
+        try:
+            import subprocess
+            import tempfile
+            out = tempfile.mkdtemp()
+            r = subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'quality_image.py'), fd, OUT, out],
+                               capture_output=True, text=True, timeout=600)
+            pngs = [x for x in r.stdout.split('\n') if x.endswith('.png')]
+            if not pngs:
+                print('⚠️ ساخت تصویر ناموفق:', r.stderr[-300:], file=sys.stderr)
+            for cid in chats:
+                for k, png in enumerate(pngs):
+                    cap = '<b>⭐ امتیاز کیفیت هفتگی</b>' if k == 0 else ''
+                    with open(png, 'rb') as f:
+                        S.tg_post(tok, cid, 'sendPhoto', data={'chat_id': cid, 'caption': cap, 'parse_mode': 'HTML'},
+                                  files={'photo': f})
+                sent = bool(pngs)
+        except Exception as e:
+            print('⚠️ تصویر رنگی ناموفق:', e, file=sys.stderr)
+    if not sent:
         import text_card as TC
-        TC.send_card(tok, cid, msg, 'امتیاز کیفیت هفتگی', post=S.tg_post)
+        for cid in chats:
+            TC.send_card(tok, cid, msg, 'امتیاز کیفیت هفتگی', post=S.tg_post)
 
 
 if __name__ == '__main__':

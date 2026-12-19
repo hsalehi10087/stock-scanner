@@ -57,7 +57,14 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -q requests pandas yfinance matplotlib arabic-reshaper python-bidi
+      - name: Persian fonts (B Titr, B Nazanin)
+        run: |
+          pip install -q playwright==1.56.0 && playwright install --with-deps chromium
+          mkdir -p /tmp/font && cd /tmp/font
+          npm pack @raha.group/persian-fonts@1.0.3 --silent
+          tar xzf raha.group-persian-fonts-1.0.3.tgz
       - env:
+          PERSIAN_FONT_DIR: /tmp/font/package
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ github.event.inputs.chat_id || secrets.TELEGRAM_CHAT_ID }}
         run: |
