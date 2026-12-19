@@ -20,7 +20,7 @@
    "full": {
     "cagr": -1.1,
     "max_dd": -22.4,
-    "sharpe": -0.23,
+    "sharpe": -0.22,
     "weeks": 967,
     "hit": 47.9
    }
@@ -36,16 +36,16 @@
    "test": {
     "cagr": 1.1,
     "max_dd": -8.8,
-    "sharpe": 0.32,
+    "sharpe": 0.33,
     "weeks": 289,
-    "hit": 51.6
+    "hit": 51.9
    },
    "full": {
     "cagr": -0.3,
     "max_dd": -18.8,
-    "sharpe": -0.04,
+    "sharpe": -0.03,
     "weeks": 967,
-    "hit": 48.6
+    "hit": 48.7
    }
   },
   "contrarian_extreme": {
@@ -59,14 +59,14 @@
    "test": {
     "cagr": 0.2,
     "max_dd": -1.4,
-    "sharpe": 0.32,
+    "sharpe": 0.27,
     "weeks": 289,
     "hit": 18.0
    },
    "full": {
     "cagr": -0.0,
     "max_dd": -4.3,
-    "sharpe": -0.01,
+    "sharpe": -0.02,
     "weeks": 967,
     "hit": 15.9
    }
@@ -80,18 +80,18 @@
     "hit": 47.2
    },
    "test": {
-    "cagr": -0.7,
+    "cagr": -0.8,
     "max_dd": -7.0,
     "sharpe": -0.19,
     "weeks": 289,
-    "hit": 47.4
+    "hit": 47.1
    },
    "full": {
     "cagr": -1.1,
     "max_dd": -22.4,
     "sharpe": -0.24,
     "weeks": 967,
-    "hit": 47.3
+    "hit": 47.2
    }
   },
   "_buy_all_vs_usd": {
@@ -112,7 +112,7 @@
    "full": {
     "cagr": -0.6,
     "max_dd": -34.0,
-    "sharpe": -0.04,
+    "sharpe": -0.05,
     "weeks": 967,
     "hit": 48.8
    }
