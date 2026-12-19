@@ -1,67 +1,43 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "markets": {
   "us": {
    "signals": [
     {
+     "ticker": "MLKN",
+     "name": "MillerKnoll, Inc. - Common Stock",
+     "price": 13.0,
+     "chg": -21.45
+    },
+    {
+     "ticker": "FNGD",
+     "name": "MicroSectors FANG  Index -3X Inverse Leveraged ETNs due January 8, 2038",
+     "price": 28.0,
+     "chg": -15.38
+    },
+    {
+     "ticker": "GLIBK",
+     "name": "Liberty Capital Corporation - Series C GCI Group Common Stock",
+     "price": 22.82,
+     "chg": -14.31
+    },
+    {
+     "ticker": "GLIBA",
+     "name": "Liberty Capital Corporation - Series A GCI Group Common Stock",
+     "price": 22.66,
+     "chg": -13.87
+    },
+    {
      "ticker": "AGXI",
      "name": "Ace Green Holdings, Inc. - Common stock",
-     "price": 8.92,
-     "chg": -26.52
+     "price": 7.79,
+     "chg": -12.67
     },
     {
-     "ticker": "BYND",
-     "name": "Beyond Meat, Inc. - Common stock",
-     "price": 8.15,
-     "chg": -23.76
-    },
-    {
-     "ticker": "OPXS",
-     "name": "Optex Systems Holdings, Inc. - Common Stock",
-     "price": 6.57,
-     "chg": -13.44
-    },
-    {
-     "ticker": "HCAC",
-     "name": "Hall Chadwick Acquisition Corp. - Class A Ordinary Shares",
-     "price": 5.82,
-     "chg": -12.74
-    },
-    {
-     "ticker": "TOP",
-     "name": "TOP Financial Group Limited - Class A Ordinary Shares",
-     "price": 13.24,
-     "chg": -12.26
-    },
-    {
-     "ticker": "BKV",
-     "name": "BKV Corporation Common Stock",
-     "price": 9.49,
-     "chg": -12.05
-    },
-    {
-     "ticker": "ARQQ",
-     "name": "Arqit Quantum Inc. - Ordinary Shares",
-     "price": 13.97,
-     "chg": -11.3
-    },
-    {
-     "ticker": "AG",
-     "name": "First Majestic Silver Corp. Ordinary Shares (Canada)",
-     "price": 10.48,
-     "chg": -10.96
-    },
-    {
-     "ticker": "CLDT",
-     "name": "Chatham Lodging Trust (REIT) Common Shares of Beneficial Interest",
-     "price": 13.0,
-     "chg": -10.71
-    },
-    {
-     "ticker": "DSP",
-     "name": "Viant Technology Inc. - common stock",
-     "price": 9.795,
-     "chg": -10.38
+     "ticker": "CIX",
+     "name": "CompX International Inc. Common Stock",
+     "price": 37.79,
+     "chg": -12.1
     }
    ]
   }
