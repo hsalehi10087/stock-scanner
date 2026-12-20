@@ -432,6 +432,23 @@
 "profit": true
 }
 },
+"AMPX": {
+"count": 1,
+"events": [
+"2026-12-18"
+],
+"first_date": "2026-12-18",
+"first_price": 8.71,
+"last_date": "2026-12-18",
+"qs": 2,
+"qs_flags": {
+"analysts": true,
+"cash": false,
+"growth": true,
+"momentum": false,
+"profit": false
+}
+},
 "AMTM": {
 "count": 1,
 "events": [
@@ -1016,6 +1033,23 @@
 "profit": false
 }
 },
+"BKSY": {
+"count": 1,
+"events": [
+"2026-12-18"
+],
+"first_date": "2026-12-18",
+"first_price": 18.51,
+"last_date": "2026-12-18",
+"qs": 2,
+"qs_flags": {
+"analysts": true,
+"cash": false,
+"growth": true,
+"momentum": false,
+"profit": false
+}
+},
 "BLSH": {
 "count": 1,
 "events": [
@@ -1293,14 +1327,15 @@
 }
 },
 "CHPT": {
-"count": 2,
+"count": 3,
 "events": [
 "2026-12-04",
-"2026-12-17"
+"2026-12-17",
+"2026-12-18"
 ],
 "first_date": "2026-12-04",
 "first_price": 9.4,
-"last_date": "2026-12-17",
+"last_date": "2026-12-18",
 "qs": 1,
 "qs_flags": {
 "analysts": false,
@@ -2919,13 +2954,14 @@
 }
 },
 "JACK": {
-"count": 1,
+"count": 2,
 "events": [
-"2026-12-10"
+"2026-12-10",
+"2026-12-18"
 ],
 "first_date": "2026-12-10",
 "first_price": 13.57,
-"last_date": "2026-12-10",
+"last_date": "2026-12-18",
 "qs": 1,
 "qs_flags": {
 "analysts": false,
@@ -2953,13 +2989,14 @@
 }
 },
 "JLHL": {
-"count": 1,
+"count": 2,
 "events": [
-"2026-12-07"
+"2026-12-07",
+"2026-12-18"
 ],
 "first_date": "2026-12-07",
 "first_price": 9.42,
-"last_date": "2026-12-07",
+"last_date": "2026-12-18",
 "qs": 2,
 "qs_flags": {
 "analysts": null,
@@ -3055,15 +3092,16 @@
 }
 },
 "KPLT": {
-"count": 3,
+"count": 4,
 "events": [
 "2026-11-16",
 "2026-12-03",
-"2026-12-07"
+"2026-12-07",
+"2026-12-18"
 ],
 "first_date": "2026-11-16",
 "first_price": 9.785,
-"last_date": "2026-12-07",
+"last_date": "2026-12-18",
 "qs": 1,
 "qs_flags": {
 "analysts": null,
@@ -3298,6 +3336,23 @@
 "growth": false,
 "momentum": null,
 "profit": null
+}
+},
+"LUNR": {
+"count": 1,
+"events": [
+"2026-12-18"
+],
+"first_date": "2026-12-18",
+"first_price": 10.82,
+"last_date": "2026-12-18",
+"qs": 2,
+"qs_flags": {
+"analysts": true,
+"cash": false,
+"growth": true,
+"momentum": false,
+"profit": false
 }
 },
 "LUXE": {
@@ -4216,13 +4271,14 @@
 }
 },
 "PLAY": {
-"count": 1,
+"count": 2,
 "events": [
-"2026-12-15"
+"2026-12-15",
+"2026-12-18"
 ],
 "first_date": "2026-12-15",
 "first_price": 6.05,
-"last_date": "2026-12-15",
+"last_date": "2026-12-18",
 "qs": 2,
 "qs_flags": {
 "analysts": false,
@@ -4336,14 +4392,15 @@
 }
 },
 "QNT": {
-"count": 2,
+"count": 3,
 "events": [
 "2026-12-02",
-"2026-12-03"
+"2026-12-03",
+"2026-12-18"
 ],
 "first_date": "2026-12-02",
 "first_price": 43.99,
-"last_date": "2026-12-03",
+"last_date": "2026-12-18",
 "qs": 2,
 "qs_flags": {
 "analysts": true,
@@ -5073,6 +5130,23 @@
 "profit": false
 }
 },
+"SPIR": {
+"count": 1,
+"events": [
+"2026-12-18"
+],
+"first_date": "2026-12-18",
+"first_price": 8.31,
+"last_date": "2026-12-18",
+"qs": 1,
+"qs_flags": {
+"analysts": false,
+"cash": false,
+"growth": true,
+"momentum": false,
+"profit": false
+}
+},
 "SPWR": {
 "count": 3,
 "events": [
@@ -5383,6 +5457,40 @@
 "profit": false
 }
 },
+"TRVG": {
+"count": 1,
+"events": [
+"2026-12-18"
+],
+"first_date": "2026-12-18",
+"first_price": 5.08,
+"last_date": "2026-12-18",
+"qs": 2,
+"qs_flags": {
+"analysts": false,
+"cash": false,
+"growth": true,
+"momentum": false,
+"profit": true
+}
+},
+"TSSI": {
+"count": 1,
+"events": [
+"2026-12-18"
+],
+"first_date": "2026-12-18",
+"first_price": 5.73,
+"last_date": "2026-12-18",
+"qs": 3,
+"qs_flags": {
+"analysts": true,
+"cash": true,
+"growth": false,
+"momentum": false,
+"profit": true
+}
+},
 "TU": {
 "count": 2,
 "events": [
@@ -5680,6 +5788,23 @@
 "growth": false,
 "momentum": false,
 "profit": true
+}
+},
+"VOYG": {
+"count": 1,
+"events": [
+"2026-12-18"
+],
+"first_date": "2026-12-18",
+"first_price": 22.92,
+"last_date": "2026-12-18",
+"qs": 1,
+"qs_flags": {
+"analysts": false,
+"cash": false,
+"growth": true,
+"momentum": false,
+"profit": false
 }
 },
 "VRA": {
