@@ -1,9 +1,9 @@
-2026-12-19 23:27 new=10 with_body=6 skipped={'dup_url': 330, 'dup_title': 31, 'blocked': 20} per_asset={'gold': 1, 'silver': 0, 'bitcoin': 0, 'copper': 2, 'oil': 1, 'ai': 5, 'rates': 3}
+2026-12-20 01:41 new=7 with_body=4 skipped={'dup_url': 332, 'dup_title': 31, 'blocked': 15} per_asset={'gold': 2, 'silver': 0, 'bitcoin': 0, 'copper': 0, 'oil': 1, 'ai': 3, 'rates': 1}
 200 finnhub/general n=100
 200 finnhub/forex n=1
 200 finnhub/crypto n=87
 200 forexlive len=118354
-200 oilprice len=15981
+200 oilprice len=15995
 429 coindesk len=25241
 200 cointelegraph len=53088
 200 mining.com len=224557
@@ -12,14 +12,14 @@
 200 cnbc-markets len=20453
 200 marketwatch len=8340
 200 fed-press len=14582
-200 googlenews-gold len=62005
-200 googlenews-silver len=52123
-200 googlenews-bitcoin len=68791
-200 googlenews-copper len=60910
-200 googlenews-oil len=60968
-200 googlenews-rates len=71029
-200 googlenews-ai len=76275
-200 googlenews-ai-small len=96083
-200 googlenews-ai-infra len=78529
-200 googlenews-ai-chips len=44645
-enrich tried=10 {'http_403': 3, 'ok': 6, 'no_body': 1}
+200 googlenews-gold len=59596
+200 googlenews-silver len=50871
+200 googlenews-bitcoin len=64969
+200 googlenews-copper len=66730
+200 googlenews-oil len=60063
+200 googlenews-rates len=70639
+200 googlenews-ai len=80855
+200 googlenews-ai-small len=91840
+200 googlenews-ai-infra len=73331
+200 googlenews-ai-chips len=49464
+enrich tried=7 {'http_403': 2, 'fetch_err': 1, 'ok': 4}
