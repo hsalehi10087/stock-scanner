@@ -1,0 +1,16 @@
+id: 45b9665ae2-spx-one-day-level-plan
+name: SPX one-day breakout level plan
+name_fa: برنامه‌ی یک‌روزه‌ی شکست سقف و کف روز قبل S&P 500
+source: tradingview-ideas
+source_url: https://www.tradingview.com/chart/SP500/90d80Bem-SPX-500-one-day-plan-for-Monday/
+claim: "«هفته‌ی گذشته برنامه‌های روزانه‌ی SPX حداکثر ‎+515‎ واحد ساختند (دوشنبه ‎+88‎، سه‌شنبه ‎+73‎، چهارشنبه ‎+32‎، پنج‌شنبه ‎+218‎، جمعه ‎+104‎)» — نویسنده خودش می‌گوید «آزمایشی است و هنوز بک‌تستی ندارد»"
+claimed_return: "+515 points max in one week"
+added: '2026-12-21'
+status: not_testable
+reason_not_testable: "سطح‌ها هر روز با دست (فیبوناچی، سقف‌ها و کف‌های قدیمی) انتخاب می‌شوند، حد ضرر با بسته‌شدن کندل ۱۵ دقیقه‌ای است و عدد سود «حداکثر» حرکت است نه سود واقعی."
+asset_class: etf
+symbols: [SPY]
+timeframe: 1d
+notes: >-
+  خرید بالای سقف روز قبل و فروش زیر کف روز قبل، با هدف‌ها و حد ضرر دستی. همین نویسنده برای طلا و US30 هم برنامه‌ی مشابه دارد.
+  SPY به‌جای شاخص نقدی SPX نوشته شد.

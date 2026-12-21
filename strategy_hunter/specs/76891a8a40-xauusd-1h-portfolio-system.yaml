@@ -1,0 +1,15 @@
+id: 76891a8a40-xauusd-1h-portfolio-system
+name: XAUUSD 1H rules-based portfolio
+name_fa: سیستم قانون‌محور ۱ ساعته‌ی طلا
+source: tradingview-ideas
+source_url: https://www.tradingview.com/chart/XAUUSD/SQO7BHcG-XAUUSD-Portfolio-Strategy-weekly-recap-8-trades-104-62/
+claim: "«سیستم قانون‌محور ۱ ساعته ... ۸ معامله: ۶ برد، ۰ باخت، ۲ سر به سر. خالص ‎+$104.62‎ (‎+1.05%‎ روی حساب آزمایشی ۱۰ هزار دلاری)» — نتیجه‌ی شبیه‌سازی‌شده در Strategy Tester تریدینگ‌ویو، ۱۴ تا ۱۸ دسامبر ۲۰۲۶"
+claimed_return: "+1.05% in one week, 6W/0L/2BE"
+added: '2026-12-21'
+status: not_testable
+reason_not_testable: "قانون ورود و خروج سیستم در پست نیامده؛ فقط فهرست معامله‌های یک هفته است."
+asset_class: forex
+symbols: [GC=F]
+timeframe: 1h
+notes: >-
+  نماد XAUUSD در یاهو موجود نیست، GC=F (آتی طلا) جایگزین نوشته شد. همه‌ی معامله‌های هفته فروش بودند.

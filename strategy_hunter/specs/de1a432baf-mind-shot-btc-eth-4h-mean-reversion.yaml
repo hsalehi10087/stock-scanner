@@ -1,0 +1,16 @@
+id: de1a432baf-mind-shot-btc-eth-4h-mean-reversion
+name: MiND-Shot BTC/ETH 4H mean reversion
+name_fa: پنج روش بازگشت به میانگین MiND-Shot روی بیت‌کوین و اتریوم ۴ ساعته
+source: github/algorithmic-trading
+source_url: https://github.com/aashir-athar/MiND-Shot
+claim: "«۵ استراتژی بازگشت به میانگین با فیلتر ADX (نمودار ۴ ساعته، خرید و فروش)» — «بک‌تست: ۳۲۶ معامله · ۷۲٫۷٪ برد کلی · ‎+27.9%‎ میانگین بازده هر استراتژی»؛ هر استراتژی از «جست‌وجوی ۱٬۶۲۰ تنظیم» انتخاب شده"
+claimed_return: "72.7% win rate, +27.9% avg return per strategy"
+added: '2026-12-21'
+status: not_testable
+reason_not_testable: "تایم‌فریم ۴ ساعته است و موتور فقط ۱ روزه یا ۱ ساعته دارد؛ پارامترهای پنج روش (VWAP، RSI-2، استوکاستیک، Z-score و ...) در README نیامده و بخشی از تصمیم با مدل یادگیری ماشین است."
+asset_class: crypto
+symbols: [BTC-USD, ETH-USD]
+timeframe: 1h
+notes: >-
+  README فقط می‌گوید پنج روش «محو کردن محدوده» با VWAP، RSI-2، استوکاستیک و Z-score هستند و با ADX فیلتر می‌شوند.
+  عدد و شرط دقیق هر روش در متن نیست. تبدیل ۴ ساعته به ۱ ساعته یعنی تغییر روش، پس آزموده نشد.

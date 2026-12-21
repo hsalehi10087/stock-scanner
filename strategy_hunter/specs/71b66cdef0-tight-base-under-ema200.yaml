@@ -1,0 +1,15 @@
+id: 71b66cdef0-tight-base-under-ema200
+name: Tight base under 200-day EMA
+name_fa: فشردگی زیر میانگین ۲۰۰ روزه در برابر دنبال کردن شکست
+source: medium/backtesting
+source_url: https://medium.com/@aiquantedge/tight-base-under-the-200-day-ema-vs-breakout-chasing-864-stocks-2014-2026-9d5e7ca52d77
+claim: "«فشردگی زیر میانگین ۲۰۰ روزه در برابر دنبال کردن شکست، ۸۶۴ سهم، ۲۰۱۴ تا ۲۰۲۶: ۴۵ تا ۵۱٪ برد در برابر ۲۹ تا ۳۲٪»"
+claimed_return: "45-51% win rate (vs 29-32%)"
+added: '2026-12-21'
+status: not_testable
+reason_not_testable: "فقط خلاصه‌ی پست در دسترس بود؛ تعریف «فشردگی»، ورود، خروج و فهرست ۸۶۴ سهم معلوم نیست."
+asset_class: stock
+symbols: [SPY]
+timeframe: 1d
+notes: >-
+  متن کامل Medium از این محیط باز نشد. SPY فقط نماد جایگزین است؛ آزمونی انجام نشد.
