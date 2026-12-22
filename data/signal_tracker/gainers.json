@@ -929,13 +929,14 @@
 }
 },
 "BALY": {
-"count": 1,
+"count": 2,
 "events": [
-"2026-11-18"
+"2026-11-18",
+"2026-12-18"
 ],
 "first_date": "2026-11-18",
 "first_price": 10.65,
-"last_date": "2026-11-18",
+"last_date": "2026-12-18",
 "qs": 2,
 "qs_flags": {
 "analysts": false,
@@ -1144,15 +1145,16 @@
 }
 },
 "BOOM": {
-"count": 3,
+"count": 4,
 "events": [
 "2026-10-28",
 "2026-10-30",
-"2026-11-09"
+"2026-11-09",
+"2026-12-18"
 ],
 "first_date": "2026-10-28",
 "first_price": 7.73,
-"last_date": "2026-11-09",
+"last_date": "2026-12-18",
 "qs": 2,
 "qs_flags": {
 "analysts": null,
@@ -6157,6 +6159,23 @@
 "growth": false,
 "momentum": false,
 "profit": true
+}
+},
+"ZJYL": {
+"count": 1,
+"events": [
+"2026-12-18"
+],
+"first_date": "2026-12-18",
+"first_price": 5.85,
+"last_date": "2026-12-18",
+"qs": 1,
+"qs_flags": {
+"analysts": null,
+"cash": true,
+"growth": null,
+"momentum": false,
+"profit": false
 }
 },
 "ZS": {
