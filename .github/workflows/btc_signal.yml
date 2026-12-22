@@ -1,0 +1,55 @@
+name: 🟢🔴 BTC prudential signal — daily alert
+
+on:
+  schedule:
+    # هر روز ۰۳:۴۱ UTC (حدود ۰۷:۱۱ تهران)، بعد از بسته‌شدن کندل روزانه‌ی بیت‌کوین در ۰۰:۰۰ UTC
+    - cron: '41 3 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'وضعیت فعلی را حتی بدون سیگنال تازه بفرست (آزمایش)'
+        required: false
+        default: 'no'
+      chat_id:
+        description: 'شناسه چت (none = بدون ارسال)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: btc-signal
+  cancel-in-progress: false
+
+jobs:
+  signal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q pandas numpy pyyaml requests
+      - name: Persian fonts (B Titr, B Nazanin)
+        run: |
+          pip install -q playwright==1.56.0 && playwright install --with-deps chromium
+          mkdir -p /tmp/font && cd /tmp/font
+          npm pack @raha.group/persian-fonts@1.0.3 --silent
+          tar xzf raha.group-persian-fonts-1.0.3.tgz
+      - name: Signal and alert
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ github.event.inputs.chat_id || secrets.TELEGRAM_CHAT_ID }}
+          PERSIAN_FONT_DIR: /tmp/font/package
+          PYTHONWARNINGS: ignore
+        run: |
+          echo "::add-mask::$TELEGRAM_BOT_TOKEN"
+          if [ "${{ github.event.inputs.force }}" = "yes" ]; then python3 strategy_hunter/btc_signal.py --force; else python3 strategy_hunter/btc_signal.py; fi
+      - name: Save state
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "BTC Signal Bot"
+          git add -f data/strategy_hunter/btc_signal_state.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "🟢🔴 btc signal $(date -u +%Y-%m-%d)" && git pull --rebase -q && git push -q)
