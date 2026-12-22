@@ -1,0 +1,55 @@
+name: 📡 Send Buyer Radar Image
+
+on:
+  workflow_dispatch:
+    inputs:
+      kind:
+        description: 'today = گزارش پایان روز، intraday = هشدار حین بازار'
+        required: false
+        default: 'today'
+      send:
+        description: 'yes = ارسال به تلگرام؛ هر مقدار دیگر فقط ساخت تصویر'
+        required: false
+        default: 'no'
+
+permissions:
+  contents: read
+
+jobs:
+  send:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install renderer and fonts (B Nazanin, B Mitra)
+        run: |
+          pip install -q playwright==1.56.0
+          playwright install --with-deps chromium
+          mkdir -p /tmp/font && cd /tmp/font
+          npm pack micro-persian-fonts@0.6.0 --silent
+          tar xzf micro-persian-fonts-*.tgz
+      - name: Render image
+        env:
+          KIND: ${{ github.event.inputs.kind == 'intraday' && 'intraday' || 'today' }}
+        run: python tools/radar_image.py /tmp/font/package/dist/fonts/BFonts "data/buyer_radar/$KIND.json" /tmp/radar
+      - uses: actions/upload-artifact@v4
+        with:
+          name: radar-image
+          path: /tmp/radar_*.png
+          retention-days: 3
+      - name: Send photos to private chat
+        if: github.event.inputs.send == 'yes'
+        env:
+          TG_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TG_CHAT: '75439320'
+        run: |
+          for f in /tmp/radar_*.png; do
+            curl -sS -X POST "https://api.telegram.org/bot${TG_TOKEN}/sendPhoto" \
+              --form-string "chat_id=${TG_CHAT}" \
+              --form-string "caption=📡 رادار خریداران" \
+              -F "photo=@${f}" -o /tmp/resp.json -w "HTTP %{http_code}\n"
+            grep -q '"ok":true' /tmp/resp.json || { cat /tmp/resp.json; exit 1; }
+          done
