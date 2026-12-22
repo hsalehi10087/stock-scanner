@@ -1,0 +1,23 @@
+id: 5f34dfec24-ibs-buy-panic
+name: IBS buy the panic (Quantpedia)
+name_fa: خرید روزهای بسته‌شدن نزدیک کف با نسبت IBS
+source: quantpedia
+source_url: https://quantpedia.com/buy-the-panic-skip-the-euphoria-the-internal-bar-strength-effect-thirteen-years-later-2013-2026/
+claim: "«خرید وقتی بسته‌شدن در دهک پایین دامنه‌ی روز است (IBS زیر 0.10) و خروج در بسته‌شدن روز بعد؛ در دوره‌ی ۲۰۱۳ تا ۲۰۲۶ روی ۱۵ ETF سهام جهانی، شارپ سبد خرید 1.11 در برابر 0.54 نگه‌داری ساده، با یک‌ششم بیشترین افت سرمایه»"
+claimed_return: "Sharpe 1.11 vs 0.54 buy&hold"
+added: 2026-12-22
+status: implemented
+asset_class: etf
+symbols: [SPY]
+timeframe: 1d
+start: '2013-01-01'
+notes: >-
+  متن کامل مقاله از این محیط خوانده نشد و فهرست ۱۵ ETF در خلاصه نیامده؛ فقط SPY (بازار اصلی سهام آمریکا) آزموده شد.
+  آستانه‌ی 0.10 از خلاصه‌ی مقاله است (خرید دهک پایین). فقط بخش خرید پیاده شد، چون خود مقاله می‌گوید بخش فروش استقراضی شکست خورد.
+  در مقاله خرید در بسته‌شدن همان روز و فروش در بسته‌شدن روز بعد است؛ موتور در بازگشایی روز بعد می‌خرد و در بازگشایی
+  روز پس از آن می‌فروشد (نگه‌داری حدود یک روز). شروع از ۲۰۱۳ مثل دوره‌ی مقاله.
+indicators:
+  ibs: {fn: ibs}
+entry: ibs < 0.1
+exit: close > 0
+side: long

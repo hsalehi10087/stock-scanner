@@ -1,0 +1,16 @@
+id: 43a96b501d-zettaquant-nse-combo-factor
+name: ZettaQuant NSE combo factor and ML models
+name_fa: مدل‌های ترکیبی و یادگیری ماشین ZettaQuant برای بورس هند
+source: github/algorithmic-trading
+source_url: https://github.com/suryadev-sm/zettaquant
+claim: "«مدل ترکیبی (مومنتوم + نزدیکی به سقف ۵۲ هفته + نوسان کم)، ۲۰ سهم برتر، بازچینی هر ۲۰ روز: معامله‌ی کاغذی از ۲۹ اکتبر ۲۰۲۶ +11.59٪ در برابر +5.62٪ معیار؛ در آزمون توسعه ۱۲٫۱٪ رشد سالانه»"
+claimed_return: "+11.59% paper (since Oct 2026), 12.1% CAGR dev"
+added: 2026-12-22
+status: not_testable
+reason_not_testable: "روش رتبه‌بندی بین صدها سهم هند و مدل یادگیری ماشین است؛ موتور فقط قانون روی تک‌نماد را می‌آزماید و جزئیات وزن عامل‌ها هم گفته نشده"
+asset_class: stock
+symbols: []
+timeframe: 1d
+notes: >-
+  README چند مدل دارد (ترکیبی، LightGBM، آیرون کاندور نیفتی، روزمعاملاتی)؛ اصلی‌ترین ادعای سود همان مدل ترکیبی است.
+  نتایج کاغذی و کوتاه‌مدت (حدود دو ماه) هستند.
