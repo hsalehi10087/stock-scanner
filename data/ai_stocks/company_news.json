@@ -1,6 +1,6 @@
 {
- "date": "2026-12-22",
- "built_at": "2026-12-22T02:45:31+00:00",
+ "date": "2026-12-23",
+ "built_at": "2026-12-23T01:29:32+00:00",
  "tickers": [
   "AAOI",
   "APLD",
@@ -12,7 +12,6 @@
   "ONTO",
   "OUST",
   "PONY",
-  "RDDT",
   "SITM",
   "SMCI",
   "SOUN",
@@ -22,6 +21,13 @@
  "news": {
   "AAOI": [
    {
+    "headline": "RF Industries, PowerFleet And Other Big Stocks Moving Lower In Tuesday’s Pre-Market Session",
+    "summary": "U.S. stock futures were mixed as RF Industries fell 14.5% after results, while HEPS and other tech stocks dropped in premarket trading.",
+    "source": "Benzinga",
+    "url": "https://finnhub.io/api/news?id=4fa6c6832e20be2dd8ea224854b7f5d260c92c8267cd7f61e8a1ff89ed413ec9",
+    "published": "2026-12-22T09:04:05+00:00"
+   },
+   {
     "headline": "Coherent Is Up 33% Over the Past Month, but the Optics Rally Is Slowing Down. Can COHR Still Hit $350 by 2027?",
     "summary": "Coherent has surged on AI optics demand, yet a rival in the same industry is sliding and the stock's own run is losing steam. Before chasing the rally, weigh what sets Coherent apart and the risks that could stall it.",
     "source": "Yahoo",
@@ -30,6 +36,48 @@
    }
   ],
   "APLD": [
+   {
+    "headline": "IREN Sinks 10% as Chip Bill Targets GPU Rentals: China Warns U.S. Is “Hurting Itself”",
+    "summary": "Key TakeawaysIREN fell 10% today after the House sent President Trump a chip bill that would license remote GPU rentals to users in China and other restricted markets. IREN’s biggest renters are Microsoft and Nvidia, so this looks like a selloff by association.",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=22bd12b7a31e78e4ec58c0680c99d5aa84bcb8a190b937850adf4b9aebab71ae",
+    "published": "2026-12-22T17:48:35+00:00"
+   },
+   {
+    "headline": "Applied Digital Sets Fiscal Second Quarter 2027 Conference Call for Thursday, January 7, 2027, at 5:00 p.m. Eastern Time",
+    "summary": "DALLAS, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Applied Digital Corporation (NASDAQ: APLD) (“Applied Digital” or the “Company”), a U.S. based AI data center infrastructure company specializing in the design, development, ownership and operation of large-scale, purpose-built campuses serving hyperscale off-takers under long-term contracts, will host a conference call on Thursday, January 7, 2027, at 5:00 p.m. Eastern Time to discuss its operations and financial results for the fiscal second quarter end",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=33f19b63d9a7be91667b98461b39d564a56578b04d06367f08195bc175e43fee",
+    "published": "2026-12-22T13:00:00+00:00"
+   },
+   {
+    "headline": "Applied Digital: Why I'm Reluctant To Buy The Dip",
+    "summary": "Applied Digital's several-hundred-megawatt backlog could support deployments, but delays and a $184 million Q1'27 GAAP loss cloud profitability.",
+    "source": "SeekingAlpha",
+    "url": "https://finnhub.io/api/news?id=b0f625c8a63043483f2114b404cfe9746989badb49f5b4d20398f89e313ce10e",
+    "published": "2026-12-22T11:06:21+00:00"
+   },
+   {
+    "headline": "Applied Digital Has Plunged 78% From Its 2026 High — But Morgan Stanley’s Price Target Still Implies 93% Upside",
+    "summary": "Applied Digital (APLD) stock has plunged 78% from its 2026 high, but Morgan Stanley’s revised $22 price target implies 93% upside.",
+    "source": "Benzinga",
+    "url": "https://finnhub.io/api/news?id=aeb507bd3ce9482c3a23c209e7eee26fbbc0ece0f4231e7262bf01cefd743c16",
+    "published": "2026-12-22T09:07:38+00:00"
+   },
+   {
+    "headline": "Could Applied Digital Actually Climb 49%? Or Is UBS Totally Wrong?",
+    "summary": "Key TakeawaysOn Dec. 21, UBS cut its Applied Digital price target to $17 from $38 and kept its Buy rating.",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=614df6f554f07e823894b98c62151c602516988f6d4219d2a314f6839ed2902f",
+    "published": "2026-12-22T07:19:12+00:00"
+   },
+   {
+    "headline": "NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Rentals",
+    "summary": "Beijing reportedly summoned memory chipmakers CXMT and YMTC to assess equipment inventories and is weighing countermeasures against proposed U.S. restrictions.",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=e7d92eda4be193fc1fde6b8aa5c269136d81a9c4327c64394839ff3a731e66a6",
+    "published": "2026-12-22T06:45:07+00:00"
+   },
    {
     "headline": "MARA Sinks 9%, CleanSpark Down 7% as Bitcoin Slides Below $45,000: “The Crypto Ice Age”",
     "summary": "Key TakeawaysMARA Holdings fell 9% today as bitcoin slid below $45,000. CleanSpark and Riot Platforms fell with it, and Applied Digital dropped along with AI stocks.",
@@ -64,23 +112,65 @@
     "source": "Yahoo",
     "url": "https://finnhub.io/api/news?id=b67e5c69df18a141849d1c83632125c19e057da40e88d27af7090b6c7a5a86bc",
     "published": "2026-12-20T15:08:29+00:00"
-   },
-   {
-    "headline": "IREN Is Down 80% From Its June High. What Will It Take to Get Back to $70?",
-    "summary": "Key TakeawaysIREN is down 80% from its June high, a steeper fall than CoreWeave’s and Applied Digital’s as fears about funding AI data centers hit the whole group. IREN also had problems of its own: its $4 billion-plus run-rate target slipped to January, it could owe the debt on three Microsoft phases if Microsoft walks away before accepting them, and $6 billion of its fiscal 2027 spending had no funding lined up at Sept.",
-    "source": "Yahoo",
-    "url": "https://finnhub.io/api/news?id=e8e8c04dee93132a8bdf1b0ce71a75678b1fc82e32000a5a61fb351ce2311ac8",
-    "published": "2026-12-19T23:36:18+00:00"
-   },
-   {
-    "headline": "Goldman Sees $225 Billion of “Shell Financing” Next Year. Chips Are Easy to Borrow Against; Neocloud Buildings Aren’t",
-    "summary": "Key TakeawaysGoldman Sachs expects $225 billion of data center shell financing next year, CNBC’s Pippa Stevens reported. Lenders fund chips readily.",
-    "source": "Yahoo",
-    "url": "https://finnhub.io/api/news?id=0d57a9373b18c6f5beb850b35d697518e67ab2d32424375d5cd2738dd5a5fbf3",
-    "published": "2026-12-19T16:51:16+00:00"
    }
   ],
   "CRDO": [
+   {
+    "headline": "What Matters Now For Astera Labs Stock?",
+    "summary": "Astera Labs stock fell about 7% on Monday, December 21. The S&P 500 rose about 0.7% that day. The fall came a day after the Senate passed a bill to tighten limits on chip exports to China. The House passed it after the market closed on Monday, sending it to President Trump. The company itself reported no earnings and filed nothing with the SEC that day. What comes next is its October-to-December quarter, which the company is expected to report in February 2027, and whether revenue lands in the r",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=af0c064c53bd1b766133f1596f20ecf07c09f1359a7cac6cdb2d65291852b48b",
+    "published": "2026-12-23T00:01:03+00:00"
+   },
+   {
+    "headline": "Credo Stock's 70% Slide Masks a Bigger AI Story",
+    "summary": "Exceptional growth is masking a potentially uncomfortable business reality.",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=f80618482613e43930a4dd8f564082e4ae13fe70661d609c079c633d884b0720",
+    "published": "2026-12-22T19:24:18+00:00"
+   },
+   {
+    "headline": "Credo Sinks 8% as House Sends Chip Export Curbs to Trump",
+    "summary": "Key TakeawaysCredo shares fell 8% after the House passed chip-export curbs on China 331-0, sending the bill to President Trump. The bill targets top AI chips and chipmaking tools, putting toolmakers in its path.",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=53934409e80cbd5033d27b2b32ba802716682aa23a5ec9d4362308be87f651b6",
+    "published": "2026-12-22T18:31:52+00:00"
+   },
+   {
+    "headline": "Credo Is Down 29.6% in 2026 While Marvell Nearly Doubled. Is It Time to Sell, or Load Up?",
+    "summary": "Key TakeawaysCredo stock is down 29. 6% in 2026, while Marvell Technology is up 96% and Coherent is up 46.",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=0da9e9b23983e66a13c31f629096bada87de72771c0094bf96a4f5568ad967d2",
+    "published": "2026-12-22T15:51:15+00:00"
+   },
+   {
+    "headline": "Earnings risks and contrarian picks among mid-cap chip stocks",
+    "summary": "Investing.com -- The semiconductor selloff is broad, but fundamentals are not. The screen found 32 U.S. semiconductor names between $1B and $20B market cap, with revenue growth above 5% and manageable debt.",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=d31a22e593a10584689bb118dba235de52f454d8f222f0199c6deb4f85fad992",
+    "published": "2026-12-22T13:27:32+00:00"
+   },
+   {
+    "headline": "Credo Is Still Not Cheap, Despite The Sell-Off",
+    "summary": "The bear case on Credo: its valuation has fallen in recent months, but company and industry headwinds may leave significant downside.",
+    "source": "SeekingAlpha",
+    "url": "https://finnhub.io/api/news?id=c3d59787c8584dbfb34c024cf7acf8342a8afa7f50e2b2a7b53d5ced8de9f0d2",
+    "published": "2026-12-22T13:00:40+00:00"
+   },
+   {
+    "headline": "Marvell Soars 19% in a Week as China Says Trump Is “Willing to Export More Chips.” Time to Buy?",
+    "summary": "Key TakeawaysMarvell Technology (MRVL:NASDAQ) rose 19% in the past week as chip stocks rallied after China said President Trump is willing to export more chips, and Astera Labs (ALAB:NASDAQ), Credo Technology (CRDO:NASDAQ) and Lumentum (LITE:NASDAQ) climbed with it. Marvell had no news of its own, but analysts have raised its earnings estimates since October while its forward multiple fell by half.",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=ce86c1364bba3ed7929284754b52f89c1ba81967308964dc71416586f51e6f18",
+    "published": "2026-12-22T10:51:18+00:00"
+   },
+   {
+    "headline": "Astera Labs Is Up 25% in 2026. Marvell Says Part of Its Plan Has “No Longer a Market”",
+    "summary": "Key TakeawaysAstera Labs fell 6. 7% on Monday, leaving the stock up 25% in 2026 while Marvell is up 96% and Credo is down 29.",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=6231557cd95c6cca177ad771c653c490a39d58231a374b659f853b939e8c647a",
+    "published": "2026-12-22T05:18:22+00:00"
+   },
    {
     "headline": "28 of 30 Chip Stocks Are Now Beating Nvidia",
     "summary": "The chip industry is booming, yet the world's most famous chipmaker sits near the bottom of its own benchmark. A delayed filing, a regulatory cloud, and a strangely cheap valuation raise the question of what the market sees that investors don't.",
@@ -105,6 +195,13 @@
   ],
   "FN": [
    {
+    "headline": "Fabrinet Drops 36% in 6 Months: Should You Buy the Stock on the Dip?",
+    "summary": "FN stock slides over six months, but surging data center sales and expanding manufacturing capacity strengthen the case for buying the dip.",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=73d81fb9d71bddf4d5718b631898d2382298b85cd908add772e875d2e28468ec",
+    "published": "2026-12-22T15:52:00+00:00"
+   },
+   {
     "headline": "Fund Sold Fabrinet (FN) Following Share Underperformance and Portfolio Realignment",
     "summary": "TimesSquare Capital Management, an equity investment management company, released its Q3 2026 investor letter for “TimesSquare Small Cap Growth Fund.” The letter can be downloaded here. U.S. equity markets were mixed in Q3 2026, driven by the Federal Reserve’s tightening cycle, rising Treasury yields, and an oil shock. These challenges disproportionately impacted smaller growth-oriented companies. […]",
     "source": "Yahoo",
@@ -126,34 +223,6 @@
     "source": "Yahoo",
     "url": "https://finnhub.io/api/news?id=45059b84517431a9b0abfcf6f044c812a92747b81b860897da39519d128f76a2",
     "published": "2026-12-21T04:22:58+00:00"
-   },
-   {
-    "headline": "Innodata (INOD) Stock Could Be Overvalued Following Its 5x Run",
-    "summary": "Innodata has given long term holders a very large 5 year gain, which puts fresh attention on whether the current share price lines up with the cash the business can generate. With the stock now at US$33.18, the question is how much of that past success the market is already baking into its cash flow outlook. A roughly 5x rise over 5 years puts a lot of weight on the idea that Innodata's future cash flows can justify a much bigger business than it was. The company now relies heavily on...",
-    "source": "Yahoo",
-    "url": "https://finnhub.io/api/news?id=a81b36f01fa5c83f1d37d9ef1225b962f176ba08256d728885c54e8b37fed526",
-    "published": "2026-12-19T21:06:42+00:00"
-   },
-   {
-    "headline": "Innodata (INOD) Faces Lawsuit Focus As Valuation Debate Turns On Customer Risk",
-    "summary": "Innodata (INOD) is back in focus after a series of securities class action announcements tied to its dependence on a single major customer, job cuts at offshore hubs, and an expected multi million dollar revenue impact. Recent news has landed in a stock that was already volatile. Innodata’s 1 day share price return of 6.65% and 7 day gain of 13.24% come after a 90 day decline of 41.93% and a year to date share price drop of 37.38%, while the 5 year total shareholder return of 477.04% points...",
-    "source": "Yahoo",
-    "url": "https://finnhub.io/api/news?id=485c9a870d694b3702ae90fa9d12f3432fb2e1b87c0e5a788cbdea3cc994e785",
-    "published": "2026-12-19T19:07:41+00:00"
-   },
-   {
-    "headline": "Customer Lawsuits Put Innodata (INOD) Stock In Focus After Contract Loss",
-    "summary": "Innodata is facing federal securities class action lawsuits after the end of a major customer program, which led to roughly 550 layoffs at its India and Philippines hubs and an expected US$12 million impact on fourth quarter 2026 revenue. The complaints focus on alleged misstatements about Innodata's customer pipeline and dependence on a single large contract, raising fresh questions about concentration risk and the resilience of its AI data services model. We will look at how Innodata's...",
-    "source": "Yahoo",
-    "url": "https://finnhub.io/api/news?id=2870c97c94d0b10b4c8e30fec7350ddf0446a93186815f898ff6222748690014",
-    "published": "2026-12-19T18:10:03+00:00"
-   },
-   {
-    "headline": "3 Under-the-Radar Growth Stocks That Could Have a Bigger 2027",
-    "summary": "These three lesser-known companies are building businesses around some of the biggest investment opportunities heading into 2027.",
-    "source": "Yahoo",
-    "url": "https://finnhub.io/api/news?id=533fe011e45068878586a9e2899529f12b3bdfe3f21e5ed7f665d38aeefaa9dc",
-    "published": "2026-12-19T16:30:03+00:00"
    }
   ],
   "IONQ": [
@@ -205,23 +274,23 @@
     "source": "Yahoo",
     "url": "https://finnhub.io/api/news?id=7b5c4407f68df077de36cce27c64b044413a48150a7851c80bfee0d23de6776f",
     "published": "2026-12-21T11:41:00+00:00"
-   },
-   {
-    "headline": "IQM Quantum (IQMX) Suddenly Surged 54%. Here’s What Happened",
-    "summary": "IQM Quantum Computers Oyj (NASDAQ:IQMX) is one of the 10 Stocks With Monster Gains of 29-70% in Just Five Days. IQM Quantum Computers saw its share price climb by 53.7 percent week-on-week, as investor sentiment was boosted by the overall optimism for quantum computing stocks amid increasing recognition of their potential and strategic importance. The […]",
-    "source": "Yahoo",
-    "url": "https://finnhub.io/api/news?id=3b914d387321f9bb8e97422220be28e0976e0612002ac1873162a2955ea409d6",
-    "published": "2026-12-19T23:52:22+00:00"
-   },
-   {
-    "headline": "Opinion: “The Quantum Computing Emperor Has No Clothes.” So Where Does That Leave IonQ and Rigetti?",
-    "summary": "Key TakeawaysOn the Moonshots podcast, Alexander Wissner-Gross said “the quantum computing emperor has no clothes,” as pure-play quantum stocks trade on sales still to come. Rigetti’s revenue fell to $7.",
-    "source": "Yahoo",
-    "url": "https://finnhub.io/api/news?id=1e144e102e1782d4896b657983175a0017ed3d77f60dd232a899ef89a58a9a71",
-    "published": "2026-12-19T07:19:42+00:00"
    }
   ],
   "JOBY": [
+   {
+    "headline": "Joby Aviation: Real World Testing Cuts Risk, Unlocks Upside",
+    "summary": "The bull case for Joby Aviation: real-world tests validate its eVTOL, with 17 aircraft in production and a path to $250+ million in annual revenue.",
+    "source": "SeekingAlpha",
+    "url": "https://finnhub.io/api/news?id=18e4f661df25f1054bb7b7dae63e5236e96809a95d1e621d165725d33d0d4497",
+    "published": "2026-12-22T19:52:01+00:00"
+   },
+   {
+    "headline": "Cathie Wood Keeps Buying Archer Aviation Even as It’s Down 62% This Year. Here’s What It Means for a 65-Year-Old With $150,000 in ACHR Stock",
+    "summary": "Cathie Wood's ARK keeps scooping up shares of a stock that has shed most of its value this year, but a fund with decades to wait plays by different rules than a retiree. What does that gap mean for someone nearing retirement with a big stake?",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=19fb7dd3cb70330810e0fac6dd8ac6ea476dc16bb78022c84920576ffe71f406",
+    "published": "2026-12-22T16:51:35+00:00"
+   },
    {
     "headline": "The Biggest Opportunity for Joby May Not Be Selling Aircraft at All",
     "summary": "Joby shares have lost nearly three quarters of their value this year, even as revenue beat forecasts. The real story may sit in a water-taxi style passenger business and a defense deal, not in the aircraft Wall Street keeps watching.",
@@ -242,23 +311,38 @@
     "source": "Yahoo",
     "url": "https://finnhub.io/api/news?id=fa7187b234e358c3e81b05ce999fe8b110406ecc2258fbd25d0fc6d2f6376779",
     "published": "2026-12-20T00:39:02+00:00"
-   },
-   {
-    "headline": "Archer and Joby Aviation Had a Brutal 2026, and 2027 Looks Critical for Flying Car Stocks",
-    "summary": "Top flying stocks like Archer Aviation and Joby Aviation have plunged by double digits this year, and the upcoming year will be crucial",
-    "source": "Benzinga",
-    "url": "https://finnhub.io/api/news?id=c60c0d6ffd90ec6f6ef8f6a82ce8c5201216e2764256b0e29fb6136f73b897b3",
-    "published": "2026-12-19T19:25:05+00:00"
-   },
-   {
-    "headline": "Joby Aviation Has $2.2 Billion in Cash and a Stock Price Under $4. Is It the Safest Bet in Flying Taxis?",
-    "summary": "Joby pushed back its first paying passengers to next year, but the eVTOL developer is well positioned thanks to its cash buffer.",
-    "source": "Yahoo",
-    "url": "https://finnhub.io/api/news?id=383171f60b0c8281bda658728ab2306e015925fc80b50f69620bc8b2f6fd95a5",
-    "published": "2026-12-19T16:50:02+00:00"
    }
   ],
-  "ONTO": [],
+  "ONTO": [
+   {
+    "headline": "Can AMAT Capitalize on the Growing Advanced Packaging Market?",
+    "summary": "Applied Materials expects advanced packaging revenues to surge about 90% in 2026 as AI drives demand for more powerful and efficient chips.",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=31394c119ce5390a3c703fcf4d3e6e07b88be14e7cb0a67f9274bd8118c0b783",
+    "published": "2026-12-22T14:51:00+00:00"
+   },
+   {
+    "headline": "Can Advanced Packaging Demand Drive KLAC's Next Growth Phase?",
+    "summary": "KLA Corporation sees advanced packaging demand surging as AI chips grow more complex. Can hybrid bonding help sustain its next growth phase?",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=84ccf4a48e32c4432cca0cd4f8ba5f1a812755630c2c8403519e013304352037",
+    "published": "2026-12-22T14:17:00+00:00"
+   },
+   {
+    "headline": "SCHMID: Potential Winner Of Glass Substrate Innovation",
+    "summary": "The bull case for SCHMID Group N.V.: its wet-chemical expertise in through-glass vias could position its equipment for glass-substrate adoption.",
+    "source": "SeekingAlpha",
+    "url": "https://finnhub.io/api/news?id=e14dbac0b2a34af0245dc2c6540ab92b0498963660e07a1669625b2f19cc74b2",
+    "published": "2026-12-22T07:11:16+00:00"
+   },
+   {
+    "headline": "Reported Earlier, 'China summons its chipmakers over threat from new US export controls; CXMT and YMTC called in to report on stocks of key chipmaking equipment targeted by legislation' - FT Exclusive",
+    "summary": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1",
+    "source": "Benzinga",
+    "url": "https://finnhub.io/api/news?id=4df937985b29959777682c72ca1cc7968404a73c7bb9d2d05b68a87d1f05bdc5",
+    "published": "2026-12-22T05:25:50+00:00"
+   }
+  ],
   "OUST": [
    {
     "headline": "Does Record Shipments Change The Bull Case For Ouster Stock (OUST)?",
@@ -266,16 +350,16 @@
     "source": "Yahoo",
     "url": "https://finnhub.io/api/news?id=f77234b87e10da50ded1cdcdd7d720caea50638576f186a60b0f34564a995275",
     "published": "2026-12-21T23:13:50+00:00"
-   },
-   {
-    "headline": "Ouster: 3 Key Takeaways for Long-Term Investors",
-    "summary": "Ouster's REV8 backlog is building fast, but the call leaves open whether that demand translates into margins as factory volume scales.",
-    "source": "Yahoo",
-    "url": "https://finnhub.io/api/news?id=0ace42b13cf365550ba97ba3d1d44eddffa96453892f468706d61e72f9cd72f7",
-    "published": "2026-12-19T23:15:02+00:00"
    }
   ],
   "PONY": [
+   {
+    "headline": "‘You’re So Wrong’: Gary Black Pushes Back on Tesla Bull’s Claim That Car Sales Will Become a ‘Rounding Error’ as Elon Musk Bets Big on Optimus, Robotaxis",
+    "summary": "Gary Black says Tesla’s car sales remain crucial amid Chinese EV competition, despite Musk’s long-term Optimus robotaxi revenue ambitions.",
+    "source": "Benzinga",
+    "url": "https://finnhub.io/api/news?id=2ed18b92d904f91ffeca4d5f663766cbc15660ebb9894cc64ecde93cf6cb5447",
+    "published": "2026-12-22T07:33:37+00:00"
+   },
    {
     "headline": "Asian Equities Traded in the US as American Depositary Receipts Advance in Monday Trading",
     "summary": "Asian equities traded in the US as American depositary receipts were slightly higher on Monday morni",
@@ -284,67 +368,79 @@
     "published": "2026-12-21T15:46:19+00:00"
    }
   ],
-  "RDDT": [
-   {
-    "headline": "Reddit Trades at a Premium Valuation: Buy, Sell or Hold the Stock?",
-    "summary": "RDDT stock still trades at a premium after a 53.7% year-to-date slide, as ad revenue surges and weaker Google referrals weigh on traffic.",
-    "source": "Yahoo",
-    "url": "https://finnhub.io/api/news?id=388938d375652fdc70b8be90ad371916f14187bc8e4bba7512db33bc37474513",
-    "published": "2026-12-21T16:39:00+00:00"
-   },
-   {
-    "headline": "Is Reddit Stock Paying You Enough For The Swings?",
-    "summary": "If you own Reddit shares or are about to buy some, they probably sit beside money that already follows the stock market. Reddit makes most of its money selling ads on its online communities, and a stock that moves with the market, only harder, adds to the risk you already carry. So is Reddit stock increasing the market risk in the rest of your money.",
-    "source": "Yahoo",
-    "url": "https://finnhub.io/api/news?id=7d42815edfce82b89bc3c29a7114f5804956f2b4404fcd3ad487d3aca7280a21",
-    "published": "2026-12-21T13:50:04+00:00"
-   },
-   {
-    "headline": "Two of Their Rentals Are Worth 5 Times What They Paid. So Why Can't These Landlords Bring Themselves to Sell?",
-    "summary": "Quick Read Real estate investors who accumulated 20 rental units over two decades are struggling to shift from building wealth to preparing for retirement. Two of their properties are worth about five times their original purchase price, and it would...",
-    "source": "Yahoo",
-    "url": "https://finnhub.io/api/news?id=4a5dc171b698877b63e9c4beac4fc33c927ce3203f4f9916c037e05583372f3c",
-    "published": "2026-12-20T13:30:05+00:00"
-   },
-   {
-    "headline": "Robinhood, Reddit, And DoorDash Are 'Tax Loss Titans' — Here's Why January Could Be Their Revenge",
-    "summary": "Robinhood, Reddit and DoorDash could rebound in January as tax-loss selling fades, but Reddit may have the strongest setup.",
-    "source": "Benzinga",
-    "url": "https://finnhub.io/api/news?id=6e2f5f2e7234f217a37777c86659b975f2b27ead99413751a96fb350bf038a13",
-    "published": "2026-12-20T12:30:06+00:00"
-   },
-   {
-    "headline": "Mark Kelly Says Phone-Free Schools Could Improve Attendance, Classroom Focus and Teacher Retention",
-    "summary": "Kelly says phone-free schools can boost attendance, focus and teacher retention while reducing behavior problems and helping students learn.",
-    "source": "Benzinga",
-    "url": "https://finnhub.io/api/news?id=0ff98b8ad142546742479ee01ee99b038a42646af3acc00cbbeb6883da028ffe",
-    "published": "2026-12-20T04:32:08+00:00"
-   },
-   {
-    "headline": "Reddit Soars 14% in a Week as Its Update “Puts to Rest” Google Deal Speculation, per B. Riley",
-    "summary": "Key TakeawaysReddit stock rose 14% in the past week after Citi and B. Riley backed its update that Google data-deal talks are ongoing.",
-    "source": "Yahoo",
-    "url": "https://finnhub.io/api/news?id=14db7c57fba7032fc3978fcc7b40049b97ffd7adcaab5802b573f57e580f6d82",
-    "published": "2026-12-20T03:19:56+00:00"
-   }
-  ],
   "SITM": [
+   {
+    "headline": "Nvidia and 2 AI Chip Stocks in Focus After Intel China Orders",
+    "summary": "AI chips have moved from buzzword to battleground, and the latest clash between Intel and Nvidia in China puts real money on the line. Major purchase commitments for Intel’s Crescent Island processors in a market worth an estimated $50b a year create both openings and risks for investors watching AI hardware closely. This article walks through 3 stocks exposed to that news and why each might deserve a closer look. The stocks covered below are only a small sample of the AI semiconductor...",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=0a89c258f68ba05561fc65ffba4d5b3bc6c324ed64a1a111e4d66180fc0bc51d",
+    "published": "2026-12-22T14:10:40+00:00"
+   },
+   {
+    "headline": "SiTime Is A Very 'Timely' Investment, But Today I Give It A Lukewarm Hold",
+    "summary": "SiTime's MEMS timing lead and 61% FY2025 revenue growth are set against ambitious valuation at $175 per share and AI spending risk.",
+    "source": "SeekingAlpha",
+    "url": "https://finnhub.io/api/news?id=901dd57fc48f00ce540e982921b0a625a3f434c7f194a4489ce3c5747e54afc5",
+    "published": "2026-12-22T09:58:02+00:00"
+   },
    {
     "headline": "SiTime (SITM) Stock Trades At A Premium To Its Sales Base",
     "summary": "SiTime has delivered very strong share price gains in recent years, which puts a spotlight on whether the current market value is supported by the revenue the business is generating today. With a stock that has moved this far, you need to ask if the price now fairly reflects its sales profile or if expectations have simply stretched ahead of the underlying business. Over the past 3 years, SiTime has returned about 314.8%, which makes the link between its share price and its sales base a...",
     "source": "Yahoo",
     "url": "https://finnhub.io/api/news?id=feec8b8cf5372fdc0ace7ee6314fe844109c325307f8c3e4f898af9776ea197b",
     "published": "2026-12-20T08:09:53+00:00"
-   },
-   {
-    "headline": "The AI Trade May Have Bottomed- 3 Stocks I'm Buying",
-    "summary": "The bull case for the AI trade: policy nears peak hawkishness, the dollar nears a top and sentiment hits extreme lows; the portfolio is up 17% YTD.",
-    "source": "SeekingAlpha",
-    "url": "https://finnhub.io/api/news?id=7867c662637e5648a76e781f39b047b2c6b466430d4136f4671ca70ffcf8ccc1",
-    "published": "2026-12-19T09:01:57+00:00"
    }
   ],
   "SMCI": [
+   {
+    "headline": "Super Micro Computer (SMCI) Falls More Steeply Than Broader Market: What Investors Need to Know",
+    "summary": "Super Micro Computer (SMCI) closed at $25.98 in the latest trading session, marking a -1.78% move from the prior day.",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=eb793a85f1d1e05362b217646d39a381ae70c0c0d34031a83dab8027185ced7c",
+    "published": "2026-12-22T21:45:05+00:00"
+   },
+   {
+    "headline": "Super Micro Stock Falls Despite New AI Storage Server",
+    "summary": "Super Micro Stock Drops as China Probe and Margin Fears Overshadow AI Demand",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=14b64fc108404c07f1e7ce87e53c376e23d50ccf4256477e8c259a5cf5ff5a7b",
+    "published": "2026-12-22T20:18:23+00:00"
+   },
+   {
+    "headline": "Super Micro Falls 2% on “Most Comprehensive” Chip Export Curbs",
+    "summary": "Key TakeawaysSuper Micro fell 2% today after the House voted 331-0 to send chip export curbs, including location tracking for AI chips, to President Trump. Commerce Secretary Howard Lutnick has said smuggled chips likely went through packagers like Dell or Super Micro, so chip tracking puts them in the spotlight.",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=35e18cab769cad38119ee6b0ec2907ed25f86617568743b8173021f4a48b5019",
+    "published": "2026-12-22T18:01:11+00:00"
+   },
+   {
+    "headline": "AMD Stock Draws Higher Target From Mizuho On AI Server Strength While LRCX, SMCI See Sharp Price Cuts",
+    "summary": "AI server demand remains strong across GPU and agentic CPU servers, with server CPU unit shipments potentially rising more than 30% in 2027, according to TheFly.",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=5fd2d1530c9092bb1acf5f98ba5132362b8f48592f08a74144f001584a5135b8",
+    "published": "2026-12-22T16:20:30+00:00"
+   },
+   {
+    "headline": "DELL's AI Momentum Accelerates: Can HPE and SMCI Slow Its Growth?",
+    "summary": "Dell Technologies' surging AI server demand, record backlog and expanding enterprise footprint strengthen its competitive position against HPE and SMCI.",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=7fab4bd51b246fcc95f38a9717bba17562ae3ae7d644260497a20ee38ce82bdc",
+    "published": "2026-12-22T15:06:00+00:00"
+   },
+   {
+    "headline": "3 AI Hardware Stocks With Lower China Exposure After US Chip Export Curbs",
+    "summary": "Washington is tightening the screws on advanced chip exports to China, and the first reaction has been a sharp rethink of where risk really sits in semiconductor and AI hardware stocks. That sort of shock often creates pricing gaps. Some shares absorb too much fear, while others keep pricing in a smooth ride. This article spotlights 3 stocks exposed to the latest export-control headlines and explains why some investors are watching them closely now. The stocks highlighted below are just a...",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=ab46dcf88fbcd09a6e8dd4de14e339b815e507cbc39e5265f6d36093572f3f8a",
+    "published": "2026-12-22T12:11:39+00:00"
+   },
+   {
+    "headline": "Zacks.com featured highlights include Super Micro Computer, Versant Media, Gray Media, Arrow Electronics and Shinhan Financial",
+    "summary": "SMCI, VSNT, GTN, ARW and SHG stand out as low price-to-book stocks with favorable Zacks Ranks and long-term earnings growth potential.",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=0257c7a6053cae13853d3db172eb87907df2ea6d989d8af2ec5262d9e4a34914",
+    "published": "2026-12-22T06:13:00+00:00"
+   },
    {
     "headline": "What Supermicro's Petascale Storage Launch Means For Shareholders",
     "summary": "Super Micro Computer recently introduced a Petascale all-flash storage server powered by AMD EPYC 9005 Series processors, packing up to 160 NVMe SSDs and about 20PB of raw capacity into a 4U chassis for AI, analytics, and data warehousing workloads. The new system targets power and space constrained AI data centers, which ties directly to Super Micro Computer's focus on high density hardware while the business also contends with export control scrutiny and legal questions around diverted AI...",
@@ -395,46 +491,11 @@
     "published": "2026-12-21T12:13:07+00:00"
    },
    {
-    "headline": "Washington Tightens the Chip Rules Again. Nvidia Can Still Grow Because Demand “Exceeds Its Ability to Supply,” per Raymond James",
-    "summary": "Key TakeawaysThe Senate passed chip export-control bills early Sunday, two days after Commerce blacklisted 47 entities, including cloud operators in Malaysia, Singapore and Indonesia. Raymond James says Nvidia can keep growing despite lower Southeast Asia sales, because demand exceeds supply.",
-    "source": "Yahoo",
-    "url": "https://finnhub.io/api/news?id=b39a002f7f5d3cc647e9a058671f65a4e9dce21b1c75b6604e2e7efc28943ec7",
-    "published": "2026-12-21T10:00:42+00:00"
-   },
-   {
-    "headline": "Trump’s Attorney General Won’t Rule Out Nvidia Charges: “I Haven’t Said There Is No National Security Problem”",
-    "summary": "Key TakeawaysNvidia added nearly $350 billion of market value on Dec. 17 as Commerce Secretary Howard Lutnick’s testimony seemed to clear Jensen Huang.",
-    "source": "Yahoo",
-    "url": "https://finnhub.io/api/news?id=4eb8ffa9bd2a6b45678af110290e7dc9cdd4e011cee082fbe1ff5bdc2dd07ff2",
-    "published": "2026-12-21T07:18:46+00:00"
-   },
-   {
-    "headline": "Jim Cramer: Every Stock That’s “Cut in Half Has Had Enough Punishment.” Time to Buy Micron and Nvidia?",
-    "summary": "Key TakeawaysOn Dec. 17, Jim Cramer said that any stock cut in half has had enough punishment, and he named Micron and Nvidia.",
-    "source": "Yahoo",
-    "url": "https://finnhub.io/api/news?id=34dd7f19ed145c1322154abaed2bc37d94d3e73ebdcae4d2aeb46e30072239e2",
-    "published": "2026-12-21T04:14:58+00:00"
-   },
-   {
-    "headline": "Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy?",
-    "summary": "Both Nvidia and Supermicro have been dealing with issues related to export restrictions.",
-    "source": "Yahoo",
-    "url": "https://finnhub.io/api/news?id=4d1ed8def207ea9d956308949610c18a1f43c00cdff3558c9b9e7f853f705d5d",
-    "published": "2026-12-20T17:50:01+00:00"
-   },
-   {
-    "headline": "Super Micro Soars 21% in a Week Even as Lutnick Says Smuggled Chips Likely Went Through Packagers “Like Dell or Super Micro”",
-    "summary": "Key TakeawaysSuper Micro stock gained 21% in the past week as Jabil raised its AI outlook and Anthropic reportedly sought $17 billion for Nvidia chips, lifting Dell and Celestica too. Commerce Secretary Howard Lutnick said smuggled chips likely went through a packager like Dell or Super Micro, then said neither was the smuggler.",
-    "source": "Yahoo",
-    "url": "https://finnhub.io/api/news?id=3267cc77b00b032d901d3b4bfca70a777c34d4fb877ae9114c5378fc6770f398",
-    "published": "2026-12-20T05:20:05+00:00"
-   },
-   {
-    "headline": "Super Micro Computer (NASDAQ:SMCI) Is a Cheap Value Stock Backed by Strong Growth",
-    "summary": "SMCI is a Decent Value candidate with a low P/E, strong growth and solid balance sheet, but cash flow, margins and dilution need monitoring.",
-    "source": "ChartMill",
-    "url": "https://finnhub.io/api/news?id=8b2b1bea85d18b5b0d3d33363084eecc85c1ec39d30bf5a7614ff7cafb8140be",
-    "published": "2026-12-19T10:40:39+00:00"
+    "headline": "US House To Vote Monday On Export Controls Modernization Act Targeting Chinese Access To AI Chips And Chipmaking Equipment",
+    "summary": "https://docs.house.gov/billsthisweek/20261221/ROS26J83.pdf",
+    "source": "Benzinga",
+    "url": "https://finnhub.io/api/news?id=bfe0e69fd347aba71ea9ae10b75bec3e9af67fcae3b77068c73d3917e78acf16",
+    "published": "2026-12-21T11:18:36+00:00"
    }
   ],
   "SOUN": [
@@ -462,6 +523,13 @@
   ],
   "WULF": [
    {
+    "headline": "Jim Cramer Calls TeraWulf a ‘Real Good Spec,’ Says Buy UnitedHealth at 16 Times Earnings",
+    "summary": "Jim Cramer favors Delta, Hess Midstream, TeraWulf, Iovance, Merck and UnitedHealth, but calls Natera expensive; Berkshire raised Delta stake above 10%.",
+    "source": "Benzinga",
+    "url": "https://finnhub.io/api/news?id=be0dc054fe1a70eabae61f86a60d64774e75cb7e31c3766308d69d57184f4d3b",
+    "published": "2026-12-22T09:05:20+00:00"
+   },
+   {
     "headline": "Nebius Sinks 6% on Cantor Downgrade Over Capacity Delays: Analyst Calls 2027 “A Stock-Picking Year”",
     "summary": "Key TakeawaysNebius fell 6% after Cantor Fitzgerald cut it to Neutral from Overweight, with a $125 price target, down from $182. Cantor expects capacity delays to push fourth-quarter revenue below guidance and put Nebius’s 2027 revenue target at risk.",
     "source": "Yahoo",
@@ -488,27 +556,6 @@
     "source": "Yahoo",
     "url": "https://finnhub.io/api/news?id=95b87aaa85d8c3d277487df92488afa8f3337113e48098744f53778894b56ace",
     "published": "2026-12-20T12:07:56+00:00"
-   },
-   {
-    "headline": "Anthropic Just Gave TeraWulf Stock a Real Catalyst. How to Play WULF Shares Here.",
-    "summary": "TeraWulf has finally turned another big AI project into reality. Can this latest milestone keep WULF shares moving higher?",
-    "source": "Yahoo",
-    "url": "https://finnhub.io/api/news?id=8d1327f6aa46eedc0ad56d3d368e5ad69127178b676b79b19a4d876278f0b4d9",
-    "published": "2026-12-19T19:30:02+00:00"
-   },
-   {
-    "headline": "6 Big Funds Bought TeraWulf Last Quarter. It’s Down 24% Since. Time to Buy?",
-    "summary": "Key TakeawaysSix funds bought or added to TeraWulf in the quarter ended Sept. 30, and the stock is down 24% since then.",
-    "source": "Yahoo",
-    "url": "https://finnhub.io/api/news?id=8e877bee8af91ed471e88aa9853f2ed86bfc8c8d64a0388f23a244d8ef62a4b5",
-    "published": "2026-12-19T10:41:07+00:00"
-   },
-   {
-    "headline": "TeraWulf (WULF) Stock Sees Modest Fair Value Cut As Financing Risks Shape Analyst Views",
-    "summary": "TeraWulf’s latest analyst update trims the central fair value estimate from US$25.52 to US$24.28 per share, a modest but meaningful reset to the price target narrative. The shift reflects how recent research balances enthusiasm around long term AI data center contracts and execution at projects like Lake Mariner and the Justified Data Campus against concerns about higher financing costs, credit market signals, and policy risk. As you read on, you will see how these moving pieces shape the...",
-    "source": "Yahoo",
-    "url": "https://finnhub.io/api/news?id=c5b7f3d3b63882843f09db2ebdcfc25c37ba5a8a76dfe4391568d0e2cb48e8ca",
-    "published": "2026-12-19T03:19:04+00:00"
    }
   ],
   "ZETA": []
