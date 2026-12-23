@@ -1,43 +1,130 @@
 {
- "date": "1405/09/28",
+ "date": "1405/10/02",
  "stats": {
-  "read": 6,
-  "incomplete": 2,
+  "read": 24,
+  "incomplete": 5,
   "mismatch": 0,
   "non_operating": [],
-  "pending": 0,
+  "pending": 56,
   "blocked": true
  },
  "cards": [
   {
-   "sym": "چافست",
-   "name": "افست",
+   "sym": "تادیکو",
+   "name": "گروه سرمایه گذاری کشت و دام و صنایع لبنی تامین",
    "market": "بورس",
    "kinds": [
-    "جهش فروش و سود"
+    "از زیان به سود",
+    "جهش حاشیه سود"
+   ],
+   "period": "1405/08/30",
+   "audited": false,
+   "consolidated": false,
+   "rev_cur": 2011198,
+   "rev_prev": 158039,
+   "op_cur": 803425,
+   "op_prev": -453240,
+   "np_cur": 809166,
+   "np_prev": -453233,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=IUqWmrkKSgFqeHkzRPAYPA%3d%3d&rt=2&let=6&ct=0&ft=-1",
+   "months": 6,
+   "pe": 23.3,
+   "spe": 9.11,
+   "m1": 55.4,
+   "sector": "زراعت و خدمات وابسته",
+   "caution": [
+    "صورت مالی حسابرسی نشده است",
+    "قیمت در یک ماه اخیر خیلی بالا رفته",
+    "قیمت نسبت به سود گران‌تر از گروه است"
+   ]
+  },
+  {
+   "sym": "دسبحا",
+   "name": "گروه دارویی سبحان",
+   "market": "بورس",
+   "kinds": [
+    "از زیان به سود",
+    "جهش حاشیه سود"
+   ],
+   "period": "1405/06/31",
+   "audited": true,
+   "consolidated": true,
+   "rev_cur": 641402,
+   "rev_prev": 59399,
+   "op_cur": 465302,
+   "op_prev": -49160,
+   "np_cur": 472478,
+   "np_prev": -156821,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=4OOObOOOPOG4id4oscCWdCcwckog%3d%3d&rt=2&let=6&ct=0&ft=-1",
+   "months": 6,
+   "pe": 52.9,
+   "spe": 14.3,
+   "m1": 31.2,
+   "sector": "مواد و محصولات دارويي",
+   "caution": [
+    "قیمت در یک ماه اخیر خیلی بالا رفته",
+    "قیمت نسبت به سود گران‌تر از گروه است"
+   ]
+  },
+  {
+   "sym": "سبزوا",
+   "name": "سیمان لار سبزوار",
+   "market": "فرابورس",
+   "kinds": [
+    "جهش فروش و سود",
+    "جهش حاشیه سود"
    ],
    "period": "1405/06/31",
    "audited": false,
    "consolidated": true,
-   "rev_cur": 23021325,
-   "rev_prev": 13267650,
-   "op_cur": 8030811,
-   "op_prev": 3736165,
-   "np_cur": 12584971,
-   "np_prev": 5194352,
-   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=s6UEshXOFepQQQaQQQBFVx17WzCw%3d%3d&rt=0&let=6&ct=0&ft=-1",
+   "rev_cur": 19414625,
+   "rev_prev": 9644021,
+   "op_cur": 7278538,
+   "op_prev": 1618905,
+   "np_cur": 6075183,
+   "np_prev": 1009256,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=EY1FP37bxDQUt6ZlOskv7w%3d%3d&rt=0&let=6&ct=0&ft=-1",
    "months": 12,
-   "pe": 6.4,
-   "spe": 6.43,
-   "m1": 25.6,
-   "sector": "انتشار، چاپ و تکثير",
+   "pe": 20.9,
+   "spe": 8.65,
+   "m1": 48,
+   "sector": "سيمان، آهك و گچ",
    "caution": [
-    "صورت مالی حسابرسی نشده است"
+    "صورت مالی حسابرسی نشده است",
+    "قیمت در یک ماه اخیر خیلی بالا رفته",
+    "قیمت نسبت به سود گران‌تر از گروه است"
    ]
   },
   {
-   "sym": "فولاژ",
-   "name": "فولاد آلیاژی ایران",
+   "sym": "بموتو",
+   "name": "موتوژن",
+   "market": "بورس",
+   "kinds": [
+    "جهش فروش و سود",
+    "جهش حاشیه سود"
+   ],
+   "period": "1405/06/31",
+   "audited": true,
+   "consolidated": true,
+   "rev_cur": 68495067,
+   "rev_prev": 41101844,
+   "op_cur": 29469366,
+   "op_prev": 12967563,
+   "np_cur": 19970655,
+   "np_prev": 7901352,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=ZOOObOOObUCs89OOObOOOR6eEobrYVdXEQ%3d%3d&rt=0&let=6&ct=0&ft=-1",
+   "months": 12,
+   "pe": 7.6,
+   "spe": 8.78,
+   "m1": 32.7,
+   "sector": "ماشين آلات و دستگاه‌هاي برقي",
+   "caution": [
+    "قیمت در یک ماه اخیر خیلی بالا رفته"
+   ]
+  },
+  {
+   "sym": "پاکشو",
+   "name": "گروه صنعتی پاکشو",
    "market": "بورس",
    "kinds": [
     "جهش فروش و سود"
@@ -45,23 +132,54 @@
    "period": "1405/06/31",
    "audited": true,
    "consolidated": true,
-   "rev_cur": 344074033,
-   "rev_prev": 105001617,
-   "op_cur": 18616715,
-   "op_prev": 7707335,
-   "np_cur": 26921219,
-   "np_prev": 6315726,
-   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=3EqKAOOObOOOOOObOOOwiucNQfQQQaQQQmJH73VA%3d%3d&rt=0&let=6&ct=0&ft=-1",
+   "rev_cur": 308640504,
+   "rev_prev": 124460520,
+   "op_cur": 95778217,
+   "op_prev": 27606584,
+   "np_cur": 136253395,
+   "np_prev": 28088329,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=wLlmqckzO12Lm84LiYQUXQ%3d%3d&rt=0&let=6&ct=0&ft=-1",
    "months": 6,
-   "pe": 14.6,
-   "spe": 13,
-   "m1": 45.3,
-   "sector": "فلزات اساسي",
+   "pe": 17.2,
+   "spe": 11.48,
+   "m1": 45.4,
+   "sector": "محصولات شيميايي",
    "caution": [
     "قیمت در یک ماه اخیر خیلی بالا رفته",
     "قیمت نسبت به سود گران‌تر از گروه است"
    ]
+  },
+  {
+   "sym": "شملی",
+   "name": "ملی شیمی کشاورز",
+   "market": "فرابورس",
+   "kinds": [
+    "جهش فروش و سود"
+   ],
+   "period": "1405/06/31",
+   "audited": false,
+   "consolidated": true,
+   "rev_cur": 23501185,
+   "rev_prev": 10835822,
+   "op_cur": 8966141,
+   "op_prev": 3223046,
+   "np_cur": 6903547,
+   "np_prev": 1759734,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=cn1xpMGlvTkQQQaQQQbwOOObOOOi5Tqvew%3d%3d&rt=0&let=6&ct=0&ft=-1",
+   "months": 12,
+   "pe": 7.1,
+   "spe": 10.88,
+   "m1": 22.8,
+   "sector": "محصولات شيميايي",
+   "caution": [
+    "صورت مالی حسابرسی نشده است"
+   ]
   }
  ],
- "more": []
+ "more": [
+  "بهداش",
+  "قشیر",
+  "صبا",
+  "تابان"
+ ]
 }
