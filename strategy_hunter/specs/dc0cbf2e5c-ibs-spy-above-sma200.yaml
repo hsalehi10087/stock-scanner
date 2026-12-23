@@ -1,0 +1,25 @@
+id: dc0cbf2e5c-ibs-spy-above-sma200
+name: IBS buy only above SPY 200-day trend (Quantpedia II)
+name_fa: خرید روزهای IBS پایین فقط وقتی SPY بالای میانگین ۲۰۰ روزه است
+source: quantpedia
+source_url: https://quantpedia.com/the-internal-bar-strength-effect-revisited-ii-calendar-and-trend-robustness-of-the-ibs-after-2013/
+claim: "«سبد خرید IBS (خرید بسته‌شدن‌های دهک پایین، نگه‌داری یک‌روزه، وزن برابر روی ۱۶ ETF سهام) در هر دو حالت روند سود مرکب داد: رشد سالانه 3.86٪ بالای خط ۲۰۰ روزه SPY و 1.10٪ زیر آن؛ شارپ 1.17 در برابر 0.36»"
+claimed_return: "CAGR 3.86%, Sharpe 1.17 (above SPY 200-day)"
+added: 2026-12-23
+status: implemented
+asset_class: etf
+symbols: [SPY]
+timeframe: 1d
+start: '2013-01-01'
+notes: >-
+  متن کامل مقاله از این محیط خوانده نشد؛ فقط خلاصه در دسترس بود. فهرست ۱۶ ETF نیامده، پس فقط SPY آزموده شد
+  (و فیلتر روند همان SPY بالای میانگین ساده‌ی ۲۰۰ روزه است، همان‌طور که مقاله گفته).
+  در خلاصه آستانه به‌صورت «IBS 0.90» آمده که با «دهک پایین» نمی‌خواند؛ مثل نسخه‌ی قبلی همین مقاله (5f34dfec24) دهک پایین = IBS زیر 0.10 گرفته شد.
+  فقط بخش خرید پیاده شد، چون مقاله می‌گوید بخش فروش استقراضی دیگر جواب نمی‌دهد. شروع از ۲۰۱۳ مثل دوره‌ی خارج از نمونه‌ی مقاله.
+  مقاله در بسته‌شدن همان روز می‌خرد و در بسته‌شدن روز بعد می‌فروشد؛ موتور در بازگشایی روز بعد می‌خرد و در بازگشایی روز پس از آن می‌فروشد.
+indicators:
+  ibs: {fn: ibs}
+  sma200: {fn: sma, n: 200}
+entry: ibs < 0.1 and close > sma200
+exit: close > 0
+side: long
