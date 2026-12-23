@@ -1,66 +1,66 @@
-2026-12-23 13:49 raw={'reddit': 0, 'rss_sites': 52, 'hackernews': 60, 'stackexchange': 50, 'medium': 69, 'devto': 64, 'github_repos': 12, 'forex': 60} new_claims=6 dup_titles_skipped=1 source_penalty={'tradingview-ideas': -3}
-PENALTY source=tradingview-ideas n=533 spec_rate=2.4% -> score -3
-404 https://www.reddit.com/r/Forex/top/.rss len=266 try=1
-429 https://www.reddit.com/r/options/top/.rss len=0 try=1
-404 https://www.reddit.com/r/options/top/.rss len=266 try=2
-404 https://www.reddit.com/r/thetagang/top/.rss len=266 try=1
-429 https://www.reddit.com/r/swingtrading/top/.rss len=0 try=1
-404 https://www.reddit.com/r/swingtrading/top/.rss len=266 try=2
+2026-12-23 23:02 raw={'reddit': 0, 'rss_sites': 67, 'hackernews': 72, 'stackexchange': 50, 'medium': 70, 'devto': 63, 'github_repos': 12, 'forex': 60} new_claims=4 dup_titles_skipped=1 source_penalty={'tradingview-ideas': -3}
+PENALTY source=tradingview-ideas n=549 spec_rate=2.4% -> score -3
+404 https://www.reddit.com/r/options/top/.rss len=266 try=1
+429 https://www.reddit.com/r/thetagang/top/.rss len=0 try=1
+404 https://www.reddit.com/r/thetagang/top/.rss len=266 try=2
+404 https://www.reddit.com/r/swingtrading/top/.rss len=266 try=1
 429 https://www.reddit.com/r/CryptoMarkets/top/.rss len=0 try=1
 404 https://www.reddit.com/r/CryptoMarkets/top/.rss len=266 try=2
-404 https://www.reddit.com/r/Trading/top/.rss len=266 try=1
-429 https://www.reddit.com/r/algotrading/top/.rss len=0 try=1
-SKIP https://www.reddit.com/r/algotrading/top/.rss (Reddit time budget used)
+429 https://www.reddit.com/r/Trading/top/.rss len=0 try=1
+404 https://www.reddit.com/r/Trading/top/.rss len=266 try=2
+404 https://www.reddit.com/r/algotrading/top/.rss len=266 try=1
+429 https://www.reddit.com/r/Daytrading/top/.rss len=0 try=1
 SKIP https://www.reddit.com/r/Daytrading/top/.rss (Reddit time budget used)
+SKIP https://www.reddit.com/r/Forex/top/.rss (Reddit time budget used)
 200 https://www.quantifiedstrategies.com/feed/ len=1980
 200 https://quantpedia.com/feed/ len=16541
-403 https://forums.babypips.com/latest.rss len=5422
-403 https://www.elitetrader.com/et/forums/-/index.rss len=4548
-200 https://www.tradingview.com/feed/?sort=recent len=140627
+403 https://forums.babypips.com/latest.rss len=5425
+200 https://www.elitetrader.com/et/forums/-/index.rss len=21872
+200 https://www.tradingview.com/feed/?sort=recent len=117358
 200 https://robotwealth.com/feed/ len=19737
-403 https://www.forexfactory.com/rss.php len=5410
-200 https://hn.algolia.com/api/v1/search_by_date len=50062
-200 https://hn.algolia.com/api/v1/search_by_date len=26235
-200 https://hn.algolia.com/api/v1/search_by_date len=115292
+403 https://www.forexfactory.com/rss.php len=5390
+200 https://hn.algolia.com/api/v1/search_by_date len=72585
+200 https://hn.algolia.com/api/v1/search_by_date len=33969
+200 https://hn.algolia.com/api/v1/search_by_date len=112424
 200 https://api.stackexchange.com/2.3/search/excerpts len=166298
-200 https://medium.com/feed/tag/trading-strategy len=16585
-200 https://medium.com/feed/tag/algorithmic-trading len=15697
-200 https://medium.com/feed/tag/forex-trading len=15734
-200 https://medium.com/feed/tag/crypto-trading len=16159
+200 https://medium.com/feed/tag/trading-strategy len=16550
+200 https://medium.com/feed/tag/algorithmic-trading len=16527
+200 https://medium.com/feed/tag/forex-trading len=18094
+200 https://medium.com/feed/tag/crypto-trading len=16838
 200 https://medium.com/feed/tag/options-trading len=15303
-200 https://medium.com/feed/tag/day-trading len=15456
-200 https://medium.com/feed/tag/backtesting len=15352
+200 https://medium.com/feed/tag/day-trading len=14987
+200 https://medium.com/feed/tag/backtesting len=15861
 DUP title [medium/backtesting] Backtesting options spreads honestly: 88% win rate, still trailed buy 
-200 https://dev.to/api/articles len=66421
+200 https://dev.to/api/articles len=66150
 200 https://dev.to/api/articles len=6547
-200 https://dev.to/api/articles len=2154
-200 https://dev.to/api/articles len=64001
-200 https://api.github.com/search/repositories len=61144
+200 https://dev.to/api/articles len=2
+200 https://dev.to/api/articles len=65396
+200 https://api.github.com/search/repositories len=59314
 200 https://api.github.com/repos/Krexind/quant-trading/readme len=31556
 200 https://api.github.com/repos/SMT-Signals/smt-signals.github.io/readme len=9226
-200 https://api.github.com/repos/Tok6Flow0/flusso-prediction-market-entertainment/readme len=6529
-200 https://api.github.com/search/repositories len=61879
-200 https://api.github.com/repos/randomwalkhan/Short-Term-Reversal-Strategy/readme len=58861
-200 https://api.github.com/repos/JerryLiu369/awesome-quant-skills/readme len=128342
-200 https://api.github.com/repos/alfwro13/Stock_Analysis_Project/readme len=80203
-200 https://api.github.com/search/repositories len=59814
-200 https://api.github.com/repos/randomwalkhan/Short-Term-Reversal-Strategy/readme len=58861
-200 https://api.github.com/repos/JerryLiu369/awesome-quant-skills/readme len=128342
-200 https://api.github.com/repos/GribStream/python-client/readme len=12282
-200 https://api.github.com/search/repositories len=57625
+200 https://api.github.com/repos/giuse2003/BTC_Prudential_Signal/readme len=3471
+200 https://api.github.com/search/repositories len=58308
+200 https://api.github.com/repos/pkjmesra/PKScreener/readme len=43311
+200 https://api.github.com/repos/randomwalkhan/Short-Term-Reversal-Strategy/readme len=58863
+200 https://api.github.com/repos/quantum-encoding/zig-alpaca-trading/readme len=6881
+200 https://api.github.com/search/repositories len=57909
+200 https://api.github.com/repos/pkjmesra/PKScreener/readme len=43311
+200 https://api.github.com/repos/randomwalkhan/Short-Term-Reversal-Strategy/readme len=58863
+200 https://api.github.com/repos/ChoiInYeol/verdict-archive/readme len=5331
+200 https://api.github.com/search/repositories len=59542
 200 https://api.github.com/repos/jundizhou/easy-stock/readme len=28782
-200 https://api.github.com/repos/Alan-su712/PrismQuant/readme len=55676
-200 https://api.github.com/repos/gameworkerkim/cassandra-ai/readme len=8356
+200 https://api.github.com/repos/quantbelt/jupyter-quant/readme len=7973
+200 https://api.github.com/repos/liqimore/quant-qmt-proxy/readme len=17742
 404 https://www.reddit.com/search.rss len=266 try=1
 404 https://www.reddit.com/search.rss len=266 try=1
 429 https://www.reddit.com/search.rss len=0 try=1
 404 https://www.reddit.com/search.rss len=266 try=2
-404 https://www.reddit.com/r/Forexstrategy/top/.rss len=266 try=1
-429 https://www.reddit.com/r/Forex_Trading/top/.rss len=0 try=1
-404 https://www.reddit.com/r/Forex_Trading/top/.rss len=266 try=2
+404 https://www.reddit.com/r/Forex_Trading/top/.rss len=266 try=1
 429 https://www.reddit.com/r/ForexTrading/top/.rss len=0 try=1
-SKIP https://www.reddit.com/r/ForexTrading/top/.rss (Reddit time budget used)
-200 https://medium.com/feed/tag/forex len=16168
+404 https://www.reddit.com/r/ForexTrading/top/.rss len=266 try=2
+429 https://www.reddit.com/r/Forexstrategy/top/.rss len=0 try=1
+SKIP https://www.reddit.com/r/Forexstrategy/top/.rss (Reddit time budget used)
+200 https://medium.com/feed/tag/forex len=16351
 200 https://medium.com/feed/tag/forex-strategy len=18020
 200 https://www.mql5.com/en/articles/rss len=3983
 200 https://api.stackexchange.com/2.3/search/excerpts len=52810
