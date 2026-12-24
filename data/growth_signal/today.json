@@ -1,124 +1,142 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "markets": {
   "us": {
-   "data_date": "2026-12-22",
-   "scored": 4,
-   "technical": 0,
-   "checked": 0,
-   "signals": [],
-   "market_up50": false,
-   "cap": 2,
-   "dropped": {
-    "ext": 0,
-    "rsi": 0,
-    "earn": 0,
-    "fund": 0
-   }
-  },
-  "cn": {
    "data_date": "2026-12-23",
-   "scored": 1499,
-   "technical": 28,
-   "checked": 13,
+   "scored": 1474,
+   "technical": 113,
+   "checked": 9,
    "signals": [
     {
-     "ticker": "300613.SZ",
-     "name": "FHM",
-     "price": 75.4,
+     "ticker": "REGN",
+     "name": "Regeneron Pharmaceuticals",
+     "price": 1043.34,
      "setups": [
       "trend",
-      "pullback"
+      "vcp",
+      "longpat"
      ],
-     "tech_rank": 0.873,
+     "tech_rank": 0.493,
      "fundamentals": [
-      "بافت",
-      "کیفیت رشد",
-      "سود پیاپی"
+      "صورت مالی",
+      "کیفیت رشد"
      ],
      "quality": "⭐۴/۵",
-     "profit_streak": 4,
-     "profit_basis": "فصل‌به‌فصل",
-     "profit_more": true,
-     "chart": "روند صعودی",
-     "chart_score": 1.0,
-     "sec": null,
+     "profit_streak": 1,
+     "profit_basis": "گزارش رسمی SEC، نسبت به همان فصل سال قبل",
+     "profit_more": false,
+     "chart": "سرووشانه معکوس (شکست)، شکست سقف ۵۲ هفته",
+     "chart_score": 3.0,
+     "sec": {
+      "date": "2026-12-24",
+      "period_end": "2026-09-30",
+      "stale": false,
+      "derived": false,
+      "revenue_yoy": 36.3,
+      "net_income_yoy": 33.5,
+      "eps_yoy": 35.5,
+      "profit_streak_yoy": 1,
+      "revenue_streak_yoy": 6,
+      "operating_margin": 40.0,
+      "margin_up": true,
+      "net_margin": 38.1,
+      "one_off": false,
+      "revenue_ttm": 16896200000,
+      "net_income_ttm": 4817400000,
+      "eps_ttm": 45.21
+     },
      "k8": []
     },
     {
-     "ticker": "688235.SS",
-     "name": "BEIGENE LTD",
-     "price": 280.48,
+     "ticker": "PG",
+     "name": "Procter & Gamble",
+     "price": 175.13,
      "setups": [
       "trend",
-      "pullback"
+      "vcp",
+      "longpat"
      ],
-     "tech_rank": 0.087,
+     "tech_rank": 0.157,
      "fundamentals": [
-      "صورت مالی",
-      "سود پیاپی"
+      "بافت",
+      "کیفیت رشد"
      ],
-     "quality": "⭐۳/۵ ⚠️رقیق‌شدن",
-     "profit_streak": 3,
-     "profit_basis": "فصل‌به‌فصل",
-     "profit_more": true,
-     "chart": "روند صعودی",
-     "chart_score": 1.0,
-     "sec": null,
+     "quality": "⭐۴/۵",
+     "profit_streak": 0,
+     "profit_basis": "گزارش رسمی SEC، نسبت به همان فصل سال قبل",
+     "profit_more": false,
+     "chart": "فنجان‌ودسته (شکست سقف)",
+     "chart_score": 2.5,
+     "sec": {
+      "date": "2026-12-24",
+      "period_end": "2026-09-30",
+      "stale": false,
+      "derived": false,
+      "revenue_yoy": 4.0,
+      "net_income_yoy": -0.4,
+      "eps_yoy": 1.0,
+      "profit_streak_yoy": 0,
+      "revenue_streak_yoy": 6,
+      "operating_margin": 25.5,
+      "margin_up": true,
+      "net_margin": 20.3,
+      "one_off": false,
+      "revenue_ttm": 87922000000,
+      "net_income_ttm": 16027000000,
+      "eps_ttm": 6.64
+     },
      "k8": []
     }
    ],
    "market_up50": false,
    "cap": 2,
    "dropped": {
-    "ext": 2,
-    "rsi": 0,
+    "ext": 0,
+    "rsi": 1,
     "earn": 0,
-    "fund": 11
+    "fund": 6,
+    "sec": 1
    }
   },
-  "in": {
-   "data_date": "2026-12-23",
-   "scored": 716,
-   "technical": 75,
-   "checked": 15,
+  "cn": {
+   "data_date": "2026-12-24",
+   "scored": 1499,
+   "technical": 32,
+   "checked": 10,
    "signals": [
     {
-     "ticker": "GAIL.NS",
-     "name": "GAIL (India) Ltd.",
-     "price": 183.2,
+     "ticker": "688617.SS",
+     "name": "APT MEDICAL INC",
+     "price": 298.0,
      "setups": [
       "trend",
-      "pullback",
       "longpat"
      ],
-     "tech_rank": 0.568,
+     "tech_rank": 0.182,
      "fundamentals": [
-      "کیفیت رشد",
-      "سود پیاپی"
+      "صورت مالی",
+      "بافت",
+      "کیفیت رشد"
      ],
-     "quality": "⭐۴/۵",
-     "profit_streak": 2,
+     "quality": "⭐۵/۵",
+     "profit_streak": 0,
      "profit_basis": "فصل‌به‌فصل",
      "profit_more": false,
-     "chart": "سرووشانه معکوس (شکست)، فنجان‌ودسته (شکست سقف)",
-     "chart_score": 3.0,
+     "chart": "فنجان‌ودسته (نزدیک سقف)",
+     "chart_score": 2.0,
      "sec": null,
      "k8": []
     },
     {
-     "ticker": "BOSCHLTD.NS",
-     "name": "Bosch Ltd.",
-     "price": 2965.0,
+     "ticker": "000333.SZ",
+     "name": "MIDEA GROUP",
+     "price": 94.32,
      "setups": [
-      "breakout",
       "trend",
       "longpat"
      ],
-     "tech_rank": 0.48,
+     "tech_rank": 0.155,
      "fundamentals": [
-      "صورت مالی",
-      "کن‌اسلیم",
       "بافت",
       "سود پیاپی"
      ],
@@ -130,47 +148,40 @@
      "chart_score": 1.7,
      "sec": null,
      "k8": []
-    },
+    }
+   ],
+   "market_up50": false,
+   "cap": 2,
+   "dropped": {
+    "ext": 5,
+    "rsi": 0,
+    "earn": 0,
+    "fund": 8
+   }
+  },
+  "in": {
+   "data_date": "2026-12-24",
+   "scored": 716,
+   "technical": 74,
+   "checked": 15,
+   "signals": [
     {
-     "ticker": "KPRMILL.NS",
-     "name": "K.P.R. Mill Ltd.",
-     "price": 1231.9,
+     "ticker": "TIPSMUSIC.NS",
+     "name": "Tips Music Ltd.",
+     "price": 775.3,
      "setups": [
       "trend",
-      "vcp",
+      "pullback",
       "longpat"
      ],
-     "tech_rank": 0.418,
+     "tech_rank": 0.508,
      "fundamentals": [
       "صورت مالی",
       "بافت",
-      "کیفیت رشد",
-      "سود پیاپی"
+      "کیفیت رشد"
      ],
      "quality": "⭐۴/۵",
-     "profit_streak": 3,
-     "profit_basis": "فصل‌به‌فصل",
-     "profit_more": true,
-     "chart": "کف دوقلو (شکست خط گردن)، فنجان‌ودسته (نزدیک سقف)",
-     "chart_score": 3.0,
-     "sec": null,
-     "k8": []
-    },
-    {
-     "ticker": "ICIL.NS",
-     "name": "Indo Count Industries Ltd.",
-     "price": 670.55,
-     "setups": [
-      "trend",
-      "longpat"
-     ],
-     "tech_rank": 0.881,
-     "fundamentals": [
-      "کیفیت رشد",
-      "سود پیاپی"
-     ],
-     "quality": "⭐۴/۵",
-     "profit_streak": 2,
+     "profit_streak": 1,
      "profit_basis": "فصل‌به‌فصل",
      "profit_more": false,
      "chart": "کف دوقلو (شکست خط گردن)",
@@ -179,24 +190,95 @@
      "k8": []
     },
     {
-     "ticker": "LUMAXTECH.NS",
-     "name": "Lumax Auto Technologies Ltd.",
-     "price": 2459.4,
+     "ticker": "ASTRAMICRO.NS",
+     "name": "Astra Microwave Products Ltd.",
+     "price": 1892.5,
      "setups": [
+      "breakout",
       "trend",
       "longpat"
      ],
-     "tech_rank": 0.666,
+     "tech_rank": 0.385,
      "fundamentals": [
+      "صورت مالی",
       "کن‌اسلیم",
+      "بافت",
       "کیفیت رشد"
      ],
-     "quality": "⭐۵/۵",
+     "quality": "⭐۴/۵",
      "profit_streak": 1,
      "profit_basis": "فصل‌به‌فصل",
      "profit_more": false,
      "chart": "شکست سقف ۵۲ هفته",
      "chart_score": 1.7,
+     "sec": null,
+     "k8": []
+    },
+    {
+     "ticker": "INDHOTEL.NS",
+     "name": "Indian Hotels Co. Ltd.",
+     "price": 880.0,
+     "setups": [
+      "trend",
+      "pullback",
+      "longpat"
+     ],
+     "tech_rank": 0.349,
+     "fundamentals": [
+      "صورت مالی",
+      "بافت",
+      "کیفیت رشد"
+     ],
+     "quality": "⭐۴/۵",
+     "profit_streak": 0,
+     "profit_basis": "فصل‌به‌فصل",
+     "profit_more": false,
+     "chart": "فنجان‌ودسته (شکست سقف)",
+     "chart_score": 2.5,
+     "sec": null,
+     "k8": []
+    },
+    {
+     "ticker": "CYIENT.NS",
+     "name": "Cyient Ltd.",
+     "price": 1474.2,
+     "setups": [
+      "trend",
+      "longpat"
+     ],
+     "tech_rank": 0.872,
+     "fundamentals": [
+      "کیفیت رشد",
+      "سود پیاپی"
+     ],
+     "quality": "⭐۴/۵",
+     "profit_streak": 2,
+     "profit_basis": "فصل‌به‌فصل",
+     "profit_more": false,
+     "chart": "شکست سقف ۵۲ هفته",
+     "chart_score": 1.7,
+     "sec": null,
+     "k8": []
+    },
+    {
+     "ticker": "ENTERO.NS",
+     "name": "Entero Healthcare Solutions Ltd.",
+     "price": 1746.2,
+     "setups": [
+      "trend",
+      "pullback"
+     ],
+     "tech_rank": 0.672,
+     "fundamentals": [
+      "صورت مالی",
+      "سود پیاپی"
+     ],
+     "quality": "⭐۲/۵",
+     "profit_streak": 3,
+     "profit_basis": "فصل‌به‌فصل",
+     "profit_more": true,
+     "chart": "روند صعودی",
+     "chart_score": 1.0,
      "sec": null,
      "k8": []
     }
@@ -211,95 +293,67 @@
    }
   },
   "jp": {
-   "data_date": "2026-12-23",
+   "data_date": "2026-12-24",
    "scored": 1499,
-   "technical": 153,
-   "checked": 17,
+   "technical": 166,
+   "checked": 21,
+   "signals": [],
+   "market_up50": true,
+   "cap": 8,
+   "dropped": {
+    "ext": 1,
+    "rsi": 1,
+    "earn": 0,
+    "fund": 21
+   }
+  },
+  "tw": {
+   "data_date": "2026-12-24",
+   "scored": 1199,
+   "technical": 31,
+   "checked": 9,
    "signals": [
     {
-     "ticker": "3397.T",
-     "name": "TORIDOLL HOLDINGS CORPORATION",
-     "price": 5125.0,
+     "ticker": "6925.TWO",
+     "name": "eLand",
+     "price": 114.5,
      "setups": [
       "trend",
-      "pullback",
-      "longpat"
-     ],
-     "tech_rank": 0.535,
-     "fundamentals": [
-      "کیفیت رشد",
-      "سود پیاپی"
-     ],
-     "quality": "⭐۴/۵",
-     "profit_streak": 2,
-     "profit_basis": "فصل‌به‌فصل",
-     "profit_more": false,
-     "chart": "سرووشانه معکوس (شکست)، فنجان‌ودسته (نزدیک سقف)",
-     "chart_score": 3.0,
-     "sec": null,
-     "k8": []
-    },
-    {
-     "ticker": "4417.T",
-     "name": "GLOBAL SECURITY EXPERTS INC",
-     "price": 8440.0,
-     "setups": [
-      "trend",
-      "vcp",
       "pullback"
      ],
-     "tech_rank": 0.101,
+     "tech_rank": 0.953,
      "fundamentals": [
-      "صورت مالی",
-      "کن‌اسلیم",
-      "بافت"
+      "بافت",
+      "سود پیاپی"
      ],
-     "quality": "⭐۳/۵ (۱ نامعلوم)",
-     "profit_streak": 1,
+     "quality": "⭐۲/۵ (۱ نامعلوم) ⚠️رقیق‌شدن",
+     "profit_streak": 2,
      "profit_basis": "فصل‌به‌فصل",
      "profit_more": false,
      "chart": "روند صعودی",
      "chart_score": 1.0,
      "sec": null,
      "k8": []
-    }
-   ],
-   "market_up50": false,
-   "cap": 2,
-   "dropped": {
-    "ext": 1,
-    "rsi": 1,
-    "earn": 0,
-    "fund": 15
-   }
-  },
-  "tw": {
-   "data_date": "2026-12-23",
-   "scored": 1198,
-   "technical": 31,
-   "checked": 11,
-   "signals": [
+    },
     {
-     "ticker": "6446.TW",
-     "name": "PHARMAESSENTIA CORP",
-     "price": 1445.0,
+     "ticker": "6146.TWO",
+     "name": "SPORTON INTERNATIONAL INC",
+     "price": 210.5,
      "setups": [
-      "breakout",
       "trend",
       "longpat"
      ],
-     "tech_rank": 0.366,
+     "tech_rank": 0.298,
      "fundamentals": [
-      "صورت مالی",
-      "کن‌اسلیم",
+      "بافت",
       "کیفیت رشد",
       "سود پیاپی"
      ],
-     "quality": "⭐۵/۵ ⚠️رقیق‌شدن",
+     "quality": "⭐۴/۵",
      "profit_streak": 4,
      "profit_basis": "فصل‌به‌فصل",
      "profit_more": true,
-     "chart": "سرووشانه، سرووشانه معکوس (شکست)",
+     "chart": "فنجان‌ودسته (نزدیک سقف)",
      "chart_score": 2.0,
      "sec": null,
      "k8": []
@@ -308,62 +362,47 @@
    "market_up50": false,
    "cap": 2,
    "dropped": {
-    "ext": 12,
-    "rsi": 2,
+    "ext": 11,
+    "rsi": 1,
     "earn": 0,
-    "fund": 10
+    "fund": 7
    }
   },
   "kr": {
-   "data_date": "2026-12-23",
+   "data_date": "2026-12-24",
    "scored": 1195,
-   "technical": 29,
-   "checked": 19,
+   "technical": 37,
+   "checked": 15,
    "signals": [],
    "market_up50": true,
    "cap": 8,
    "dropped": {
-    "ext": 7,
-    "rsi": 1,
+    "ext": 13,
+    "rsi": 0,
     "earn": 0,
-    "fund": 19
+    "fund": 15
    }
   },
   "hk": {
-   "data_date": "2026-12-23",
-   "scored": 974,
-   "technical": 35,
-   "checked": 24,
+   "data_date": "2026-12-24",
+   "scored": 981,
+   "technical": 45,
+   "checked": 22,
    "signals": [],
    "market_up50": false,
    "cap": 2,
    "dropped": {
-    "ext": 4,
-    "rsi": 1,
+    "ext": 5,
+    "rsi": 2,
     "earn": 0,
-    "fund": 24
+    "fund": 22
    }
   },
   "gb": {
-   "data_date": "2026-12-21",
-   "scored": 346,
-   "technical": 63,
-   "checked": 14,
-   "signals": [],
-   "market_up50": true,
-   "cap": 8,
-   "dropped": {
-    "ext": 14,
-    "rsi": 2,
-    "earn": 0,
-    "fund": 14
-   }
-  },
-  "de": {
-   "data_date": "2026-12-21",
-   "scored": 86,
-   "technical": 10,
-   "checked": 10,
+   "data_date": "2026-12-24",
+   "scored": 345,
+   "technical": 50,
+   "checked": 30,
    "signals": [],
    "market_up50": true,
    "cap": 8,
@@ -371,17 +410,17 @@
     "ext": 0,
     "rsi": 0,
     "earn": 0,
-    "fund": 10
+    "fund": 30
    }
   },
-  "ca": {
-   "data_date": "2026-12-22",
-   "scored": 6,
+  "de": {
+   "data_date": "2026-12-24",
+   "scored": 1,
    "technical": 0,
    "checked": 0,
    "signals": [],
-   "market_up50": false,
-   "cap": 2,
+   "market_up50": true,
+   "cap": 8,
    "dropped": {
     "ext": 0,
     "rsi": 0,
@@ -389,19 +428,34 @@
     "fund": 0
    }
   },
-  "au": {
+  "ca": {
    "data_date": "2026-12-23",
+   "scored": 581,
+   "technical": 50,
+   "checked": 23,
+   "signals": [],
+   "market_up50": false,
+   "cap": 2,
+   "dropped": {
+    "ext": 4,
+    "rsi": 1,
+    "earn": 0,
+    "fund": 23
+   }
+  },
+  "au": {
+   "data_date": "2026-12-24",
    "scored": 461,
-   "technical": 41,
-   "checked": 22,
+   "technical": 42,
+   "checked": 23,
    "signals": [],
    "market_up50": true,
    "cap": 8,
    "dropped": {
-    "ext": 6,
+    "ext": 5,
     "rsi": 2,
     "earn": 0,
-    "fund": 22
+    "fund": 23
    }
   }
  }
