@@ -1,91 +1,151 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "markets": {
   "us": {
    "signals": [
     {
-     "ticker": "VKTX",
-     "name": "Viking Therapeutics, Inc. - Common Stock",
-     "price": 28.03,
-     "chg": -27.72
+     "ticker": "STK",
+     "name": "Columbia Seligman Premium Technology Growth Fund Inc",
+     "price": 39.09,
+     "chg": -23.83
     },
     {
-     "ticker": "CTY",
-     "name": "City Therapeutics, Inc. - Common Stock",
-     "price": 24.42,
-     "chg": -18.11
+     "ticker": "SPWR",
+     "name": "SunPower Inc. - Common Stock",
+     "price": 5.73,
+     "chg": -17.44
     },
     {
-     "ticker": "NANO",
-     "name": "Forge Nano Holdings Inc. - Common stock",
-     "price": 5.09,
-     "chg": -17.24
+     "ticker": "CGEM",
+     "name": "Cullinan Therapeutics, Inc. - Common Stock",
+     "price": 7.47,
+     "chg": -15.69
     },
     {
-     "ticker": "SLTE",
-     "name": "Slate Medicines, Inc. - Common Stock",
-     "price": 8.34,
-     "chg": -16.93
+     "ticker": "AXTI",
+     "name": "AXT Inc - Common Stock",
+     "price": 34.58,
+     "chg": -15.04
     },
     {
-     "ticker": "YARW",
-     "name": "Yarrow Bioscience, Inc. - Common Stock",
-     "price": 13.57,
-     "chg": -14.33
+     "ticker": "MRAM",
+     "name": "Everspin Technologies, Inc. - Common Stock",
+     "price": 12.01,
+     "chg": -14.09
     },
     {
-     "ticker": "PSQL",
-     "name": "Pasqal Holding SA - Ordinary Shares",
-     "price": 6.39,
-     "chg": -13.77
+     "ticker": "DRUG",
+     "name": "Bright Minds Biosciences Inc. - common stock",
+     "price": 32.26,
+     "chg": -14.02
     },
     {
-     "ticker": "CUE",
-     "name": "Cue Biopharma, Inc. - Common Stock",
-     "price": 6.24,
-     "chg": -12.97
+     "ticker": "CDNS",
+     "name": "Cadence Design Systems, Inc. - Common Stock",
+     "price": 277.71,
+     "chg": -13.86
     },
     {
-     "ticker": "CYPH",
-     "name": "Cypherpunk Technologies Inc. - Common Stock",
-     "price": 9.32,
-     "chg": -12.32
+     "ticker": "IAM",
+     "name": "Iambic Therapeutics, Inc. - Common Stock",
+     "price": 20.35,
+     "chg": -13.62
     },
     {
-     "ticker": "COCO",
-     "name": "The Vita Coco Company, Inc. - Common Stock",
-     "price": 55.22,
-     "chg": -12.32
+     "ticker": "CSBR",
+     "name": "Champions Oncology, Inc. - Common Stock",
+     "price": 11.33,
+     "chg": -13.51
     },
     {
-     "ticker": "REF",
-     "name": "Reformation Inc. Common Stock",
-     "price": 15.98,
-     "chg": -11.96
+     "ticker": "EMF",
+     "name": "Templeton Emerging Markets Fund Common Stock",
+     "price": 17.21,
+     "chg": -12.86
     },
     {
-     "ticker": "MBX",
-     "name": "MBX Biosciences, Inc. - Common Stock",
-     "price": 69.86,
-     "chg": -11.48
+     "ticker": "COHR",
+     "name": "Coherent Corp. Common Stock",
+     "price": 248.63,
+     "chg": -12.62
     },
     {
-     "ticker": "SIND",
-     "name": "Sinda Ltd. Common Stock",
-     "price": 11.13,
-     "chg": -10.96
+     "ticker": "LEGN",
+     "name": "Legend Biotech Corporation - American Depositary Shares",
+     "price": 17.16,
+     "chg": -12.14
     },
     {
-     "ticker": "BBTX",
-     "name": "Bambusa Therapeutics, Inc. - Common stock",
-     "price": 14.93,
-     "chg": -10.81
+     "ticker": "DNA",
+     "name": "Ginkgo Bioworks Holdings, Inc. Class A Common Stock",
+     "price": 6.71,
+     "chg": -12.06
     },
     {
-     "ticker": "VRA",
-     "name": "Vera Bradley, Inc. - Common Stock",
-     "price": 5.03,
-     "chg": -10.34
+     "ticker": "ETRA",
+     "name": "Electra Therapeutics, Inc. - Common stock",
+     "price": 9.14,
+     "chg": -11.18
+    },
+    {
+     "ticker": "AIIO",
+     "name": "Robo.ai Inc. - Class B Ordinary Shares",
+     "price": 8.05,
+     "chg": -11.05
+    },
+    {
+     "ticker": "RILYZ",
+     "name": "BRC Group Holdings, Inc. - 5.25% Senior Notes due 2028",
+     "price": 12.6899,
+     "chg": -10.98
+    },
+    {
+     "ticker": "BFLY",
+     "name": "Butterfly Network, Inc. Class A Common Stock",
+     "price": 5.73,
+     "chg": -10.89
+    },
+    {
+     "ticker": "RGTI",
+     "name": "Rigetti Computing, Inc.  - Common stock",
+     "price": 11.39,
+     "chg": -10.88
+    },
+    {
+     "ticker": "SCTX",
+     "name": "Scribe Therapeutics Inc. - Common Stock",
+     "price": 11.84,
+     "chg": -10.71
+    },
+    {
+     "ticker": "SNPS",
+     "name": "Synopsys, Inc. - Common Stock",
+     "price": 422.1,
+     "chg": -10.68
+    },
+    {
+     "ticker": "GRRR",
+     "name": "Gorilla Technology Group Inc. - Ordinary shares",
+     "price": 5.29,
+     "chg": -10.64
+    },
+    {
+     "ticker": "QBTS",
+     "name": "D-Wave Quantum Inc. - Common Stock",
+     "price": 9.38,
+     "chg": -10.58
+    },
+    {
+     "ticker": "AOSL",
+     "name": "Alpha and Omega Semiconductor Limited - Common Shares",
+     "price": 24.04,
+     "chg": -10.3
+    },
+    {
+     "ticker": "WYFI",
+     "name": "WhiteFiber, Inc. - Ordinary Shares",
+     "price": 8.88,
+     "chg": -10.21
     }
    ]
   }
