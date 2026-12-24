@@ -25,3 +25,11 @@
    و بررسی کن اجرا موفق شده باشد.
 
 اگر کامپیوتر/کدال در دسترس نبود: یک پیام یک‌خطی دلیل با `send-telegram-test.yml` (inputs[chat_id]=75439320) بفرست و عدد ننویس.
+
+## گزارش هفتگی عملکرد (جمعه‌ها)
+دفتر سیگنال‌ها `data/tahavol/signals.json` است (هر نماد فقط یک بار، با تاریخ اولین سیگنال؛ `python3 iran/tahavol.py report` خودش سیگنال تازه را می‌افزاید).
+1. `git pull`. `iran/browser/tahavol_weekly_price.js` را با `browser_navigate https://www.tsetmc.com/` و `browser_evaluate` اجرا کن؛ `__SIGS__` = `[{"sym":نماد,"d":d}, ...]` از `signals.json`. خروجی ← `/tmp/wprice.json` (عیناً؛ نماد جاافتاده را حدس نزن).
+2. `python3 iran/tahavol.py weekly /tmp/wprice.json` ← `data/tahavol/weekly.json` و `weekly_caption.txt`.
+3. `git add -f data/tahavol && git commit && git pull --rebase && git push`.
+4. ارسال: `gh api -X POST repos/hsalehi10087/stock-scanner/actions/workflows/send-tahavol-weekly.yml/dispatches -f ref=main -f 'inputs[send]=yes'` و بررسی موفق بودن اجرا. فقط به چت 75439320.
+قیمت ورود = آخرین پایانی پیش از سیگنال؛ بازده تعدیل‌شده؛ بدون کارمزد. اگر هنوز بازار بازنشده بازده صفر است و تصویر همین را می‌نویسد.

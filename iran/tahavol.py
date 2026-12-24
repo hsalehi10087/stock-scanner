@@ -2,7 +2,8 @@
 
   request              ← data/tahavol/request.json را می‌سازد (از کجا کدال خوانده شود)
   eval   codal.json    ← صافی تحول؛ فهرست نمادهای منتخب را چاپ می‌کند و state.json را به‌روز می‌کند
-  report price.json    ← data/tahavol/today.json (ورودی تصویر) و caption.txt را می‌سازد
+  report price.json    ← data/tahavol/today.json (ورودی تصویر) و caption.txt را می‌سازد؛ سیگنال‌های تازه را به signals.json (دفتر سیگنال) می‌افزاید
+  weekly wprice.json   ← گزارش هفتگی: data/tahavol/weekly.json (ورودی تصویر) و weekly_caption.txt (جمعه‌ها)
 """
 import datetime as dt
 import json
@@ -16,6 +17,7 @@ from iran_agent import g2j  # noqa: E402
 OUT = os.path.join(ROOT, 'data', 'tahavol')
 STATE, REQ = os.path.join(OUT, 'state.json'), os.path.join(OUT, 'request.json')
 SEL, TODAY, CAP = (os.path.join(OUT, x) for x in ('selected.json', 'today.json', 'caption.txt'))
+LEDGER, WEEKLY, WCAP = (os.path.join(OUT, x) for x in ('signals.json', 'weekly.json', 'weekly_caption.txt'))
 FIRST_DAYS, OVERLAP_DAYS, MAX_PER_RUN, MAX_CARDS = 10, 3, 60, 6
 
 
@@ -107,9 +109,30 @@ def cmd_eval(path):
     print(json.dumps(stats, ensure_ascii=False), file=sys.stderr)
 
 
+def today_greg():
+    return (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=3, minutes=30)).date()
+
+
+def add_signals(sel, price):
+    """هر نماد فقط یک بار، با تاریخ اولین سیگنال، در دفتر ثبت می‌شود."""
+    led = jload(LEDGER, [])
+    have = {x['sym'] for x in led}
+    dates = [p['date'] for p in price.values() if p.get('date')]
+    d = max(dates) if dates else int((today_greg() - dt.timedelta(days=1)).strftime('%Y%m%d'))
+    for r in sel:
+        if r['sym'] in have:
+            continue
+        p = price.get(r['sym'], {})
+        led.append({'sym': r['sym'], 'name': r['name'], 'market': r['market'], 'kinds': r['kinds'], 'date': shamsi(),
+                    'gd': today_greg().isoformat(), 'd': d, 'entry': p.get('last') if p.get('date') == d else None,
+                    'url': r['url']})
+    jsave(LEDGER, led)
+
+
 def cmd_report(path):
     price = jload(path, {})
     data = jload(SEL, None)
+    add_signals(data['sel'], price)
     cards, links = [], []
     for r in data['sel']:
         p = price.get(r['sym'], {})
@@ -147,6 +170,69 @@ def months(title):
     return int(m.group(1)) if m else 12
 
 
+def week_start(gd):
+    """شروع هفته‌ی ایرانی (شنبه) برای تاریخ میلادی."""
+    return gd - dt.timedelta(days=(gd.weekday() + 2) % 7)
+
+
+def d2shamsi(gd):
+    return '%d/%02d/%02d' % g2j(gd.year, gd.month, gd.day)
+
+
+def cmd_weekly(path):
+    price = jload(path, {})
+    led = jload(LEDGER, [])
+    rows = []
+    for x in led:
+        p = price.get(x['sym'])
+        if p and p.get('entry'):
+            x['entry'] = p['entry']
+            x['d'] = p.get('entry_date', x['d'])
+        if not p or p.get('ret') is None or not x.get('entry'):
+            rows.append({**{k: x[k] for k in ('sym', 'name', 'market', 'kinds', 'date', 'gd')}, 'ret': None})
+            continue
+        ld = str(p['date'])
+        rows.append({**{k: x[k] for k in ('sym', 'name', 'market', 'kinds', 'date', 'gd')}, 'entry': p['entry'],
+                     'last': p['last'], 'ret': p['ret'], 'last_date': d2shamsi(dt.date(int(ld[:4]), int(ld[4:6]), int(ld[6:])))})
+    jsave(LEDGER, led)
+    ok = [r for r in rows if r['ret'] is not None]
+    rets = sorted(r['ret'] for r in ok)
+    n = len(ok)
+    stats = {'signals': len(rows), 'priced': n, 'win': sum(r > 0 for r in rets), 'loss': sum(r < 0 for r in rets),
+             'flat': sum(r == 0 for r in rets), 'avg': round(sum(rets) / n, 2) if n else None,
+             'median': round((rets[(n - 1) // 2] + rets[n // 2]) / 2, 2) if n else None,
+             'best': max(ok, key=lambda r: r['ret'])['sym'] if n and rets[-1] > 0 else None, 'best_ret': rets[-1] if n and rets[-1] > 0 else None,
+             'worst': min(ok, key=lambda r: r['ret'])['sym'] if n and rets[0] < 0 else None, 'worst_ret': rets[0] if n and rets[0] < 0 else None}
+    weeks = {}
+    for r in rows:
+        g = dt.date.fromisoformat(r['gd'])
+        ws = week_start(g)
+        w = weeks.setdefault(ws.isoformat(), {'from': d2shamsi(ws), 'to': d2shamsi(ws + dt.timedelta(days=6)), 'n': 0, 'rets': []})
+        w['n'] += 1
+        if r['ret'] is not None:
+            w['rets'].append(r['ret'])
+    wk = []
+    for k in sorted(weeks, reverse=True):
+        w = weeks[k]
+        wk.append({'from': w['from'], 'to': w['to'], 'n': w['n'], 'win': sum(x > 0 for x in w['rets']), 'loss': sum(x < 0 for x in w['rets']),
+                   'avg': round(sum(w['rets']) / len(w['rets']), 2) if w['rets'] else None})
+    first = min((x['gd'] for x in led), default=None)
+    first_g = dt.date.fromisoformat(first) if first else None
+    this_ws = week_start(today_greg())
+    new_week = sum(dt.date.fromisoformat(x['gd']) >= this_ws for x in led)
+    last_dates = [r['last_date'] for r in ok]
+    out = {'date': shamsi(), 'first_date': min((x['date'] for x in led), default=None),
+           'days': (today_greg() - first_g).days if first_g else 0, 'new_week': new_week, 'price_date': max(last_dates) if last_dates else None,
+           'stats': stats, 'weeks': wk, 'rows': sorted(rows, key=lambda r: (r['ret'] is None, -(r['ret'] or 0)))}
+    jsave(WEEKLY, out)
+    cap = f"📊 گزارش هفتگی تحول بنیادی — {shamsi()}\nاولین سیگنال: {out['first_date']} | تعداد سیگنال: {len(rows)}"
+    if n:
+        cap += f"\nسودده: {stats['win']} | زیان‌ده: {stats['loss']} | میانگین بازده: {stats['avg']}٪"
+    with open(WCAP, 'w', encoding='utf-8') as f:
+        f.write(cap)
+    print(json.dumps({'signals': len(rows), 'priced': n, 'stats': stats, 'weeks': wk}, ensure_ascii=False))
+
+
 if __name__ == '__main__':
     cmd = sys.argv[1]
     if cmd == 'request':
@@ -155,3 +241,5 @@ if __name__ == '__main__':
         cmd_eval(sys.argv[2])
     elif cmd == 'report':
         cmd_report(sys.argv[2])
+    elif cmd == 'weekly':
+        cmd_weekly(sys.argv[2])
