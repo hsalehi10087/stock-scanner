@@ -671,6 +671,23 @@
 "profit": false
 }
 },
+"ASST": {
+"count": 1,
+"events": [
+"2026-12-22"
+],
+"first_date": "2026-12-22",
+"first_price": 10.8,
+"last_date": "2026-12-22",
+"qs": 1,
+"qs_flags": {
+"analysts": null,
+"cash": false,
+"growth": true,
+"momentum": false,
+"profit": false
+}
+},
 "ASTS": {
 "count": 2,
 "events": [
@@ -975,6 +992,23 @@
 "qs": 2,
 "qs_flags": {
 "analysts": false,
+"cash": true,
+"growth": true,
+"momentum": false,
+"profit": false
+}
+},
+"BAND": {
+"count": 1,
+"events": [
+"2026-12-22"
+],
+"first_date": "2026-12-22",
+"first_price": 47.33,
+"last_date": "2026-12-22",
+"qs": 2,
+"qs_flags": {
+"analysts": null,
 "cash": true,
 "growth": true,
 "momentum": false,
@@ -2331,6 +2365,23 @@
 "analysts": false,
 "cash": false,
 "growth": true,
+"momentum": false,
+"profit": true
+}
+},
+"FLO": {
+"count": 1,
+"events": [
+"2026-12-22"
+],
+"first_date": "2026-12-22",
+"first_price": 5.33,
+"last_date": "2026-12-22",
+"qs": 2,
+"qs_flags": {
+"analysts": null,
+"cash": true,
+"growth": false,
 "momentum": false,
 "profit": true
 }
@@ -3791,6 +3842,23 @@
 "profit": false
 }
 },
+"MP": {
+"count": 1,
+"events": [
+"2026-12-22"
+],
+"first_date": "2026-12-22",
+"first_price": 40.83,
+"last_date": "2026-12-22",
+"qs": 1,
+"qs_flags": {
+"analysts": null,
+"cash": false,
+"growth": true,
+"momentum": false,
+"profit": false
+}
+},
 "MPLT": {
 "count": 1,
 "events": [
@@ -5064,14 +5132,15 @@
 }
 },
 "SIF": {
-"count": 2,
+"count": 3,
 "events": [
 "2026-12-09",
-"2026-12-17"
+"2026-12-17",
+"2026-12-22"
 ],
 "first_date": "2026-12-09",
 "first_price": 20.55,
-"last_date": "2026-12-17",
+"last_date": "2026-12-22",
 "qs": 3,
 "qs_flags": {
 "analysts": null,
@@ -5135,13 +5204,14 @@
 }
 },
 "SKIL": {
-"count": 1,
+"count": 2,
 "events": [
-"2026-12-17"
+"2026-12-17",
+"2026-12-22"
 ],
 "first_date": "2026-12-17",
 "first_price": 5.28,
-"last_date": "2026-12-17",
+"last_date": "2026-12-22",
 "qs": 3,
 "qs_flags": {
 "analysts": true,
@@ -6196,14 +6266,15 @@
 }
 },
 "WYY": {
-"count": 2,
+"count": 3,
 "events": [
 "2026-11-18",
-"2026-12-03"
+"2026-12-03",
+"2026-12-22"
 ],
 "first_date": "2026-11-18",
 "first_price": 6.29,
-"last_date": "2026-12-03",
+"last_date": "2026-12-22",
 "qs": 1,
 "qs_flags": {
 "analysts": false,
