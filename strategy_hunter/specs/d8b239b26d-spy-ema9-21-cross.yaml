@@ -1,0 +1,28 @@
+id: d8b239b26d-spy-ema9-21-cross
+name: SPY 9/21 EMA cross
+name_fa: تقاطع میانگین نمایی ۹ و ۲۱ روی SPY
+source: dev.to/algotrading
+source_url: https://dev.to/sidechair/i-backtested-the-921-ema-cross-on-spy-across-four-timeframes-3254
+claim: "«یک اسکریپت Pine، چهار تایم‌فریم SPY، اجرا در ۲۲ دسامبر ۲۰۲۶. نرخ برد از ۵۲٫۵٪ به ۲۹٫۵٪ افتاد و کمیسیون حدود ۹۴٪ سود درون‌روزی را گرفت.»"
+claimed_return: "52.5% win rate (best timeframe), 29.5% intraday"
+added: 2026-12-24
+status: implemented
+asset_class: etf
+symbols: [SPY]
+timeframe: 1d
+start: '2010-01-01'
+notes: >-
+  متن کامل مقاله از این محیط خوانده نشد؛ فقط خلاصه در دسترس بود. فرض شده: نرخ برد ۵۲٫۵٪ مربوط به تایم‌فریم روزانه است
+  و تایم‌فریم‌های درون‌روزی (۲۹٫۵٪) آزموده نمی‌شوند. قانون کتابی: خرید وقتی EMA9 از پایین EMA21 را قطع کند، خروج وقتی از بالا قطع کند.
+  فقط خرید آزموده می‌شود (معلوم نیست فروش هم داشته). حد ضرر و حد سود گفته نشده. بازه‌ی تاریخی مقاله معلوم نیست؛ از ۲۰۱۰ آزموده می‌شود.
+indicators:
+  ema9: {fn: ema, n: 9}
+  ema21: {fn: ema, n: 21}
+  ema9_prev: {fn: prev, col: ema9, k: 1}
+  ema21_prev: {fn: prev, col: ema21, k: 1}
+entry: ema9 > ema21 and ema9_prev <= ema21_prev
+exit: ema9 < ema21 and ema9_prev >= ema21_prev
+side: long
+stop_loss_pct: null
+take_profit_pct: null
+max_hold_bars: null

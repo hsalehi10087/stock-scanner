@@ -1,0 +1,12 @@
+id: 99dcf3fcc0-santa-claus-rally-7day
+name: Santa Claus rally 7-day window
+name_fa: رالی بابانوئل (۷ روز معاملاتی آخر دسامبر و اول ژانویه)
+source: tradingview-ideas
+source_url: https://www.tradingview.com/chart/TQQQ/t3PCsoj9-The-Stock-Trader-s-Almanac-The-Real-Santa-Claus-Rally/
+claim: "«پنجره‌ی هفت‌روزه‌ی رالی بابانوئل (پنج روز معاملاتی آخر دسامبر تا دو روز معاملاتی اول ژانویه)… در بیش از هفت دهه تاریخ S&P 500 و نزدک، این دوره‌ی هفت‌روزه حدود ۷۸ تا ۷۹٪ مواقع بازده مثبت داشته، با میانگین سود نزدیک ‎+۱٫۳٪»"
+claimed_return: "+1.3% avg, 78-79% positive"
+added: 2026-12-24
+status: not_testable
+asset_class: etf
+symbols: [SPY]
+reason_not_testable: "قانون بر اساس تقویم است (ماه دسامبر و ۵ روز معاملاتی آخر سال)؛ موتور اندیکاتور «ماه» یا «روزهای مانده تا پایان سال» ندارد و با weekday و day_of_month قابل ساختن نیست"
