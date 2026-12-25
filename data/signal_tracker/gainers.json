@@ -398,6 +398,23 @@
 "profit": true
 }
 },
+"ALM": {
+"count": 1,
+"events": [
+"2026-12-23"
+],
+"first_date": "2026-12-23",
+"first_price": 9.21,
+"last_date": "2026-12-23",
+"qs": 2,
+"qs_flags": {
+"analysts": false,
+"cash": false,
+"growth": true,
+"momentum": false,
+"profit": true
+}
+},
 "ALMR": {
 "count": 1,
 "events": [
@@ -535,13 +552,14 @@
 }
 },
 "ANT": {
-"count": 1,
+"count": 2,
 "events": [
-"2026-11-30"
+"2026-11-30",
+"2026-12-23"
 ],
 "first_date": "2026-11-30",
 "first_price": 106.45,
-"last_date": "2026-11-30",
+"last_date": "2026-12-23",
 "qs": 1,
 "qs_flags": {
 "analysts": false,
@@ -823,6 +841,23 @@
 "growth": true,
 "momentum": true,
 "profit": true
+}
+},
+"ATYR": {
+"count": 1,
+"events": [
+"2026-12-23"
+],
+"first_date": "2026-12-23",
+"first_price": 5.05,
+"last_date": "2026-12-23",
+"qs": 1,
+"qs_flags": {
+"analysts": true,
+"cash": false,
+"growth": false,
+"momentum": false,
+"profit": false
 }
 },
 "AVAV": {
@@ -2367,6 +2402,23 @@
 "growth": true,
 "momentum": false,
 "profit": true
+}
+},
+"FLD": {
+"count": 1,
+"events": [
+"2026-12-23"
+],
+"first_date": "2026-12-23",
+"first_price": 7.65,
+"last_date": "2026-12-23",
+"qs": 1,
+"qs_flags": {
+"analysts": true,
+"cash": false,
+"growth": false,
+"momentum": false,
+"profit": false
 }
 },
 "FLO": {
@@ -4584,6 +4636,23 @@
 "profit": false
 }
 },
+"PSIX": {
+"count": 1,
+"events": [
+"2026-12-23"
+],
+"first_date": "2026-12-23",
+"first_price": 39.11,
+"last_date": "2026-12-23",
+"qs": 2,
+"qs_flags": {
+"analysts": true,
+"cash": false,
+"growth": false,
+"momentum": false,
+"profit": true
+}
+},
 "PTHS": {
 "count": 1,
 "events": [
@@ -4955,13 +5024,14 @@
 }
 },
 "SA": {
-"count": 1,
+"count": 2,
 "events": [
-"2026-11-27"
+"2026-11-27",
+"2026-12-23"
 ],
 "first_date": "2026-11-27",
 "first_price": 21.52,
-"last_date": "2026-11-27",
+"last_date": "2026-12-23",
 "qs": 1,
 "qs_flags": {
 "analysts": true,
@@ -5037,6 +5107,23 @@
 "analysts": true,
 "cash": true,
 "growth": true,
+"momentum": false,
+"profit": true
+}
+},
+"SDHC": {
+"count": 1,
+"events": [
+"2026-12-23"
+],
+"first_date": "2026-12-23",
+"first_price": 7.38,
+"last_date": "2026-12-23",
+"qs": 1,
+"qs_flags": {
+"analysts": false,
+"cash": false,
+"growth": false,
 "momentum": false,
 "profit": true
 }
@@ -5601,6 +5688,23 @@
 "growth": false,
 "momentum": false,
 "profit": true
+}
+},
+"TECX": {
+"count": 1,
+"events": [
+"2026-12-23"
+],
+"first_date": "2026-12-23",
+"first_price": 23.0,
+"last_date": "2026-12-23",
+"qs": 1,
+"qs_flags": {
+"analysts": true,
+"cash": false,
+"growth": false,
+"momentum": false,
+"profit": false
 }
 },
 "TENB": {
