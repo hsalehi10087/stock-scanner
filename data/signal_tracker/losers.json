@@ -222,6 +222,23 @@
 "profit": false
 }
 },
+"AGEN": {
+"count": 1,
+"events": [
+"2026-12-23"
+],
+"first_date": "2026-12-23",
+"first_price": 5.78,
+"last_date": "2026-12-23",
+"qs": 1,
+"qs_flags": {
+"analysts": true,
+"cash": false,
+"growth": false,
+"momentum": false,
+"profit": false
+}
+},
 "AGL": {
 "count": 1,
 "events": [
@@ -1032,15 +1049,16 @@
 }
 },
 "BNAI": {
-"count": 3,
+"count": 4,
 "events": [
 "2026-12-03",
 "2026-12-08",
-"2026-12-18"
+"2026-12-18",
+"2026-12-23"
 ],
 "first_date": "2026-12-03",
 "first_price": 10.36,
-"last_date": "2026-12-18",
+"last_date": "2026-12-23",
 "qs": 2,
 "qs_flags": {
 "analysts": true,
@@ -1429,13 +1447,14 @@
 }
 },
 "CSBR": {
-"count": 1,
+"count": 2,
 "events": [
-"2026-12-22"
+"2026-12-22",
+"2026-12-23"
 ],
 "first_date": "2026-12-22",
 "first_price": 11.33,
-"last_date": "2026-12-22",
+"last_date": "2026-12-23",
 "qs": 2,
 "qs_flags": {
 "analysts": true,
@@ -1489,13 +1508,14 @@
 }
 },
 "CTY": {
-"count": 1,
+"count": 2,
 "events": [
-"2026-12-21"
+"2026-12-21",
+"2026-12-23"
 ],
 "first_date": "2026-12-21",
 "first_price": 24.42,
-"last_date": "2026-12-21",
+"last_date": "2026-12-23",
 "qs": 0,
 "qs_flags": {
 "analysts": null,
@@ -1970,6 +1990,23 @@
 "analysts": null,
 "cash": false,
 "growth": false,
+"momentum": false,
+"profit": false
+}
+},
+"FBYD": {
+"count": 1,
+"events": [
+"2026-12-23"
+],
+"first_date": "2026-12-23",
+"first_price": 6.36,
+"last_date": "2026-12-23",
+"qs": 1,
+"qs_flags": {
+"analysts": null,
+"cash": false,
+"growth": true,
 "momentum": false,
 "profit": false
 }
@@ -2452,6 +2489,23 @@
 "qs": 1,
 "qs_flags": {
 "analysts": false,
+"cash": true,
+"growth": false,
+"momentum": false,
+"profit": false
+}
+},
+"HUBG": {
+"count": 1,
+"events": [
+"2026-12-23"
+],
+"first_date": "2026-12-23",
+"first_price": 18.16,
+"last_date": "2026-12-23",
+"qs": 2,
+"qs_flags": {
+"analysts": true,
 "cash": true,
 "growth": false,
 "momentum": false,
@@ -4165,6 +4219,23 @@
 "profit": false
 }
 },
+"SKIL": {
+"count": 1,
+"events": [
+"2026-12-23"
+],
+"first_date": "2026-12-23",
+"first_price": 5.12,
+"last_date": "2026-12-23",
+"qs": 3,
+"qs_flags": {
+"analysts": true,
+"cash": true,
+"growth": false,
+"momentum": false,
+"profit": true
+}
+},
 "SKIN": {
 "count": 1,
 "events": [
@@ -4516,15 +4587,16 @@
 }
 },
 "TOP": {
-"count": 3,
+"count": 4,
 "events": [
 "2026-12-15",
 "2026-12-16",
-"2026-12-18"
+"2026-12-18",
+"2026-12-23"
 ],
 "first_date": "2026-12-15",
 "first_price": 15.09,
-"last_date": "2026-12-18",
+"last_date": "2026-12-23",
 "qs": 2,
 "qs_flags": {
 "analysts": null,
