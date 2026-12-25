@@ -1,5 +1,5 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "split": "2021-06-08",
  "rules": {
   "follow_flow": {
@@ -13,15 +13,15 @@
    "test": {
     "cagr": -1.5,
     "max_dd": -10.7,
-    "sharpe": -0.4,
-    "weeks": 288,
-    "hit": 45.8
+    "sharpe": -0.39,
+    "weeks": 289,
+    "hit": 46.0
    },
    "full": {
     "cagr": -1.1,
     "max_dd": -22.4,
     "sharpe": -0.23,
-    "weeks": 967,
+    "weeks": 968,
     "hit": 47.9
    }
   },
@@ -36,15 +36,15 @@
    "test": {
     "cagr": 1.2,
     "max_dd": -8.8,
-    "sharpe": 0.35,
-    "weeks": 288,
-    "hit": 52.1
+    "sharpe": 0.34,
+    "weeks": 289,
+    "hit": 51.9
    },
    "full": {
     "cagr": -0.3,
     "max_dd": -18.8,
     "sharpe": -0.03,
-    "weeks": 967,
+    "weeks": 968,
     "hit": 48.7
    }
   },
@@ -60,14 +60,14 @@
     "cagr": 0.2,
     "max_dd": -1.4,
     "sharpe": 0.28,
-    "weeks": 288,
-    "hit": 18.1
+    "weeks": 289,
+    "hit": 18.0
    },
    "full": {
     "cagr": -0.0,
     "max_dd": -4.3,
     "sharpe": -0.02,
-    "weeks": 967,
+    "weeks": 968,
     "hit": 15.9
    }
   },
@@ -83,14 +83,14 @@
     "cagr": -0.7,
     "max_dd": -7.0,
     "sharpe": -0.18,
-    "weeks": 288,
-    "hit": 47.2
+    "weeks": 289,
+    "hit": 47.4
    },
    "full": {
     "cagr": -1.1,
     "max_dd": -22.4,
     "sharpe": -0.24,
-    "weeks": 967,
+    "weeks": 968,
     "hit": 47.2
    }
   },
@@ -105,16 +105,16 @@
    "test": {
     "cagr": -2.7,
     "max_dd": -17.4,
-    "sharpe": -0.37,
-    "weeks": 288,
-    "hit": 45.8
+    "sharpe": -0.36,
+    "weeks": 289,
+    "hit": 46.0
    },
    "full": {
     "cagr": -0.6,
     "max_dd": -34.0,
     "sharpe": -0.04,
-    "weeks": 967,
-    "hit": 48.8
+    "weeks": 968,
+    "hit": 48.9
    }
   }
  },
