@@ -1,0 +1,12 @@
+id: 02a45772e2-rust-l2-whale-wall-perp
+name: Rust L2 whale-wall perp bot
+name_fa: ربات قرارداد دائمی بر اساس دیوار سفارش‌های بزرگ (دفتر سفارش)
+source: dev.to/trading
+source_url: https://dev.to/onlybugs05/i-ran-a-punitive-adversarial-backtest-on-my-rust-l2-whale-wall-perp-bot-it-went-from-75-wr-to-47i7
+claim: "«بک‌تست سخت‌گیرانه روی ربات دیوار نهنگ؛ از ۷۵٪ برد به ‎-0.57R‎ در هر معامله رسید»"
+claimed_return: "75% win rate → -0.57R/trade"
+added: 2026-12-25
+status: not_testable
+asset_class: crypto
+symbols: [BTC-USD]
+reason_not_testable: "به داده‌ی دفتر سفارش (L2) و تیک نیاز دارد که تاریخچه‌اش در دسترس نیست"

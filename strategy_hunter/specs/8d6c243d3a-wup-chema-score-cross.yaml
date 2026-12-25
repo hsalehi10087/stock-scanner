@@ -1,0 +1,12 @@
+id: 8d6c243d3a-wup-chema-score-cross
+name: WUP Chema Score cross
+name_fa: عبور امتیاز ترکیبی Chema (روند، مومنتوم، ریسک، حجم)
+source: tradingview-ideas
+source_url: https://www.tradingview.com/chart/AMZN/dCXAfrIj-AMZN-Daily-CHEMA-SCORE-20-9-TURNING-UP/
+claim: "«در ۱۰ سال روی ۱۰ نماد، قانون ساده‌ی عبور امتیاز روی ۸ نماد سودده بود، ولی فقط روی ۱ نماد (BTC) از نگه‌داشتن ساده بهتر شد؛ روی PYPL و XLE زیان داد»"
+claimed_return: "profitable on 8 of 10 names, beat buy-and-hold on 1"
+added: 2026-12-25
+status: not_testable
+asset_class: stock
+symbols: [AMZN]
+reason_not_testable: "فقط وزن‌ها گفته شده (روند ۳۵٪، مومنتوم ۳۰٪، ریسک ۲۰٪، حجم ۱۵٪)؛ فرمول هر زیرامتیاز (مثلاً از VaR و CVaR) و آستانه‌ی دقیق ورود و خروج و فهرست ۱۰ نماد معلوم نیست"
