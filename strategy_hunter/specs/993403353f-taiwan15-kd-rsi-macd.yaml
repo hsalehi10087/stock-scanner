@@ -1,0 +1,31 @@
+id: 993403353f-taiwan15-kd-rsi-macd
+name: KD + RSI6 + MACD on 15 Taiwan stocks
+name_fa: ترکیب KD و RSI۶ و MACD روی ۱۵ سهم تایوان
+source: github/trading-strategy
+source_url: https://github.com/kuanlinb/Backtesting-a-KD-RSI-MACD-trading-strategy-using-Python
+claim: "«این استراتژی به خرید و نگه‌داری باخت. از ۲۰۱۳ تا ۲۰۲۲ روی ۱۵ سهم تایوان ۱۵٪ سود داد؛ خرید و نگه‌داری همان سهم‌ها ۱۰۷٪ و ETF 0050 ۱۷۳٪.» نسخه‌ی KD استاندارد (سقف و کف): ۲۴٫۲٪ کل، ۲٫۲٪ در سال، شارپ 0.41، افت حداکثر ۱۶٫۳٪."
+claimed_return: "+24.2% (2013-2022, high/low KD)"
+added: '2026-12-26'
+status: implemented
+asset_class: stock
+symbols: ['2330.TW', '2317.TW', '2498.TW', '1301.TW', '2882.TW', '2002.TW', '3481.TW', '2308.TW', '2353.TW', '6505.TW', '1216.TW', '1402.TW', '1101.TW', '2347.TW', '2912.TW']
+timeframe: 1d
+start: '2013-01-01'
+notes: >-
+  قانون از README و کد ریپو گرفته شد (data/universe.csv و twbacktest/indicators.py). نسخه‌ی KD استاندارد پیاده شد
+  (RSV نه‌روزه با سقف و کف؛ K و D هر کدام با هموارسازی یک‌سوم، که همان EMA با span=5 است).
+  تفاوت‌ها: در ریپو K و D از ۵۰ شروع می‌شوند و RSI با میانگین ساده است؛ موتور RSI وایلدر دارد، پس RSI۶ کمی فرق می‌کند.
+  کارمزد موتور 0.05٪ است، نه کارمزد 0.1425٪ و مالیات 0.3٪ تایوان. ریپو تا ۲۰۲۲ را آزموده؛ موتور تا امروز اجرا می‌کند.
+  ورود و خروج در بازگشایی روز بعد، مثل ریپو. حد ضرر، حد سود و سقف نگه‌داری ندارد.
+indicators:
+  rsv: {fn: stoch_k, n: 9}
+  kd_k: {fn: ema, col: rsv, n: 5}
+  kd_d: {fn: ema, col: kd_k, n: 5}
+  rsi6: {fn: rsi, n: 6}
+  hist: {fn: macd_hist, fast: 12, slow: 26, signal: 9}
+entry: rsi6 > 50 and kd_d < 20 and hist > 0
+exit: rsi6 < 50 and kd_d > 80 and hist < 0
+side: long
+stop_loss_pct: null
+take_profit_pct: null
+max_hold_bars: null
