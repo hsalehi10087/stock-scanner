@@ -1,36 +1,31 @@
 {
  "market": "cn",
- "date": "2026-12-19",
- "scored": 1996,
- "no_data": 4,
- "universe": 5223,
+ "date": "2026-12-26",
+ "scored": 2000,
+ "no_data": 0,
+ "universe": 5225,
  "liquid": 2000,
  "distribution": {
-  "0": 278,
-  "1": 894,
-  "2": 646,
-  "3": 149,
-  "4": 25,
-  "5": 4
+  "0": 253,
+  "1": 844,
+  "2": 617,
+  "3": 230,
+  "4": 51,
+  "5": 5
  },
  "fives": [
-  "300012.SZ",
+  "603129.SS",
   "688617.SS",
   "600428.SS",
+  "603565.SS",
   "002832.SZ"
  ],
- "dropped": [
-  {
-   "ticker": "601083.SS",
-   "name": "",
-   "score": 3
-  }
- ],
+ "dropped": [],
  "top": [
   {
    "ticker": "600428.SS",
-   "name": "",
-   "date": "2026-12-12",
+   "name": "COSCO SHIPPING SPECIALIZED CARR",
+   "date": "2026-12-26",
    "score": 5,
    "known": 5,
    "flags": {
@@ -42,13 +37,31 @@
    },
    "badges": {
     "dilution_pct": 27.8,
-    "peg": 0.25
+    "peg": 0.28
+   }
+  },
+  {
+   "ticker": "603129.SS",
+   "name": "ZHEJIANG CF MOTO POWER CO LTD",
+   "date": "2026-12-26",
+   "score": 5,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": true,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": 0.8,
+    "peg": 0.59
    }
   },
   {
    "ticker": "688617.SS",
-   "name": "",
-   "date": "2026-12-12",
+   "name": "APT MEDICAL INC",
+   "date": "2026-12-26",
    "score": 5,
    "known": 5,
    "flags": {
@@ -60,13 +73,13 @@
    },
    "badges": {
     "dilution_pct": -0.1,
-    "peg": 1.18
+    "peg": 1.15
    }
   },
   {
-   "ticker": "300012.SZ",
-   "name": "",
-   "date": "2026-12-12",
+   "ticker": "603565.SS",
+   "name": "SHANGHAI ZHONGGU LOGISTICS CO L",
+   "date": "2026-12-26",
    "score": 5,
    "known": 5,
    "flags": {
@@ -78,13 +91,13 @@
    },
    "badges": {
     "dilution_pct": 0.0,
-    "peg": 2.46
+    "peg": 6.19
    }
   },
   {
    "ticker": "002832.SZ",
-   "name": "",
-   "date": "2026-12-12",
+   "name": "BIEM",
+   "date": "2026-12-26",
    "score": 5,
    "known": 5,
    "flags": {
@@ -96,13 +109,31 @@
    },
    "badges": {
     "dilution_pct": 0.0,
-    "peg": 25.04
+    "peg": 25.65
+   }
+  },
+  {
+   "ticker": "300475.SZ",
+   "name": "SHANNON SEMI",
+   "date": "2026-12-26",
+   "score": 4,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": false,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": 1.6,
+    "peg": 0.07
    }
   },
   {
    "ticker": "688578.SS",
-   "name": "",
-   "date": "2026-12-12",
+   "name": "SHANGHAI ALLIST PHARMACEUTICALS",
+   "date": "2026-12-26",
    "score": 4,
    "known": 5,
    "flags": {
@@ -119,8 +150,8 @@
   },
   {
    "ticker": "600961.SS",
-   "name": "",
-   "date": "2026-12-12",
+   "name": "ZHUZHOU SMELTER GROUP CO. LTD.",
+   "date": "2026-12-26",
    "score": 4,
    "known": 5,
    "flags": {
@@ -132,13 +163,13 @@
    },
    "badges": {
     "dilution_pct": 0.0,
-    "peg": 0.09
+    "peg": 0.08
    }
   },
   {
-   "ticker": "300483.SZ",
-   "name": "",
-   "date": "2026-12-12",
+   "ticker": "601872.SS",
+   "name": "CHINA MERCHANTS ENERGY SHIPPING",
+   "date": "2026-12-26",
    "score": 4,
    "known": 5,
    "flags": {
@@ -149,14 +180,86 @@
     "analysts": true
    },
    "badges": {
-    "dilution_pct": 8.1,
-    "peg": 0.38
+    "dilution_pct": -0.9,
+    "peg": 0.16
+   }
+  },
+  {
+   "ticker": "000933.SZ",
+   "name": "SHENHUO CO.LTD",
+   "date": "2026-12-26",
+   "score": 4,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": false,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": -0.0,
+    "peg": 0.19
+   }
+  },
+  {
+   "ticker": "002552.SZ",
+   "name": "BAODING TECHNOLOGY",
+   "date": "2026-12-26",
+   "score": 4,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": false,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": -5.0,
+    "peg": 0.23
+   }
+  },
+  {
+   "ticker": "603986.SS",
+   "name": "GIGA DEVICE SEMICONDUCTOR INC",
+   "date": "2026-12-26",
+   "score": 4,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": false,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": 0.6,
+    "peg": 0.28
+   }
+  },
+  {
+   "ticker": "601168.SS",
+   "name": "WESTERN MINING CO. LTD.",
+   "date": "2026-12-26",
+   "score": 4,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": false,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": 0.0,
+    "peg": 0.32
    }
   },
   {
    "ticker": "301031.SZ",
-   "name": "",
-   "date": "2026-12-12",
+   "name": "SINOFUSE ELECTRIC",
+   "date": "2026-12-26",
    "score": 4,
    "known": 5,
    "flags": {
@@ -168,13 +271,67 @@
    },
    "badges": {
     "dilution_pct": 0.2,
+    "peg": 0.37
+   }
+  },
+  {
+   "ticker": "603259.SS",
+   "name": "WUXI APPTEC CO LTD",
+   "date": "2026-12-26",
+   "score": 4,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": false,
+    "profit": true,
+    "momentum": true,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": 3.3,
+    "peg": 0.39
+   }
+  },
+  {
+   "ticker": "300483.SZ",
+   "name": "SINO PRIMA GAS",
+   "date": "2026-12-26",
+   "score": 4,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": false,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": 8.1,
+    "peg": 0.39
+   }
+  },
+  {
+   "ticker": "600487.SS",
+   "name": "HENGTONG OPTIC-ELECTRIC CO.LTD",
+   "date": "2026-12-26",
+   "score": 4,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": false,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": 0.0,
     "peg": 0.4
    }
   },
   {
    "ticker": "000833.SZ",
-   "name": "",
-   "date": "2026-12-12",
+   "name": "YUEGUI",
+   "date": "2026-12-26",
    "score": 4,
    "known": 5,
    "flags": {
@@ -191,8 +348,8 @@
   },
   {
    "ticker": "000973.SZ",
-   "name": "",
-   "date": "2026-12-12",
+   "name": "FSPG",
+   "date": "2026-12-26",
    "score": 4,
    "known": 5,
    "flags": {
@@ -204,67 +361,13 @@
    },
    "badges": {
     "dilution_pct": 0.0,
-    "peg": 0.45
+    "peg": 0.43
    }
   },
   {
-   "ticker": "603129.SS",
-   "name": "",
-   "date": "2026-12-12",
-   "score": 4,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": false,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": 0.8,
-    "peg": 0.54
-   }
-  },
-  {
-   "ticker": "002920.SZ",
-   "name": "",
-   "date": "2026-12-12",
-   "score": 4,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": false,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": 7.5,
-    "peg": 0.64
-   }
-  },
-  {
-   "ticker": "603939.SS",
-   "name": "",
-   "date": "2026-12-12",
-   "score": 4,
-   "known": 5,
-   "flags": {
-    "growth": false,
-    "cash": true,
-    "profit": true,
-    "momentum": true,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": -0.0,
-    "peg": 0.94
-   }
-  },
-  {
-   "ticker": "002130.SZ",
-   "name": "",
-   "date": "2026-12-12",
+   "ticker": "688183.SS",
+   "name": "SHENGYI ELECTRONICS CO LTD",
+   "date": "2026-12-26",
    "score": 4,
    "known": 5,
    "flags": {
@@ -276,115 +379,7 @@
    },
    "badges": {
     "dilution_pct": 0.0,
-    "peg": 0.94
-   }
-  },
-  {
-   "ticker": "601886.SS",
-   "name": "",
-   "date": "2026-12-12",
-   "score": 4,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": false,
-    "momentum": true,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": 0.0,
-    "peg": 0.95
-   }
-  },
-  {
-   "ticker": "600079.SS",
-   "name": "",
-   "date": "2026-12-12",
-   "score": 4,
-   "known": 5,
-   "flags": {
-    "growth": false,
-    "cash": true,
-    "profit": true,
-    "momentum": true,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": 0.0,
-    "peg": 1.28
-   }
-  },
-  {
-   "ticker": "603444.SS",
-   "name": "",
-   "date": "2026-12-12",
-   "score": 4,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": false,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": 0.0,
-    "peg": 1.36
-   }
-  },
-  {
-   "ticker": "688615.SS",
-   "name": "",
-   "date": "2026-12-12",
-   "score": 4,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": false,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": 0.0,
-    "peg": 1.68
-   }
-  },
-  {
-   "ticker": "002653.SZ",
-   "name": "",
-   "date": "2026-12-12",
-   "score": 4,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": false,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": 0.0,
-    "peg": 2.4
-   }
-  },
-  {
-   "ticker": "600189.SS",
-   "name": "",
-   "date": "2026-12-12",
-   "score": 4,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": false,
-    "momentum": true,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": 0.0,
-    "peg": 2.41
+    "peg": 0.47
    }
   }
  ]
