@@ -1,9 +1,9 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "markets": {
   "us": {
    "data_date": "2026-12-24",
-   "scored": 1474,
+   "scored": 1473,
    "picks": [
     {
      "ticker": "FORM",
@@ -26,7 +26,7 @@
    "checked": 40,
    "dropped": 39,
    "market_up": true,
-   "median_prob": 0.389
+   "median_prob": 0.39
   },
   "cn": {
    "data_date": "2026-12-25",
@@ -221,7 +221,7 @@
   },
   "jp": {
    "data_date": "2026-12-25",
-   "scored": 1499,
+   "scored": 1497,
    "picks": [
     {
      "ticker": "4165.T",
@@ -278,7 +278,7 @@
    "checked": 40,
    "dropped": 37,
    "market_up": true,
-   "median_prob": 0.259
+   "median_prob": 0.26
   },
   "tw": {
    "data_date": "2026-12-24",
@@ -380,61 +380,9 @@
   "kr": {
    "data_date": "2026-12-24",
    "scored": 1200,
-   "picks": [
-    {
-     "ticker": "417970.KQ",
-     "name": "Model Solution",
-     "price": 9690.0,
-     "prob": 0.754,
-     "rank": 1,
-     "r6m": -13.9,
-     "from_hi": -66.3,
-     "volu_ratio": 1.15,
-     "passed": [
-      "صورت مالی"
-     ],
-     "health": "5/5",
-     "canslim": "1/7",
-     "buffett": "3/5",
-     "quality": "⭐۰/۵ (۱ نامعلوم)"
-    },
-    {
-     "ticker": "054540.KQ",
-     "name": "SYMTEK",
-     "price": 5450.0,
-     "prob": 0.753,
-     "rank": 2,
-     "r6m": -27.8,
-     "from_hi": -66.4,
-     "volu_ratio": 0.33,
-     "passed": [
-      "صورت مالی"
-     ],
-     "health": "5/5",
-     "canslim": "2/7",
-     "buffett": "0/5",
-     "quality": "⭐۲/۵ (۱ نامعلوم) ⚠️رقیق‌شدن"
-    },
-    {
-     "ticker": "481070.KQ",
-     "name": "AU BRANDZ",
-     "price": 10130.0,
-     "prob": 0.747,
-     "rank": 3,
-     "r6m": -19.8,
-     "from_hi": -63.0,
-     "volu_ratio": 1.59,
-     "passed": [
-      "بافت"
-     ],
-     "health": "4/5",
-     "canslim": "2/7",
-     "buffett": "5/5",
-     "quality": "⭐۱/۵ (۱ نامعلوم)"
-    }
-   ],
+   "picks": [],
    "checked": 40,
-   "dropped": 37,
+   "dropped": 40,
    "market_up": false,
    "median_prob": 0.53
   },
