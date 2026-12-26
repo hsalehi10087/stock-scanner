@@ -844,13 +844,14 @@
 }
 },
 "ATYR": {
-"count": 1,
+"count": 2,
 "events": [
-"2026-12-23"
+"2026-12-23",
+"2026-12-24"
 ],
 "first_date": "2026-12-23",
 "first_price": 5.05,
-"last_date": "2026-12-23",
+"last_date": "2026-12-24",
 "qs": 1,
 "qs_flags": {
 "analysts": true,
@@ -2405,13 +2406,14 @@
 }
 },
 "FLD": {
-"count": 1,
+"count": 2,
 "events": [
-"2026-12-23"
+"2026-12-23",
+"2026-12-24"
 ],
 "first_date": "2026-12-23",
 "first_price": 7.65,
-"last_date": "2026-12-23",
+"last_date": "2026-12-24",
 "qs": 1,
 "qs_flags": {
 "analysts": true,
@@ -3617,6 +3619,23 @@
 "profit": false
 }
 },
+"MAAS": {
+"count": 1,
+"events": [
+"2026-12-24"
+],
+"first_date": "2026-12-24",
+"first_price": 24.3,
+"last_date": "2026-12-24",
+"qs": 1,
+"qs_flags": {
+"analysts": null,
+"cash": false,
+"growth": null,
+"momentum": true,
+"profit": false
+}
+},
 "MANE": {
 "count": 1,
 "events": [
@@ -4360,6 +4379,23 @@
 "profit": true
 }
 },
+"ONDS": {
+"count": 1,
+"events": [
+"2026-12-24"
+],
+"first_date": "2026-12-24",
+"first_price": 5.17,
+"last_date": "2026-12-24",
+"qs": 1,
+"qs_flags": {
+"analysts": false,
+"cash": false,
+"growth": true,
+"momentum": false,
+"profit": false
+}
+},
 "ONEW": {
 "count": 2,
 "events": [
@@ -4883,15 +4919,16 @@
 }
 },
 "RPD": {
-"count": 3,
+"count": 4,
 "events": [
 "2026-10-26",
 "2026-11-18",
-"2026-12-08"
+"2026-12-08",
+"2026-12-24"
 ],
 "first_date": "2026-10-26",
 "first_price": 17.93,
-"last_date": "2026-12-08",
+"last_date": "2026-12-24",
 "qs": 3,
 "qs_flags": {
 "analysts": true,
@@ -5500,15 +5537,16 @@
 }
 },
 "SPWR": {
-"count": 3,
+"count": 4,
 "events": [
 "2026-12-08",
 "2026-12-10",
-"2026-12-17"
+"2026-12-17",
+"2026-12-24"
 ],
 "first_date": "2026-12-08",
 "first_price": 5.28,
-"last_date": "2026-12-17",
+"last_date": "2026-12-24",
 "qs": 1,
 "qs_flags": {
 "analysts": false,
@@ -6229,14 +6267,15 @@
 }
 },
 "WATT": {
-"count": 2,
+"count": 3,
 "events": [
 "2026-10-28",
-"2026-11-09"
+"2026-11-09",
+"2026-12-24"
 ],
 "first_date": "2026-10-28",
 "first_price": 10.9,
-"last_date": "2026-11-09",
+"last_date": "2026-12-24",
 "qs": 1,
 "qs_flags": {
 "analysts": null,
@@ -6404,6 +6443,23 @@
 "growth": true,
 "momentum": false,
 "profit": true
+}
+},
+"XIFR": {
+"count": 1,
+"events": [
+"2026-12-24"
+],
+"first_date": "2026-12-24",
+"first_price": 10.78,
+"last_date": "2026-12-24",
+"qs": 1,
+"qs_flags": {
+"analysts": false,
+"cash": true,
+"growth": false,
+"momentum": false,
+"profit": false
 }
 },
 "XMAX": {
