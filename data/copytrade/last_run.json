@@ -1,13 +1,15 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "new": 0,
  "log": [
-  "Congress CapitolTrades: 4 rows",
+  "Congress CapitolTrades: 99 rows",
   "13F: 157 events",
   "ARK: 0 events",
-  "Congress: 1 events from 4 rows",
-  "House PTR: 1 new reports, 0 stock events",
-  "Insiders: 17 events",
-  "new events: 0 (total sources: 13F/ARK/Congress/Insiders)"
+  "Congress: 1 events from 99 rows",
+  "House PTR: 0 new reports, 0 stock events",
+  "Insiders: 14 events",
+  "new events: 0 (total sources: 13F/ARK/Congress/Insiders)",
+  "select: 15/33 leaders pass (SPY 3y +61%)",
+  "select failed: Object of type bool is not JSON serializable"
  ]
 }
