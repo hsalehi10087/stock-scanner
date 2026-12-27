@@ -1,0 +1,29 @@
+name: 🎯 Analyst views — track record (weekly, Friday ~16:30 Tehran)
+
+on:
+  schedule:
+    - cron: '0 13 * * 5'   # جمعه، پیش از «چشم‌انداز یک‌ماهه» (۱۸:۲۳ تهران)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q yfinance pandas
+      - run: python3 market_intel/views_eval.py
+      - name: Save
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "Views Eval Bot"
+          git add -f data/analyst_views/eval.csv data/analyst_views/eval_summary.json || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "🎯 analyst views track record $(date -u +%F)"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((RANDOM % 20 + 10)); done

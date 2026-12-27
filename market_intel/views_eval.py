@@ -46,12 +46,13 @@ def forward_returns(df):
         before = s[s.index < d]                     # آخرین قیمت قبل از گزارش ۰۵:۰۰ تهران
         after = s[s.index >= d]
         if before.empty or after.empty:
-            out.append((None, None))
+            out.append((None, None, None))
             continue
         p0 = before.iloc[-1]
         diff = (lambda p: p - p0) if r['asset'] == 'rates' else (lambda p: p / p0 - 1)
-        out.append((diff(after.iloc[0]), diff(after.iloc[4]) if len(after) > 4 else None))
-    df['fwd1'], df['fwd5'] = zip(*out)
+        out.append((diff(after.iloc[0]), diff(after.iloc[4]) if len(after) > 4 else None,
+                    diff(after.iloc[19]) if len(after) > 19 else None))
+    df['fwd1'], df['fwd5'], df['fwd20'] = zip(*out)
     return df
 
 
@@ -62,13 +63,20 @@ def main():
         return
     df = forward_returns(df)
     df['sign'] = df['stance'].map(SIGN)
-    for h in ('fwd1', 'fwd5'):
+    for h in ('fwd1', 'fwd5', 'fwd20'):
         df[f'hit_{h}'] = (df['sign'] * df[h]).gt(0).where(df['sign'].notna() & df[h].notna())
     df.to_csv(os.path.join(DIR, 'eval.csv'), index=False)
     print(f'{len(df)} ردیف از {df["date"].nunique()} روز')
     g = df[df['sign'].notna()].groupby('asset')
-    print(pd.DataFrame({'n': g.size(), 'hit_1d': g['hit_fwd1'].mean().round(2), 'hit_5d': g['hit_fwd5'].mean().round(2),
-                        'avg_signed_1d': g.apply(lambda x: (x['sign'] * x['fwd1']).mean()).round(4)}))
+    tab = pd.DataFrame({'n': g.size(), 'hit_1d': g['hit_fwd1'].mean().round(2), 'hit_5d': g['hit_fwd5'].mean().round(2),
+                        'hit_20d': g['hit_fwd20'].mean().round(2), 'n_20d': g['hit_fwd20'].count(),
+                        'avg_signed_1d': g.apply(lambda x: (x['sign'] * x['fwd1']).mean()).round(4)})
+    print(tab)
+    # خلاصه برای «چشم‌انداز یک‌ماهه»: آیا stance در گذشته جهت ۲۰ روز بعد را درست گفته؟ (۰٫۵ = سکه انداختن)
+    summ = {'date': dt.date.today().isoformat(), 'days': int(df['date'].nunique()),
+            'assets': {a: {k: (None if pd.isna(v) else (int(v) if k.startswith('n') else float(v))) for k, v in r.items()}
+                       for a, r in tab.to_dict('index').items()}}
+    json.dump(summ, open(os.path.join(DIR, 'eval_summary.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     if 'confidence' in df and df['confidence'].astype(bool).any():
         print(df[df['sign'].notna()].groupby('confidence')['hit_fwd1'].agg(['size', 'mean']).round(2))
 
