@@ -19,6 +19,7 @@ STATE, REQ = os.path.join(OUT, 'state.json'), os.path.join(OUT, 'request.json')
 SEL, TODAY, CAP = (os.path.join(OUT, x) for x in ('selected.json', 'today.json', 'caption.txt'))
 LEDGER, WEEKLY, WCAP = (os.path.join(OUT, x) for x in ('signals.json', 'weekly.json', 'weekly_caption.txt'))
 FIRST_DAYS, OVERLAP_DAYS, MAX_PER_RUN, MAX_CARDS = 10, 3, 60, 6
+MAX_PER_RUN_WEEKEND = 150
 
 
 def jload(p, d):
@@ -73,7 +74,10 @@ def classify(r):
 def cmd_request():
     st = jload(STATE, {})
     since = st.get('since') or shamsi(FIRST_DAYS)
-    jsave(REQ, {'since': since, 'done': st.get('done', []), 'max': MAX_PER_RUN})
+    # پنجشنبه و جمعه بازار بسته است و کدال خلوت‌تر؛ سهمیه‌ی بیشتر برای جبران گزارش‌های عقب‌مانده
+    wd = (dt.datetime.utcnow() + dt.timedelta(hours=3, minutes=30)).weekday()
+    mx = MAX_PER_RUN_WEEKEND if wd in (3, 4) else MAX_PER_RUN
+    jsave(REQ, {'since': since, 'done': st.get('done', []), 'max': mx})
     print(open(REQ, encoding='utf-8').read())
 
 

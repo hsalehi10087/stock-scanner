@@ -41,7 +41,7 @@
 ## موقعیت های آپشن ایران (پیام جدا، هر روز بعد از گزارش بالا)
 10. روی همان صفحه‌ی `https://www.tsetmc.com/`، `browser_evaluate` با محتوای `iran/browser/options_screen.js` (حدود ۲۰ ثانیه). خروجی یک رشته‌ی JSON فشرده است؛
     آن را عیناً در `/tmp/options.json` ذخیره کن (فقط کپی؛ هیچ عددی را دستی عوض نکن و بعد از ذخیره با خروجی مرورگر تطبیق بده).
-11. `python3 iran/iran_agent.py options /tmp/options.json` ← `data/iran_growth/options_message.txt` و `options_today.json` را می‌نویسد و پیام را چاپ می‌کند.
+11. `python3 iran/iran_agent.py options /tmp/options.json <تاریخ جلسه YYYYMMDD از GetMarketOverview>` (آرگومان دوم اختیاری است؛ اگر بدهی خط تاریخ خودش درست می‌شود و جابه‌جایی دستی لازم نیست؛ پیشنهادها در `options_history.csv` ثبت می‌شوند) ← `data/iran_growth/options_message.txt` و `options_today.json` را می‌نویسد و پیام را چاپ می‌کند.
     `git add -f data/iran_growth && git commit && git pull --rebase && git push`.
 12. `options_message.txt` را همان‌طور که هست، در یک پیام جدا (بعد از پیام‌های گزارش رشد) با همان گردش‌کار تلگرام به 75439320 بفرست؛ چیزی اضافه نکن.
     اگر خروجی مرورگر `error` داشت یا tsetmc باز نشد، پیام آپشن را نفرست و فقط در خلاصه‌ی پایانی بنویس چرا. قاعده: نقدشوندگی (≥۳۰ معامله، ≥۵ میلیارد ریال،

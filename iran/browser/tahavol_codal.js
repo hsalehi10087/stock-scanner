@@ -1,6 +1,6 @@
 // «تحول بنیادی» — مرحله‌ی کدال. با browser_run_code_unsafe روی https://www.codal.ir/ اجرا شود.
 // قبلش: window.name = محتوای data/tahavol/request.json  ← {since:"1405/09/01", done:[...], max:60}
-// خروجی در window.__th (status: running | done | blocked). با اولین ۴۲۹ متوقف می‌شود؛ حلقه نزن.
+// خروجی در window.__th (status: running | done | blocked). با اولین ۴۲۹ متوقف می‌شود؛ خطای ۵xx یک گزارش را تا ۲ بار رد می‌کند و ادامه می‌دهد. حلقه نزن.
 async (page) => {
   const req = JSON.parse(await page.evaluate(() => window.name));
   await page.evaluate(() => { window.__th = {status:'listing', done:0, total:0, res:[], pending:[], err:[], newest:null}; });
@@ -29,7 +29,7 @@ async (page) => {
     const en=s=>(s||'').replace(/[۰-۹]/g,c=>FAd.indexOf(c));
     const fix=s=>(s||'').replace(/ي/g,'ی').replace(/ك/g,'ک').replace(/\s+/g,' ').trim();
     const sleep=ms=>new Promise(r=>setTimeout(r,ms));
-    let blocked=false; const letters=[];
+    let blocked=false, serverErr=0; const letters=[];
     try {
       for (const state of [0,1]) {            // 0 = بورس تهران، 1 = فرابورس
         for (let pg=1; pg<=25 && !blocked; pg++) {
@@ -69,8 +69,12 @@ async (page) => {
       for (const l of batch) {
         let rec=null;
         if (!blocked) try {
-          const r=await page.context().request.get(l.excel,{timeout:90000});
-          if (r.status()!==200) { blocked=true; await page.evaluate(e=>window.__th.err.push(e), l.sym+':excel'+r.status()); }
+          let r=await page.context().request.get(l.excel,{timeout:90000});
+          // خطای سرور (۵xx) یعنی محدودیت نیست: یک دقیقه صبر، یک بار دیگر؛ اگر باز ۵xx بود این گزارش می‌ماند برای بعد و بقیه ادامه می‌یابد.
+          // بعد از ۳ خطای سرور یا هر ۴۲۹/۴۰۳ مثل قبل متوقف می‌شود.
+          if (r.status()>=500) { await sleep(60000); r=await page.context().request.get(l.excel,{timeout:90000}); }
+          if (r.status()>=500 && ++serverErr<3) { await page.evaluate(e=>window.__th.err.push(e), l.sym+':excel'+r.status()+':skip'); }
+          else if (r.status()!==200) { blocked=true; await page.evaluate(e=>window.__th.err.push(e), l.sym+':excel'+r.status()); }
           else { const p=await page.evaluate(parseFn, await r.text()); const {excel,...meta}=l; rec={...meta,...(p||{none:'no_table'})}; }
         } catch(e) { await page.evaluate(x=>window.__th.err.push(x), l.sym+':'+String(e).slice(0,80)); }
         await page.evaluate(([rec,p])=>{const t=window.__th; if(rec){t.res.push(rec);}else{t.pending.push(p);} t.done++;},[rec,{id:l.id,pub:l.pub}]);

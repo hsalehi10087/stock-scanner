@@ -51,6 +51,9 @@ def total(v):
     return 0
 
 
+MAX_NEW = 6  # در بازار همه‌سبز ده‌ها گروه «تازه» می‌شوند؛ فقط قوی‌ترین‌ها در تصویر
+
+
 def table(rows):
     out = ''
     for r in rows:
@@ -72,7 +75,12 @@ def build(d, font_dir):
     mood = ''
     if up / max(n, 1) >= 0.7:
         mood = '<div class="note">⚠️ امروز بیشتر بازار هم‌زمان سبز است؛ لیدرِ گروه‌ها کمتر از روزهای عادی معنا دارد.</div>'
-    new = table(d['new']) if d['new'] else '<div class="box">امروز گروه تازه‌ای حرکت را شروع نکرد.</div>'
+    # گروه‌های تازه: قوی‌ترین‌ها اول (سهم نمادهای در صف، بعد پول حقیقی)؛ فقط MAX_NEW تا در تصویر، بقیه با نام
+    ranked = sorted(d['new'], key=lambda r: (-(r[2] / max(r[1], 1)), -r[6]))
+    extra = ranked[MAX_NEW:]
+    more = (f'<div class="hint">و {num(len(extra))} گروه تازه‌ی ضعیف‌تر: ' + '، '.join(esc(r[0]) for r in extra[:15])
+            + (' …' if len(extra) > 15 else '') + '</div>') if extra else ''
+    new = (table(ranked[:MAX_NEW]) + more) if d['new'] else '<div class="box">امروز گروه تازه‌ای حرکت را شروع نکرد.</div>'
     go = table(d['go']) if d['go'] else '<div class="box">گروهی در ادامه‌ی حرکت نبود.</div>'
     ready = ''.join(
         f'<div class="box"><b>{esc(g)}</b> — {esc(s)}<small>قدرت خریدار {num(pw, 1)} برابر فروشنده · '
@@ -92,7 +100,7 @@ td.g{{text-align:right;width:36%}} td.s{{font-family:T;font-size:22px;color:#ffd
 .note{{background:#3a3020;border-radius:12px;padding:8px 14px;margin-top:10px}} .foot{{font-size:16px;color:#9fb0c4;margin-top:16px}}
 </style><body><h1>🧭 لیدر گروه‌های بورس</h1>
 <div class="sub">{jalali(d['date'])} — {num(up)} سهم از {num(n)} سهم مثبت، {num(q)} سهم در صف خرید</div>{mood}
-<h2>🚀 تازه شروع به حرکت کرده‌اند</h2><div class="hint">روز اول یا دوم حرکت گروه</div>{new}
+<h2>🚀 تازه شروع به حرکت کرده‌اند</h2><div class="hint">روز اول یا دوم حرکت گروه؛ {num(min(len(d['new']), MAX_NEW))} گروه قوی‌تر از {num(len(d['new']))} (بیشترین سهم نماد در صف، بعد پول حقیقی)</div>{new}
 <h2>👀 آماده‌ی حرکت (هنوز راه نیفتاده)</h2><div class="hint">استراحت کرده‌اند ولی پول حقیقی و حجم در حال ورود است</div>{ready}
 <h2>🔥 در ادامه‌ی حرکت</h2><div class="hint">سه روز یا بیشتر پشت سر هم؛ احتمال استراحت بیشتر است</div>{go}
 {rest}

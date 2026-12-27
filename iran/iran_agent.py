@@ -255,8 +255,29 @@ def merge(res_path, codal_path, track_path, regime_path=None):
 MAX_RATIO = 2.0  # قراردادی که نوسان ضمنی‌اش بیش از دو برابر نوسان واقعی پایه است «گران» حساب می‌شود و نمی‌آید
 
 
-def options(res_path):
-    """پیام «موقعیت های آپشن ایران» را از خروجی iran/browser/options_screen.js می‌سازد (فقط همان عددها)."""
+OPT_HIST = os.path.join(OUT, 'options_history.csv')
+OPT_COLS = ['date', 'side', 'sym', 'und', 'S', 'K', 'exp', 'dte', 'prem', 'iv', 'hv', 'ratio']
+
+
+def record_options(d, calls, puts, day):
+    """موقعیت‌های پیشنهادی هر روز در options_history.csv ثبت می‌شود تا بعداً کارنامه‌شان (تا سررسید) حساب شود."""
+    rows = list(csv.DictReader(open(OPT_HIST, encoding='utf-8'))) if os.path.exists(OPT_HIST) else []
+    seen = {(r['date'], r['sym']) for r in rows}
+    for side, lst in (('call', calls), ('put', puts)):
+        for x in lst:
+            if (day, x['sym']) not in seen:
+                rows.append({'date': day, 'side': side, **{k: x.get(k, '') for k in OPT_COLS[2:]}})
+    with open(OPT_HIST, 'w', encoding='utf-8', newline='') as fh:
+        w = csv.DictWriter(fh, fieldnames=OPT_COLS)
+        w.writeheader()
+        for r in rows:
+            w.writerow({k: r.get(k, '') for k in OPT_COLS})
+    return len({r['date'] for r in rows}), len(rows)
+
+
+def options(res_path, session=None):
+    """پیام «موقعیت های آپشن ایران» را از خروجی iran/browser/options_screen.js می‌سازد (فقط همان عددها).
+    session (اختیاری، YYYYMMDD از GetMarketOverview): اگر تاریخ داده‌ی پایه یک جلسه عقب‌تر بود، خط تاریخ درست نوشته می‌شود."""
     d = jload(res_path, None)
     if not d or d.get('error') or 'cov' not in d:
         sys.exit('options: نتیجه‌ی معتبر نیست: ' + json.dumps(d, ensure_ascii=False)[:200])
@@ -269,11 +290,17 @@ def options(res_path):
                 f"   قیمت آپشن {x['prem']:,.0f} ریال | سربه‌سر: پایه باید {abs(x['be']):.1f}٪ {sign} برود | {fa(x['trades'])} معامله",
                 f"   نوسان ضمنی {fa(x['iv'])}٪ در برابر واقعی {fa(x['hv'])}٪ ({x['ratio']:.1f} برابر) | بازده ۲۰ روزه‌ی پایه {x['ret20']:+.1f}٪"]
 
+    dd = str(d.get('date', '')).replace('-', '')
+    if session and dd and dd < str(session):
+        when = f"قیمت‌ها: جلسه‌ی {jdate(session)} (میانگین ۵۰ روزه و نوسان پایه تا {jdate(dd)})"
+    else:
+        when = f"آخرین جلسه: {jdate(d.get('date', '؟'))}"
     L = ['🎯 موقعیت های آپشن ایران',
-         f"آخرین جلسه: {jdate(d.get('date', '؟'))} | {fa(c['total'])} قرارداد، {fa(c['traded'])} تا معامله شدند روی {fa(d['unds'])} دارایی پایه؛ "
+         f"{when} | {fa(c['total'])} قرارداد، {fa(c['traded'])} تا معامله شدند روی {fa(d['unds'])} دارایی پایه؛ "
          f"{fa(d['liq'])} تا نقدشونده بودند ({fa(d['liqCalls'])} کال، {fa(d['liqPuts'])} پوت).", '']
     calls = [x for x in d.get('calls', []) if x['ratio'] <= MAX_RATIO]
     puts = [x for x in d.get('puts', []) if x['ratio'] <= MAX_RATIO]
+    ndays, nrec = record_options(d, calls, puts, str(session or dd or dt.date.today().strftime('%Y%m%d')))
     if calls:
         L.append('📈 کال (پایه بالای میانگین ۵۰ روزه؛ از ارزان به گران):')
         for i, x in enumerate(calls, 1):
@@ -294,7 +321,8 @@ def options(res_path):
     skipped = c.get('unparsed', 0) + c.get('noUnd', 0) + c.get('noDate', 0)
     if skipped:
         L.append(f"⚠️ {fa(skipped)} قرارداد خوانده نشد (نام یا تاریخ ناشناخته).")
-    L += ['صرفاً غربال‌گری برای بررسی بیشتر؛ توصیه‌ی خرید نیست. خریدار آپشن ممکن است کل مبلغ پرداختی را از دست بدهد.']
+    L += [f"همه‌ی پیشنهادها ثبت می‌شوند تا کارنامه‌شان تا سررسید حساب شود ({fa(nrec)} پیشنهاد در {fa(ndays)} روز تا امروز).",
+          'صرفاً غربال‌گری برای بررسی بیشتر؛ توصیه‌ی خرید نیست. خریدار آپشن ممکن است کل مبلغ پرداختی را از دست بدهد.']
     open(OPT_MSG, 'w', encoding='utf-8').write('\n'.join(L) + '\n')
     print('\n'.join(L))
 
@@ -306,6 +334,6 @@ if __name__ == '__main__':
     elif cmd == 'merge':
         merge(sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5] if len(sys.argv) > 5 else None)
     elif cmd == 'options':
-        options(sys.argv[2])
+        options(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)
     else:
         sys.exit('plan | merge | options')
