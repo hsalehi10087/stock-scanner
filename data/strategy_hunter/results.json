@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:57:42+00:00",
+ "updated": "2026-12-27T19:56:40+00:00",
  "results": {
   "00da7e24c9-scalping-bots-safe-haven-vault": {
    "name": "3 mechanical bots with 25% safe-haven vault",
@@ -113,7 +113,19 @@
    "oos_start": "2020-12-10",
    "forward_days": 28,
    "forward_usd": 887.6,
-   "verdict": "قبول"
+   "verdict": "قبول",
+   "robust_symbols": [
+    "QQQ",
+    "IWM",
+    "DIA"
+   ],
+   "robust_out_sample": {
+    "cagr": 5.68,
+    "sharpe": 0.74,
+    "max_dd": -10.98,
+    "total": 39.44
+   },
+   "robust_verdict": "قبول"
   },
   "05952ee40d-tqqq-sqqq-rsi-vol-regime": {
    "name": "TQQQ/SQQQ RSI14 + QQQ vol regime mix",
@@ -213,16 +225,16 @@
     "total": 155.71
    },
    "buyhold_full": {
-    "cagr": 52.48,
+    "cagr": 52.63,
     "sharpe": 0.97,
     "max_dd": -83.4,
-    "total": 15680.15
+    "total": 15863.97
    },
    "buyhold_out_sample": {
-    "cagr": 18.12,
+    "cagr": 18.5,
     "sharpe": 0.59,
     "max_dd": -65.52,
-    "total": 82.14
+    "total": 84.26
    },
    "trades": 55,
    "win_rate": 47.3,
@@ -232,7 +244,19 @@
    "oos_start": "2023-05-24",
    "forward_days": 38,
    "forward_usd": 1000.0,
-   "verdict": "قبول"
+   "verdict": "قبول مشروط: فقط روی نماد ادعاشده کار کرد، نه روی ETH-USD، SOL-USD، BNB-USD",
+   "robust_symbols": [
+    "ETH-USD",
+    "SOL-USD",
+    "BNB-USD"
+   ],
+   "robust_out_sample": {
+    "cagr": 1.28,
+    "sharpe": 0.21,
+    "max_dd": -39.12,
+    "total": 3.56
+   },
+   "robust_verdict": "رد: بازده نسبت به ریسک ضعیف"
   },
   "101b4bc443-index-930-orb-plain": {
    "name": "Plain 9:30 opening range breakout on NQ/ES/YM",
@@ -421,13 +445,13 @@
     "cagr": 13.23,
     "sharpe": 0.69,
     "max_dd": -43.52,
-    "total": 341.76
+    "total": 341.97
    },
    "in_sample": {
     "cagr": 5.8,
     "sharpe": 0.4,
     "max_dd": -43.52,
-    "total": 60.3
+    "total": 60.37
    },
    "out_sample": {
     "cagr": 32.55,
@@ -636,16 +660,16 @@
    "status": "implemented",
    "reason_not_testable": null,
    "full": {
-    "cagr": -5.19,
+    "cagr": -5.26,
     "sharpe": -0.12,
-    "max_dd": -83.22,
-    "total": -69.33
+    "max_dd": -83.49,
+    "total": -69.82
    },
    "in_sample": {
-    "cagr": -8.37,
+    "cagr": -8.47,
     "sharpe": -0.25,
-    "max_dd": -78.62,
-    "total": -74.27
+    "max_dd": -78.96,
+    "total": -74.68
    },
    "out_sample": {
     "cagr": 2.67,
@@ -657,7 +681,7 @@
     "cagr": 4.92,
     "sharpe": 0.31,
     "max_dd": -72.68,
-    "total": 190.33
+    "total": 190.32
    },
    "buyhold_out_sample": {
     "cagr": -0.17,
@@ -665,7 +689,7 @@
     "max_dd": -60.81,
     "total": -1.1
    },
-   "trades": 637,
+   "trades": 638,
    "win_rate": 53.8,
    "avg_trade_pct": -0.07,
    "exposure": 0.7,
@@ -724,16 +748,16 @@
     "total": 159.98
    },
    "buyhold_full": {
-    "cagr": 52.48,
+    "cagr": 52.63,
     "sharpe": 0.97,
     "max_dd": -83.4,
-    "total": 15680.15
+    "total": 15863.97
    },
    "buyhold_out_sample": {
-    "cagr": 18.12,
+    "cagr": 18.5,
     "sharpe": 0.59,
     "max_dd": -65.52,
-    "total": 82.14
+    "total": 84.26
    },
    "trades": 102,
    "win_rate": 30.4,
@@ -743,7 +767,19 @@
    "oos_start": "2023-05-24",
    "forward_days": 12,
    "forward_usd": 1000.0,
-   "verdict": "قبول"
+   "verdict": "قبول مشروط: فقط روی نماد ادعاشده کار کرد، نه روی ETH-USD، SOL-USD، BNB-USD",
+   "robust_symbols": [
+    "ETH-USD",
+    "SOL-USD",
+    "BNB-USD"
+   ],
+   "robust_out_sample": {
+    "cagr": -2.1,
+    "sharpe": 0.1,
+    "max_dd": -38.48,
+    "total": -5.64
+   },
+   "robust_verdict": "رد: در آزمون خارج از نمونه زیان‌ده"
   },
   "2dec8e53ae-12-coin-crypto-4h": {
    "name": "12-coin crypto 4h strategy",
@@ -898,16 +934,16 @@
    "status": "implemented",
    "reason_not_testable": null,
    "full": {
-    "cagr": 2.98,
-    "sharpe": 0.57,
+    "cagr": 3.14,
+    "sharpe": 0.61,
     "max_dd": -13.27,
-    "total": 170.44
+    "total": 184.69
    },
    "in_sample": {
-    "cagr": 3.46,
-    "sharpe": 0.68,
+    "cagr": 3.68,
+    "sharpe": 0.74,
     "max_dd": -13.27,
-    "total": 123.91
+    "total": 135.71
    },
    "out_sample": {
     "cagr": 1.88,
@@ -928,8 +964,8 @@
     "total": 309.46
    },
    "trades": 92,
-   "win_rate": 79.3,
-   "avg_trade_pct": 1.11,
+   "win_rate": 80.4,
+   "avg_trade_pct": 1.17,
    "exposure": 0.06,
    "period": "1993-02-01 → 2026-12-24",
    "oos_start": "2016-10-18",
@@ -1028,16 +1064,16 @@
    "status": "implemented",
    "reason_not_testable": null,
    "full": {
-    "cagr": 10.86,
+    "cagr": 10.81,
     "sharpe": 0.51,
     "max_dd": -66.12,
-    "total": 321.51
+    "total": 319.21
    },
    "in_sample": {
-    "cagr": 6.45,
+    "cagr": 6.39,
     "sharpe": 0.37,
     "max_dd": -51.02,
-    "total": 84.11
+    "total": 83.1
    },
    "out_sample": {
     "cagr": 20.7,
@@ -1057,10 +1093,10 @@
     "max_dd": -35.34,
     "total": 456.48
    },
-   "trades": 96,
-   "win_rate": 70.8,
-   "avg_trade_pct": 1.86,
-   "exposure": 0.47,
+   "trades": 95,
+   "win_rate": 70.5,
+   "avg_trade_pct": 1.87,
+   "exposure": 0.46,
    "period": "2013-01-02 → 2026-12-24",
    "oos_start": "2022-10-11",
    "forward_days": 44,
@@ -1101,13 +1137,13 @@
     "cagr": 9.13,
     "sharpe": 0.77,
     "max_dd": -21.98,
-    "total": 1828.0
+    "total": 1827.99
    },
    "in_sample": {
     "cagr": 8.51,
     "sharpe": 0.74,
     "max_dd": -19.72,
-    "total": 593.21
+    "total": 593.2
    },
    "out_sample": {
     "cagr": 10.66,
@@ -1135,7 +1171,19 @@
    "oos_start": "2016-10-18",
    "forward_days": 37,
    "forward_usd": 962.62,
-   "verdict": "قبول"
+   "verdict": "قبول",
+   "robust_symbols": [
+    "QQQ",
+    "IWM",
+    "DIA"
+   ],
+   "robust_out_sample": {
+    "cagr": 7.69,
+    "sharpe": 0.65,
+    "max_dd": -20.46,
+    "total": 90.07
+   },
+   "robust_verdict": "رد: بهتر از نگه‌داشتن ساده نیست"
   },
   "43a8d23608-mnq-5min-box-breakout": {
    "name": "MNQ 5-minute opening box breakout",
@@ -1333,7 +1381,7 @@
     "cagr": 6.72,
     "sharpe": 0.6,
     "max_dd": -25.39,
-    "total": 366.88
+    "total": 366.89
    },
    "out_sample": {
     "cagr": 10.29,
@@ -1731,10 +1779,10 @@
    "status": "implemented",
    "reason_not_testable": null,
    "full": {
-    "cagr": -15.29,
-    "sharpe": -1.02,
+    "cagr": -14.77,
+    "sharpe": -0.98,
     "max_dd": -28.83,
-    "total": -28.15
+    "total": -27.28
    },
    "in_sample": {
     "cagr": -14.65,
@@ -1743,22 +1791,22 @@
     "total": -19.82
    },
    "out_sample": {
-    "cagr": -16.75,
-    "sharpe": -1.54,
+    "cagr": -15.07,
+    "sharpe": -1.36,
     "max_dd": -11.25,
-    "total": -10.38
+    "total": -9.3
    },
    "buyhold_full": {
-    "cagr": -27.82,
-    "sharpe": -0.48,
-    "max_dd": -67.3,
-    "total": -47.78
+    "cagr": -27.4,
+    "sharpe": -0.47,
+    "max_dd": -67.31,
+    "total": -47.17
    },
    "buyhold_out_sample": {
-    "cagr": -49.47,
-    "sharpe": -1.16,
+    "cagr": -49.09,
+    "sharpe": -1.14,
     "max_dd": -52.67,
-    "total": -33.5
+    "total": -33.22
    },
    "trades": 125,
    "win_rate": 29.6,
@@ -1766,8 +1814,8 @@
    "exposure": 0.16,
    "period": "2024-12-29 → 2026-12-27",
    "oos_start": "2026-05-23",
-   "forward_days": 1141,
-   "forward_usd": 968.46,
+   "forward_days": 1147,
+   "forward_usd": 980.24,
    "verdict": "رد: در آزمون خارج از نمونه زیان‌ده"
   },
   "6d26f491e2-ema9-21-rsi-macd-1h-stocks": {
@@ -1786,44 +1834,56 @@
    "status": "implemented",
    "reason_not_testable": null,
    "full": {
-    "cagr": 3.24,
-    "sharpe": 0.48,
+    "cagr": 3.37,
+    "sharpe": 0.5,
     "max_dd": -11.77,
-    "total": 9.56
+    "total": 9.98
    },
    "in_sample": {
-    "cagr": 3.14,
-    "sharpe": 0.45,
-    "max_dd": -10.13,
-    "total": 6.38
+    "cagr": 2.88,
+    "sharpe": 0.42,
+    "max_dd": -10.52,
+    "total": 5.88
    },
    "out_sample": {
-    "cagr": 3.29,
-    "sharpe": 0.54,
+    "cagr": 4.52,
+    "sharpe": 0.74,
     "max_dd": -3.95,
-    "total": 2.82
+    "total": 3.88
    },
    "buyhold_full": {
-    "cagr": 27.5,
+    "cagr": 27.38,
     "sharpe": 0.91,
     "max_dd": -33.29,
-    "total": 100.26
+    "total": 100.25
    },
    "buyhold_out_sample": {
-    "cagr": -9.4,
-    "sharpe": -0.11,
+    "cagr": -8.42,
+    "sharpe": -0.08,
     "max_dd": -33.29,
-    "total": -8.12
+    "total": -7.29
    },
-   "trades": 90,
-   "win_rate": 32.2,
-   "avg_trade_pct": 0.22,
-   "exposure": 0.36,
+   "trades": 89,
+   "win_rate": 33.7,
+   "avg_trade_pct": 0.23,
+   "exposure": 0.35,
    "period": "2024-01-31 → 2026-12-24",
-   "oos_start": "2026-02-11",
+   "oos_start": "2026-02-12",
    "forward_days": 216,
    "forward_usd": 1000.0,
-   "verdict": "قبول"
+   "verdict": "قبول مشروط: فقط روی نماد ادعاشده کار کرد، نه روی QQQ، IWM، DIA",
+   "robust_symbols": [
+    "QQQ",
+    "IWM",
+    "DIA"
+   ],
+   "robust_out_sample": {
+    "cagr": -1.55,
+    "sharpe": -0.3,
+    "max_dd": -5.5,
+    "total": -1.34
+   },
+   "robust_verdict": "رد: در آزمون خارج از نمونه زیان‌ده"
   },
   "6df64aa385-cost-4h-alma-averaging": {
    "name": "COST 4H ALMA averaging",
@@ -2103,16 +2163,16 @@
     "total": 15.7
    },
    "buyhold_full": {
-    "cagr": 19.11,
+    "cagr": 19.27,
     "sharpe": 0.63,
     "max_dd": -93.96,
-    "total": 394.49
+    "total": 400.76
    },
    "buyhold_out_sample": {
-    "cagr": -26.18,
-    "sharpe": -0.11,
+    "cagr": -25.84,
+    "sharpe": -0.1,
     "max_dd": -72.52,
-    "total": -56.5
+    "total": -55.95
    },
    "trades": 221,
    "win_rate": 51.6,
@@ -2122,7 +2182,18 @@
    "oos_start": "2024-04-01",
    "forward_days": 53,
    "forward_usd": 1000.0,
-   "verdict": "قبول"
+   "verdict": "قبول",
+   "robust_symbols": [
+    "SOL-USD",
+    "BNB-USD"
+   ],
+   "robust_out_sample": {
+    "cagr": 7.85,
+    "sharpe": 0.71,
+    "max_dd": -17.16,
+    "total": 23.04
+   },
+   "robust_verdict": "قبول"
   },
   "8047f9874b-two-stock-momentum-rule": {
    "name": "Two-stock momentum rule",
@@ -2308,7 +2379,19 @@
    "oos_start": "2018-08-21",
    "forward_days": 33,
    "forward_usd": 985.37,
-   "verdict": "قبول"
+   "verdict": "قبول",
+   "robust_symbols": [
+    "IWM",
+    "DIA",
+    "EFA"
+   ],
+   "robust_out_sample": {
+    "cagr": 4.44,
+    "sharpe": 0.44,
+    "max_dd": -18.22,
+    "total": 43.59
+   },
+   "robust_verdict": "رد: بازده نسبت به ریسک ضعیف"
   },
   "89bdd14d6e-spy-gap-fill-fade": {
    "name": "SPY gap-fill fade",
@@ -2707,16 +2790,16 @@
     "total": -51.06
    },
    "buyhold_full": {
-    "cagr": 9.13,
+    "cagr": 9.34,
     "sharpe": 0.44,
     "max_dd": -76.63,
-    "total": 68.78
+    "total": 70.78
    },
    "buyhold_out_sample": {
-    "cagr": -22.55,
-    "sharpe": -0.34,
+    "cagr": -22.04,
+    "sharpe": -0.32,
     "max_dd": -65.52,
-    "total": -36.87
+    "total": -36.12
    },
    "trades": 6,
    "win_rate": 50.0,
@@ -2969,7 +3052,7 @@
     "cagr": 3.91,
     "sharpe": 0.5,
     "max_dd": -18.15,
-    "total": 110.69
+    "total": 110.68
    },
    "out_sample": {
     "cagr": 2.97,
@@ -3032,16 +3115,16 @@
     "total": 145.22
    },
    "buyhold_full": {
-    "cagr": 46.43,
+    "cagr": 46.57,
     "sharpe": 0.91,
     "max_dd": -83.4,
-    "total": 10740.72
+    "total": 10869.36
    },
    "buyhold_out_sample": {
-    "cagr": 17.59,
-    "sharpe": 0.58,
+    "cagr": 17.97,
+    "sharpe": 0.59,
     "max_dd": -65.52,
-    "total": 81.76
+    "total": 83.92
    },
    "trades": 170,
    "win_rate": 40.0,
@@ -3051,7 +3134,19 @@
    "oos_start": "2023-04-22",
    "forward_days": 63,
    "forward_usd": 1000.0,
-   "verdict": "قبول"
+   "verdict": "قبول مشروط: فقط روی نماد ادعاشده کار کرد، نه روی ETH-USD، SOL-USD، BNB-USD",
+   "robust_symbols": [
+    "ETH-USD",
+    "SOL-USD",
+    "BNB-USD"
+   ],
+   "robust_out_sample": {
+    "cagr": -2.92,
+    "sharpe": 0.07,
+    "max_dd": -39.74,
+    "total": -7.8
+   },
+   "robust_verdict": "رد: در آزمون خارج از نمونه زیان‌ده"
   },
   "b719efd731-mnq-5min-trend-persistence": {
    "name": "MNQ 5-min intraday trend persistence",
@@ -3153,7 +3248,19 @@
    "oos_start": "2003-11-19",
    "forward_days": 15,
    "forward_usd": 1000.0,
-   "verdict": "قبول"
+   "verdict": "قبول",
+   "robust_symbols": [
+    "QQQ",
+    "IWM",
+    "DIA"
+   ],
+   "robust_out_sample": {
+    "cagr": 8.78,
+    "sharpe": 0.69,
+    "max_dd": -15.94,
+    "total": 107.34
+   },
+   "robust_verdict": "قبول"
   },
   "bd9d38fbb8-nq-orb-fvg-irl-erl": {
    "name": "15-min ORB + FVG and IRL to ERL",
@@ -3233,7 +3340,7 @@
     "cagr": 5.82,
     "sharpe": 0.58,
     "max_dd": -19.5,
-    "total": 380.49
+    "total": 380.48
    },
    "in_sample": {
     "cagr": 6.06,
@@ -3939,7 +4046,19 @@
    "oos_start": "2019-10-11",
    "forward_days": 0,
    "forward_usd": 1000.0,
-   "verdict": "قبول"
+   "verdict": "قبول",
+   "robust_symbols": [
+    "QQQ",
+    "IWM",
+    "DIA"
+   ],
+   "robust_out_sample": {
+    "cagr": 3.84,
+    "sharpe": 0.88,
+    "max_dd": -5.51,
+    "total": 31.08
+   },
+   "robust_verdict": "قبول"
   },
   "e39d89fe11-spy-rsi2-30-70": {
    "name": "SPY RSI(2) under 30, exit above 70",
@@ -3970,7 +4089,7 @@
    "out_sample": {
     "cagr": 10.49,
     "sharpe": 0.73,
-    "max_dd": -22.24,
+    "max_dd": -22.25,
     "total": 104.82
    },
    "buyhold_full": {
@@ -4076,16 +4195,16 @@
     "total": 164.07
    },
    "buyhold_full": {
-    "cagr": 57.21,
+    "cagr": 57.38,
     "sharpe": 1.02,
     "max_dd": -83.4,
-    "total": 17671.21
+    "total": 17882.1
    },
    "buyhold_out_sample": {
-    "cagr": 16.0,
-    "sharpe": 0.55,
+    "cagr": 16.4,
+    "sharpe": 0.56,
     "max_dd": -65.52,
-    "total": 66.53
+    "total": 68.5
    },
    "trades": 40,
    "win_rate": 52.5,
@@ -4095,7 +4214,19 @@
    "oos_start": "2023-07-23",
    "forward_days": 32,
    "forward_usd": 1000.0,
-   "verdict": "قبول"
+   "verdict": "قبول مشروط: فقط روی نماد ادعاشده کار کرد، نه روی ETH-USD، SOL-USD، BNB-USD",
+   "robust_symbols": [
+    "ETH-USD",
+    "SOL-USD",
+    "BNB-USD"
+   ],
+   "robust_out_sample": {
+    "cagr": -5.11,
+    "sharpe": -0.03,
+    "max_dd": -39.1,
+    "total": -13.4
+   },
+   "robust_verdict": "رد: در آزمون خارج از نمونه زیان‌ده"
   },
   "e739c4417f-crypto-perps-15m-private": {
    "name": "Private 15m crypto perps breakout rules",
