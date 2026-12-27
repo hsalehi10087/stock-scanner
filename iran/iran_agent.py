@@ -109,6 +109,52 @@ def read_hist():
     return list(csv.DictReader(open(HIST, encoding='utf-8')))
 
 
+HOLD = 60  # سیگنال بعد از ۶۰ جلسه «بسته» حساب می‌شود و نتیجه‌اش بازده همان ۶۰ جلسه است
+
+
+def sig_result(t):
+    """(بازده، برتری از شاخص، بسته‌شده؟) — برای سیگنال بسته بازده ۶۰ جلسه، وگرنه تا امروز."""
+    closed = (t.get('sessions') or 0) >= HOLD and t.get(f'r{HOLD}') is not None
+    if closed:
+        return t[f'r{HOLD}'], t.get(f'x{HOLD}'), True
+    return t['ret_pct'], t.get('x_ret'), False
+
+
+def perf_lines(items):
+    """کارنامه: برتری از شاخص کل (نه فقط سود خام)، افق‌های ۵/۲۰/۶۰ جلسه، و جدا کردن سیگنال‌های بسته‌شده."""
+    L = []
+    rs = [(t,) + sig_result(t) for t in items]
+    xs = [x for _, _, x, _ in rs if x is not None]
+    act = [r for r in rs if not r[3]]
+    clo = [r for r in rs if r[3]]
+    L.append(f"📊 کارنامه‌ی {fa(len(rs))} سیگنال ({fa(len(act))} فعال، {fa(len(clo))} بسته‌شده بعد از {fa(HOLD)} جلسه)")
+    if xs:
+        beat = sum(x > 0 for x in xs)
+        L.append(f"   از شاخص کل بهتر: {fa(beat)} از {fa(len(xs))} | میانگین برتری از شاخص {sum(xs) / len(xs):+.1f}٪ | "
+                 f"میانگین بازده خام {sum(r for _, r, _, _ in rs) / len(rs):+.1f}٪")
+        for h in (5, 20, 60):
+            v = [t[f'x{h}'] for t in items if t.get(f'x{h}') is not None]
+            if v:
+                L.append(f"   بعد از {fa(h)} جلسه: {fa(sum(x > 0 for x in v))} از {fa(len(v))} بهتر از شاخص، میانگین برتری {sum(v) / len(v):+.1f}٪")
+    else:
+        L.append(f"   میانگین بازده خام {sum(r for _, r, _, _ in rs) / len(rs):+.1f}٪ — داده‌ی شاخص کل امروز نیامد، پس برتری از بازار معلوم نیست.")
+    key = (lambda r: -(r[2] if r[2] is not None else r[1]))
+    rk = sorted(rs, key=key)
+    k = min(5, max(1, len(rk) // 2))
+    lab = 'برتری از شاخص' if xs else 'بازده'
+
+    def ln(i, r):
+        t, ret, x, c = r
+        xt = f" | نسبت به شاخص {x:+.1f}٪" if x is not None else ''
+        return f"{fa(i)}. {t['ticker']} (از {jdate(t['date'], True)}{'، بسته' if c else ''}): {ret:+.1f}٪{xt}"
+    L.append(f'🏆 بهترین سیگنال‌ها (بر اساس {lab})')
+    L += [ln(i, r) for i, r in enumerate(rk[:k], 1)]
+    L.append(f'⚠️ بدترین سیگنال‌ها (بر اساس {lab})')
+    L += [ln(i, r) for i, r in enumerate(reversed(rk[-k:]), 1)]
+    L.append('بازده با قیمت تعدیل‌شده‌ی tsetmc؛ «برتری از شاخص» = بازده سهم منهای بازده شاخص کل در همان بازه.')
+    return L
+
+
 def merge(res_path, codal_path, track_path, regime_path=None):
     res = norm_res(jload(res_path, {'meta': {}, 'final': []}))
     reg = jload(regime_path, None) if regime_path else None
@@ -196,18 +242,10 @@ def merge(res_path, codal_path, track_path, regime_path=None):
     if missing:
         L += ['', f"⚠️ رشد کدال برای {fa(len(missing))} سهم هنوز خوانده نشده (کدال محدودیت دارد؛ به‌تدریج تکمیل می‌شود): "
                   + '، '.join(x['sym'] for x, _ in missing[:15]) + (' …' if len(missing) > 15 else '')]
-    ok = [t for t in trk if t.get('ret_pct') is not None]
+    ok = [t for t in trk if t.get('ret_pct') is not None and t.get('ticker') != '__bench__']
     old = [t for t in ok if (today - dt.date.fromisoformat(t['date'])).days >= 1]
     if old:
-        rk = sorted(old, key=lambda t: -t['ret_pct'])
-        k = min(5, max(1, len(rk) // 2))
-        L += ['', '🏆 بهترین سیگنال‌ها از روز سیگنال تا امروز']
-        L += [f"{fa(i)}. {t['ticker']} (از {jdate(t['date'], True)}): {t['ret_pct']:+.1f}٪ (بیشترین {t['max_pct']:+.1f}٪، کمترین {t['min_pct']:+.1f}٪)"
-              for i, t in enumerate(rk[:k], 1)]
-        L += ['⚠️ بدترین سیگنال‌ها از روز سیگنال تا امروز']
-        L += [f"{fa(i)}. {t['ticker']} (از {jdate(t['date'], True)}): {t['ret_pct']:+.1f}٪ (بیشترین {t['max_pct']:+.1f}٪، کمترین {t['min_pct']:+.1f}٪)"
-              for i, t in enumerate(reversed(rk[-k:]), 1)]
-        L.append('بازده با قیمت تعدیل‌شده‌ی tsetmc (افزایش سرمایه و سود نقدی) حساب شده؛ مقایسه با شاخص بورس هنوز ندارد.')
+        L += [''] + perf_lines(old)
     L += ['', 'همه‌ی سیگنال‌های تازه در تاریخچه ثبت می‌شود و سود/زیانشان از روز سیگنال پیگیری می‌شود. صرفاً برای بررسی بیشتر؛ توصیه‌ی خرید نیست.']
     open(MSG, 'w', encoding='utf-8').write('\n'.join(L) + '\n')
     print('\n'.join(L))

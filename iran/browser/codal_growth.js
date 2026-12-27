@@ -39,7 +39,7 @@ async (page) => {
           const letters = (out.j && out.j.Letters) || [];
           const fix = s => (s||'').replace(/ي/g,'ی').replace(/ك/g,'ک').replace(/[‌\s]/g,'');
           const FAd='۰۱۲۳۴۵۶۷۸۹';
-          const cand = letters.filter(l => fix(l.Symbol) === fix(sym) && l.ExcelUrl && !/\(\s*شرکت[^)]*\)\s*$/.test((l.Title||'').replace(/\s+/g,' ').trim()) && /منتهی به/.test(l.Title));
+          const cand = letters.filter(l => fix(l.Symbol) === fix(sym) && l.ExcelUrl && !/\(\s*شرکت[^)]*\)\s*$/.test((l.Title||'').replace(/\s+/g,' ').trim().replace(/\(\s*اصلاحیه\s*\)\s*$/,'').trim()) && /منتهی به/.test(l.Title));
           const pend = l => { const m=(l.Title.match(/منتهی به\s*([۰-۹0-9]{4}\/[۰-۹0-9]{2}\/[۰-۹0-9]{2})/)||[])[1]||''; return m.replace(/[۰-۹]/g,c=>FAd.indexOf(c)); };
           cand.sort((a,b) => (pend(b).localeCompare(pend(a))) || ((/تلفیقی/.test(b.Title)?1:0)-(/تلفیقی/.test(a.Title)?1:0)) || ((/اصلاحیه/.test(b.Title)?1:0)-(/اصلاحیه/.test(a.Title)?1:0)) || (b.PublishDateTime||'').localeCompare(a.PublishDateTime||''));
           const l = cand[0];
