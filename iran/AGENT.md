@@ -27,6 +27,8 @@
    با اولین ۴۲۹ خودش متوقف می‌شود (`blocked`)؛ **حلقه نزن**، آنچه هست را نگه دار؛ فردا ادامه می‌دهد. نتیجه (`window.__cdr`) را در `/tmp/codal.json` ذخیره کن.
 6. دوباره `browser_navigate https://www.tsetmc.com/` و `iran/browser/track.js` را اجرا کن، با `__ROWS__` = ردیف‌های `data/iran_growth/history.csv`
    به شکل `[{ticker,date,insCode}]` (insCode را به‌صورت رشته بگذار). خروجی را در `/tmp/track.json` ذخیره کن.
+   track.js شاخص کل را هم می‌خواند و برای هر سیگنال «برتری از شاخص» و بازده ۵/۲۰/۶۰ جلسه را می‌دهد. سیگنال بعد از ۶۰ جلسه «بسته» حساب می‌شود.
+   اگر ردیف `__bench__` با err آمد، یعنی شاخص خوانده نشد؛ گزارش بدون برتری از شاخص می‌رود و چیزی حدس زده نمی‌شود.
 6b. **رژیم بازار** (همان صفحه‌ی tsetmc): `browser_evaluate` با `iran/browser/regime_today.js` (۱ تا ۲ دقیقه) ← JSON فشرده را عیناً در `/tmp/regime.json` ذخیره کن.
    روش برنده‌ی بک‌تست: اجماع K-Means و چینش میانگین‌ها (مستندات و نتایج: `iran/REGIME.md`). اگر خطا داد، مرحله ۷ را بدون `regime.json` اجرا کن (گزارش بدون بخش رژیم می‌رود).
 7. `python3 iran/iran_agent.py merge /tmp/results.json /tmp/codal.json /tmp/track.json /tmp/regime.json`

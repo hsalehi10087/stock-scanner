@@ -96,19 +96,21 @@ def perf_rows(hist, trk, px):
     rows = []
     for h in hist:
         t, p = trk.get(h['ticker']), px.get(h['ticker'])
-        r = {'sym': h['ticker'], 'date': h['date'], 'ret': None, 'base': None, 'last': None, 'adj': False}
+        r = {'sym': h['ticker'], 'date': h['date'], 'ret': None, 'base': None, 'last': None, 'adj': False, 'x': None, 'closed': False}
         if t and t.get('ret_pct') is not None:
-            r['ret'] = t['ret_pct']
+            r['ret'], r['x'], r['closed'] = ia.sig_result(t)
         if p and p.get('base') and p.get('last'):
             r['base'], r['last'], r['date'] = p['base'], p['last'], p['base_date']
-            if r['ret'] is not None and abs((p['last'] / p['base'] - 1) * 100 - r['ret']) > ADJ_TOL:
+            if r['ret'] is not None and not r['closed'] and abs((p['last'] / p['base'] - 1) * 100 - r['ret']) > ADJ_TOL:
                 r['adj'] = True
         rows.append(r)
     return rows
 
 
 def perf_html(rows):
-    known = sorted([r for r in rows if r['ret'] is not None], key=lambda r: -r['ret'])
+    xs = [r['x'] for r in rows if r['ret'] is not None and r['x'] is not None]
+    key = (lambda r: -(r['x'] if r['x'] is not None else r['ret'])) if xs else (lambda r: -r['ret'])
+    known = sorted([r for r in rows if r['ret'] is not None], key=key)
     n = len(known)
     win, lose = sum(r['ret'] > 0 for r in known), sum(r['ret'] < 0 for r in known)
     flat = n - win - lose
@@ -118,11 +120,12 @@ def perf_html(rows):
 
     def line(r, tag=''):
         if r is None:
-            return f'<tr class="gap"><td colspan="5">⋯ {num(n - N_BEST - N_WORST)} سیگنال میانی در تصویر نیامده ⋯</td></tr>'
+            return f'<tr class="gap"><td colspan="6">⋯ {num(n - N_BEST - N_WORST)} سیگنال میانی در تصویر نیامده ⋯</td></tr>'
         pr = (lambda v: num(v)) if r['base'] else (lambda v: 'نامشخص')
         star = ' <span class="y">✱</span>' if r['adj'] else ''
         return (f'<tr><td class="s">{esc(r["sym"])}{tag}</td><td>{fdate(r["date"])}</td>'
-                f'<td>{pr(r["base"])}</td><td>{pr(r["last"])}</td><td class="ret">{pct(r["ret"])}{star}</td></tr>')
+                f'<td>{pr(r["base"])}</td><td>{pr(r["last"])}</td><td class="ret">{pct(r["ret"])}{star}</td>'
+                f'<td class="ret">{pct(r["x"]) if r["x"] is not None else "—"}{" <small>بسته</small>" if r["closed"] else ""}</td></tr>')
 
     body = []
     for r in show:
@@ -132,10 +135,13 @@ def perf_html(rows):
         elif r is not None and r is known[-1]:
             tag = ' <span class="lab r">ضعیف‌ترین</span>'
         body.append(line(r, tag))
-    head = ('<tr><th>نماد</th><th>تاریخ سیگنال</th><th>قیمت سیگنال</th><th>قیمت امروز</th><th>سود/زیان</th></tr>')
+    head = ('<tr><th>نماد</th><th>تاریخ سیگنال</th><th>قیمت سیگنال</th><th>قیمت امروز</th><th>سود/زیان</th><th>نسبت به شاخص</th></tr>')
     summ = (f'<div class="box sum">از {num(len(rows))} سیگنال ثبت‌شده: <b class="g">{num(win)} سودده</b> · '
             f'<b class="r">{num(lose)} زیان‌ده</b>' + (f' · {num(flat)} بدون تغییر' if flat else '')
             + f' · میانگین بازده {pct(avg)}'
+            + (f'<br>از شاخص کل بهتر: <b>{num(sum(x > 0 for x in xs))} از {num(len(xs))}</b> · میانگین برتری از شاخص {pct(sum(xs) / len(xs))}'
+               if xs else '<br>داده‌ی شاخص کل نیامد؛ برتری از بازار معلوم نیست.')
+            + f'<br><small>سیگنال بعد از {num(ia.HOLD)} جلسه «بسته» می‌شود و نتیجه‌اش بازده همان {num(ia.HOLD)} جلسه است.</small>'
             + (f'<br>{num(unknown)} سیگنال نامشخص (قیمتی نبود).' if unknown else '') + '</div>')
     note = ''
     if any(r['adj'] for r in known):
