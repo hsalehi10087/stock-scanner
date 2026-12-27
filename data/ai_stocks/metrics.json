@@ -1,13 +1,11 @@
 {
- "date": "2026-12-26",
- "built_at": "2026-12-26T01:21:08+00:00",
- "count": 82,
+ "date": "2026-12-27",
+ "built_at": "2026-12-27T00:58:56+00:00",
+ "count": 80,
  "from_news": [
   "HASI",
-  "MRNA",
   "POR",
   "SPCX",
-  "UBER",
   "VST"
  ],
  "rules": {
@@ -42,7 +40,6 @@
   "GLXY",
   "HASI",
   "KSCP",
-  "MRNA",
   "NVTS",
   "OKLO",
   "PDYN",
@@ -119,13 +116,13 @@
    "eligible": true,
    "eligible_new": false,
    "cash_covers_burn": true,
-   "quality_score": 2,
+   "quality_score": 3,
    "quality_flags": {
     "growth": true,
     "cash": false,
     "profit": true,
     "momentum": false,
-    "analysts": false
+    "analysts": true
    }
   },
   "AMBA": {
@@ -991,13 +988,13 @@
    "eligible": true,
    "eligible_new": true,
    "cash_covers_burn": false,
-   "quality_score": 1,
+   "quality_score": 2,
    "quality_flags": {
     "growth": true,
     "cash": false,
     "profit": false,
     "momentum": false,
-    "analysts": false
+    "analysts": true
    }
   },
   "GLXY": {
@@ -1029,13 +1026,13 @@
    "eligible": false,
    "eligible_new": false,
    "cash_covers_burn": true,
-   "quality_score": 1,
+   "quality_score": 0,
    "quality_flags": {
     "growth": false,
     "cash": false,
     "profit": false,
     "momentum": false,
-    "analysts": true
+    "analysts": false
    }
   },
   "VRT": {
@@ -1093,7 +1090,7 @@
    "analyst_target": 206.25,
    "analyst_upside_pct": 23.9,
    "analysts": 4,
-   "recommendation": "buy",
+   "recommendation": "none",
    "next_earnings": "2027-02-02",
    "data_flags": [],
    "suspect": false,
@@ -1576,12 +1573,12 @@
    "eligible": false,
    "eligible_new": false,
    "cash_covers_burn": true,
-   "quality_score": 4,
+   "quality_score": 5,
    "quality_flags": {
     "growth": true,
     "cash": true,
     "profit": true,
-    "momentum": false,
+    "momentum": true,
     "analysts": true
    }
   },
@@ -1900,13 +1897,13 @@
    "eligible": false,
    "eligible_new": false,
    "cash_covers_burn": true,
-   "quality_score": 4,
+   "quality_score": 3,
    "quality_flags": {
     "growth": true,
     "cash": true,
     "profit": true,
     "momentum": false,
-    "analysts": true
+    "analysts": false
    }
   },
   "DUOL": {
@@ -2645,13 +2642,13 @@
    "eligible": false,
    "eligible_new": false,
    "cash_covers_burn": true,
-   "quality_score": 0,
+   "quality_score": 1,
    "quality_flags": {
     "growth": false,
     "cash": false,
     "profit": false,
     "momentum": false,
-    "analysts": false
+    "analysts": true
    }
   },
   "QBTS": {
@@ -2885,44 +2882,6 @@
     "analysts": false
    }
   },
-  "MRNA": {
-   "name": "Moderna, Inc.",
-   "segment": "from-news",
-   "price": 250.86,
-   "market_cap_b": 101.5,
-   "revenue_ttm_b": 2.525,
-   "revenue_growth_pct": 29.2,
-   "gross_margin_pct": -42.0,
-   "operating_margin_pct": -80.8,
-   "cash_b": 5.17,
-   "debt_b": 4.23,
-   "fcf_b": -0.584,
-   "ps_ratio": 40.2,
-   "ret_6m_pct": 319.8,
-   "ret_12m_pct": 666.0,
-   "from_52w_high_pct": -11.2,
-   "analyst_target": 169.89474,
-   "analyst_upside_pct": -32.3,
-   "analysts": 19,
-   "recommendation": "hold",
-   "next_earnings": "2027-02-12",
-   "data_flags": [
-    "gross_margin_zero"
-   ],
-   "suspect": true,
-   "quant_score": null,
-   "eligible": false,
-   "eligible_new": false,
-   "cash_covers_burn": true,
-   "quality_score": 1,
-   "quality_flags": {
-    "growth": false,
-    "cash": false,
-    "profit": false,
-    "momentum": false,
-    "analysts": true
-   }
-  },
   "POR": {
    "name": "Portland General Electric Co",
    "segment": "from-news",
@@ -2993,42 +2952,6 @@
     "profit": false,
     "momentum": null,
     "analysts": true
-   }
-  },
-  "UBER": {
-   "name": "Uber Technologies, Inc.",
-   "segment": "from-news",
-   "price": 61.67,
-   "market_cap_b": 125.92,
-   "revenue_ttm_b": 56.526,
-   "revenue_growth_pct": 9.6,
-   "gross_margin_pct": 41.4,
-   "operating_margin_pct": 12.4,
-   "cash_b": 10.07,
-   "debt_b": 17.74,
-   "fcf_b": 7.413,
-   "ps_ratio": 2.2,
-   "ret_6m_pct": -14.6,
-   "ret_12m_pct": -24.0,
-   "from_52w_high_pct": -33.5,
-   "analyst_target": 94.67217,
-   "analyst_upside_pct": 53.5,
-   "analysts": 46,
-   "recommendation": "buy",
-   "next_earnings": "2027-02-03",
-   "data_flags": [],
-   "suspect": false,
-   "quant_score": 0.85,
-   "eligible": false,
-   "eligible_new": false,
-   "cash_covers_burn": true,
-   "quality_score": 2,
-   "quality_flags": {
-    "growth": false,
-    "cash": true,
-    "profit": true,
-    "momentum": false,
-    "analysts": false
    }
   },
   "VST": {
