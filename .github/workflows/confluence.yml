@@ -1,0 +1,50 @@
+name: 🧩 Iran agents confluence (after the evening agents)
+
+on:
+  workflow_dispatch:
+    inputs:
+      send:
+        description: 'yes = ارسال به تلگرام (فقط چت 75439320)'
+        required: false
+        default: 'yes'
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build
+        run: python3 tools/confluence.py
+      - name: Already sent today?
+        id: dup
+        run: |
+          D=$(python3 -c "import json;print(json.load(open('data/confluence/today.json'))['date'])")
+          echo "day=$D" >> "$GITHUB_OUTPUT"
+          if [ -f data/confluence/last_sent.txt ] && [ "$(cat data/confluence/last_sent.txt)" = "$D" ]; then echo "skip=1" >> "$GITHUB_OUTPUT"; fi
+      - name: Send
+        if: github.event.inputs.send == 'yes' && steps.dup.outputs.skip != '1'
+        env:
+          TG_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          curl -sS -X POST "https://api.telegram.org/bot${TG_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=75439320" \
+            --data-urlencode "text@data/confluence/message.txt" -o resp.json -w "HTTP %{http_code}\n"
+          cat resp.json; echo
+          grep -q '"ok":true' resp.json
+          echo "${{ steps.dup.outputs.day }}" > data/confluence/last_sent.txt
+      - name: Save
+        if: always()
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "Confluence Bot"
+          git add -f data/confluence || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "🧩 confluence ${{ steps.dup.outputs.day }}"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((RANDOM % 20 + 10)); done
