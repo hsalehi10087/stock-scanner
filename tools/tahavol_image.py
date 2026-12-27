@@ -47,6 +47,8 @@ def card(i, c):
         facts.append(f"قیمت به سود: {num(c['pe'], 1)}" + (f" (گروه {num(c['spe'], 1)})" if c.get('spe') else ''))
     if c.get('m1') is not None:
         facts.append(f"قیمت در یک ماه: <bdi dir=\"ltr\">{'+' if c['m1'] >= 0 else '−'}{num(abs(c['m1']))}٪</bdi>")
+    if not c.get('pe') and c.get('m1') is None:
+        facts.append('قیمت از tsetmc نیامد (نامشخص)')
     tags = ''.join(f'<span>{esc(k)}</span>' for k in c['kinds'])
     warn = f'<div class="warn">⚠️ {"؛ ".join(esc(x) for x in c["caution"])}</div>' if c['caution'] else ''
     period = f"{num(c['months'])} ماهه تا {esc(c['period'].translate(FA))} · {'حسابرسی شده' if c['audited'] else 'حسابرسی نشده'}" \

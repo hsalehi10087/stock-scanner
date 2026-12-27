@@ -21,9 +21,12 @@
 6. `python3 tools/radar_agent.py record data/buyer_radar/today.json`
 7. `git add -f data/buyer_radar && git commit && git push`
 8. `gh api -X POST repos/hsalehi10087/stock-scanner/actions/workflows/send-radar-image.yml/dispatches -f ref=main -f 'inputs[kind]=today' -f 'inputs[send]=yes'`؛ نتیجه‌ی run را بررسی کن. اگر موفق بود تاریخ را در `last_sent_today.txt` بنویس و commit/push کن. اگر ناموفق بود دوباره send=yes نزن مگر مطمئن باشی هیچ تصویری نرفته.
+9. کارنامه: اگر در `history.csv` سیگنال‌هایی هست که ۲۰ جلسه‌شان گذشته، در خلاصه‌ی پایانی بنویس چند تا از سهم میانه بهتر بودند و میانگین برتری چقدر بود. اگر بعد از دست‌کم ۲۰ جلسه و ۳۰ سیگنال، میانگین برتری ۲۰ روزه منفی یا نزدیک صفر بود، صریح بنویس «رادار هنوز از بازار بهتر نبوده».
 
 ## اجرای حین بازار (آزمایشی)
 1. مثل بالا؛ اگر جلسه‌ی امروز باز نیست یا `last_sent_intraday.txt` امروز است → تمام.
+   اگر اجرا بعد از ۱۲:۳۰ تهران شروع شده (معمولاً یعنی کامپیوتر ایران صبح در دسترس نبوده و اجرا عقب افتاده)، داده نگیر و فقط یک خط با `send-telegram-test.yml` (`inputs[chat_id]=75439320`) بفرست:
+   «⚡ هشدار حین بازار امروز اجرا نشد: اجرا ساعت <ساعت شروع> شروع شد که بازار بسته بود. کامپیوتر ایران از حدود ۱۰:۳۰ روشن و برنامه‌ی Claude باز باشد.» روزی یک بار (`last_sent_intraday.txt` را با `late:<تاریخ>` پر کن).
 2. `iran/browser/radar_intraday.js` روی تب tsetmc؛ `RI.out` → `data/buyer_radar/intraday.json`؛ `check`.
 3. اگر `open` صفر یا `n` صفر بود چیزی نفرست. وگرنه `record data/buyer_radar/intraday.json`، commit/push، و dispatch با `inputs[kind]=intraday`؛ سپس `last_sent_intraday.txt`.
 
