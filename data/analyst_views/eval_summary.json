@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-27",
+ "days": 59,
+ "assets": {
+  "bitcoin": {
+   "n": 45,
+   "hit_1d": 0.53,
+   "hit_5d": 0.64,
+   "hit_20d": 0.91,
+   "n_20d": 34,
+   "avg_signed_1d": 0.0063
+  },
+  "copper": {
+   "n": 23,
+   "hit_1d": 0.43,
+   "hit_5d": 0.52,
+   "hit_20d": 0.5,
+   "n_20d": 18,
+   "avg_signed_1d": -0.0036
+  },
+  "gold": {
+   "n": 26,
+   "hit_1d": 0.46,
+   "hit_5d": 0.52,
+   "hit_20d": 0.83,
+   "n_20d": 23,
+   "avg_signed_1d": -0.0002
+  },
+  "oil": {
+   "n": 33,
+   "hit_1d": null,
+   "hit_5d": null,
+   "hit_20d": null,
+   "n_20d": 0,
+   "avg_signed_1d": null
+  },
+  "rates": {
+   "n": 58,
+   "hit_1d": 0.43,
+   "hit_5d": 0.52,
+   "hit_20d": 0.45,
+   "n_20d": 33,
+   "avg_signed_1d": 0.0005
+  },
+  "silver": {
+   "n": 38,
+   "hit_1d": 0.53,
+   "hit_5d": 0.65,
+   "hit_20d": 0.8,
+   "n_20d": 25,
+   "avg_signed_1d": 0.002
+  }
+ }
+}
