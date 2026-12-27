@@ -1,2 +1,4 @@
-NSE 200 len=188103
-tickers=2459 priced=2435 price_gainers=6
+NSE 403 len=423
+ERR nse_list: 403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv
+used cached universe: 2459
+tickers=2459 priced=2436 price_gainers=6
