@@ -51,7 +51,11 @@ QUESTION_TITLE = re.compile(r'\?\s*$')
 # تنبیه: آگهی استخدام، بحث روان‌شناسی معامله، معرفی ابزار/محصول — اینها «روش» نیستند
 NOISE = re.compile(r'\b(who wants to be hired|hiring|resume on request|job|ask hn)\b|'
                   r'\b(psychology of|get over (my )?nerves|overcome fear|ego|superpower)\b|'
-                  r'\b(released?|release notes|new version|v\d+\.\d+)\b.{0,20}\blibrary\b', re.I)
+                  r'\b(released?|release notes|new version|v\d+\.\d+)\b.{0,20}\blibrary\b|'
+                  r'\b(open[- ]source (?:library|framework|tool)|python (?:library|package)|sdk|api wrapper|'
+                  r'i built a (?:tool|bot|dashboard|app)|my (?:new )?(?:app|dashboard|platform))\b', re.I)
+# صفحه‌های «ایده»ی تریدینگ‌ویو تحلیل یک‌باره‌ی یک نمودارند، نه روش
+ONE_OFF = re.compile(r'tradingview\.com/(?:chart|ideas?)/', re.I)
 DIAG = []
 
 
@@ -400,7 +404,10 @@ def main():
             if not url or url in seen:
                 continue
             sc = score(src, title, text)
-            if sc < 3:
+            if ONE_OFF.search(url or ''):
+                sc -= 3
+            # بدون قانون عددی (نام اندیکاتور + عدد) آستانه بالاتر است؛ بیشتر این‌ها بحث کلی یا ابزارند
+            if sc < 3 or (sc < 5 and not RULE_NUM.search(f'{title} {text}')):
                 continue
             nt = norm_title(title)
             if len(nt) > 15 and nt in seen_titles:

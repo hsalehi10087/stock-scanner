@@ -116,6 +116,22 @@ def company_news(tickers):
     return out
 
 
+
+def market_trend():
+    """QQQ و SMH نسبت به میانگین ۵۰ روزه، برای قاعده‌ی «بازار ضعیف» در گزارش روزانه (اگر داده نیامد None)."""
+    res = {}
+    for t in ('QQQ', 'SMH'):
+        try:
+            c = yf.Ticker(t).history(period='6mo', auto_adjust=True)['Close'].dropna()
+            if len(c) >= 50:
+                px, ma = float(c.iloc[-1]), float(c.iloc[-50:].mean())
+                res[t] = {'price': round(px, 2), 'sma50': round(ma, 2), 'above_sma50': px > ma,
+                          'pct_vs_sma50': round((px / ma - 1) * 100, 1), 'asof': str(c.index[-1].date())}
+        except Exception as e:
+            res[t] = {'error': repr(e)[:80]}
+    return res
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     seg = {t: s for s, ts in UNIVERSE.items() for t in ts}
@@ -186,7 +202,7 @@ def main():
                'tickers': cands, 'news': company_news(cands)},
               open(os.path.join(OUT, 'company_news.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     json.dump({'date': str(dt.date.today()), 'built_at': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'),
-               'count': len(out), 'from_news': extra,
+               'count': len(out), 'from_news': extra, 'market': market_trend(),
                'rules': {'max_cap_b': MAX_CAP_B, 'max_cap_new_b': MAX_CAP_NEW_B, 'min_growth_pct': MIN_GROWTH,
                          'min_revenue_b': MIN_REV_B},
                'eligible': sorted(t for t, r in out.items() if r.get('eligible')),
