@@ -1,0 +1,12 @@
+id: 3aab08e1ab-freqtrade-forward-leaderboard
+name: Freqtrade strategies forward paper leaderboard
+name_fa: جدول نتایج زنده‌ی کاغذی ۴۷۳ ربات متن‌باز Freqtrade
+source: github/algorithmic-trading
+source_url: https://github.com/intoApex/freqtrade-strategies-results
+claim: "«تا ۲۷ دسامبر ۲۰۲۶، ۸۳ از ۴۷۳ استراتژی اسپات با سابقه‌ی اجرا در سود هستند. نگه‌داشتن ساده‌ی همان ۲۰ کوین از ۷ نوامبر ۲۰۲۶، ۱٬۰۰۰ دلار را به ۶۷۵ دلار رساند. نفر اول ClucMay72018: ۱٬۰۰۰ دلار ← ۱٬۱۲۷ دلار (پس از هزینه ۱٬۰۸۸ دلار)، ۸۹ معامله، بدترین افت 0.8٪ در ۵۰ روز»"
+claimed_return: "+12.7% in 50 days (ClucMay72018, top of 473)"
+added: 2026-12-27
+status: not_testable
+asset_class: crypto
+symbols: [BTC-USD]
+reason_not_testable: "این یک جدول رتبه‌بندی صدها ربات است، نه یک قانون؛ قانون هر ربات فقط در کد پایتون خودش است و در README نیامده؛ ربات‌ها روی سبد ۲۰ کوین و کندل‌های کوتاه‌مدت کار می‌کنند و نفر اول فقط ۵۰ روز سابقه دارد"

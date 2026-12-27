@@ -1,0 +1,22 @@
+id: e39d89fe11-spy-rsi2-30-70
+name: SPY RSI(2) under 30, exit above 70
+name_fa: خرید SPY وقتی RSI دو روزه زیر ۳۰ است، خروج بالای ۷۰
+source: elitetrader
+source_url: https://www.elitetrader.com/et/threads/connors-rsi-2-and-four-other-versions-of-it-on-spy-jan-2003-to-early-dec-2026.392637/
+claim: "«نسخه‌ی دوم روی SPY از ژانویه ۲۰۰۳ تا اوایل دسامبر ۲۰۲۶، با کارمزد: RSI(2) زیر ۳۰ خرید، بالای ۷۰ خروج، هر دو در بسته‌شدن روز بعد: بازده سالانه 6.0٪ / بدترین افت 39.7٪»"
+claimed_return: "6.0% a year, max drawdown 39.7%"
+added: 2026-12-27
+status: implemented
+asset_class: etf
+symbols: [SPY]
+timeframe: 1d
+start: '2003-01-01'
+notes: >-
+  این بهترین بازده سالانه در میان پنج نسخه‌ی پست است. بدون فیلتر روند.
+  پست ورود و خروج را در بسته‌شدن روز بعد انجام داده؛ موتور در بازگشایی روز بعد انجام می‌دهد (تقریب).
+  پست درباره‌ی سود پول نقد چیزی نگفته؛ موتور برای پول نقد سودی حساب نمی‌کند.
+indicators:
+  rsi2: {fn: rsi, n: 2}
+entry: rsi2 < 30
+exit: rsi2 > 70
+side: long

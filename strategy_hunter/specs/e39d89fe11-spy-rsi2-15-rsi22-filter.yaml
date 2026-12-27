@@ -1,0 +1,25 @@
+id: e39d89fe11-spy-rsi2-15-rsi22-filter
+name: SPY RSI(2) under 15 with RSI(22) and 22-day trend filter
+name_fa: خرید SPY با RSI دو روزه زیر ۱۵ و فیلتر روند (RSI ۲۲ روزه بالای ۵۰ و قیمت بالاتر از ۲۲ روز قبل)
+source: elitetrader
+source_url: https://www.elitetrader.com/et/threads/connors-rsi-2-and-four-other-versions-of-it-on-spy-jan-2003-to-early-dec-2026.392637/
+claim: "«نسخه‌ی پنجم روی SPY از ژانویه ۲۰۰۳ تا اوایل دسامبر ۲۰۲۶، با کارمزد: RSI(2) زیر ۱۵ همراه با RSI(22) بالای ۵۰ و SPY بالاتر از ۲۲ روز قبل؛ خروج وقتی RSI(2) بالای ۶۰ شود: بازده سالانه 2.4٪ / بدترین افت 8.9٪»"
+claimed_return: "2.4% a year, max drawdown 8.9%"
+added: 2026-12-27
+status: implemented
+asset_class: etf
+symbols: [SPY]
+timeframe: 1d
+start: '2003-01-01'
+notes: >-
+  این کم‌ترین افت سرمایه را در میان پنج نسخه‌ی پست دارد. «بالاتر از ۲۲ روز قبل» = بسته‌شدن امروز بیشتر از بسته‌شدن ۲۲ روز قبل.
+  زمان اجرای معامله در پست برای این نسخه نیامده؛ موتور در بازگشایی روز بعد معامله می‌کند. سود پول نقد حساب نمی‌شود.
+  دو نسخه‌ی دیگر پست (نگه‌داشتن فقط یک روز پس از RSI(2) زیر ۱۰: 1.4٪ / 29.9٪؛ RSI(2) زیر ۵ پس از دو روز منفی، خروج بالای ۵۰: 0.8٪ / 18.3٪)
+  به‌خاطر سقف ۳ روش در روز ساخته نشدند.
+indicators:
+  rsi2: {fn: rsi, n: 2}
+  rsi22: {fn: rsi, n: 22}
+  close22: {fn: prev, col: close, k: 22}
+entry: rsi2 < 15 and rsi22 > 50 and close > close22
+exit: rsi2 > 60
+side: long

@@ -1,0 +1,24 @@
+id: e39d89fe11-spy-connors-rsi2-sma200
+name: Connors RSI(2) on SPY (above 200-day, exit above 5-day)
+name_fa: روش RSI دو روزه‌ی کانرز روی SPY (بالای میانگین ۲۰۰ روزه، خروج بالای میانگین ۵ روزه)
+source: elitetrader
+source_url: https://www.elitetrader.com/et/threads/connors-rsi-2-and-four-other-versions-of-it-on-spy-jan-2003-to-early-dec-2026.392637/
+claim: "«روش کانرز روی SPY از ژانویه ۲۰۰۳ تا اوایل دسامبر ۲۰۲۶، با کارمزد: خرید وقتی RSI(2) زیر ۱۰ و قیمت بالای میانگین ۲۰۰ روزه است، خروج وقتی بالای میانگین ۵ روزه بسته شود: بازده سالانه 3.2٪ / بدترین افت 15.0٪ (نگه‌داشتن ساده‌ی SPY: 11.0٪ / 55.1٪)»"
+claimed_return: "3.2% a year, max drawdown 15.0%"
+added: 2026-12-27
+status: implemented
+asset_class: etf
+symbols: [SPY]
+timeframe: 1d
+start: '2003-01-01'
+notes: >-
+  همان قانون پست بدون تغییر. پست نگفته میانگین‌ها ساده‌اند یا نمایی؛ میانگین ساده گرفته شد (روش رایج کانرز).
+  پست زمان دقیق اجرای معامله را برای این نسخه نگفته؛ موتور در بازگشایی روز بعد از سیگنال معامله می‌کند.
+  پست درباره‌ی سود پول نقد در زمان بیرون بودن چیزی نگفته؛ موتور برای پول نقد سودی حساب نمی‌کند.
+indicators:
+  rsi2: {fn: rsi, n: 2}
+  sma200: {fn: sma, n: 200}
+  sma5: {fn: sma, n: 5}
+entry: rsi2 < 10 and close > sma200
+exit: close > sma5
+side: long
