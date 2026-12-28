@@ -1,0 +1,13 @@
+id: b98bbf2387-tv-bb-rsi-btc-15m-stacking
+name: TradingView Bollinger Band + RSI BTC 15m
+name_fa: باند بولینگر به‌علاوه‌ی RSI از TradingView روی کندل ۱۵ دقیقه‌ای بیت‌کوین
+source: dev.to/trading
+source_url: https://dev.to/moonthetrain/tradingview-bollinger-band-rsi-strategy-repaint-backtest-2737
+claim: "«استراتژی باند بولینگر + RSI از TradingView به پایتون منتقل شد: ۸۴٪ گروه‌های معامله روی بیت‌کوین ۱۵ دقیقه‌ای برنده‌اند، ولی بعد از کارمزد ضرر می‌دهد. یک پشته‌ی ۳۲ خریدی ۷۸٪ حساب را از بین برد.»"
+claimed_return: "84% win rate (trade groups), loses after fees"
+added: 2026-12-28
+status: not_testable
+asset_class: crypto
+symbols: [BTC-USD]
+notes: "متن کامل مقاله از این محیط خوانده نشد؛ فقط خلاصه‌ی بالا در دسترس بود. خود نویسنده می‌گوید روش بعد از کارمزد ضرر می‌دهد."
+reason_not_testable: "کندل ۱۵ دقیقه‌ای و خریدهای پله‌ای (تا ۳۲ خرید) لازم است و دوره و آستانه‌های دقیق بولینگر و RSI در متن موجود نیامده"

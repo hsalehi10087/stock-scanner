@@ -1,0 +1,13 @@
+id: 5f2d89bad0-polymarket-algos-btc-5m-15m
+name: Polymarket BTC/ETH 5m-15m up/down algos
+name_fa: ربات‌های بازار پیش‌بینی ۵ و ۱۵ دقیقه‌ای بالا/پایین بیت‌کوین و اتریوم در Polymarket
+source: github/backtesting
+source_url: https://github.com/govinterset-dotcom/polymarket-algos
+claim: "«mojo: در بازار ۵ دقیقه‌ای بیت‌کوین، خرید گزینه‌ی جلوتر در ۲۵٪ زمان دور وقتی قیمت پیشنهاد فروش ≥ ۰٫۹۵ است؛ حدود ۲۰۸ معامله با ۹۹٪ برد، در کاغذ ۲۳ تا ۲۶ نوامبر ۳۹ از ۳۹ برد.» «streak-ladder روی دفتر سفارش واقعی (کاغذی): ۶۸ معامله، ۴۵٫۶٪ برد، سود خالص ‎+2,492‎ دلار، بازده ‎+42.4%‎.» «parasite: ۹۰ روز بازپخش، ۱۰۰۰ دلار ← ۱۱۷۱ دلار، افت ۱۷٪؛ بدون سه معامله‌گر برتر ۹۲۶ دلار.»"
+claimed_return: "+42.4% ROI (streak-ladder paper); 99% win rate (mojo)"
+added: 2026-12-28
+status: not_testable
+asset_class: crypto
+symbols: [BTC-USD]
+notes: "نویسنده mojo را محافظه‌کارانه‌ترین و streak-ladder را پرریسک می‌داند؛ path_z و sniper و parasite هم در همین ریپو هستند. sniper در کاغذ ضرر خالص داشته."
+reason_not_testable: "روی سهم‌های بله/خیر بازار پیش‌بینی Polymarket با دفتر سفارش و داده‌ی ثانیه‌ای کار می‌کند؛ با کندل روزانه یا ساعتی Yahoo ساختنی نیست"
