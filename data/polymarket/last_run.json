@@ -1,39 +1,39 @@
 {
- "date": "2026-12-27",
- "markets": 4059,
- "candidates": 1034,
+ "date": "2026-12-28",
+ "markets": 4748,
+ "candidates": 1313,
  "strong": 0,
  "new": 0,
  "log": [],
  "vstat": {
-  "prob70_total": 164,
+  "prob70_total": 186,
   "vol>=10k": 0,
-  "vol>=1k": 16,
-  "vol>=100": 41,
+  "vol>=1k": 15,
+  "vol>=100": 40,
   "event_vol>=10k": 16,
   "max_vol": 7034.266783,
   "top": [
    [
     "Will SpaceX (SPCX) close above $150 end of December?",
-    0.775,
+    0.785,
     7034,
     9291
    ],
    [
     "Will NVIDIA (NVDA) close above $120 end of December?",
-    0.983,
+    0.987,
     4477,
-    20786
+    20881
    ],
    [
     "Will NVIDIA (NVDA) close above $130 end of December?",
-    0.94,
+    0.939,
     3856,
-    20786
+    20881
    ],
    [
     "Will Tesla (TSLA) close above $380 end of December?",
-    0.8,
+    0.75,
     3566,
     7576
    ],
@@ -41,77 +41,71 @@
     "Will Micron (MU) close above $640 end of December?",
     0.971,
     2507,
-    24503
+    24707
    ],
    [
     "Will Micron (MU) close above $580 end of December?",
-    0.975,
+    0.977,
     2503,
-    24503
-   ],
-   [
-    "Will Micron (MU) close above $680 end of December?",
-    0.943,
-    2331,
-    24503
+    24707
    ],
    [
     "Will Micron (MU) close above $700 end of December?",
-    0.9,
-    2260,
-    24503
+    0.89,
+    2410,
+    24707
+   ],
+   [
+    "Will Micron (MU) close above $680 end of December?",
+    0.949,
+    2344,
+    24707
    ],
    [
     "Will Micron (MU) close above $660 end of December?",
-    0.956,
+    0.953,
     2162,
-    24503
+    24707
    ],
    [
     "Will Micron (MU) close above $720 end of December?",
-    0.805,
+    0.78,
     2043,
-    24503
+    24707
    ],
    [
     "Will Micron (MU) close above $620 end of December?",
-    0.975,
+    0.976,
     1963,
-    24503
+    24707
    ],
    [
     "Will Micron (MU) close above $600 end of December?",
-    0.987,
+    0.99,
     1944,
-    24503
-   ],
-   [
-    "Will CoreWeave (CRWV) Q4 RPO be above $137.5B?",
-    0.7,
-    1660,
-    3708
+    24707
    ],
    [
     "Will Micron (MU) close above $560 end of December?",
-    0.985,
+    0.978,
     1596,
-    24503
+    24707
    ],
    [
     "Will Apple (AAPL) close above $330 end of December?",
-    0.939,
+    0.838,
     1590,
     5059
    ],
    [
     "Will Microsoft (MSFT) close above $450 end of December?",
-    0.825,
+    0.795,
     1033,
-    2027
+    2077
    ],
    [
     "Will Apple (AAPL) close above $340 end of December?",
-    0.73,
+    0.74,
     948,
     5059
    ],
@@ -119,35 +113,35 @@
     "Will Google (GOOGL) close above $230 end of December?",
     1.0,
     870,
-    2766
+    2788
    ],
    [
     "Will NVIDIA (NVDA) close above $110 end of December?",
-    0.998,
+    0.999,
     842,
-    20786
+    20881
    ],
    [
     "Will Anthropic (ANT) hit (HIGH) $180 before 2028?",
-    0.745,
+    0.735,
     830,
-    5825
+    6692
    ],
    [
-    "Will Anthropic (ANT) FY2026 operating cash flow be above $7B?",
-    0.76,
-    776,
-    1593
+    "Will Opendoor (OPEN) close above $1.00 end of December?",
+    0.855,
+    727,
+    1382
    ],
    [
     "Will Google (GOOGL) close above $240 end of December?",
     0.975,
     674,
-    2766
+    2788
    ],
    [
     "Will Anglo American (AAL) Q4 2026 De Beers price per carat be above $80?",
-    0.84,
+    0.93,
     559,
     1592
    ],
@@ -158,10 +152,16 @@
     1405
    ],
    [
-    "Will CoreWeave (CRWV) Q4 RPO be above $135B?",
-    0.705,
-    491,
-    3708
+    "Will Apple (AAPL) finish week of December 28 above $330?",
+    0.905,
+    367,
+    402
+   ],
+   [
+    "Will Meta (META) close above $660 end of December?",
+    0.962,
+    357,
+    1405
    ]
   ]
  },
@@ -240,8 +240,8 @@
   ],
   [
    "Will Apple (AAPL) hit (HIGH) $400 in December?",
-   0.011,
-   188
+   0.006,
+   298
   ],
   [
    "Will Apple (AAPL) hit (HIGH) $392 in December?",
@@ -255,8 +255,8 @@
   ],
   [
    "Will Apple (AAPL) hit (HIGH) $376 in December?",
-   0.073,
-   2675
+   0.037,
+   3035
   ],
   [
    "Will Apple (AAPL) hit (HIGH) $368 in December?",
@@ -265,12 +265,12 @@
   ],
   [
    "Will Apple (AAPL) hit (HIGH) $360 in December?",
-   0.021,
-   1629
+   0.053,
+   1649
   ],
   [
    "Will Apple (AAPL) hit (HIGH) $352 in December?",
-   0.29,
+   0.3,
    250
   ],
   [
@@ -290,37 +290,37 @@
   ],
   [
    "Will Microsoft Corporation (MSFT) hit (HIGH) $540 in December?",
-   0.015,
+   0.012,
    527
   ],
   [
    "Will Microsoft Corporation (MSFT) hit (HIGH) $525 in December?",
-   0.015,
+   0.012,
    1378
   ],
   [
    "Will Microsoft Corporation (MSFT) hit (HIGH) $510 in December?",
-   0.022,
+   0.009,
    1192
   ],
   [
    "Will Microsoft Corporation (MSFT) hit (HIGH) $495 in December?",
-   0.043,
+   0.04,
    4579
   ],
   [
    "Will Microsoft Corporation (MSFT) hit (HIGH) $480 in December?",
-   0.18,
+   0.155,
    954
   ],
   [
    "Will Amazon.com, Inc. (AMZN) hit (HIGH) $304 in December?",
-   0.003,
+   0.006,
    868
   ],
   [
    "Will Amazon.com, Inc. (AMZN) hit (HIGH) $296 in December?",
-   0.008,
+   0.009,
    1738
   ],
   [
@@ -330,17 +330,17 @@
   ],
   [
    "Will Amazon.com, Inc. (AMZN) hit (HIGH) $280 in December?",
-   0.3,
+   0.25,
    4388
   ],
   [
    "Will Amazon.com, Inc. (AMZN) hit (HIGH) $312 in December?",
-   0.049,
+   0.025,
    0
   ],
   [
    "Will Amazon.com, Inc. (AMZN) hit (HIGH) $320 in December?",
-   0.151,
+   0.025,
    0
   ],
   [
@@ -355,12 +355,12 @@
   ],
   [
    "Will Alphabet Inc. (GOOGL) hit (HIGH) $320 in December?",
-   0.014,
+   0.013,
    765
   ],
   [
    "Will Alphabet Inc. (GOOGL) hit (HIGH) $310 in December?",
-   0.087,
+   0.14,
    35
   ],
   [
@@ -370,12 +370,12 @@
   ],
   [
    "Will Alphabet Inc. (GOOGL) hit (HIGH) $300 in December?",
-   0.325,
-   736
+   0.36,
+   750
   ],
   [
    "Will Meta Platforms, Inc. (META) hit (HIGH) $760 in December?",
-   0.205,
+   0.225,
    2655
   ],
   [
@@ -385,62 +385,62 @@
   ],
   [
    "Will Meta Platforms, Inc. (META) hit (HIGH) $800 in December?",
-   0.043,
-   370
+   0.042,
+   383
   ],
   [
    "Will Meta Platforms, Inc. (META) hit (HIGH) $820 in December?",
-   0.016,
+   0.012,
    20
   ],
   [
    "Will Meta Platforms, Inc. (META) hit (HIGH) $840 in December?",
-   0.015,
+   0.014,
    0
   ],
   [
    "Will Meta Platforms, Inc. (META) hit (HIGH) $740 in December?",
-   0.64,
+   0.695,
    0
   ],
   [
    "Will Tesla, Inc. (TSLA) hit (HIGH) $480 in December?",
-   0.024,
+   0.023,
    774
   ],
   [
    "Will Tesla, Inc. (TSLA) hit (HIGH) $465 in December?",
-   0.013,
+   0.011,
    743
   ],
   [
    "Will Tesla, Inc. (TSLA) hit (HIGH) $450 in December?",
-   0.03,
+   0.078,
    1438
   ],
   [
    "Will Tesla, Inc. (TSLA) hit (HIGH) $435 in December?",
-   0.035,
-   489
+   0.092,
+   604
   ],
   [
    "Will Tesla, Inc. (TSLA) hit (HIGH) $495 in December?",
-   0.006,
+   0.005,
    828
   ],
   [
    "Will Tesla, Inc. (TSLA) hit (HIGH) $510 in December?",
-   0.009,
-   556
+   0.003,
+   664
   ],
   [
    "Will Tesla, Inc. (TSLA) hit (HIGH) $420 in December?",
-   0.06,
+   0.085,
    801
   ],
   [
    "Will Tesla, Inc. (TSLA) hit (HIGH) $405 in December?",
-   0.395,
+   0.33,
    143
   ],
   [
@@ -450,43 +450,43 @@
   ],
   [
    "Will NVIDIA (NVDA) hit (HIGH) $200 in December?",
-   0.009,
+   0.007,
    2496
   ],
   [
    "Will NVIDIA (NVDA) hit (HIGH) $192 in December?",
-   0.005,
+   0.004,
    4446
   ],
   [
    "Will NVIDIA (NVDA) hit (HIGH) $184 in December?",
-   0.011,
+   0.01,
    2461
   ],
   [
    "Will NVIDIA (NVDA) hit (HIGH) $176 in December?",
-   0.027,
+   0.025,
    2782
   ],
   [
    "Will NVIDIA (NVDA) hit (HIGH) $168 in December?",
-   0.026,
+   0.022,
    4088
   ],
   [
    "Will NVIDIA (NVDA) hit (HIGH) $160 in December?",
-   0.054,
-   7136
+   0.05,
+   7143
   ],
   [
    "Will NVIDIA (NVDA) hit (HIGH) $152 in December?",
-   0.155,
-   6768
+   0.135,
+   6839
   ],
   [
    "Will NVIDIA (NVDA) hit (HIGH) $144 in December?",
-   0.63,
-   4215
+   0.6,
+   4333
   ],
   [
    "Will Netflix, Inc. (NFLX) hit (HIGH) $90 in December?",
@@ -505,127 +505,127 @@
   ],
   [
    "Will Netflix, Inc. (NFLX) hit (HIGH) $75 in December?",
-   0.06,
-   260
+   0.035,
+   320
   ],
   [
    "Will Netflix, Inc. (NFLX) hit (HIGH) $70 in December?",
-   0.195,
-   854
+   0.462,
+   873
   ],
   [
    "Will Netflix, Inc. (NFLX) hit (HIGH) $95 in December?",
-   0.025,
+   0.022,
    0
   ],
   [
    "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $216 in December?",
-   0.25,
+   0.24,
    5062
   ],
   [
    "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $222 in December?",
-   0.104,
+   0.096,
    2569
   ],
   [
    "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $228 in December?",
-   0.044,
+   0.032,
    80
   ],
   [
    "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $234 in December?",
-   0.022,
+   0.019,
    20
   ],
   [
    "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $240 in December?",
-   0.017,
+   0.015,
    20
   ],
   [
    "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $210 in December?",
-   0.66,
+   0.625,
    5546
   ],
   [
    "Will Opendoor Technologies Inc. (OPEN) hit (HIGH) $4.50 in December?",
-   0.495,
+   0.11,
    0
   ],
   [
    "Will Opendoor Technologies Inc. (OPEN) hit (HIGH) $4.00 in December?",
-   0.494,
+   0.105,
    5
   ],
   [
    "Will Opendoor Technologies Inc. (OPEN) hit (HIGH) $3.50 in December?",
-   0.5,
+   0.11,
    0
   ],
   [
    "Will Opendoor Technologies Inc. (OPEN) hit (HIGH) $3.00 in December?",
-   0.5,
+   0.11,
    0
   ],
   [
    "Will Opendoor Technologies Inc. (OPEN) hit (HIGH) $2.50 in December?",
-   0.5,
+   0.11,
    0
   ],
   [
    "Will Opendoor Technologies Inc. (OPEN) hit (HIGH) $2.00 in December?",
-   0.5,
+   0.11,
    10
   ],
   [
    "Will Opendoor Technologies Inc. (OPEN) hit (HIGH) $1.50 in December?",
-   0.505,
+   0.155,
    2042
   ],
   [
    "Will Rocket Lab USA, Inc. (RKLB) hit (HIGH) $72 in December?",
-   0.042,
+   0.041,
    341
   ],
   [
    "Will Rocket Lab USA, Inc. (RKLB) hit (HIGH) $68 in December?",
-   0.022,
+   0.015,
    1792
   ],
   [
    "Will Rocket Lab USA, Inc. (RKLB) hit (HIGH) $76 in December?",
    0.003,
-   1059
+   1175
   ],
   [
    "Will Rocket Lab USA, Inc. (RKLB) hit (HIGH) $80 in December?",
-   0.056,
-   0
+   0.005,
+   120
   ],
   [
    "Will Rocket Lab USA, Inc. (RKLB) hit (HIGH) $84 in December?",
-   0.042,
-   0
+   0.009,
+   199
   ],
   [
    "Will Rocket Lab USA, Inc. (RKLB) hit (HIGH) $64 in December?",
-   0.085,
+   0.08,
    1214
   ],
   [
    "Will Rocket Lab USA, Inc. (RKLB) hit (HIGH) $60 in December?",
-   0.295,
+   0.285,
    65
   ],
   [
    "Will Airbnb, Inc. (ABNB) hit (HIGH) $200 in December?",
-   0.131,
+   0.502,
    5
   ],
   [
    "Will Airbnb, Inc. (ABNB) hit (HIGH) $196 in December?",
-   0.105,
+   0.5,
    5
   ]
  ]
