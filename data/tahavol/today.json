@@ -1,205 +1,41 @@
 {
- "date": "1405/10/07",
+ "date": "1405/10/08",
  "stats": {
-  "read": 59,
-  "incomplete": 8,
+  "read": 3,
+  "incomplete": 0,
   "mismatch": 0,
-  "non_operating": [
-   "سیستم"
-  ],
-  "pending": 1,
+  "non_operating": [],
+  "pending": 2,
   "blocked": false
  },
  "cards": [
   {
-   "sym": "فرابورس",
-   "name": "فرا بورس ایران",
+   "sym": "ثرود",
+   "name": "سرمایه گذاری مسکن زاینده رود",
    "market": "فرابورس",
    "kinds": [
     "جهش فروش و سود",
     "جهش حاشیه سود"
    ],
-   "period": "1405/06/31",
-   "audited": true,
+   "period": "1405/09/30",
+   "audited": false,
    "consolidated": false,
-   "rev_cur": 7088333,
-   "rev_prev": 2149194,
-   "op_cur": 3758414,
-   "op_prev": 128113,
-   "np_cur": 5767283,
-   "np_prev": 2526408,
-   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=I1Ib81fmQuvtrf4vwqLTsQ%3d%3d&rt=5&let=6&ct=0&ft=-1",
-   "months": 6,
-   "pe": 26.4,
-   "spe": 11.59,
-   "m1": 64.9,
-   "sector": "فعاليتهاي كمكي به نهادهاي مالي واسط",
-   "caution": [
-    "قیمت در یک ماه اخیر خیلی بالا رفته",
-    "قیمت نسبت به سود گران‌تر از گروه است"
-   ]
-  },
-  {
-   "sym": "آ س پ",
-   "name": "آ.س.پ",
-   "market": "فرابورس",
-   "kinds": [
-    "جهش فروش و سود",
-    "جهش حاشیه سود"
-   ],
-   "period": "1405/06/31",
-   "audited": true,
-   "consolidated": false,
-   "rev_cur": 7450594,
-   "rev_prev": 4607686,
-   "op_cur": 2761149,
-   "op_prev": 29135,
-   "np_cur": 2147657,
-   "np_prev": 450236,
-   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=DhlSq8m0KiCJvAOgaQQQaQQQbmpg%3d%3d&rt=1&let=6&ct=0&ft=-1",
-   "months": 12,
-   "pe": 12.9,
-   "spe": 29.62,
-   "m1": 46.5,
+   "rev_cur": 6224338,
+   "rev_prev": 1805499,
+   "op_cur": 3897676,
+   "op_prev": 747472,
+   "np_cur": 3765735,
+   "np_prev": 708217,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=okQQQaQQQcEe1Vxo2xgFjB3OYLjg%3d%3d&rt=1&let=6&ct=0&ft=-1",
+   "months": 3,
+   "pe": 4.4,
+   "spe": 27.39,
+   "m1": 13.7,
    "sector": "انبوه سازي، املاك و مستغلات",
    "caution": [
-    "قیمت در یک ماه اخیر خیلی بالا رفته"
-   ]
-  },
-  {
-   "sym": "شسپا",
-   "name": "نفت سپاهان",
-   "market": "بورس",
-   "kinds": [
-    "جهش فروش و سود",
-    "جهش حاشیه سود"
-   ],
-   "period": "1405/06/31",
-   "audited": true,
-   "consolidated": true,
-   "rev_cur": 473223616,
-   "rev_prev": 149610430,
-   "op_cur": 230887216,
-   "op_prev": 25965493,
-   "np_cur": 197903851,
-   "np_prev": 29250596,
-   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=xBX836Nnp2K4FJo2kmacvQ%3d%3d&rt=0&let=6&ct=0&ft=-1",
-   "months": 6,
-   "pe": 6.2,
-   "spe": 4,
-   "m1": -7.7,
-   "sector": "فراورده هاي نفتي، كك و سوخت هسته اي",
-   "caution": [
-    "قیمت نسبت به سود گران‌تر از گروه است"
-   ]
-  },
-  {
-   "sym": "بکام",
-   "name": "کارخانجات تولیدی شهید قندی",
-   "market": "بورس",
-   "kinds": [
-    "از زیان به سود",
-    "جهش حاشیه سود"
-   ],
-   "period": "1405/06/31",
-   "audited": true,
-   "consolidated": true,
-   "rev_cur": 10814469,
-   "rev_prev": 5305682,
-   "op_cur": 2028552,
-   "op_prev": -219654,
-   "np_cur": 1556448,
-   "np_prev": -225818,
-   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=PufBGsyKPsUKiokyBbKh3A%3d%3d&rt=0&let=6&ct=0&ft=-1",
-   "months": 6,
-   "pe": 43.1,
-   "spe": 9.44,
-   "m1": 46.2,
-   "sector": "ماشين آلات و دستگاه‌هاي برقي",
-   "caution": [
-    "قیمت در یک ماه اخیر خیلی بالا رفته",
-    "قیمت نسبت به سود گران‌تر از گروه است"
-   ]
-  },
-  {
-   "sym": "محتشم",
-   "name": "نساجی هدیه البرز مشهد",
-   "market": "بورس",
-   "kinds": [
-    "جهش فروش و سود",
-    "جهش حاشیه سود"
-   ],
-   "period": "1405/06/31",
-   "audited": true,
-   "consolidated": true,
-   "rev_cur": 30878549,
-   "rev_prev": 12069278,
-   "op_cur": 19828415,
-   "op_prev": 5022567,
-   "np_cur": 18522372,
-   "np_prev": 4482214,
-   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=KqTr9Ce3IPtPsm0OOObOOOs8R1tQ%3d%3d&rt=0&let=6&ct=0&ft=-1",
-   "months": 6,
-   "pe": 10.1,
-   "spe": 8.65,
-   "m1": 42.9,
-   "sector": "منسوجات",
-   "caution": [
-    "قیمت در یک ماه اخیر خیلی بالا رفته",
-    "قیمت نسبت به سود گران‌تر از گروه است"
-   ]
-  },
-  {
-   "sym": "لابسا",
-   "name": "آبسال",
-   "market": "بورس",
-   "kinds": [
-    "جهش فروش و سود",
-    "جهش حاشیه سود"
-   ],
-   "period": "1405/06/31",
-   "audited": true,
-   "consolidated": true,
-   "rev_cur": 11096225,
-   "rev_prev": 6353292,
-   "op_cur": 4047714,
-   "op_prev": 890391,
-   "np_cur": 3250111,
-   "np_prev": 571356,
-   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=SnE42LTg7SGVpk8D4XNzsA%3d%3d&rt=0&let=6&ct=0&ft=-1",
-   "months": 6,
-   "pe": 12.7,
-   "spe": 8.08,
-   "m1": 38.1,
-   "sector": "ماشين آلات و تجهيزات",
-   "caution": [
-    "قیمت در یک ماه اخیر خیلی بالا رفته",
-    "قیمت نسبت به سود گران‌تر از گروه است"
+    "صورت مالی حسابرسی نشده است"
    ]
   }
  ],
- "more": [
-  "خنصیر",
-  "الکل",
-  "دابور",
-  "کایزد",
-  "زشک",
-  "سامان",
-  "مایکت",
-  "ثالوند",
-  "لسرما",
-  "شاراک",
-  "کیمازی",
-  "ارفع",
-  "قشهد",
-  "فنر",
-  "کویر",
-  "ومپنا",
-  "لبن",
-  "چکارن",
-  "شیفته",
-  "وکبهمن",
-  "وصندوق",
-  "کسرا"
- ]
+ "more": []
 }
