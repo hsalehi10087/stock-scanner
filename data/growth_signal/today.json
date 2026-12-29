@@ -1,129 +1,254 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-29",
  "markets": {
   "us": {
-   "data_date": "2026-12-24",
-   "scored": 1473,
-   "technical": 135,
-   "checked": 17,
-   "signals": [],
-   "market_up50": true,
-   "cap": 8,
-   "dropped": {
-    "ext": 2,
-    "rsi": 1,
-    "earn": 0,
-    "fund": 14,
-    "sec": 3
-   }
-  },
-  "cn": {
-   "data_date": "2026-12-25",
-   "scored": 1500,
-   "technical": 33,
-   "checked": 17,
-   "signals": [],
-   "market_up50": false,
-   "cap": 2,
-   "dropped": {
-    "ext": 4,
-    "rsi": 0,
-    "earn": 0,
-    "fund": 17
-   }
-  },
-  "in": {
-   "data_date": "2026-12-24",
-   "scored": 718,
-   "technical": 74,
-   "checked": 12,
+   "data_date": "2026-12-28",
+   "scored": 1474,
+   "technical": 140,
+   "checked": 24,
    "signals": [
     {
-     "ticker": "KMEW.NS",
-     "name": "Knowledge Marine & Engineering Works Ltd.",
-     "price": 762.0,
-     "setups": [
-      "trend",
-      "vcp",
-      "longpat"
-     ],
-     "tech_rank": 0.616,
-     "fundamentals": [
-      "صورت مالی",
-      "کن‌اسلیم",
-      "بافت"
-     ],
-     "quality": "⭐۳/۵ ⚠️رقیق‌شدن",
-     "profit_streak": 0,
-     "profit_basis": "فصل‌به‌فصل",
-     "profit_more": false,
-     "chart": "شکست سقف ۵۲ هفته",
-     "chart_score": 1.7,
-     "sec": null,
-     "k8": []
-    },
-    {
-     "ticker": "ACUTAAS.NS",
-     "name": "Acutaas Chemicals Ltd.",
-     "price": 4540.0,
-     "setups": [
-      "trend",
-      "vcp",
-      "longpat"
-     ],
-     "tech_rank": 0.45,
-     "fundamentals": [
-      "صورت مالی",
-      "کن‌اسلیم",
-      "بافت"
-     ],
-     "quality": "⭐۳/۵",
-     "profit_streak": 1,
-     "profit_basis": "فصل‌به‌فصل",
-     "profit_more": false,
-     "chart": "شکست سقف ۵۲ هفته",
-     "chart_score": 1.7,
-     "sec": null,
-     "k8": []
-    }
-   ],
-   "market_up50": true,
-   "cap": 8,
-   "dropped": {
-    "ext": 4,
-    "rsi": 0,
-    "earn": 0,
-    "fund": 10
-   }
-  },
-  "jp": {
-   "data_date": "2026-12-25",
-   "scored": 1497,
-   "technical": 190,
-   "checked": 22,
-   "signals": [
-    {
-     "ticker": "2801.T",
-     "name": "KIKKOMAN CORP",
-     "price": 1794.0,
+     "ticker": "USFD",
+     "name": "US Foods",
+     "price": 110.46,
      "setups": [
       "trend",
       "vcp",
       "pullback",
       "longpat"
      ],
-     "tech_rank": 0.694,
+     "tech_rank": 0.211,
      "fundamentals": [
+      "کن‌اسلیم",
       "کیفیت رشد",
-      "سود پیاپی"
+      "سود پیاپی (SEC)"
      ],
      "quality": "⭐۴/۵",
-     "profit_streak": 2,
-     "profit_basis": "فصل‌به‌فصل",
+     "profit_streak": 7,
+     "profit_basis": "گزارش رسمی SEC، نسبت به همان فصل سال قبل",
+     "profit_more": true,
+     "chart": "کف دوقلو (شکست خط گردن)",
+     "chart_score": 2.5,
+     "sec": {
+      "date": "2026-12-29",
+      "period_end": "2026-09-26",
+      "stale": false,
+      "derived": false,
+      "revenue_yoy": 2.1,
+      "net_income_yoy": 42.5,
+      "eps_yoy": 49.3,
+      "profit_streak_yoy": 7,
+      "revenue_streak_yoy": 8,
+      "operating_margin": 3.6,
+      "margin_up": false,
+      "net_margin": 2.1,
+      "one_off": false,
+      "revenue_ttm": 40344000000,
+      "net_income_ttm": 793000000,
+      "eps_ttm": 3.58
+     },
+     "k8": []
+    },
+    {
+     "ticker": "NBIX",
+     "name": "Neurocrine Biosciences",
+     "price": 164.11,
+     "setups": [
+      "trend",
+      "pullback",
+      "longpat"
+     ],
+     "tech_rank": 0.525,
+     "fundamentals": [
+      "صورت مالی",
+      "بافت"
+     ],
+     "quality": "⭐۳/۵",
+     "profit_streak": 0,
+     "profit_basis": "گزارش رسمی SEC، نسبت به همان فصل سال قبل",
      "profit_more": false,
-     "chart": "سقف دوقلو (هشدار)، مثلث صعودی",
+     "chart": "فنجان‌ودسته (نزدیک سقف)",
+     "chart_score": 2.0,
+     "sec": {
+      "date": "2026-12-29",
+      "period_end": "2026-09-30",
+      "stale": false,
+      "derived": false,
+      "revenue_yoy": 41.2,
+      "net_income_yoy": -1.4,
+      "eps_yoy": -3.9,
+      "profit_streak_yoy": 0,
+      "revenue_streak_yoy": 8,
+      "operating_margin": 29.5,
+      "margin_up": true,
+      "net_margin": 18.4,
+      "one_off": false,
+      "revenue_ttm": 3701700000,
+      "net_income_ttm": 702500000,
+      "eps_ttm": 6.75
+     },
+     "k8": []
+    },
+    {
+     "ticker": "TXN",
+     "name": "Texas Instruments",
+     "price": 295.19,
+     "setups": [
+      "trend",
+      "pullback",
+      "longpat"
+     ],
+     "tech_rank": 0.437,
+     "fundamentals": [
+      "صورت مالی",
+      "بافت",
+      "کیفیت رشد",
+      "سود پیاپی (SEC)"
+     ],
+     "quality": "⭐۵/۵",
+     "profit_streak": 3,
+     "profit_basis": "گزارش رسمی SEC، نسبت به همان فصل سال قبل",
+     "profit_more": true,
+     "chart": "فنجان‌ودسته (نزدیک سقف)",
+     "chart_score": 2.0,
+     "sec": {
+      "date": "2026-12-29",
+      "period_end": "2026-09-30",
+      "stale": false,
+      "derived": false,
+      "revenue_yoy": 27.7,
+      "net_income_yoy": 77.8,
+      "eps_yoy": 77.0,
+      "profit_streak_yoy": 3,
+      "revenue_streak_yoy": 7,
+      "operating_margin": 47.5,
+      "margin_up": true,
+      "net_margin": 40.0,
+      "one_off": false,
+      "revenue_ttm": 20766000000,
+      "net_income_ttm": 7113000000,
+      "eps_ttm": 7.72
+     },
+     "k8": []
+    },
+    {
+     "ticker": "SBUX",
+     "name": "Starbucks",
+     "price": 107.89,
+     "setups": [
+      "trend",
+      "pullback",
+      "longpat"
+     ],
+     "tech_rank": 0.204,
+     "fundamentals": [
+      "کن‌اسلیم",
+      "سود پیاپی (SEC)"
+     ],
+     "quality": "⭐۳/۵",
+     "profit_streak": 3,
+     "profit_basis": "گزارش رسمی SEC، نسبت به همان فصل سال قبل",
+     "profit_more": true,
+     "chart": "سقف دوقلو (هشدار)، فنجان‌ودسته (نزدیک سقف)",
      "chart_score": 1.5,
-     "sec": null,
+     "sec": {
+      "date": "2026-12-29",
+      "period_end": "2026-09-27",
+      "stale": false,
+      "derived": true,
+      "revenue_yoy": -4.5,
+      "net_income_yoy": 408.8,
+      "eps_yoy": 436.4,
+      "profit_streak_yoy": 3,
+      "revenue_streak_yoy": 0,
+      "operating_margin": 10.8,
+      "margin_up": true,
+      "net_margin": 7.4,
+      "one_off": false,
+      "revenue_ttm": 37910600000,
+      "net_income_ttm": 2526700000,
+      "eps_ttm": 2.21
+     },
+     "k8": []
+    },
+    {
+     "ticker": "ADT",
+     "name": "ADT Inc.",
+     "price": 9.97,
+     "setups": [
+      "trend",
+      "vcp",
+      "longpat"
+     ],
+     "tech_rank": 0.195,
+     "fundamentals": [
+      "بافت",
+      "کیفیت رشد"
+     ],
+     "quality": "⭐۴/۵",
+     "profit_streak": 1,
+     "profit_basis": "گزارش رسمی SEC، نسبت به همان فصل سال قبل",
+     "profit_more": false,
+     "chart": "کف دوقلو (شکست خط گردن)",
+     "chart_score": 2.5,
+     "sec": {
+      "date": "2026-12-29",
+      "period_end": "2026-09-30",
+      "stale": false,
+      "derived": false,
+      "revenue_yoy": 3.9,
+      "net_income_yoy": 3.8,
+      "eps_yoy": null,
+      "profit_streak_yoy": 1,
+      "revenue_streak_yoy": 8,
+      "operating_margin": 23.0,
+      "margin_up": false,
+      "net_margin": 11.2,
+      "one_off": false,
+      "revenue_ttm": 5215920000,
+      "net_income_ttm": 618195000,
+      "eps_ttm": -0.89
+     },
+     "k8": []
+    },
+    {
+     "ticker": "PSA",
+     "name": "Public Storage",
+     "price": 325.63,
+     "setups": [
+      "trend",
+      "pullback",
+      "longpat"
+     ],
+     "tech_rank": 0.064,
+     "fundamentals": [
+      "بافت",
+      "کیفیت رشد"
+     ],
+     "quality": "⭐۵/۵",
+     "profit_streak": 0,
+     "profit_basis": "گزارش رسمی SEC، نسبت به همان فصل سال قبل",
+     "profit_more": false,
+     "chart": "کف دوقلو (شکست خط گردن)",
+     "chart_score": 2.5,
+     "sec": {
+      "date": "2026-12-29",
+      "period_end": "2026-09-30",
+      "stale": false,
+      "derived": false,
+      "revenue_yoy": 11.6,
+      "net_income_yoy": -28.2,
+      "eps_yoy": -35.5,
+      "profit_streak_yoy": 0,
+      "revenue_streak_yoy": 8,
+      "operating_margin": 23.2,
+      "margin_up": false,
+      "net_margin": 26.9,
+      "one_off": true,
+      "revenue_ttm": 5032604000,
+      "net_income_ttm": 1900234000,
+      "eps_ttm": 9.54
+     },
      "k8": []
     }
    ],
@@ -133,97 +258,176 @@
     "ext": 0,
     "rsi": 0,
     "earn": 0,
-    "fund": 21
+    "fund": 17,
+    "sec": 1
    }
   },
-  "tw": {
-   "data_date": "2026-12-24",
-   "scored": 1200,
-   "technical": 31,
-   "checked": 8,
+  "cn": {
+   "data_date": "2026-12-29",
+   "scored": 1500,
+   "technical": 32,
+   "checked": 19,
    "signals": [],
    "market_up50": false,
    "cap": 2,
    "dropped": {
-    "ext": 12,
-    "rsi": 1,
-    "earn": 0,
-    "fund": 8
-   }
-  },
-  "kr": {
-   "data_date": "2026-12-24",
-   "scored": 1200,
-   "technical": 37,
-   "checked": 15,
-   "signals": [],
-   "market_up50": true,
-   "cap": 8,
-   "dropped": {
-    "ext": 12,
+    "ext": 6,
     "rsi": 0,
     "earn": 0,
-    "fund": 15
+    "fund": 19
    }
   },
-  "hk": {
-   "data_date": "2026-12-24",
-   "scored": 1000,
-   "technical": 44,
-   "checked": 25,
+  "in": {
+   "data_date": "2026-12-29",
+   "scored": 716,
+   "technical": 66,
+   "checked": 17,
    "signals": [
     {
-     "ticker": "6160.HK",
-     "name": "",
-     "price": 273.0,
+     "ticker": "LENSKART.NS",
+     "name": "Lenskart Solutions Ltd.",
+     "price": 717.5,
      "setups": [
       "trend",
-      "vcp"
+      "vcp",
+      "pullback"
      ],
-     "tech_rank": 0.684,
+     "tech_rank": 0.303,
      "fundamentals": [
+      "کن‌اسلیم",
       "کیفیت رشد",
       "سود پیاپی"
      ],
-     "quality": "⭐۴/۵ (۱ نامعلوم) ⚠️رقیق‌شدن",
-     "profit_streak": 3,
+     "quality": "⭐۴/۵ (۱ نامعلوم)",
+     "profit_streak": 4,
      "profit_basis": "فصل‌به‌فصل",
      "profit_more": true,
      "chart": "روند صعودی",
      "chart_score": 1.0,
      "sec": null,
      "k8": []
+    },
+    {
+     "ticker": "GLAND.NS",
+     "name": "Gland Pharma Ltd.",
+     "price": 3335.8,
+     "setups": [
+      "trend",
+      "pullback",
+      "longpat"
+     ],
+     "tech_rank": 0.253,
+     "fundamentals": [
+      "کن‌اسلیم",
+      "کیفیت رشد"
+     ],
+     "quality": "⭐۴/۵ (۱ نامعلوم)",
+     "profit_streak": 0,
+     "profit_basis": "فصل‌به‌فصل",
+     "profit_more": false,
+     "chart": "کف دوقلو (شکست خط گردن)",
+     "chart_score": 2.5,
+     "sec": null,
+     "k8": []
+    },
+    {
+     "ticker": "DIVISLAB.NS",
+     "name": "Divi's Laboratories Ltd.",
+     "price": 13108.0,
+     "setups": [
+      "trend",
+      "vcp",
+      "longpat"
+     ],
+     "tech_rank": 0.027,
+     "fundamentals": [
+      "کیفیت رشد",
+      "سود پیاپی"
+     ],
+     "quality": "⭐۴/۵ (۱ نامعلوم)",
+     "profit_streak": 4,
+     "profit_basis": "فصل‌به‌فصل",
+     "profit_more": true,
+     "chart": "شکست سقف ۵۲ هفته",
+     "chart_score": 1.7,
+     "sec": null,
+     "k8": []
     }
    ],
-   "market_up50": false,
-   "cap": 2,
+   "market_up50": true,
+   "cap": 8,
    "dropped": {
     "ext": 3,
-    "rsi": 2,
+    "rsi": 0,
     "earn": 0,
-    "fund": 24
+    "fund": 14
    }
   },
-  "gb": {
-   "data_date": "2026-12-24",
-   "scored": 346,
-   "technical": 52,
-   "checked": 29,
+  "jp": {
+   "data_date": "2026-12-29",
+   "scored": 1497,
+   "technical": 203,
+   "checked": 19,
    "signals": [],
    "market_up50": true,
    "cap": 8,
    "dropped": {
-    "ext": 0,
-    "rsi": 1,
+    "ext": 1,
+    "rsi": 0,
     "earn": 0,
-    "fund": 29
+    "fund": 19
    }
   },
-  "de": {
-   "data_date": "2026-12-24",
-   "scored": 1,
-   "technical": 0,
-   "checked": 0,
+  "tw": {
+   "data_date": "2026-12-29",
+   "scored": 1199,
+   "technical": 36,
+   "checked": 13,
+   "signals": [],
+   "market_up50": false,
+   "cap": 2,
+   "dropped": {
+    "ext": 13,
+    "rsi": 1,
+    "earn": 0,
+    "fund": 13
+   }
+  },
+  "kr": {
+   "data_date": "2026-12-29",
+   "scored": 1195,
+   "technical": 29,
+   "checked": 18,
+   "signals": [],
+   "market_up50": true,
+   "cap": 8,
+   "dropped": {
+    "ext": 9,
+    "rsi": 0,
+    "earn": 0,
+    "fund": 18
+   }
+  },
+  "hk": {
+   "data_date": "2026-12-29",
+   "scored": 974,
+   "technical": 50,
+   "checked": 25,
+   "signals": [],
+   "market_up50": false,
+   "cap": 2,
+   "dropped": {
+    "ext": 3,
+    "rsi": 1,
+    "earn": 0,
+    "fund": 25
+   }
+  },
+  "gb": {
+   "data_date": "2026-12-28",
+   "scored": 5,
+   "technical": 1,
+   "checked": 1,
    "signals": [],
    "market_up50": true,
    "cap": 8,
@@ -231,7 +435,22 @@
     "ext": 0,
     "rsi": 0,
     "earn": 0,
-    "fund": 0
+    "fund": 1
+   }
+  },
+  "de": {
+   "data_date": "2026-12-28",
+   "scored": 85,
+   "technical": 14,
+   "checked": 14,
+   "signals": [],
+   "market_up50": true,
+   "cap": 8,
+   "dropped": {
+    "ext": 0,
+    "rsi": 0,
+    "earn": 0,
+    "fund": 14
    }
   },
   "ca": {
@@ -241,15 +460,16 @@
    "checked": 24,
    "signals": [
     {
-     "ticker": "CGX.TO",
-     "name": "CINEPLEX INC.",
-     "price": 14.79,
+     "ticker": "ALC.TO",
+     "name": "ALGOMA CENTRAL",
+     "price": 34.8,
      "setups": [
       "trend",
       "longpat"
      ],
-     "tech_rank": 0.582,
+     "tech_rank": 0.891,
      "fundamentals": [
+      "کن‌اسلیم",
       "کیفیت رشد",
       "سود پیاپی"
      ],
@@ -273,18 +493,18 @@
    }
   },
   "au": {
-   "data_date": "2026-12-24",
-   "scored": 463,
+   "data_date": "2026-12-29",
+   "scored": 460,
    "technical": 43,
-   "checked": 23,
+   "checked": 22,
    "signals": [],
    "market_up50": true,
    "cap": 8,
    "dropped": {
-    "ext": 5,
+    "ext": 6,
     "rsi": 2,
     "earn": 0,
-    "fund": 23
+    "fund": 22
    }
   }
  }
