@@ -215,6 +215,9 @@ def update(market='us'):
     bars = fetch_bars(sig['yahoo'].unique(), start)
     bb = fetch_bars([MARKETS[market]['bench']], start)
     bench = bb.get(MARKETS[market]['bench'])
+    if bench is not None:
+        common = len(set(sig['date']) & set(bench.index))
+        print(f'  شاخص: {len(bench)} روز ({bench.index.min().date()} تا {bench.index.max().date()})، تاریخ مشترک با سیگنال‌ها: {common}/{sig["date"].nunique()}')
     fw = compute(sig, bars, bench)
     os.makedirs(OUT_DIR, exist_ok=True)
     csv_path, md_path = _paths(market)
