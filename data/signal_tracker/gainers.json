@@ -2423,15 +2423,16 @@
 }
 },
 "FLD": {
-"count": 3,
+"count": 4,
 "events": [
 "2026-12-23",
 "2026-12-24",
-"2026-12-28"
+"2026-12-28",
+"2026-12-29"
 ],
 "first_date": "2026-12-23",
 "first_price": 7.65,
-"last_date": "2026-12-28",
+"last_date": "2026-12-29",
 "qs": 1,
 "qs_flags": {
 "analysts": true,
@@ -2682,6 +2683,23 @@
 "growth": true,
 "momentum": true,
 "profit": true
+}
+},
+"GLTK": {
+"count": 1,
+"events": [
+"2026-12-29"
+],
+"first_date": "2026-12-29",
+"first_price": 6.1,
+"last_date": "2026-12-29",
+"qs": 1,
+"qs_flags": {
+"analysts": null,
+"cash": false,
+"growth": true,
+"momentum": false,
+"profit": false
 }
 },
 "GLUE": {
@@ -3359,6 +3377,23 @@
 "growth": false,
 "momentum": false,
 "profit": true
+}
+},
+"KREF": {
+"count": 1,
+"events": [
+"2026-12-29"
+],
+"first_date": "2026-12-29",
+"first_price": 5.32,
+"last_date": "2026-12-29",
+"qs": 1,
+"qs_flags": {
+"analysts": false,
+"cash": true,
+"growth": false,
+"momentum": false,
+"profit": false
 }
 },
 "KRNT": {
@@ -4121,6 +4156,23 @@
 "profit": false
 }
 },
+"NEGG": {
+"count": 1,
+"events": [
+"2026-12-29"
+],
+"first_date": "2026-12-29",
+"first_price": 8.81,
+"last_date": "2026-12-29",
+"qs": 2,
+"qs_flags": {
+"analysts": false,
+"cash": false,
+"growth": true,
+"momentum": false,
+"profit": true
+}
+},
 "NET": {
 "count": 1,
 "events": [
@@ -4139,20 +4191,38 @@
 }
 },
 "NFE": {
-"count": 2,
+"count": 3,
 "events": [
 "2026-11-25",
-"2026-12-28"
+"2026-12-28",
+"2026-12-29"
 ],
 "first_date": "2026-11-25",
 "first_price": 5.08,
-"last_date": "2026-12-28",
+"last_date": "2026-12-29",
 "qs": 2,
 "qs_flags": {
 "analysts": true,
 "cash": false,
 "growth": true,
 "momentum": false,
+"profit": false
+}
+},
+"NGL": {
+"count": 1,
+"events": [
+"2026-12-29"
+],
+"first_date": "2026-12-29",
+"first_price": 17.29,
+"last_date": "2026-12-29",
+"qs": 3,
+"qs_flags": {
+"analysts": false,
+"cash": true,
+"growth": true,
+"momentum": true,
 "profit": false
 }
 },
@@ -4467,6 +4537,23 @@
 "growth": false,
 "momentum": false,
 "profit": true
+}
+},
+"ONMD": {
+"count": 1,
+"events": [
+"2026-12-29"
+],
+"first_date": "2026-12-29",
+"first_price": 6.75,
+"last_date": "2026-12-29",
+"qs": 1,
+"qs_flags": {
+"analysts": null,
+"cash": false,
+"growth": true,
+"momentum": false,
+"profit": false
 }
 },
 "ONT": {
@@ -4869,13 +4956,14 @@
 }
 },
 "RC": {
-"count": 1,
+"count": 2,
 "events": [
-"2026-12-08"
+"2026-12-08",
+"2026-12-29"
 ],
 "first_date": "2026-12-08",
 "first_price": 5.45,
-"last_date": "2026-12-08",
+"last_date": "2026-12-29",
 "qs": 1,
 "qs_flags": {
 "analysts": false,
@@ -5237,6 +5325,23 @@
 "profit": false
 }
 },
+"SES": {
+"count": 1,
+"events": [
+"2026-12-29"
+],
+"first_date": "2026-12-29",
+"first_price": 8.29,
+"last_date": "2026-12-29",
+"qs": 1,
+"qs_flags": {
+"analysts": true,
+"cash": false,
+"growth": false,
+"momentum": false,
+"profit": false
+}
+},
 "SEVN": {
 "count": 2,
 "events": [
@@ -5256,13 +5361,14 @@
 }
 },
 "SGLY": {
-"count": 1,
+"count": 2,
 "events": [
-"2026-12-28"
+"2026-12-28",
+"2026-12-29"
 ],
 "first_date": "2026-12-28",
 "first_price": 5.09,
-"last_date": "2026-12-28",
+"last_date": "2026-12-29",
 "qs": 1,
 "qs_flags": {
 "analysts": false,
