@@ -31,7 +31,7 @@ MIN_VOLUME = 100_000
 MARKETS = {
     'us': dict(dir='gainers', bench='SPY', sym=lambda t: t, name='US', chg='chg'),
     'jp': dict(dir='jp_gainers', bench='^N225', sym=lambda t: f'{t}.T', name='Japan', chg='price_chg'),
-    'cn': dict(dir='cn_gainers', bench='000300.SS', sym=lambda t: t, name='China', chg='price_chg'),
+    'cn': dict(dir='cn_gainers', bench='000001.SS', sym=lambda t: t, name='China', chg='price_chg'),
     'tw': dict(dir='tw_gainers', bench='^TWII', sym=lambda t: t, name='Taiwan', chg='price_chg'),
     'in': dict(dir='in_gainers', bench='^NSEI', sym=lambda t: f'{t}.NS', name='India', chg='price_chg'),
     'kr': dict(dir='kr_gainers', bench='^KS11', sym=lambda t: t, name='Korea', chg='price_chg'),
