@@ -140,11 +140,16 @@ def main():
 
     for r in rows[:30]:   # نام انگلیسی (بدون حرف چینی) برای جدول تصویری
         r['name'] = en_name(r['ticker']) or r['ticker']
-    head = [f'<b>🇹🇼 بورس تایوان: رشد هفتگی قیمت بیش از ۱۰٪ + رشد سود خالص بیش از ۱۰٪</b> — {date}',
+    head = [f'<b>🇹🇼 فهرست پیگیری بورس تایوان: رشد هفتگی قیمت بیش از ۱۰٪ + رشد سود خالص بیش از ۱۰٪</b> — {date}',
             f'<i>{len(rows)} سهم از {len(cands)} سهم با رشد هفتگی بیش از ۱۰٪ (از {len(prices)} سهم بررسی‌شده)</i>',
             f'<i>بازه‌ی قیمت: {week_from} تا {date} (۵ روز معاملاتی)</i>']
     ok = TI.send(S, Q, token, chat_ids, rows, head, f'TAIWAN — weekly price > +10% & net profit > +10% — {date}',
-                 'PRICE (5D)', 'سهمی با هر دو شرط پیدا نشد.')
+                 'PRICE (5D)', 'سهمی با هر دو شرط پیدا نشد.', market='tw')
+    try:   # ثبت بازده T+1/T+5/T+10 و بازده نسبت به شاخص (فقط ذخیره؛ ارسالی ندارد)
+        import gainers_forward as GF
+        GF.update('tw')
+    except Exception as e:
+        print(f'⚠️ gainers_forward[tw]: {e}', file=sys.stderr)
     return 0 if ok else 2
 
 

@@ -83,10 +83,15 @@ def main():
     os.makedirs(HIST_DIR, exist_ok=True)
     pd.DataFrame(rows).to_csv(os.path.join(HIST_DIR, f'{date}.csv'), index=False, encoding='utf-8')
 
-    head = [f'<b>🇮🇳 بورس هند: رشد قیمت بیش از ۱۰٪ + رشد سود خالص بیش از ۱۰٪</b> — {date}',
+    head = [f'<b>🇮🇳 فهرست پیگیری بورس هند: رشد قیمت بیش از ۱۰٪ + رشد سود خالص بیش از ۱۰٪</b> — {date}',
             f'<i>{len(rows)} سهم از {len(cands)} سهم با رشد قیمت بیش از ۱۰٪</i>']
     ok = TI.send(S, Q, token, chat_ids, rows, head, f'INDIA (NSE) — price > +10% & net profit > +10% — {date}',
-                 'PRICE (1D)', 'امروز سهمی با هر دو شرط پیدا نشد.')
+                 'PRICE (1D)', 'امروز سهمی با هر دو شرط پیدا نشد.', market='in')
+    try:   # ثبت بازده T+1/T+5/T+10 و بازده نسبت به شاخص (فقط ذخیره؛ ارسالی ندارد)
+        import gainers_forward as GF
+        GF.update('in')
+    except Exception as e:
+        print(f'⚠️ gainers_forward[in]: {e}', file=sys.stderr)
     return 0 if ok else 2
 
 

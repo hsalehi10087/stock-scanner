@@ -102,10 +102,15 @@ def main():
     with open(os.path.join(HIST_DIR, 'diagnostics.txt'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(DIAG) + '\n')
 
-    head = [f'<b>🇯🇵 بورس توکیو: رشد قیمت بیش از ۱۰٪ + رشد سود خالص بیش از ۱۰٪</b> — {date}',
+    head = [f'<b>🇯🇵 فهرست پیگیری بورس توکیو: رشد قیمت بیش از ۱۰٪ + رشد سود خالص بیش از ۱۰٪</b> — {date}',
             f'<i>{len(rows)} سهم از {len(cands)} سهم با رشد قیمت بیش از ۱۰٪</i>']
     ok = TI.send(S, Q, token, chat_ids, rows, head, f'JAPAN (TSE) — price > +10% & net profit > +10% — {date}',
-                 'PRICE (1D)', 'امروز سهمی با هر دو شرط پیدا نشد.')
+                 'PRICE (1D)', 'امروز سهمی با هر دو شرط پیدا نشد.', market='jp')
+    try:   # ثبت بازده T+1/T+5/T+10 و بازده نسبت به شاخص (فقط ذخیره؛ ارسالی ندارد)
+        import gainers_forward as GF
+        GF.update('jp')
+    except Exception as e:
+        print(f'⚠️ gainers_forward[jp]: {e}', file=sys.stderr)
     return 0 if ok else 2
 
 

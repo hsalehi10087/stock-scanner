@@ -7,6 +7,9 @@ import re
 import sys
 import tempfile
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import follow as FW  # noqa: E402
+
 CJK = re.compile(r'[　-〿぀-ヿ㐀-䶿一-鿿＀-￯가-힯]')
 
 
@@ -34,8 +37,9 @@ def render(rows, path, title, chg_label):
     cells = []
     for r in rows:
         cells.append([r['ticker'], clean_name(r.get('name')) or '-', f"+{float(r['price_chg']):.1f}%",
-                      f"+{float(r['ni_growth']):.0f}%", f"{r['qs']}/5" if r.get('qs') is not None else '-'])
-    heads = ['TICKER', 'COMPANY', chg_label, 'NET PROFIT', 'QUALITY']
+                      f"+{float(r['ni_growth']):.0f}%", f"{r['qs']}/5" if r.get('qs') is not None else '-',
+                      'YES' if FW.has_cp(r) else 'no'])
+    heads = ['TICKER', 'COMPANY', chg_label, 'NET PROFIT', 'QUALITY', 'CASH+PROFIT']
     fig, ax = plt.subplots(figsize=(11, 0.45 * (len(cells) + 2) + 0.6))
     ax.axis('off')
     ax.set_title(title, fontsize=13, fontweight='bold', pad=10)
@@ -43,7 +47,7 @@ def render(rows, path, title, chg_label):
     t.auto_set_font_size(False)
     t.set_fontsize(11)
     t.scale(1, 1.5)
-    widths = {0: 0.15, 1: 0.40, 2: 0.17, 3: 0.14, 4: 0.14}
+    widths = {0: 0.13, 1: 0.34, 2: 0.15, 3: 0.13, 4: 0.12, 5: 0.15}
     for (i, j), cell in t.get_celld().items():
         cell.set_width(widths[j])
         cell.set_edgecolor('#9ca3af')
@@ -56,19 +60,23 @@ def render(rows, path, title, chg_label):
             cell.set_facecolor('#f3f4f6' if i % 2 else 'white')
             if j in (2, 3):
                 txt.set_color('#15803d')
+            if j == 5:
+                txt.set_color('#15803d' if txt.get_text() == 'YES' else '#6b7280')
     fig.savefig(path, dpi=160, bbox_inches='tight', facecolor='white')
     plt.close(fig)
 
 
-def send(S, Q, token, chat_ids, rows, head_lines, title, chg_label, empty_text, limit=30):
+def send(S, Q, token, chat_ids, rows, head_lines, title, chg_label, empty_text, limit=FW.TOP_N, market=None):
     """rows خالی → همان پیام متنی قبلی؛ وگرنه عکس جدول + پیام متنی راهنمای کیفیت."""
     ok = True
     if not rows:
         import text_card as TC
         return TC.send_cards(token, chat_ids, '\n'.join(head_lines + ['', empty_text]), 'گزارش بازار', post=S.tg_post)
     png = os.path.join(tempfile.mkdtemp(), 'table.png')
-    render(rows[:limit], png, title, chg_label)
-    more = f'\nبقیه در فایل تاریخچه‌ی ریپو ثبت شده است.' if len(rows) > limit else ''
+    render(FW.prioritize(rows, limit), png, title, chg_label)
+    more = f'\nفقط {limit} سهم برتر (سود و جریان نقدی مثبت اول) نمایش داده شد؛ همه‌ی {len(rows)} سهم در فایل تاریخچه‌ی ریپو ثبت شده است.' if len(rows) > limit else ''
+    extra = [x for x in (FW.regime_line(market) if market else '', FW.NOTE) if x]
+    head_lines = list(head_lines) + extra
     for cid in chat_ids:
         with open(png, 'rb') as f:
             ok &= S.tg_post(token, cid, 'sendPhoto', data={'chat_id': cid, 'caption': '\n'.join(head_lines) + more,

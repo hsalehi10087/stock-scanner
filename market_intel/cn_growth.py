@@ -221,11 +221,16 @@ def main():
     week_from = cands[0][1]['from'] if cands else ''
     for r in rows[:30]:   # نام انگلیسی (بدون حرف چینی) برای جدول تصویری
         r['name'] = TI.en_name(r['ticker']) or r['ticker']
-    head = [f'<b>🇨🇳 بورس چین: رشد هفتگی قیمت بیش از ۸٪ + رشد سود خالص بیش از ۱۰٪</b> — {date}',
+    head = [f'<b>🇨🇳 فهرست پیگیری بورس چین: رشد هفتگی قیمت بیش از ۸٪ + رشد سود خالص بیش از ۱۰٪</b> — {date}',
             f'<i>{len(rows)} سهم از {len(cands)} سهم با رشد هفتگی بیش از ۸٪ (از {len(prices)} سهم بررسی‌شده)</i>',
             f'<i>بازه‌ی قیمت: {week_from} تا {date} (۵ روز معاملاتی)</i>']
     ok = TI.send(S, Q, token, chat_ids, rows, head, f'CHINA — weekly price > +8% & net profit > +10% — {date}',
-                 'PRICE (5D)', 'امروز سهمی با هر دو شرط پیدا نشد.')
+                 'PRICE (5D)', 'امروز سهمی با هر دو شرط پیدا نشد.', market='cn')
+    try:   # ثبت بازده T+1/T+5/T+10 و بازده نسبت به شاخص (فقط ذخیره؛ ارسالی ندارد)
+        import gainers_forward as GF
+        GF.update('cn')
+    except Exception as e:
+        print(f'⚠️ gainers_forward[cn]: {e}', file=sys.stderr)
     return 0 if ok else 2
 
 

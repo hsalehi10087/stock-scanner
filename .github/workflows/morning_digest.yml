@@ -52,17 +52,18 @@ jobs:
           - {script: fund_growth, data: 'data/fundamentals data/signal_tracker data/quality'}
           - {script: losers, data: 'data/losers data/losers_signal data/signal_tracker data/quality'}
           - {script: fund_decline, data: 'data/fund_decline data/fund_decline_signal data/signal_tracker data/quality'}
-          - {script: jp_growth, data: 'data/jp_gainers data/quality'}
-          - {script: in_growth, data: 'data/in_gainers data/quality'}
-          - {script: cn_growth, data: 'data/cn_gainers data/quality'}
-          - {script: tw_growth, data: 'data/tw_gainers data/quality'}
+          - {script: jp_growth, data: 'data/jp_gainers data/gainers_forward data/quality'}
+          - {script: in_growth, data: 'data/in_gainers data/gainers_forward data/quality'}
+          - {script: kr_growth, data: 'data/kr_gainers data/gainers_forward data/quality'}
+          - {script: cn_growth, data: 'data/cn_gainers data/gainers_forward data/quality'}
+          - {script: tw_growth, data: 'data/tw_gainers data/gainers_forward data/quality'}
           - {script: polymarket, data: 'data/polymarket'}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install -q yfinance pandas requests matplotlib deep-translator arabic-reshaper python-bidi xlrd openpyxl
+      - run: pip install -q yfinance pandas requests matplotlib deep-translator arabic-reshaper python-bidi xlrd openpyxl lxml FinanceDataReader
       - name: Build ${{ matrix.script }} (saved for the digest, not sent)
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}

@@ -18,6 +18,7 @@ import summary as S  # noqa: E402
 import text_card as TC  # noqa: E402
 import signal_tracker as T  # noqa: E402
 import quality as Q  # noqa: E402
+import follow as FW  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HIST_DIR = os.path.join(ROOT, 'data', 'gainers')
@@ -166,8 +167,9 @@ def main():
         r['ret'] = trk.get(r['ticker'], {}).get('ret', 0.0)
     # فهرست روزانه: ۲۵ سهم برتر که معیارهای حذف را رد نکرده‌اند
     top = rows[:25]
-    shown = [r for r in top if not is_hidden(r['count'], r.get('qs_flags'))]
-    hidden_n = len(top) - len(shown)
+    visible = [r for r in top if not is_hidden(r['count'], r.get('qs_flags'))]
+    hidden_n = len(top) - len(visible)
+    shown = FW.prioritize(visible, FW.TOP_N, key2='chg')   # سقف ۱۰ سهم؛ سود+جریان نقدی مثبت اول
     # آمار خلاصه فقط برای سیگنال‌های بعد از فعال‌شدن فیلتر (سیگنال‌های قدیمی در فایل می‌مانند ولی آمار را آلوده نمی‌کنند)
     cur = [x for x in trk.values() if x['first_date'] >= FILTER_DATE
            and not is_hidden(x['count'], (state.get(x['ticker']) or {}).get('qs_flags'))]
@@ -177,17 +179,18 @@ def main():
 
     try:   # ثبت بازده T+1/T+5/T+10 برای همه‌ی سیگنال‌ها (فقط ذخیره در data/gainers_forward؛ ارسالی ندارد)
         import gainers_forward as GF
-        GF.update()
+        GF.update('us')
     except Exception as e:
         print(f'⚠️ gainers_forward: {e}', file=sys.stderr)
 
-    head = [f'<b>🚀 سهام آمریکا با رشد بیش از ۱۰٪</b> — {date}',
+    head = [f'<b>🚀 فهرست پیگیری سهام آمریکا با رشد بیش از ۱۰٪</b> — {date}',
             f'<i>{len(rows)} سهم از {checked} سهم بررسی‌شده'
             + (f' — {hidden_n} سهم ناپایدار/بدون پشتوانه‌ی نقدی از جدول کنار گذاشته شد' if hidden_n else '') + '</i>']
+    head += [x for x in (FW.regime_line('us'), FW.NOTE + ' تا امروز میانه‌ی بازده ۵ روزه‌ی این سهام منفی بوده است.') if x]
     if shown:
         png = os.path.join(__import__('tempfile').mkdtemp(), 'gainers.png')
         render_png(shown, png)
-        more = f'\nبقیه در فایل تاریخچه‌ی ریپو ثبت شده است.' if len(rows) > 25 else ''
+        more = f'\nفقط {FW.TOP_N} سهم برتر (سود و جریان نقدی مثبت اول) نمایش داده شد؛ بقیه در فایل تاریخچه‌ی ریپو ثبت شده است.' if len(visible) > FW.TOP_N else ''
         ok = True
         for cid in chat_ids:
             with open(png, 'rb') as f:
