@@ -92,7 +92,8 @@ def fetch_bars(tickers, start, chunk=100):
             continue
         for t in part:
             try:
-                b = (df[t] if len(part) > 1 else df)[['Open', 'High', 'Low', 'Close', 'Volume']].dropna(subset=['Open', 'Close'])
+                sub = df[t] if isinstance(df.columns, pd.MultiIndex) else df
+                b = sub[['Open', 'High', 'Low', 'Close', 'Volume']].dropna(subset=['Open', 'Close'])
                 if len(b):
                     b.index = pd.to_datetime(b.index).tz_localize(None).normalize()
                     out[t] = b
