@@ -63,7 +63,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install -q yfinance pandas requests matplotlib deep-translator arabic-reshaper python-bidi xlrd openpyxl lxml FinanceDataReader
+      - run: pip install -q yfinance pandas requests matplotlib deep-translator arabic-reshaper python-bidi xlrd openpyxl lxml finance-datareader
       - name: Build ${{ matrix.script }} (saved for the digest, not sent)
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}

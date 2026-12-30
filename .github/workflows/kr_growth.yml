@@ -22,7 +22,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install packages
-        run: pip install -q yfinance pandas requests matplotlib deep-translator arabic-reshaper python-bidi xlrd openpyxl lxml FinanceDataReader
+        run: pip install -q yfinance pandas requests matplotlib deep-translator arabic-reshaper python-bidi xlrd openpyxl lxml finance-datareader
       - name: Scan and send
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
