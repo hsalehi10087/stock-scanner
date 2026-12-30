@@ -1,35 +1,56 @@
 {
  "sel": [
   {
-   "id": "1661627",
-   "sym": "ثرود",
-   "name": "سرمایه گذاری مسکن زاینده رود",
-   "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۳ ماهه منتهی به ۱۴۰۵/۰۹/۳۰ (حسابرسی نشده)",
-   "pub": "1405/10/08 09:06:30",
-   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=okQQQaQQQcEe1Vxo2xgFjB3OYLjg%3d%3d&rt=1&let=6&ct=0&ft=-1",
+   "id": "1655244",
+   "sym": "غنوش",
+   "name": "نوش مازندران",
+   "title": "اطلاعات و صورت‌های مالی میاندوره‌ای تلفیقی دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی شده)",
+   "pub": "1405/10/09 16:54:41",
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=8fuBRnQjnFuESSVjQQQaQQQwx4pA%3d%3d&rt=0&let=6&ct=0&ft=-1",
+   "market": "بورس",
+   "period": "1405/06/31",
+   "consolidated": true,
+   "audited": true,
+   "np_cur": 116622,
+   "np_prev": -80988,
+   "np_pct": null,
+   "rev_cur": 1422163,
+   "rev_prev": 1030355,
+   "op_cur": 150832,
+   "op_prev": -18996,
+   "kinds": [
+    "از زیان به سود"
+   ]
+  },
+  {
+   "id": "1661950",
+   "sym": "داکسیر",
+   "name": "پخش دارویی اکسیر",
+   "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۹ ماهه منتهی به ۱۴۰۵/۰۹/۳۰ (حسابرسی نشده)",
+   "pub": "1405/10/09 16:27:14",
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=GVHgE3QQQaQQQbdp3AVpsTxcTj7w%3d%3d&rt=5&let=6&ct=0&ft=-1",
    "market": "فرابورس",
    "period": "1405/09/30",
    "consolidated": false,
    "audited": false,
-   "np_cur": 3765735,
-   "np_prev": 708217,
-   "np_pct": 432,
-   "rev_cur": 6224338,
-   "rev_prev": 1805499,
-   "op_cur": 3897676,
-   "op_prev": 747472,
+   "np_cur": 6254243,
+   "np_prev": 1900945,
+   "np_pct": 229,
+   "rev_cur": 159895024,
+   "rev_prev": 75904555,
+   "op_cur": 10722387,
+   "op_prev": 2947555,
    "kinds": [
-    "جهش فروش و سود",
-    "جهش حاشیه سود"
+    "جهش فروش و سود"
    ]
   }
  ],
  "stats": {
-  "read": 3,
+  "read": 6,
   "incomplete": 0,
   "mismatch": 0,
   "non_operating": [],
-  "pending": 2,
+  "pending": 1,
   "blocked": false
  }
 }
