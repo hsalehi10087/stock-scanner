@@ -31,7 +31,7 @@ def regime_line(market):
     try:
         import yfinance as yf
         sym, name = BENCH[market]
-        c = yf.download(sym, period='6mo', interval='1d', progress=False, auto_adjust=False)['Close'].squeeze().dropna()
+        c = yf.Ticker(sym).history(period='6mo', interval='1d', auto_adjust=False)['Close'].dropna()
         if len(c) < 55:
             return ''
         last, sma = float(c.iloc[-1]), float(c.rolling(50).mean().iloc[-1])

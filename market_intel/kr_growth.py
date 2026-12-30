@@ -35,7 +35,7 @@ def kind_list():
     r = requests.get(KIND_URL, headers=UA, timeout=60)
     DIAG.append(f'KIND {r.status_code} len={len(r.content)}')
     r.raise_for_status()
-    df = pd.read_html(io.BytesIO(r.content), encoding='euc-kr', header=0, dtype=str)[0]
+    df = pd.read_html(io.StringIO(r.content.decode('euc-kr', errors='ignore')), header=0)[0]
     cols = {c: str(c) for c in df.columns}
     name_c = next(c for c in cols if '회사명' in cols[c])
     code_c = next(c for c in cols if '종목코드' in cols[c])
