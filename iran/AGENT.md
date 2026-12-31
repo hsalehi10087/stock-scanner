@@ -56,3 +56,12 @@
     (تصویر را `tools/covered_call_image.py` با B Titr و B Nazanin می‌سازد؛ روزی فقط یک تصویر به 75439320.)
     قاعده: کال نقدشونده (≥۳۰ معامله، ≥۵ میلیارد ریال، فاصله‌ی خرید و فروش ≤۸٪، ≥۱۴ روز تا سررسید)؛ پریمیوم = بهترین قیمت خرید کال؛
     بازده «اگر سهم ثابت بماند» = (پریمیوم − ارزش ذاتی) ÷ قیمت سهم؛ فقط مواردی که از نرخ بدون ریسک ضمنی بازار بیشترند.
+
+## استراتژی‌های آپشن ایران (تصویر جدا، هر روز بعد از تصویر کاورد کال)
+15. روی `https://www.tsetmc.com/`، `browser_evaluate` با محتوای `iran/browser/strategies_screen.js` (حدود ۱۰ ثانیه). خروجی JSON را عیناً (بدون تغییر عدد)
+    در `data/iran_growth/strategies_today.json` ذخیره کن. اگر `error` داشت، تصویر نفرست و دلیل را بنویس.
+16. `git add -f data/iran_growth/strategies_today.json && git commit && git pull --rebase && git push`، سپس:
+    `gh api -X POST repos/hsalehi10087/stock-scanner/actions/workflows/send-strategies-image.yml/dispatches -f ref=main -f 'inputs[send]=yes'`
+    (تصویر را `tools/strategies_image.py` می‌سازد؛ روزی فقط یک تصویر به 75439320.)
+    شامل: پوت محافظ، کالر، اسپرد کال صعودی، اسپرد پوت نزولی، استرادل/استرنگل (خرید)، اسپرد تقویمی، آربیتراژ برابری (کانورژن).
+    خرید با قیمت فروشنده، فروش با قیمت خریدار؛ کارمزد و مالیات حساب نمی‌شود؛ آربیتراژ فقط اگر از نرخ بدون ریسک ضمنی بیشتر باشد.
