@@ -1086,16 +1086,17 @@
 }
 },
 "BNAI": {
-"count": 4,
+"count": 5,
 "events": [
 "2026-12-03",
 "2026-12-08",
 "2026-12-18",
-"2026-12-23"
+"2026-12-23",
+"2026-12-29"
 ],
 "first_date": "2026-12-03",
 "first_price": 10.36,
-"last_date": "2026-12-23",
+"last_date": "2026-12-29",
 "qs": 2,
 "qs_flags": {
 "analysts": true,
@@ -2869,13 +2870,14 @@
 }
 },
 "KRSA": {
-"count": 1,
+"count": 2,
 "events": [
-"2026-12-08"
+"2026-12-08",
+"2026-12-29"
 ],
 "first_date": "2026-12-08",
 "first_price": 37.22,
-"last_date": "2026-12-08",
+"last_date": "2026-12-29",
 "qs": 0,
 "qs_flags": {
 "analysts": null,
@@ -3057,13 +3059,14 @@
 }
 },
 "MAAS": {
-"count": 1,
+"count": 2,
 "events": [
-"2026-12-28"
+"2026-12-28",
+"2026-12-29"
 ],
 "first_date": "2026-12-28",
 "first_price": 20.33,
-"last_date": "2026-12-28",
+"last_date": "2026-12-29",
 "qs": 0,
 "qs_flags": {
 "analysts": null,
@@ -3708,6 +3711,23 @@
 "analysts": false,
 "cash": true,
 "growth": false,
+"momentum": false,
+"profit": false
+}
+},
+"PLBL": {
+"count": 1,
+"events": [
+"2026-12-29"
+],
+"first_date": "2026-12-29",
+"first_price": 6.65,
+"last_date": "2026-12-29",
+"qs": 0,
+"qs_flags": {
+"analysts": null,
+"cash": false,
+"growth": null,
 "momentum": false,
 "profit": false
 }
@@ -5240,17 +5260,18 @@
 }
 },
 "WYFI": {
-"count": 5,
+"count": 6,
 "events": [
 "2026-11-19",
 "2026-11-20",
 "2026-12-22",
 "2026-12-24",
-"2026-12-28"
+"2026-12-28",
+"2026-12-29"
 ],
 "first_date": "2026-11-19",
 "first_price": 7.65,
-"last_date": "2026-12-28"
+"last_date": "2026-12-29"
 },
 "XE": {
 "count": 2,
