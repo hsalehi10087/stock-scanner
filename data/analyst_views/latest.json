@@ -1,254 +1,266 @@
 {
- "date": "2026-12-31",
- "generated_at": "2026-12-30T23:51:41+00:00",
- "articles_read": 271,
- "method": "۲۷۱ خبر یکتا در سه فایل آخر؛ متن کامل ۲۱ خبر کلیدی خوانده شد (WebFetch استفاده نشد)؛ خبرهای بدون متن، تبلیغاتی و بی‌ربط (شرکت‌های اکتشافی، تحلیل‌های کوتاه بدون متن) برچسب نگرفتند یا در نظرها نیامدند.",
- "full_read": 21,
+ "date": "2027-01-01",
+ "generated_at": "2026-12-31T23:51:36+00:00",
+ "articles_read": 217,
+ "method": "از ۲۱۷ خبر یکتا، متن حدود 67 خبر مرتبط با قیمت خوانده شد (همه از متن خود جمع‌کننده؛ بدون WebFetch). خبرهای بدون متن، تبلیغاتی و بی‌ربط کنار گذاشته شدند.",
+ "full_read": 67,
  "assets": {
   "gold": {
    "stance": "دوگانه",
    "counts": {
     "bull": 3,
-    "bear": 11,
-    "neutral": 5
+    "bear": 7,
+    "neutral": 4
    },
    "confidence": "بالا",
-   "summary_fa": "در کوتاه‌مدت طلا زیر فشار دلار نزدیک بالاترین سطح ۲۲ ماه و بازده ده‌ساله‌ی بالای ۵٪ است و به پایین‌ترین سطح از ۲۵ نوامبر رسید. بیشتر پیش‌بینی‌های ۲۰۲۷ اما بازگشت قیمت را در گرو چرخش فدرال رزرو می‌دانند.",
+   "summary_fa": "طلا امسال بیش از ۱۷٪ افت کرد و حدود ۳٬۵۵۰ دلار بسته شد؛ دلار قوی و صورت‌جلسه‌ی سخت‌گیرانه‌ی فدرال رزرو فشار اصلی بوده‌اند. در کوتاه‌مدت روند نزولی است، اما چند مؤسسه برای ۲۰۲۷ قیمت‌های بالاتری پیش‌بینی کرده‌اند.",
    "stories": [
     {
+     "id": "0c04f921f203",
+     "title_fa": "طلا بدترین سال خود از ۲۰۱۳ را پشت سر گذاشت",
+     "understood_fa": "قیمت طلا حدود ۳٬۵۵۰ دلار بسته شد و امسال بیش از ۱۷٪ ریخت؛ از اوج ژانویه بیش از ۲٬۰۰۰ دلار پایین‌تر است. به گفته‌ی Rhona O'Connell از StoneX عامل اصلی بالا رفتن بهره‌ی واقعی و دلار قوی بوده است. او که تمام سال نزولی بود حالا خنثی شده و فکر می‌کند طلا در این محدوده دارد کف می‌سازد.",
+     "publisher": "BullionVault",
+     "url": "https://www.bullionvault.com/gold-news/gold-price-news/gold-silver-price-2026-123120261"
+    },
+    {
+     "id": "5132cddcc095",
+     "title_fa": "صورت‌جلسه‌ی فدرال رزرو؛ طلا زیر فشار نرخ بهره",
+     "understood_fa": "در صورت‌جلسه‌ی نشست دسامبر، همه‌ی اعضای رأی‌دهنده افزایش ۲۵ واحدی نرخ به محدوده‌ی ۴ تا ۴٫۲۵٪ را پذیرفتند و تقریباً همه افزایش‌های بعدی را لازم می‌دانند. یک داده‌ی ضعیف به‌تنهایی سیاست را عوض نمی‌کند، پس بازگشت‌های طلا ممکن است دوام نیاورد.",
+     "publisher": "FXEmpire",
+     "url": "https://www.fxempire.com/forecasts/article/gold-rallies-may-fade-as-fed-minutes-back-more-rate-hikes-1656982"
+    },
+    {
      "id": "d4a3351985d5",
-     "title_fa": "دویچه‌بانک: طلا در ۲۰۲۷ به ۴٬۵۰۰ دلار می‌رسد",
-     "understood_fa": "استراتژیست‌های دویچه‌بانک می‌گویند نگرانی از وضع مالی آمریکا و نیاز به تنوع‌بخشی ذخایر، قیمت طلا را در ۲۰۲۷ حدود هزار دلار بالا می‌برد. آن‌ها انتظار دارند بیشتر بانک‌های مرکزی بزرگ در ۲۰۲۷ نرخ را کاهش ندهند، و به‌نظرشان طلا بیشترین سود را از کاهش سهم دلار در ذخایر می‌برد.",
+     "title_fa": "پیش‌بینی بانک دویچه برای طلا و مس در ۲۰۲۷",
+     "understood_fa": "استراتژیست‌های Deutsche Bank انتظار دارند طلا در ۲۰۲۷ حدود ۱٬۰۰۰ دلار بالا برود و به ۴٬۵۰۰ دلار برسد؛ دلیل آن‌ها تنوع‌بخشی ذخایر و نگرانی از وضعیت مالی آمریکاست. آن‌ها انتظار ندارند بانک‌های مرکزی بزرگ در ۲۰۲۷ نرخ را کاهش دهند.",
      "publisher": "Kitco",
      "url": "https://www.kitco.com/news/article/2026-12-30/gold-price-will-reach-4500oz-copper-will-hit-14500t-structural-demand"
-    },
-    {
-     "id": "52ed6328f784",
-     "title_fa": "ساکسو: روند فعلی نزولی است ولی ۲۰۲۷ صعودی",
-     "understood_fa": "طلا و نقره چهارمین ضرر هفتگی پیاپی را می‌بینند و طلا حدود ۳٬۵۴۲ دلار است. اوله هانسن می‌گوید حجم معاملات این روزها کم است و فروشندگان کوتاه‌مدت کنترل را دارند، اما اگر فدرال رزرو چرخش کند، طلا اوایل ۲۰۲۷ به ۴٬۰۰۰ و بعد به ۴٬۵۰۰ دلار می‌رسد.",
-     "publisher": "Kitco",
-     "url": "https://www.kitco.com/news/article/2026-12-30/gold-could-reclaim-4500-2027-even-silvers-recovery-potential-builds-saxo"
-    },
-    {
-     "id": "fd3617173754",
-     "title_fa": "BMI: میانگین طلا در ۲۰۲۷ حدود ۴٬۲۰۰ دلار",
-     "understood_fa": "BMI (وابسته به Fitch Solutions) میانگین ۲۰۲۷ را ۴٬۲۰۰ دلار، یعنی ۴٫۵٪ کمتر از میانگین ۲۰۲۶ پیش‌بینی می‌کند، چون دلار قوی و احتمال افزایش نرخ در ژانویه مانع صعود می‌شود. اگر درگیری آمریکا و ایران حل شود، طلا تا ۴٬۵۰۰ و در صورت تشدید و سخت‌گیری بیشتر فدرال رزرو تا ۳٬۰۰۰ تا ۳٬۵۰۰ دلار می‌رود.",
-     "publisher": "mining.com",
-     "url": "https://www.mining.com/gold-prices-to-average-4200-in-2027-easing-by-2030-report/"
     }
    ],
    "views": [
     {
-     "who": "Saxo Bank (Ole Hansen)",
-     "view_fa": "طلا ممکن است اوایل ۲۰۲۷ به ۴٬۰۰۰ دلار و در صورت چرخش فدرال رزرو به بالای ۴٬۵۰۰ دلار برگردد.",
-     "url": "https://www.kitco.com/news/article/2026-12-30/gold-could-reclaim-4500-2027-even-silvers-recovery-potential-builds-saxo"
+     "who": "Deutsche Bank",
+     "view_fa": "طلا در ۲۰۲۷ حدود ۱٬۰۰۰ دلار بالا می‌رود و به ۴٬۵۰۰ دلار می‌رسد؛ مس هم ۱۴٬۵۰۰ دلار در هر تن.",
+     "url": "https://www.kitco.com/news/article/2026-12-30/gold-price-will-reach-4500oz-copper-will-hit-14500t-structural-demand"
     },
     {
-     "who": "Deutsche Bank",
-     "view_fa": "طلا در ۲۰۲۷ حدود هزار دلار بالا می‌رود و به ۴٬۵۰۰ دلار می‌رسد؛ تنوع‌بخشی ذخایر و نگرانی از بدهی آمریکا دلیل اصلی است.",
-     "url": "https://www.kitco.com/news/article/2026-12-30/gold-price-will-reach-4500oz-copper-will-hit-14500t-structural-demand"
+     "who": "BMI (Fitch Solutions)",
+     "view_fa": "میانگین طلا در ۲۰۲۷ حدود ۴٬۲۰۰ دلار خواهد بود؛ دلار قوی و احتمال افزایش دوباره‌ی نرخ در ژانویه مانع صعود بیشتر است.",
+     "url": "https://www.mining.com/gold-prices-to-average-4200-in-2027-easing-by-2030-report/"
     }
    ],
    "prev_stance": "دوگانه",
    "change_fa": ""
   },
   "silver": {
-   "stance": "دوگانه",
+   "stance": "نزولی",
    "counts": {
     "bull": 1,
-    "bear": 2,
-    "neutral": 4
+    "bear": 3,
+    "neutral": 1
    },
    "confidence": "متوسط",
-   "summary_fa": "نقره نزدیک ۴۱ دلار و بالای حمایت ۴۰ دلار است و از اوج ژانویه حدود ۴۳٪ افت کرده. تحلیل‌های کوتاه‌مدت نزولی‌اند، ولی CPM Group و Trade Nation انتظار دارند نقره با طلا در ۲۰۲۷ بالا برود.",
+   "summary_fa": "نقره امسال حدود ۴۰ تا ۴۲٪ ریخت و حدود ۴۲ دلار بسته شد. جهش آخر سال در حجم کم معاملات رخ داد و بهره‌ی واقعی بالا و ضعف سفارش‌های کارخانه‌ای چین همچنان فشار می‌آورند.",
    "stories": [
     {
-     "id": "5d912b783b7b",
-     "title_fa": "نسبت طلا به نقره در ۲۰۲۶ از ۴۵ به ۸۷ رسید",
-     "understood_fa": "طلا در ۲۰۲۶ حدود ۱۷٫۸٪ و نقره ۴۳٪ پایین آمده است. نسبت طلا به نقره بین ۴۵٫۸۷ و ۸۷٫۳۹ نوسان کرده، یعنی نقره بسیار بیشتر از طلا ضعیف شده.",
-     "publisher": "Livemint",
-     "url": "https://www.livemint.com/money/personal-finance/goldsilver-ratio-jumps-from-45-to-87-in-2026-why-it-matters-how-should-investors-interpret-shift-with-2027-forecast-11798597952484.html"
+     "id": "dc311ab0d938",
+     "title_fa": "سفارش‌های ضعیف کارخانه‌های چین؛ نقره محتاط",
+     "understood_fa": "شاخص مدیران خرید تولیدی چین از ۴۹٫۴ به ۴۹٫۵ رسید و سومین ماه پیاپی زیر ۵۰ ماند. تولید بالا رفت اما سفارش‌های جدید اندکی افت کرد. نویسنده می‌گوید قوی‌تر شدن تولید لزوماً به معنای تقاضای تازه برای نقره نیست.",
+     "publisher": "FXEmpire",
+     "url": "https://www.fxempire.com/forecasts/article/silver-outlook-cautious-as-china-factory-orders-remain-weak-1656945"
     },
     {
-     "id": "8f7909bd36fd",
-     "title_fa": "CPM Group: نقره از طلا پیروی می‌کند",
-     "understood_fa": "جفری کریستین می‌گوید نیمه‌ی اول ۲۰۲۷ برای فلزات گرانبها دشوار است، ولی نقره با وجود تقاضای صنعتی ضعیف‌تر همراه طلا بالا می‌رود. او حمایت طلا را ۳٬۵۰۰ تا ۳٬۴۰۰ دلار می‌داند و چرخش فدرال رزرو را نیمه‌ی دوم ۲۰۲۷ انتظار دارد.",
-     "publisher": "Kitco",
-     "url": "https://www.kitco.com/news/article/2026-12-29/investors-will-return-gold-and-silver-after-late-fed-pivot-pgms-will"
+     "id": "a287f8f3b981",
+     "title_fa": "نقره در آستانه‌ی ۴۰ دلار پایه می‌سازد",
+     "understood_fa": "نقره روز آخر سال بیش از ۳٫۵٪ بالا رفت و به حدود ۴۲ دلار رسید، اما امسال حدود ۴۰٪ افت کرده و ۶۶٪ زیر اوج ژانویه (۱۲۱٫۶۶ دلار) است. بالا رفتن نرخ فدرال رزرو و دلار علت اصلی افت بوده است.",
+     "publisher": "www.tmgm.com",
+     "url": "https://www.tmgm.com/en-in/analysis/market-news/article/silver-price-forecast-xag-usd-attempts-to-establish-a-base-near-40-202612311251"
     }
    ],
    "views": [
     {
-     "who": "CPM Group (Jeffrey Christian)",
-     "view_fa": "سرمایه‌گذاران با مشخص شدن چرخش فدرال رزرو به طلا و نقره برمی‌گردند و نقره از طلا پیروی می‌کند؛ نیمه‌ی اول ۲۰۲۷ سخت است.",
-     "url": "https://www.kitco.com/news/article/2026-12-29/investors-will-return-gold-and-silver-after-late-fed-pivot-pgms-will"
+     "who": "Saxo Bank (Ole Hansen)",
+     "view_fa": "حجم معاملات پایان سال خیلی کم است، پس نباید به حرکت‌ها زیاد اهمیت داد؛ طلا و نقره هنوز وارد سال نو با روند نزولی می‌شوند.",
+     "url": "https://www.kitco.com/news/article/2026-12-30/gold-could-reclaim-4500-2027-even-silvers-recovery-potential-builds-saxo"
     },
     {
      "who": "Trade Nation (David Morrison)",
-     "view_fa": "وقتی اقتصاد ضعیف شود، فدرال رزرو کوتاه می‌آید و دلار نرم می‌شود، طلا و نقره در ۲۰۲۷ خریدار تازه پیدا می‌کنند.",
+     "view_fa": "با ضعیف‌شدن اقتصاد، فدرال رزرو و دلار نرم می‌شوند و طلا و نقره در ۲۰۲۷ خریدار تازه پیدا می‌کنند.",
      "url": "https://www.kitco.com/news/article/2026-12-30/gold-and-silver-will-gain-2027-economic-weakness-softens-fed-hawks-and"
     }
    ],
    "prev_stance": "دوگانه",
-   "change_fa": ""
+   "change_fa": "از «دوگانه» به «نزولی»"
   },
   "bitcoin": {
    "stance": "نزولی",
    "counts": {
-    "bull": 0,
-    "bear": 4,
+    "bull": 2,
+    "bear": 3,
     "neutral": 7
    },
    "confidence": "متوسط",
-   "summary_fa": "بیتکوین نزدیک ۴۸٬۰۰۰ تا ۴۹٬۰۰۰ دلار است و دو بار نزدیک ۵۰٬۰۰۰ دلار برگشته؛ بازدهی بالای ۵٪ و ترس از محاسبات کوانتومی فشار می‌آورد. چند مؤسسه هدف ۲۰۲۷ را کم کرده‌اند.",
+   "summary_fa": "بیت‌کوین امسال حدود ۴۲٪ افت کرد و به ۵۰ هزار دلار برگشته است؛ این بازگشت با بسته‌شدن شورت‌ها همراه بود و هنوز تأیید نشده. افزایش نرخ فدرال رزرو و نگرانی از رایانه‌های کوانتومی باعث شده چند مؤسسه هدف ۲۰۲۷ را کم کنند.",
    "stories": [
     {
-     "id": "af3fadff7c53",
-     "title_fa": "تحلیلگران ۱۰۰ هزار دلار می‌گویند، بازار پیش‌بینی قبول ندارد",
-     "understood_fa": "استاندارد چارترد و TD Cowen هدف پایان ۲۰۲۷ را حدود ۱۰۰ تا ۱۰۴ هزار دلار می‌دانند ولی هر دو هدف را در دسامبر کم کرده‌اند. معامله‌گران Polymarket شانس ۱۰۰ هزار دلار تا پایان ۲۰۲۷ را ۲۹٪ می‌دانند و بیتکوین امسال حدود ۴۴٪ افت کرده است.",
-     "publisher": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/analysts-see-bitcoin-100-000-090819477.html"
+     "id": "d600185249b8",
+     "title_fa": "بدترین سال بیت‌کوین از ۲۰۲۲؛ هدف‌های ۲۰۲۷ کاهش یافت",
+     "understood_fa": "بیت‌کوین حدود ۴۲٪ افت کرده است. علت‌ها افزایش نرخ فدرال رزرو، نوسان بازار هوش مصنوعی و ترس از تهدید رایانه‌های کوانتومی است. Standard Chartered هدف ۲۰۲۷ را به ۱۰۰ هزار دلار رسانده و TD Cowen هم هدف پایان ۲۰۲۷ را به ۱۰۴٬۰۳۸ دلار کم کرده است.",
+     "publisher": "Business Day",
+     "url": "https://www.businessday.co.za/markets/2026-12-31-bitcoins-worst-year-since-2022-analysts-cut-2027-forecasts/"
     },
     {
-     "id": "03e1f4ab38f2",
-     "title_fa": "هدف‌های ۲۰۲۷ تحلیلگران و فشار تکنیکال",
-     "understood_fa": "هدف‌ها از ۶۰ تا ۱۵۰ هزار دلار پراکنده‌اند، اما نمودار هفتگی زیر حمایت ۵۸٬۴۰۶ دلار است و الگوی نزولی دارد. در متن، کاهش احتمالی نرخ توسط فدرال رزرو یکی از محرک‌های مثبت ۲۰۲۷ شمرده شده و تام لی می‌گوید فدرال رزرو شاید به اندازه‌ی انتظار تحلیلگران سخت‌گیر نباشد.",
-     "publisher": "Invezz",
-     "url": "https://invezz.com/news/2026/12/30/bitcoin-price-prediction-2027-targets-by-maple-finance-stanchart-nexo-coinshares/"
+     "id": "d63866b017a6",
+     "title_fa": "جهش بیت‌کوین با بسته‌شدن شورت‌ها",
+     "understood_fa": "بیت‌کوین کوتاه‌مدت از ۵۱ هزار دلار گذشت، چون حدود ۳۵۰ میلیون دلار موقعیت شورت در ۲۴ ساعت بسته شد. محرک‌ها خبرهای امنیت کوانتومی و صورت‌جلسه‌ی فدرال رزرو بود. بالای ۵۰ هزار ماندن مهم‌ترین نشانه‌ی دوام این بازگشت است.",
+     "publisher": "Cointelegraph",
+     "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
    ],
    "views": [
     {
      "who": "Standard Chartered",
-     "view_fa": "هدف پایان ۲۰۲۷ از ۲۰۰ هزار به ۱۰۰ هزار دلار کم شد؛ دلیل، پیشرفت هوش مصنوعی و خطر کوانتومی برای کیف‌پول‌های قدیمی است.",
-     "url": "https://www.dailyforex.com/forex-technical-analysis/2026/12/bitcoin-forecast-30-december-2026/253334"
+     "view_fa": "هدف پایان ۲۰۲۶ از ۱۰۰ هزار به ۶۰ هزار دلار و هدف ۲۰۲۷ به ۱۰۰ هزار دلار کم شد؛ دلیل، پیشرفت سریع‌تر هوش مصنوعی و رایانه‌های کوانتومی است.",
+     "url": "https://www.businessday.co.za/markets/2026-12-31-bitcoins-worst-year-since-2022-analysts-cut-2027-forecasts/"
     },
     {
-     "who": "TD Cowen",
-     "view_fa": "هدف پایان ۲۰۲۷ از حدود ۱۵۹ هزار به حدود ۱۰۴ هزار دلار کم شد؛ بازیابی را به پیشرفت امنیت ضدکوانتومی وابسته می‌داند.",
-     "url": "https://www.dailyforex.com/forex-technical-analysis/2026/12/bitcoin-forecast-30-december-2026/253334"
+     "who": "Bitfinex",
+     "view_fa": "فضای اقتصاد کلان کمک زیادی به بازگشت سریع نمی‌کند؛ کف‌های ۲۰۱۸ و ۲۰۲۲ هم در دوره‌ی افزایش نرخ فدرال رزرو رخ دادند.",
+     "url": "https://www.businessday.co.za/markets/2026-12-31-bitcoins-worst-year-since-2022-analysts-cut-2027-forecasts/"
     }
    ],
    "prev_stance": "نزولی",
    "change_fa": ""
   },
   "copper": {
-   "stance": "خنثی",
+   "stance": "صعودی",
    "counts": {
-    "bull": 1,
-    "bear": 0,
-    "neutral": 2
+    "bull": 8,
+    "bear": 1,
+    "neutral": 0
    },
-   "confidence": "پایین",
-   "summary_fa": "خبر قابل‌اتکای کمی درباره‌ی قیمت روز مس بود. چشم‌انداز ۲۰۲۷ مثبت است: عرضه‌ی تنگ کنسانتره و تقاضای برق و هوش مصنوعی، ولی ضعف ملک چین و ذخیره‌ی بزرگ آمریکا سنگین است.",
+   "confidence": "بالا",
+   "summary_fa": "آمریکا تعرفه‌ی ۱۵٪ روی مس تصفیه‌شده‌ی وارداتی از ۱ ژانویه اعلام کرد (۳۰٪ از ژانویه‌ی ۲۰۲۸) و مس نیویورک تا ۱۸٪ جهید. قیمت لندن هم تا ۹٪ بالا رفت و به نظر تحلیلگران عرضه‌ی بیرون از آمریکا تنگ‌تر می‌شود.",
    "stories": [
     {
-     "id": "d3029bdd7abe",
-     "title_fa": "چشم‌انداز مس ۲۰۲۷ در کیتکو",
-     "understood_fa": "مس با عرضه‌ی تنگ کنسانتره و ذخیره‌ی بزرگ فلز تصفیه‌شده در آمریکا وارد ۲۰۲۷ می‌شود. تولید معدن‌های گراسبرگ و کاموا-کاکولا باید کم‌کم برگردد و بازار ملک چین تقاضا را سنگین می‌کند، در حالی که شبکه‌ی برق مصرف را نگه می‌دارد. مس در ۲۰۲۶ به رکورد ۶٫۷۵ دلار برای هر پوند رسید.",
-     "publisher": "Kitco",
-     "url": "https://www.kitco.com/news/article/2026-12-29/2027-copper-market-outlook"
+     "id": "9783ce5c10d2",
+     "title_fa": "جهش مس پس از تعرفه‌ی آمریکا",
+     "understood_fa": "مس کومکس تا ۱۸٫۶٪ بالا رفت و به ۶٫۴۹۶۵ دلار در هر پوند رسید؛ مس لندن تا ۱۳٬۰۸۸ دلار در هر تن رفت. تعرفه ۱۵٪ از ۱ ژانویه و ۳۰٪ از ۱ ژانویه‌ی ۲۰۲۸ اجرا می‌شود. Craig Lang از CRU می‌گوید تعرفه‌ی ۳۰٪ تا پایان ۲۰۲۷ مس را به آمریکا می‌کشد و بقیه‌ی دنیا را تنگ‌تر می‌کند.",
+     "publisher": "mining.com",
+     "url": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/"
+    },
+    {
+     "id": "9674ce3fa053",
+     "title_fa": "سهام معدن‌کاران مس جهش کرد",
+     "understood_fa": "سهام فری‌پورت ۱۳٪ و Hudbay حدود ۱۰٪ بالا رفت. Jefferies می‌گوید تعرفه برای قیمت جهانی مس مثبت است و ذخایر مس در آمریکا می‌ماند، اما ریسک و پاداش ۲۰۲۷ را متعادل می‌داند چون نرخ بالا می‌تواند تقاضای صنعتی را کم کند.",
+     "publisher": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/news/copper-miners-rally-trump-tariff-152900865.html"
     }
    ],
    "views": [
     {
-     "who": "Deutsche Bank",
-     "view_fa": "مس با رشد برق‌رسانی و هوش مصنوعی در ۲۰۲۷ به ۱۴٬۵۰۰ دلار در تن می‌رسد.",
-     "url": "https://www.kitco.com/news/article/2026-12-30/gold-price-will-reach-4500oz-copper-will-hit-14500t-structural-demand"
+     "who": "Jefferies",
+     "view_fa": "تعرفه برای مس در سطح جهانی مثبت است و قیمت در ۲۰۲۷ به‌تدریج بالا می‌رود، اما ریسک و پاداش متعادل است؛ فری‌پورت، First Quantum و Glencore را ترجیح می‌دهد.",
+     "url": "https://finance.yahoo.com/news/copper-miners-rally-trump-tariff-152900865.html"
+    },
+    {
+     "who": "CRU (Craig Lang)",
+     "view_fa": "انتظار دارد شیلی و دیگر تأمین‌کنندگان درخواست معافیت بدهند؛ تعرفه‌ی ۳۰٪ در ۲۰۲۸ تا پایان ۲۰۲۷ مس را به آمریکا می‌کشد.",
+     "url": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/"
     }
    ],
    "prev_stance": "خنثی",
-   "change_fa": ""
+   "change_fa": "از «خنثی» به «صعودی»"
   },
   "oil": {
-   "stance": "نزولی",
+   "stance": "دوگانه",
    "counts": {
-    "bull": 4,
-    "bear": 7,
-    "neutral": 3
+    "bull": 6,
+    "bear": 3,
+    "neutral": 5
    },
    "confidence": "بالا",
-   "summary_fa": "نفت با جهش غیرمنتظره‌ی ۵ میلیون بشکه‌ای ذخایر آمریکا حدود ۳٪ افت کرد؛ برنت نزدیک ۸۷ و WTI حدود ۷۶ دلار. حملات حوثی‌ها و تنش هرمز فقط اثر کوتاه داشته و چند تحلیلگر مازاد ۲۰۲۷ را پیش‌بینی می‌کنند.",
+   "summary_fa": "نفت در روز آخر سال حدود ۶٪ جهید و برنت به حدود ۸۹ دلار رسید، چون گزارش شد ترامپ حمله‌ی تازه به ایران را بررسی می‌کند. با این حال پیش‌بینی‌ها برای ۲۰۲۷ نزولی است و عرضه‌ی بیشتر انتظار می‌رود.",
    "stories": [
     {
-     "id": "e259d31eeb64",
-     "title_fa": "افت ۳٪ نفت با جهش ذخایر آمریکا",
-     "understood_fa": "EIA گزارش داد ذخایر نفت خام آمریکا ۵ میلیون بشکه به ۴۲۸ میلیون رسید، در حالی که انتظار برداشت حدود ۲ میلیون بود. حملات تازه‌ی حوثی‌ها به تأسیسات انرژی عربستان قیمت را بالا نبرد، چون صادرات خاورمیانه نسبتاً روان است؛ برنت امسال حدود ۴۳٪ بالا رفته.",
-     "publisher": "investingLive",
-     "url": "https://investinglive.com/commodities/oil-falls-3-with-brent-near-87-as-us-crude-stocks-jump-by-5-million-barrels/"
+     "id": "1d6c11f86741",
+     "title_fa": "نفت با خبر احتمال حمله‌ی تازه به ایران جهید",
+     "understood_fa": "برنت ۵٫۱۴ دلار (۶٫۱٪) بالا رفت و به ۸۹٫۴۶ دلار رسید و WTI به ۸۱٫۱۲ دلار. محرک گزارش نیویورک‌تایمز بود که ترامپ بازگشت به حمله‌های بزرگ به ایران را بررسی می‌کند، هرچند تصمیم نهایی گرفته نشده. تهدید حوثی‌ها علیه عربستان هم فشار را بیشتر کرد.",
+     "publisher": "Belaaz",
+     "url": "https://belaaz.com/news/oil-prices-surge-6-as-fresh-iran-strike-fears-rattle-global-markets"
     },
     {
-     "id": "2cd507643127",
-     "title_fa": "پل سنکی: نفت در ۲۰۲۷ می‌تواند به ۹۰ دلار برسد",
-     "understood_fa": "طبق گزارش TIKR، سنکی ریسرچ به ۹۰ دلار در ۲۰۲۷ اشاره کرده، ولی در همان زمان سناریوی افت WTI زیر ۶۶ دلار هم مطرح است. فاصله‌ی این دو سناریو برای درآمد شرکت‌هایی مثل اکسون بزرگ است.",
-     "publisher": "TIKR.com",
-     "url": "https://www.tikr.com/blog/oil-could-hit-90-in-2027-per-paul-sankey-exxon-holders-should-hope-hes-right?"
+     "id": "706a16027f1c",
+     "title_fa": "چشم‌انداز ۲۰۲۷ نفت؛ مازاد عرضه در برابر ریسک جنگ",
+     "understood_fa": "برنت امسال بیش از ۴۰٪ بالا رفت. مدل‌های پایان سال برای سومین سال پیاپی مازاد عرضه را نشان می‌دهند و صادرات خاورمیانه نزدیک سطح پیش از جنگ است. Amrita Sen از Energy Aspects می‌گوید ذخایر کم شده و هر تشدید حمله‌ها موج بازخرید ایجاد می‌کند.",
+     "publisher": "BigGo Finance",
+     "url": "https://finance.biggo.com/news/a878aef4-1f1a-4351-ad0d-82fb25bb5f91"
+    },
+    {
+     "id": "c7f8fe4f142a",
+     "title_fa": "نظرسنجی رویترز؛ نفت ارزان‌تر می‌شود",
+     "understood_fa": "تحلیلگران میانگین برنت را در ۲۰۲۷ حدود ۸۲٫۳۳ و WTI را ۷۶٫۹۰ دلار پیش‌بینی می‌کنند. مازاد حدود ۲٫۵ میلیون بشکه در روز انتظار می‌رود.",
+     "publisher": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/oil-prices-expected-to-fall-in-2027-as-supply-grows-reuters/"
     }
    ],
    "views": [
     {
-     "who": "MUFG",
-     "view_fa": "افزایش ذخایر آمریکا و مازاد قابل‌توجه جهانی در ۲۰۲۷ فشار نزولی روی قیمت می‌گذارد، با وجود ریسک تشدید نظامی.",
-     "url": "https://virginiabusiness.com/oil-falls-over-2-as-us-crude-inventories-rise-brent-still-up-43/"
+     "who": "Reuters poll",
+     "view_fa": "میانگین برنت در ۲۰۲۷ حدود ۸۲٫۳۳ و WTI حدود ۷۶٫۹۰ دلار است؛ مازاد حدود ۲٫۵ میلیون بشکه در روز قیمت را پایین می‌آورد.",
+     "url": "https://cryptobriefing.com/oil-prices-expected-to-fall-in-2027-as-supply-grows-reuters/"
     },
     {
-     "who": "Deutsche Bank",
-     "view_fa": "برنت در ۲۰۲۷ به‌خاطر عرضه‌ی بیشتر به حدود ۷۹ دلار می‌رسد.",
-     "url": "https://www.kitco.com/news/article/2026-12-30/gold-price-will-reach-4500oz-copper-will-hit-14500t-structural-demand"
+     "who": "Energy Aspects (Amrita Sen)",
+     "view_fa": "نوسان ادامه دارد و ذخیره‌ی احتیاطی باقی نمانده؛ هر تشدید حمله‌ها موج بازخرید ایجاد می‌کند.",
+     "url": "https://finance.biggo.com/news/a878aef4-1f1a-4351-ad0d-82fb25bb5f91"
     }
    ],
-   "prev_stance": "دوگانه",
-   "change_fa": "از «دوگانه» به «نزولی»"
+   "prev_stance": "نزولی",
+   "change_fa": "از «نزولی» به «دوگانه»"
   },
   "rates": {
    "stance": "صعودی",
    "counts": {
-    "bull": 10,
+    "bull": 12,
     "bear": 0,
     "neutral": 1
    },
    "confidence": "بالا",
-   "summary_fa": "صورت‌جلسه‌ی دسامبر فدرال رزرو تقریباً همه‌ی اعضا را موافق افزایش بیشتر نرخ نشان داد و چند نفر ممکن است گام‌های بزرگ‌تر از ۲۵ نقطه‌پایه بخواهند. نرخ فعلی ۴ تا ۴٫۲۵٪ است و بازار افزایش ژانویه را بسیار محتمل می‌داند.",
+   "summary_fa": "صورت‌جلسه‌ی فدرال رزرو نشان داد تقریباً همه‌ی اعضا افزایش‌های بیشتر نرخ را لازم می‌دانند و برخی افزایش بزرگ‌تر از ۲۵ واحد را هم ممکن می‌دانند. بازار حدود ۸۵٪ احتمال افزایش ژانویه را قیمت‌گذاری کرده و بازده اوراق ۱۰ ساله بالای ۵٪ است.",
    "stories": [
     {
-     "id": "31e540940553",
-     "title_fa": "صورت‌جلسه‌ی فدرال رزرو: افزایش بیشتر در راه است",
-     "understood_fa": "تقریباً همه‌ی اعضا گفتند افزایش بیشتر نرخ مناسب است و دو نفر برای دسامبر ۵۰ نقطه‌پایه را هم منطقی دیده بودند. نرخ خنثی از ۳٫۲٪ به ۳٫۴٪ رسید و بیشتر اعضا تورم را فراگیر دانستند؛ علتش مصرف مراکز داده، انرژی و تعرفه‌هاست.",
-     "publisher": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
-    },
-    {
-     "id": "77115451fa11",
-     "title_fa": "مورگان استنلی: سه افزایش تا آوریل",
-     "understood_fa": "مورگان استنلی افزایش ۲۵ نقطه‌ای در ژانویه، مارس و آوریل را پیش‌بینی می‌کند که نرخ را به ۴٫۷۵ تا ۵٪ می‌برد. استدلال: برای عقب نماندن از تورم در رشد قوی باید پشت‌سرهم افزایش داد، هرچند افزایش سوم به محو شدن شوک‌های عرضه بستگی دارد.",
-     "publisher": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/economy/policy/articles/morgan-stanley-forecasts-three-federal-142400527.html"
+     "id": "c60f13141553",
+     "title_fa": "صورت‌جلسه‌ی فدرال رزرو؛ افزایش‌های بیشتر در ۲۰۲۷",
+     "understood_fa": "نرخ در دسامبر به‌اتفاق آرا ۲۵ واحد به ۴ تا ۴٫۲۵٪ رسید. پیش‌بینی‌ها دست‌کم دو افزایش دیگر در ۲۰۲۷ نشان می‌دهد و برآورد نرخ خنثی به ۳٫۴٪ رسیده است. برخی اعضا در صورت ادامه‌ی تورم افزایش بزرگ‌تر را ممکن می‌دانند.",
+     "publisher": "cwibc.co.id",
+     "url": "https://cwibc.co.id/en/fed-rate-hikes-inflation-2027"
     },
     {
      "id": "82b75b930870",
-     "title_fa": "ولز فارگو: دو افزایش و بعد مکث",
-     "understood_fa": "ولز فارگو افزایش ۲۵ نقطه‌ای در ژانویه و مارس و سپس مکث طولانی را انتظار دارد. این بانک تنگ‌تر شدن بیش از ۱۰۰ نقطه‌پایه را ریسک نزولی رشد می‌داند.",
+     "title_fa": "ولز فارگو دو افزایش در ابتدای ۲۰۲۷ می‌بیند",
+     "understood_fa": "Wells Fargo انتظار دارد فدرال رزرو در ژانویه و مارس هرکدام ۲۵ واحد نرخ را بالا ببرد و بعد مدتی مکث کند. بازار آتی حدود ۸۵٪ احتمال افزایش ژانویه را نشان می‌دهد.",
      "publisher": "cwibc.co.id",
      "url": "https://cwibc.co.id/en/wells-fargo-fed-rate-hikes-2027"
     }
    ],
    "views": [
     {
-     "who": "Morgan Stanley",
-     "view_fa": "سه افزایش ۲۵ نقطه‌ای در ژانویه، مارس و آوریل ۲۰۲۷ و رسیدن نرخ به ۴٫۷۵ تا ۵٪.",
-     "url": "https://finance.yahoo.com/economy/policy/articles/morgan-stanley-forecasts-three-federal-142400527.html"
+     "who": "Wells Fargo",
+     "view_fa": "دو افزایش ۲۵ واحدی در ژانویه و مارس ۲۰۲۷ و سپس مکث طولانی؛ دلیل، تورم بالاست.",
+     "url": "https://cwibc.co.id/en/wells-fargo-fed-rate-hikes-2027"
     },
     {
-     "who": "Wells Fargo",
-     "view_fa": "دو افزایش ۲۵ نقطه‌ای در ژانویه و مارس و بعد مکث طولانی.",
-     "url": "https://cwibc.co.id/en/wells-fargo-fed-rate-hikes-2027"
+     "who": "Federal Reserve (FOMC minutes)",
+     "view_fa": "مقام‌های فدرال رزرو افزایش‌های بیشتر در ۲۰۲۷ را لازم می‌دانند چون تورم هنوز بالاتر از هدف ۲٪ است.",
+     "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/fed-officials-saw-further-rate-hikes-in-2027-as-inflation-remains-elevated-meeting-minutes-reveal/articleshow/137193861.cms"
     }
    ],
    "prev_stance": "صعودی",
    "change_fa": ""
   }
  },
- "watch_fa": "جلسه‌ی فدرال رزرو ۲۶ و ۲۷ ژانویه، داده‌ی تورم آمریکا، ذخایر نفت EIA و تنش هرمز و حوثی‌ها.",
+ "watch_fa": "بازارها ۱ ژانویه تعطیل‌اند؛ تعرفه‌ی ۱۵٪ مس از همین روز اجرا می‌شود، تصمیم ترامپ درباره‌ی حمله به ایران و نشست فدرال رزرو در پایان ژانویه (احتمال افزایش حدود ۸۵٪) مهم‌ترین رویدادهای پیش‌رو هستند.",
  "labels": [
   {
    "id": "01c84bae1b45",
@@ -261,62 +273,97 @@
    "label": "neutral"
   },
   {
-   "id": "485704c758ad",
+   "id": "1bb344e24408",
    "asset": "bitcoin",
    "label": "neutral"
   },
   {
-   "id": "4e060dee27e4",
+   "id": "2c05ffa76f6c",
+   "asset": "bitcoin",
+   "label": "neutral"
+  },
+  {
+   "id": "48f988699a7c",
    "asset": "bitcoin",
    "label": "bear"
   },
   {
-   "id": "7f81bad390fd",
+   "id": "638208daac22",
+   "asset": "bitcoin",
+   "label": "bull"
+  },
+  {
+   "id": "644e6ed07b1b",
+   "asset": "bitcoin",
+   "label": "neutral"
+  },
+  {
+   "id": "d600185249b8",
    "asset": "bitcoin",
    "label": "bear"
   },
   {
-   "id": "9768cd9dadeb",
+   "id": "d63866b017a6",
+   "asset": "bitcoin",
+   "label": "bull"
+  },
+  {
+   "id": "dac931006d32",
    "asset": "bitcoin",
    "label": "neutral"
   },
   {
-   "id": "abf6b4506196",
+   "id": "de35e739f08c",
    "asset": "bitcoin",
    "label": "bear"
   },
   {
-   "id": "af3fadff7c53",
+   "id": "f4399dbef482",
    "asset": "bitcoin",
    "label": "neutral"
   },
   {
-   "id": "d39c89d9faf2",
-   "asset": "bitcoin",
-   "label": "neutral"
-  },
-  {
-   "id": "d491e2154b83",
-   "asset": "bitcoin",
-   "label": "neutral"
-  },
-  {
-   "id": "ead4814b3657",
-   "asset": "bitcoin",
-   "label": "bear"
-  },
-  {
-   "id": "9e6a50812377",
+   "id": "089a6f3eb578",
    "asset": "copper",
-   "label": "neutral"
+   "label": "bear"
   },
   {
-   "id": "d3029bdd7abe",
+   "id": "11a6a8bd035c",
    "asset": "copper",
-   "label": "neutral"
+   "label": "bull"
   },
   {
-   "id": "d4a3351985d5",
+   "id": "6072bd9d0ac7",
+   "asset": "copper",
+   "label": "bull"
+  },
+  {
+   "id": "90c4ae11be8d",
+   "asset": "copper",
+   "label": "bull"
+  },
+  {
+   "id": "9674ce3fa053",
+   "asset": "copper",
+   "label": "bull"
+  },
+  {
+   "id": "9783ce5c10d2",
+   "asset": "copper",
+   "label": "bull"
+  },
+  {
+   "id": "b1769931b35f",
+   "asset": "copper",
+   "label": "bull"
+  },
+  {
+   "id": "b7358acf2cd3",
+   "asset": "copper",
+   "label": "bull"
+  },
+  {
+   "id": "ee26f10145a4",
    "asset": "copper",
    "label": "bull"
   },
@@ -326,12 +373,12 @@
    "label": "bear"
   },
   {
-   "id": "113256e48a43",
+   "id": "0c04f921f203",
    "asset": "gold",
    "label": "bear"
   },
   {
-   "id": "12886050bebc",
+   "id": "21d25cedaede",
    "asset": "gold",
    "label": "neutral"
   },
@@ -341,12 +388,17 @@
    "label": "bear"
   },
   {
-   "id": "3a9823cd0252",
+   "id": "49e8ed104987",
    "asset": "gold",
    "label": "neutral"
   },
   {
-   "id": "3d17db7b440e",
+   "id": "4b82204836d7",
+   "asset": "gold",
+   "label": "bear"
+  },
+  {
+   "id": "5132cddcc095",
    "asset": "gold",
    "label": "bear"
   },
@@ -356,37 +408,17 @@
    "label": "neutral"
   },
   {
-   "id": "53db88ee3820",
-   "asset": "gold",
-   "label": "bear"
-  },
-  {
    "id": "6f1eb3577fd1",
    "asset": "gold",
    "label": "bull"
   },
   {
+   "id": "6f2c4dcbf412",
+   "asset": "gold",
+   "label": "bear"
+  },
+  {
    "id": "6ff9e0f46bf6",
-   "asset": "gold",
-   "label": "bear"
-  },
-  {
-   "id": "7f81bad390fd",
-   "asset": "gold",
-   "label": "bear"
-  },
-  {
-   "id": "831bcb6fd849",
-   "asset": "gold",
-   "label": "bear"
-  },
-  {
-   "id": "8f7909bd36fd",
-   "asset": "gold",
-   "label": "neutral"
-  },
-  {
-   "id": "ac8cbeb391ba",
    "asset": "gold",
    "label": "bear"
   },
@@ -396,16 +428,6 @@
    "label": "bull"
   },
   {
-   "id": "db31d63c02e5",
-   "asset": "gold",
-   "label": "neutral"
-  },
-  {
-   "id": "db8adcf85cad",
-   "asset": "gold",
-   "label": "bear"
-  },
-  {
    "id": "fd21f063a0e0",
    "asset": "gold",
    "label": "bull"
@@ -413,95 +435,95 @@
   {
    "id": "fd3617173754",
    "asset": "gold",
-   "label": "bear"
+   "label": "neutral"
   },
   {
-   "id": "0800fbddf415",
+   "id": "1d6c11f86741",
+   "asset": "oil",
+   "label": "bull"
+  },
+  {
+   "id": "1e451416834f",
    "asset": "oil",
    "label": "bear"
   },
   {
-   "id": "2cd507643127",
+   "id": "60ee42f7090e",
+   "asset": "oil",
+   "label": "bull"
+  },
+  {
+   "id": "620b70211530",
+   "asset": "oil",
+   "label": "bear"
+  },
+  {
+   "id": "706a16027f1c",
    "asset": "oil",
    "label": "neutral"
   },
   {
-   "id": "314cf90ff1af",
-   "asset": "oil",
-   "label": "bear"
-  },
-  {
-   "id": "8084263b23ab",
-   "asset": "oil",
-   "label": "bull"
-  },
-  {
-   "id": "8c6950990b94",
-   "asset": "oil",
-   "label": "bull"
-  },
-  {
-   "id": "99221b4d9ee3",
-   "asset": "oil",
-   "label": "bear"
-  },
-  {
-   "id": "a40442ae44b0",
-   "asset": "oil",
-   "label": "bear"
-  },
-  {
-   "id": "bf7cc710f427",
+   "id": "74578f501c34",
    "asset": "oil",
    "label": "neutral"
   },
   {
-   "id": "c774991c53bb",
-   "asset": "oil",
-   "label": "bear"
-  },
-  {
-   "id": "d58599c4923e",
+   "id": "7a4a23063dbd",
    "asset": "oil",
    "label": "bull"
   },
   {
-   "id": "e1961ea5acdb",
+   "id": "7bbf02505af5",
    "asset": "oil",
    "label": "bull"
   },
   {
-   "id": "e259d31eeb64",
-   "asset": "oil",
-   "label": "bear"
-  },
-  {
-   "id": "f0b5e72cbb00",
+   "id": "ae0ddaa1fb4c",
    "asset": "oil",
    "label": "neutral"
   },
   {
-   "id": "fd7961edb0cd",
+   "id": "c578a7811176",
+   "asset": "oil",
+   "label": "bull"
+  },
+  {
+   "id": "c7f8fe4f142a",
    "asset": "oil",
    "label": "bear"
+  },
+  {
+   "id": "e30490ab8ea0",
+   "asset": "oil",
+   "label": "neutral"
+  },
+  {
+   "id": "ea83af6498ca",
+   "asset": "oil",
+   "label": "neutral"
+  },
+  {
+   "id": "ef56123ba5fd",
+   "asset": "oil",
+   "label": "bull"
+  },
+  {
+   "id": "04fc48571bfe",
+   "asset": "rates",
+   "label": "bull"
+  },
+  {
+   "id": "0dcea1bc5e42",
+   "asset": "rates",
+   "label": "bull"
+  },
+  {
+   "id": "22b092436e31",
+   "asset": "rates",
+   "label": "bull"
   },
   {
    "id": "2f6c55ed5247",
-   "asset": "rates",
-   "label": "bull"
-  },
-  {
-   "id": "31e540940553",
-   "asset": "rates",
-   "label": "bull"
-  },
-  {
-   "id": "46c623cb57fd",
-   "asset": "rates",
-   "label": "bull"
-  },
-  {
-   "id": "588f92dc5294",
    "asset": "rates",
    "label": "bull"
   },
@@ -516,14 +538,9 @@
    "label": "bull"
   },
   {
-   "id": "77115451fa11",
+   "id": "65b107ac421d",
    "asset": "rates",
    "label": "bull"
-  },
-  {
-   "id": "7b354c12b252",
-   "asset": "rates",
-   "label": "neutral"
   },
   {
    "id": "82b75b930870",
@@ -536,44 +553,49 @@
    "label": "bull"
   },
   {
-   "id": "874111f826ab",
+   "id": "9253eb3e7eed",
+   "asset": "rates",
+   "label": "neutral"
+  },
+  {
+   "id": "c60f13141553",
    "asset": "rates",
    "label": "bull"
   },
   {
-   "id": "52ed6328f784",
-   "asset": "silver",
-   "label": "neutral"
-  },
-  {
-   "id": "5d912b783b7b",
-   "asset": "silver",
-   "label": "neutral"
-  },
-  {
-   "id": "6f1eb3577fd1",
-   "asset": "silver",
+   "id": "cab813115276",
+   "asset": "rates",
    "label": "bull"
   },
   {
-   "id": "8f7909bd36fd",
-   "asset": "silver",
-   "label": "neutral"
+   "id": "f45c10c4dfae",
+   "asset": "rates",
+   "label": "bull"
   },
   {
-   "id": "a66506564874",
+   "id": "930a609fa39e",
    "asset": "silver",
    "label": "bear"
   },
   {
-   "id": "d9a0f98bae2d",
+   "id": "a287f8f3b981",
    "asset": "silver",
    "label": "neutral"
+  },
+  {
+   "id": "dc311ab0d938",
+   "asset": "silver",
+   "label": "bear"
   },
   {
    "id": "e8f50c68eefd",
    "asset": "silver",
    "label": "bear"
+  },
+  {
+   "id": "fc2425745e33",
+   "asset": "silver",
+   "label": "bull"
   }
  ]
 }
