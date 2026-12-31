@@ -1,52 +1,31 @@
 {
  "sel": [
   {
-   "id": "1655244",
-   "sym": "غنوش",
-   "name": "نوش مازندران",
-   "title": "اطلاعات و صورت‌های مالی میاندوره‌ای تلفیقی دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی شده)",
-   "pub": "1405/10/09 16:54:41",
-   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=8fuBRnQjnFuESSVjQQQaQQQwx4pA%3d%3d&rt=0&let=6&ct=0&ft=-1",
-   "market": "بورس",
-   "period": "1405/06/31",
-   "consolidated": true,
-   "audited": true,
-   "np_cur": 116622,
-   "np_prev": -80988,
-   "np_pct": null,
-   "rev_cur": 1422163,
-   "rev_prev": 1030355,
-   "op_cur": 150832,
-   "op_prev": -18996,
-   "kinds": [
-    "از زیان به سود"
-   ]
-  },
-  {
-   "id": "1661950",
-   "sym": "داکسیر",
-   "name": "پخش دارویی اکسیر",
+   "id": "1661255",
+   "sym": "فماک",
+   "name": "ماداکتو استیل کرد",
    "title": "اطلاعات و صورت‌های مالی میاندوره‌ای دوره ۹ ماهه منتهی به ۱۴۰۵/۰۹/۳۰ (حسابرسی نشده)",
-   "pub": "1405/10/09 16:27:14",
-   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=GVHgE3QQQaQQQbdp3AVpsTxcTj7w%3d%3d&rt=5&let=6&ct=0&ft=-1",
+   "pub": "1405/10/10 11:01:00",
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=pBT6ddk5jfqusqyqM34mJA%3d%3d&rt=0&let=6&ct=0&ft=-1",
    "market": "فرابورس",
    "period": "1405/09/30",
    "consolidated": false,
    "audited": false,
-   "np_cur": 6254243,
-   "np_prev": 1900945,
-   "np_pct": 229,
-   "rev_cur": 159895024,
-   "rev_prev": 75904555,
-   "op_cur": 10722387,
-   "op_prev": 2947555,
+   "np_cur": 2556505,
+   "np_prev": 49614,
+   "np_pct": 5053,
+   "rev_cur": 11398189,
+   "rev_prev": 3507675,
+   "op_cur": 2737355,
+   "op_prev": 28460,
    "kinds": [
-    "جهش فروش و سود"
+    "جهش فروش و سود",
+    "جهش حاشیه سود"
    ]
   }
  ],
  "stats": {
-  "read": 6,
+  "read": 4,
   "incomplete": 0,
   "mismatch": 0,
   "non_operating": [],
