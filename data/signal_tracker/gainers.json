@@ -912,6 +912,23 @@
 "profit": false
 }
 },
+"AVPT": {
+"count": 1,
+"events": [
+"2026-12-30"
+],
+"first_date": "2026-12-30",
+"first_price": 22.04,
+"last_date": "2026-12-30",
+"qs": 3,
+"qs_flags": {
+"analysts": null,
+"cash": true,
+"growth": true,
+"momentum": false,
+"profit": true
+}
+},
 "AVTX": {
 "count": 1,
 "events": [
@@ -1066,6 +1083,23 @@
 "growth": true,
 "momentum": false,
 "profit": false
+}
+},
+"BB": {
+"count": 1,
+"events": [
+"2026-12-30"
+],
+"first_date": "2026-12-30",
+"first_price": 14.46,
+"last_date": "2026-12-30",
+"qs": 2,
+"qs_flags": {
+"analysts": null,
+"cash": false,
+"growth": true,
+"momentum": false,
+"profit": true
 }
 },
 "BBNX": {
@@ -1906,13 +1940,14 @@
 }
 },
 "DFSC": {
-"count": 1,
+"count": 2,
 "events": [
-"2026-12-29"
+"2026-12-29",
+"2026-12-30"
 ],
 "first_date": "2026-12-29",
 "first_price": 12.56,
-"last_date": "2026-12-29",
+"last_date": "2026-12-30",
 "qs": 2,
 "qs_flags": {
 "analysts": true,
@@ -4956,13 +4991,14 @@
 }
 },
 "RBRK": {
-"count": 1,
+"count": 2,
 "events": [
-"2026-12-03"
+"2026-12-03",
+"2026-12-30"
 ],
 "first_date": "2026-12-03",
 "first_price": 118.74,
-"last_date": "2026-12-03",
+"last_date": "2026-12-30",
 "qs": 4,
 "qs_flags": {
 "analysts": true,
@@ -5378,14 +5414,15 @@
 }
 },
 "SGLY": {
-"count": 2,
+"count": 3,
 "events": [
 "2026-12-28",
-"2026-12-29"
+"2026-12-29",
+"2026-12-30"
 ],
 "first_date": "2026-12-28",
 "first_price": 5.09,
-"last_date": "2026-12-29",
+"last_date": "2026-12-30",
 "qs": 1,
 "qs_flags": {
 "analysts": false,
@@ -5523,14 +5560,15 @@
 }
 },
 "SKIL": {
-"count": 2,
+"count": 3,
 "events": [
 "2026-12-17",
-"2026-12-22"
+"2026-12-22",
+"2026-12-30"
 ],
 "first_date": "2026-12-17",
 "first_price": 5.28,
-"last_date": "2026-12-22",
+"last_date": "2026-12-30",
 "qs": 3,
 "qs_flags": {
 "analysts": true,
