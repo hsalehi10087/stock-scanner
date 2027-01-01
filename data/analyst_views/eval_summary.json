@@ -1,54 +1,54 @@
 {
- "date": "2026-12-27",
- "days": 59,
+ "date": "2027-01-01",
+ "days": 64,
  "assets": {
   "bitcoin": {
-   "n": 45,
-   "hit_1d": 0.53,
-   "hit_5d": 0.64,
-   "hit_20d": 0.91,
-   "n_20d": 34,
-   "avg_signed_1d": 0.0063
+   "n": 50,
+   "hit_1d": 0.56,
+   "hit_5d": 0.65,
+   "hit_20d": 0.82,
+   "n_20d": 38,
+   "avg_signed_1d": 0.0058
   },
   "copper": {
-   "n": 23,
+   "n": 24,
    "hit_1d": 0.43,
    "hit_5d": 0.52,
-   "hit_20d": 0.5,
-   "n_20d": 18,
+   "hit_20d": 0.47,
+   "n_20d": 19,
    "avg_signed_1d": -0.0036
   },
   "gold": {
    "n": 26,
    "hit_1d": 0.46,
-   "hit_5d": 0.52,
+   "hit_5d": 0.58,
    "hit_20d": 0.83,
    "n_20d": 23,
-   "avg_signed_1d": -0.0002
+   "avg_signed_1d": -0.0001
   },
   "oil": {
-   "n": 33,
-   "hit_1d": null,
-   "hit_5d": null,
-   "hit_20d": null,
-   "n_20d": 0,
-   "avg_signed_1d": null
+   "n": 34,
+   "hit_1d": 0.44,
+   "hit_5d": 0.48,
+   "hit_20d": 0.55,
+   "n_20d": 22,
+   "avg_signed_1d": -0.007
   },
   "rates": {
-   "n": 58,
-   "hit_1d": 0.43,
-   "hit_5d": 0.52,
-   "hit_20d": 0.45,
-   "n_20d": 33,
-   "avg_signed_1d": 0.0005
+   "n": 63,
+   "hit_1d": 0.47,
+   "hit_5d": 0.55,
+   "hit_20d": 0.53,
+   "n_20d": 38,
+   "avg_signed_1d": 0.0035
   },
   "silver": {
-   "n": 38,
+   "n": 39,
    "hit_1d": 0.53,
-   "hit_5d": 0.65,
-   "hit_20d": 0.8,
-   "n_20d": 25,
-   "avg_signed_1d": 0.002
+   "hit_5d": 0.66,
+   "hit_20d": 0.77,
+   "n_20d": 26,
+   "avg_signed_1d": 0.0023
   }
  }
 }
