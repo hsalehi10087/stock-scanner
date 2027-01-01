@@ -1,6 +1,8 @@
-200 .gov/api/xbrl/frames/us-gaap/NetIncomeLoss/USD/CY2026Q4.json len=2471
-200 .gov/api/xbrl/frames/us-gaap/NetIncomeLoss/USD/CY2026Q3.json len=757967
-200 .gov/api/xbrl/frames/us-gaap/NetIncomeLoss/USD/CY2026Q3.json len=757967
-200 .gov/api/xbrl/frames/us-gaap/NetIncomeLoss/USD/CY2025Q3.json len=822802
-200 https://www.sec.gov/files/company_tickers.json len=789423
+404 .gov/api/xbrl/frames/us-gaap/NetIncomeLoss/USD/CY2027Q1.json len=346
+ERR CY2027Q1: 404 Client Error: Not Found for url: https://data.sec.gov/api/xbrl/frames/us-gaap/NetIncomeLoss/USD/CY2027Q1.json
+200 .gov/api/xbrl/frames/us-gaap/NetIncomeLoss/USD/CY2026Q4.json len=2767
+200 .gov/api/xbrl/frames/us-gaap/NetIncomeLoss/USD/CY2026Q3.json len=758242
+200 .gov/api/xbrl/frames/us-gaap/NetIncomeLoss/USD/CY2026Q3.json len=758242
+200 .gov/api/xbrl/frames/us-gaap/NetIncomeLoss/USD/CY2025Q3.json len=822773
+200 https://www.sec.gov/files/company_tickers.json len=717196
 tracker: 535 tracked, 527 priced
