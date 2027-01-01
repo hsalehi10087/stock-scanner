@@ -1,91 +1,91 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "markets": {
   "us": {
-   "data_date": "2026-12-30",
-   "scored": 1474,
-   "technical": 141,
-   "checked": 8,
+   "data_date": "2026-12-31",
+   "scored": 1473,
+   "technical": 130,
+   "checked": 7,
    "signals": [
     {
-     "ticker": "BTSG",
-     "name": "BrightSpring Health Services",
-     "price": 68.8,
+     "ticker": "GRMN",
+     "name": "Garmin",
+     "price": 285.51,
+     "setups": [
+      "trend",
+      "vcp",
+      "pullback"
+     ],
+     "tech_rank": 0.502,
+     "fundamentals": [
+      "صورت مالی",
+      "بافت",
+      "سود پیاپی (SEC)"
+     ],
+     "quality": "⭐۲/۵",
+     "profit_streak": 7,
+     "profit_basis": "گزارش رسمی SEC، نسبت به همان فصل سال قبل",
+     "profit_more": true,
+     "chart": "روند صعودی",
+     "chart_score": 1.0,
+     "sec": {
+      "date": "2027-01-01",
+      "period_end": "2026-09-26",
+      "stale": false,
+      "derived": false,
+      "revenue_yoy": 12.2,
+      "net_income_yoy": 34.9,
+      "eps_yoy": 34.6,
+      "profit_streak_yoy": 7,
+      "revenue_streak_yoy": 8,
+      "operating_margin": 30.8,
+      "margin_up": true,
+      "net_margin": 27.3,
+      "one_off": false,
+      "revenue_ttm": 7886612000,
+      "net_income_ttm": 2017340000,
+      "eps_ttm": 10.41
+     },
+     "k8": []
+    },
+    {
+     "ticker": "NXPI",
+     "name": "NXP Semiconductors",
+     "price": 261.78,
      "setups": [
       "trend",
       "pullback",
       "longpat"
      ],
-     "tech_rank": 0.759,
+     "tech_rank": 0.474,
      "fundamentals": [
+      "بافت",
       "کیفیت رشد",
       "سود پیاپی (SEC)"
      ],
-     "quality": "⭐۴/۵ ⚠️رقیق‌شدن",
-     "profit_streak": 8,
+     "quality": "⭐۴/۵",
+     "profit_streak": 3,
      "profit_basis": "گزارش رسمی SEC، نسبت به همان فصل سال قبل",
      "profit_more": true,
      "chart": "مثلث صعودی",
      "chart_score": 2.0,
      "sec": {
-      "date": "2026-12-31",
-      "period_end": "2026-09-30",
+      "date": "2027-01-01",
+      "period_end": "2026-09-27",
       "stale": false,
       "derived": false,
-      "revenue_yoy": 26.4,
-      "net_income_yoy": 79.3,
-      "eps_yoy": 73.1,
-      "profit_streak_yoy": 8,
-      "revenue_streak_yoy": 8,
-      "operating_margin": 3.8,
+      "revenue_yoy": 19.3,
+      "net_income_yoy": 40.1,
+      "eps_yoy": 40.3,
+      "profit_streak_yoy": 3,
+      "revenue_streak_yoy": 4,
+      "operating_margin": 32.4,
       "margin_up": true,
-      "net_margin": 2.4,
+      "net_margin": 23.3,
       "one_off": false,
-      "revenue_ttm": 15250726000,
-      "net_income_ttm": 410275000,
-      "eps_ttm": 1.84
-     },
-     "k8": []
-    },
-    {
-     "ticker": "KNTK",
-     "name": "Kinetik Holdings, Inc.",
-     "price": 59.51,
-     "setups": [
-      "trend",
-      "vcp",
-      "longpat"
-     ],
-     "tech_rank": 0.598,
-     "fundamentals": [
-      "کن‌اسلیم",
-      "بافت",
-      "کیفیت رشد",
-      "سود پیاپی (SEC)"
-     ],
-     "quality": "⭐۴/۵ ⚠️رقیق‌شدن",
-     "profit_streak": 2,
-     "profit_basis": "گزارش رسمی SEC، نسبت به همان فصل سال قبل",
-     "profit_more": false,
-     "chart": "فنجان‌ودسته (شکست سقف)",
-     "chart_score": 2.5,
-     "sec": {
-      "date": "2026-12-31",
-      "period_end": "2026-09-30",
-      "stale": false,
-      "derived": false,
-      "revenue_yoy": 22.7,
-      "net_income_yoy": 319.5,
-      "eps_yoy": 766.7,
-      "profit_streak_yoy": 2,
-      "revenue_streak_yoy": 2,
-      "operating_margin": 11.2,
-      "margin_up": false,
-      "net_margin": 3.9,
-      "one_off": false,
-      "revenue_ttm": 1991236000,
-      "net_income_ttm": 213180000,
-      "eps_ttm": 3.05
+      "revenue_ttm": 13798000000,
+      "net_income_ttm": 3228000000,
+      "eps_ttm": 12.73
      },
      "k8": []
     }
@@ -96,39 +96,15 @@
     "ext": 0,
     "rsi": 0,
     "earn": 0,
-    "fund": 6
+    "fund": 5
    }
   },
   "cn": {
    "data_date": "2026-12-31",
    "scored": 1500,
    "technical": 42,
-   "checked": 13,
-   "signals": [
-    {
-     "ticker": "688018.SS",
-     "name": "ESPRESSIF SYSTEMS (SHANGHAI) CO",
-     "price": 159.88,
-     "setups": [
-      "trend",
-      "vcp"
-     ],
-     "tech_rank": 0.311,
-     "fundamentals": [
-      "صورت مالی",
-      "کیفیت رشد",
-      "سود پیاپی"
-     ],
-     "quality": "⭐۴/۵ ⚠️رقیق‌شدن",
-     "profit_streak": 3,
-     "profit_basis": "فصل‌به‌فصل",
-     "profit_more": true,
-     "chart": "روند صعودی",
-     "chart_score": 1.0,
-     "sec": null,
-     "k8": []
-    }
-   ],
+   "checked": 12,
+   "signals": [],
    "market_up50": false,
    "cap": 2,
    "dropped": {
@@ -139,31 +115,54 @@
    }
   },
   "in": {
-   "data_date": "2026-12-31",
+   "data_date": "2027-01-01",
    "scored": 716,
-   "technical": 70,
-   "checked": 15,
+   "technical": 77,
+   "checked": 17,
    "signals": [
     {
-     "ticker": "EICHERMOT.NS",
-     "name": "Eicher Motors Ltd.",
-     "price": 8485.5,
+     "ticker": "APOLLOHOSP.NS",
+     "name": "Apollo Hospitals Enterprise Ltd.",
+     "price": 9628.5,
      "setups": [
       "trend",
       "vcp",
       "longpat"
      ],
-     "tech_rank": 0.066,
+     "tech_rank": 0.031,
      "fundamentals": [
-      "صورت مالی",
-      "بافت"
+      "کن‌اسلیم",
+      "کیفیت رشد",
+      "سود پیاپی"
      ],
-     "quality": "⭐۳/۵",
-     "profit_streak": 1,
+     "quality": "⭐۴/۵",
+     "profit_streak": 4,
      "profit_basis": "فصل‌به‌فصل",
-     "profit_more": false,
-     "chart": "کف دوقلو (شکست خط گردن)، شکست سقف ۵۲ هفته",
-     "chart_score": 3.0,
+     "profit_more": true,
+     "chart": "شکست سقف ۵۲ هفته",
+     "chart_score": 1.7,
+     "sec": null,
+     "k8": []
+    },
+    {
+     "ticker": "WELSPUNLIV.NS",
+     "name": "Welspun Living Ltd.",
+     "price": 266.3,
+     "setups": [
+      "trend",
+      "pullback"
+     ],
+     "tech_rank": 0.73,
+     "fundamentals": [
+      "کیفیت رشد",
+      "سود پیاپی"
+     ],
+     "quality": "⭐۴/۵",
+     "profit_streak": 3,
+     "profit_basis": "فصل‌به‌فصل",
+     "profit_more": true,
+     "chart": "روند صعودی",
+     "chart_score": 1.0,
      "sec": null,
      "k8": []
     }
@@ -171,10 +170,10 @@
    "market_up50": true,
    "cap": 8,
    "dropped": {
-    "ext": 2,
+    "ext": 1,
     "rsi": 0,
     "earn": 0,
-    "fund": 14
+    "fund": 15
    }
   },
   "jp": {
@@ -195,13 +194,13 @@
   "tw": {
    "data_date": "2026-12-31",
    "scored": 1200,
-   "technical": 50,
+   "technical": 51,
    "checked": 7,
    "signals": [],
    "market_up50": false,
    "cap": 2,
    "dropped": {
-    "ext": 15,
+    "ext": 17,
     "rsi": 1,
     "earn": 0,
     "fund": 7
@@ -224,8 +223,8 @@
   },
   "hk": {
    "data_date": "2026-12-31",
-   "scored": 985,
-   "technical": 59,
+   "scored": 1000,
+   "technical": 53,
    "checked": 20,
    "signals": [],
    "market_up50": false,
@@ -268,24 +267,24 @@
    }
   },
   "ca": {
-   "data_date": "2026-12-30",
+   "data_date": "2026-12-31",
    "scored": 578,
-   "technical": 63,
-   "checked": 21,
+   "technical": 56,
+   "checked": 22,
    "signals": [],
-   "market_up50": true,
-   "cap": 8,
+   "market_up50": false,
+   "cap": 2,
    "dropped": {
-    "ext": 4,
+    "ext": 3,
     "rsi": 3,
     "earn": 0,
-    "fund": 21
+    "fund": 22
    }
   },
   "au": {
    "data_date": "2026-12-31",
-   "scored": 458,
-   "technical": 41,
+   "scored": 463,
+   "technical": 42,
    "checked": 25,
    "signals": [],
    "market_up50": true,

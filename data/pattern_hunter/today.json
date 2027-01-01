@@ -1,19 +1,19 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "markets": {
   "us": {
-   "data_date": "2026-12-30",
-   "scored": 1474,
+   "data_date": "2026-12-31",
+   "scored": 1473,
    "picks": [
     {
      "ticker": "FORM",
      "name": "FormFactor, Inc.",
-     "price": 71.07,
-     "prob": 0.899,
+     "price": 69.6,
+     "prob": 0.904,
      "rank": 1,
-     "r6m": -51.7,
-     "from_hi": -55.6,
-     "volu_ratio": 0.66,
+     "r6m": -43.7,
+     "from_hi": -56.5,
+     "volu_ratio": 0.64,
      "passed": [
       "بافت"
      ],
@@ -23,21 +23,21 @@
      "quality": "⭐۴/۵"
     },
     {
-     "ticker": "VCYT",
-     "name": "Veracyte, Inc.",
-     "price": 33.29,
-     "prob": 0.865,
+     "ticker": "RSI",
+     "name": "Rush Street Interactive, Inc.",
+     "price": 12.77,
+     "prob": 0.876,
      "rank": 2,
-     "r6m": -44.4,
-     "from_hi": -45.0,
-     "volu_ratio": 0.95,
+     "r6m": -59.7,
+     "from_hi": -63.0,
+     "volu_ratio": 0.91,
      "passed": [
       "صورت مالی"
      ],
      "health": "5/5",
      "canslim": "3/7",
      "buffett": "3/5",
-     "quality": "⭐۲/۵"
+     "quality": "⭐۳/۵ ⚠️رقیق‌شدن"
     }
    ],
    "checked": 40,
@@ -142,35 +142,35 @@
    "median_prob": 0.308
   },
   "in": {
-   "data_date": "2026-12-31",
+   "data_date": "2027-01-01",
    "scored": 716,
    "picks": [
     {
      "ticker": "LOTUSDEV.NS",
      "name": "SRI LOTUS DEVELOPERS AND REALTY Ltd.",
-     "price": 179.65,
-     "prob": 0.73,
+     "price": 188.42,
+     "prob": 0.612,
      "rank": 1,
-     "r6m": 21.5,
-     "from_hi": -27.6,
-     "volu_ratio": 1.17,
+     "r6m": 26.5,
+     "from_hi": -24.0,
+     "volu_ratio": 1.2,
      "passed": [
       "بافت"
      ],
      "health": "4/5",
-     "canslim": "2/7",
+     "canslim": "3/7",
      "buffett": "4/5",
      "quality": "⭐۲/۵"
     },
     {
      "ticker": "STLTECH.NS",
      "name": "Sterlite Technologies Ltd.",
-     "price": 588.7,
+     "price": 578.85,
      "prob": 0.459,
      "rank": 2,
-     "r6m": -4.0,
-     "from_hi": -42.1,
-     "volu_ratio": 0.84,
+     "r6m": -2.0,
+     "from_hi": -43.1,
+     "volu_ratio": 0.82,
      "passed": [
       "صورت مالی"
      ],
@@ -180,14 +180,32 @@
      "quality": "⭐۴/۵"
     },
     {
+     "ticker": "SHILPAMED.NS",
+     "name": "Shilpa Medicare Ltd.",
+     "price": 936.35,
+     "prob": 0.426,
+     "rank": 3,
+     "r6m": 64.2,
+     "from_hi": -12.8,
+     "volu_ratio": 0.57,
+     "passed": [
+      "صورت مالی",
+      "کن‌اسلیم"
+     ],
+     "health": "5/5",
+     "canslim": "5/7",
+     "buffett": "2/5",
+     "quality": "⭐۴/۵ ⚠️رقیق‌شدن"
+    },
+    {
      "ticker": "JAYNECOIND.NS",
      "name": "Jayaswal Neco Industries Ltd.",
-     "price": 85.65,
-     "prob": 0.432,
-     "rank": 3,
-     "r6m": 0.8,
-     "from_hi": -25.7,
-     "volu_ratio": 0.68,
+     "price": 85.83,
+     "prob": 0.423,
+     "rank": 4,
+     "r6m": 0.2,
+     "from_hi": -25.5,
+     "volu_ratio": 0.65,
      "passed": [
       "صورت مالی",
       "بافت"
@@ -198,31 +216,14 @@
      "quality": "⭐۳/۵ (۱ نامعلوم)"
     },
     {
-     "ticker": "MBAPL.NS",
-     "name": "Madhya Bharat Agro Products Ltd.",
-     "price": 204.7,
-     "prob": 0.43,
-     "rank": 4,
-     "r6m": 82.1,
-     "from_hi": 0.0,
-     "volu_ratio": 0.75,
-     "passed": [
-      "کن‌اسلیم"
-     ],
-     "health": "3/5",
-     "canslim": "5/7",
-     "buffett": "2/5",
-     "quality": "⭐۳/۵ (۱ نامعلوم)"
-    },
-    {
      "ticker": "MANYAVAR.NS",
      "name": "Vedant Fashions Ltd.",
-     "price": 469.6,
-     "prob": 0.41,
+     "price": 469.15,
+     "prob": 0.416,
      "rank": 5,
-     "r6m": 16.7,
-     "from_hi": -19.8,
-     "volu_ratio": 0.17,
+     "r6m": 18.5,
+     "from_hi": -19.9,
+     "volu_ratio": 0.16,
      "passed": [
       "بافت"
      ],
@@ -235,7 +236,7 @@
    "checked": 22,
    "dropped": 17,
    "market_up": true,
-   "median_prob": 0.129
+   "median_prob": 0.134
   },
   "jp": {
    "data_date": "2026-12-30",
@@ -256,7 +257,7 @@
      "health": "5/5",
      "canslim": "3/7",
      "buffett": "0/5",
-     "quality": "⭐۴/۵"
+     "quality": "⭐۳/۵"
     },
     {
      "ticker": "4477.T",
@@ -310,7 +311,7 @@
      "rank": 1,
      "r6m": -0.2,
      "from_hi": -17.4,
-     "volu_ratio": 1.98,
+     "volu_ratio": 1.97,
      "passed": [
       "صورت مالی",
       "بافت"
@@ -405,12 +406,12 @@
   },
   "hk": {
    "data_date": "2026-12-31",
-   "scored": 985,
+   "scored": 1000,
    "picks": [],
    "checked": 40,
    "dropped": 40,
    "market_up": false,
-   "median_prob": 0.363
+   "median_prob": 0.365
   },
   "gb": {
    "data_date": "2026-12-31",
@@ -431,18 +432,18 @@
    "median_prob": 0.001
   },
   "ca": {
-   "data_date": "2026-12-30",
+   "data_date": "2026-12-31",
    "scored": 578,
    "picks": [
     {
      "ticker": "ALC.TO",
      "name": "ALGOMA CENTRAL",
-     "price": 36.12,
-     "prob": 0.696,
+     "price": 35.83,
+     "prob": 0.704,
      "rank": 1,
-     "r6m": 72.0,
-     "from_hi": -0.2,
-     "volu_ratio": 1.33,
+     "r6m": 70.1,
+     "from_hi": -1.0,
+     "volu_ratio": 1.27,
      "passed": [
       "کن‌اسلیم"
      ],
@@ -455,16 +456,16 @@
    "checked": 40,
    "dropped": 39,
    "market_up": true,
-   "median_prob": 0.128
+   "median_prob": 0.125
   },
   "au": {
    "data_date": "2026-12-31",
-   "scored": 458,
+   "scored": 463,
    "picks": [],
    "checked": 40,
    "dropped": 40,
    "market_up": true,
-   "median_prob": 0.154
+   "median_prob": 0.155
   }
  }
 }
