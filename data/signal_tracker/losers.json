@@ -628,6 +628,23 @@
 "profit": null
 }
 },
+"ASPE": {
+"count": 1,
+"events": [
+"2026-12-30"
+],
+"first_date": "2026-12-30",
+"first_price": 12.26,
+"last_date": "2026-12-30",
+"qs": 0,
+"qs_flags": {
+"analysts": false,
+"cash": false,
+"growth": null,
+"momentum": null,
+"profit": null
+}
+},
 "ASST": {
 "count": 2,
 "events": [
@@ -821,13 +838,14 @@
 }
 },
 "BGIN": {
-"count": 1,
+"count": 2,
 "events": [
-"2026-12-03"
+"2026-12-03",
+"2026-12-30"
 ],
 "first_date": "2026-12-03",
 "first_price": 5.4,
-"last_date": "2026-12-03",
+"last_date": "2026-12-30",
 "qs": 0,
 "qs_flags": {
 "analysts": null,
@@ -1124,14 +1142,15 @@
 }
 },
 "BYND": {
-"count": 2,
+"count": 3,
 "events": [
 "2026-12-16",
-"2026-12-18"
+"2026-12-18",
+"2026-12-30"
 ],
 "first_date": "2026-12-16",
 "first_price": 8.15,
-"last_date": "2026-12-18",
+"last_date": "2026-12-30",
 "qs": 1,
 "qs_flags": {
 "analysts": true,
@@ -1261,14 +1280,15 @@
 }
 },
 "CHRN": {
-"count": 2,
+"count": 3,
 "events": [
 "2026-11-19",
-"2026-12-09"
+"2026-12-09",
+"2026-12-30"
 ],
 "first_date": "2026-11-19",
 "first_price": 8.51,
-"last_date": "2026-12-09"
+"last_date": "2026-12-30"
 },
 "CIFR": {
 "count": 2,
@@ -2619,14 +2639,15 @@
 }
 },
 "IAM": {
-"count": 2,
+"count": 3,
 "events": [
 "2026-12-15",
-"2026-12-22"
+"2026-12-22",
+"2026-12-30"
 ],
 "first_date": "2026-12-15",
 "first_price": 18.52,
-"last_date": "2026-12-22",
+"last_date": "2026-12-30",
 "qs": 0,
 "qs_flags": {
 "analysts": false,
@@ -2734,6 +2755,23 @@
 "qs_flags": {
 "analysts": true,
 "cash": true,
+"growth": false,
+"momentum": false,
+"profit": false
+}
+},
+"IRLA": {
+"count": 1,
+"events": [
+"2026-12-30"
+],
+"first_date": "2026-12-30",
+"first_price": 58.15,
+"last_date": "2026-12-30",
+"qs": 0,
+"qs_flags": {
+"analysts": false,
+"cash": false,
 "growth": false,
 "momentum": false,
 "profit": false
@@ -3025,13 +3063,14 @@
 "last_date": "2026-11-19"
 },
 "LYEL": {
-"count": 1,
+"count": 2,
 "events": [
-"2026-12-14"
+"2026-12-14",
+"2026-12-30"
 ],
 "first_date": "2026-12-14",
 "first_price": 13.12,
-"last_date": "2026-12-14",
+"last_date": "2026-12-30",
 "qs": 1,
 "qs_flags": {
 "analysts": true,
@@ -3878,6 +3917,23 @@
 "profit": false
 }
 },
+"QTTB": {
+"count": 1,
+"events": [
+"2026-12-30"
+],
+"first_date": "2026-12-30",
+"first_price": 8.81,
+"last_date": "2026-12-30",
+"qs": 2,
+"qs_flags": {
+"analysts": true,
+"cash": false,
+"growth": null,
+"momentum": false,
+"profit": true
+}
+},
 "RBRK": {
 "count": 1,
 "events": [
@@ -4146,6 +4202,23 @@
 "first_price": 18.06,
 "last_date": "2026-11-19"
 },
+"SABA": {
+"count": 1,
+"events": [
+"2026-12-30"
+],
+"first_date": "2026-12-30",
+"first_price": 6.68,
+"last_date": "2026-12-30",
+"qs": 0,
+"qs_flags": {
+"analysts": null,
+"cash": null,
+"growth": false,
+"momentum": false,
+"profit": false
+}
+},
 "SATS": {
 "count": 1,
 "events": [
@@ -4248,6 +4321,23 @@
 "analysts": true,
 "cash": false,
 "growth": true,
+"momentum": false,
+"profit": false
+}
+},
+"SES": {
+"count": 1,
+"events": [
+"2026-12-30"
+],
+"first_date": "2026-12-30",
+"first_price": 6.4,
+"last_date": "2026-12-30",
+"qs": 1,
+"qs_flags": {
+"analysts": true,
+"cash": false,
+"growth": false,
 "momentum": false,
 "profit": false
 }
@@ -4484,6 +4574,23 @@
 "profit": false
 }
 },
+"SMXT": {
+"count": 1,
+"events": [
+"2026-12-30"
+],
+"first_date": "2026-12-30",
+"first_price": 5.14,
+"last_date": "2026-12-30",
+"qs": 1,
+"qs_flags": {
+"analysts": null,
+"cash": true,
+"growth": false,
+"momentum": false,
+"profit": false
+}
+},
 "SNDK": {
 "count": 1,
 "events": [
@@ -4537,16 +4644,17 @@
 "last_date": "2026-11-19"
 },
 "SPWR": {
-"count": 4,
+"count": 5,
 "events": [
 "2026-12-11",
 "2026-12-14",
 "2026-12-15",
-"2026-12-22"
+"2026-12-22",
+"2026-12-30"
 ],
 "first_date": "2026-12-11",
 "first_price": 6.5,
-"last_date": "2026-12-22",
+"last_date": "2026-12-30",
 "qs": 1,
 "qs_flags": {
 "analysts": null,
@@ -4785,13 +4893,14 @@
 }
 },
 "TRXB": {
-"count": 1,
+"count": 2,
 "events": [
-"2026-12-11"
+"2026-12-11",
+"2026-12-30"
 ],
 "first_date": "2026-12-11",
 "first_price": 18.31,
-"last_date": "2026-12-11",
+"last_date": "2026-12-30",
 "qs": 0,
 "qs_flags": {
 "analysts": null,
