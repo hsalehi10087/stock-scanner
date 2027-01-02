@@ -1,99 +1,141 @@
 {
- "date": "2027-01-01",
- "markets": 2859,
- "candidates": 398,
+ "date": "2027-01-02",
+ "markets": 3196,
+ "candidates": 707,
  "strong": 0,
  "new": 0,
  "log": [],
  "vstat": {
-  "prob70_total": 51,
+  "prob70_total": 76,
   "vol>=10k": 0,
   "vol>=1k": 0,
-  "vol>=100": 5,
-  "event_vol>=10k": 0,
-  "max_vol": 834.04766,
+  "vol>=100": 9,
+  "event_vol>=10k": 1,
+  "max_vol": 930.35,
   "top": [
    [
+    "Will Anthropic (ANT) hit (HIGH) $180 before 2028?",
+    0.88,
+    930,
+    12535
+   ],
+   [
     "Will Anglo American (AAL) Q4 2026 De Beers price per carat be above $80?",
-    0.78,
-    834,
-    1867
+    0.765,
+    898,
+    1931
+   ],
+   [
+    "Will CoreWeave (CRWV) Q4 RPO be above $135B?",
+    0.71,
+    491,
+    3871
    ],
    [
     "Will CoreWeave (CRWV) Q4 RPO be above $132.5B?",
-    0.875,
+    0.715,
     287,
     3871
    ],
    [
     "Will Anthropic (ANT) FY2026 operating cash flow be above $5B?",
-    0.735,
-    196,
-    1898
+    0.8,
+    261,
+    2044
+   ],
+   [
+    "Will Meta (META) close above $680 on January 4?",
+    0.905,
+    208,
+    252
+   ],
+   [
+    "Will Anthropic (ANT) Q4 $100K+ customers be above 13,950?",
+    0.935,
+    161,
+    1100
    ],
    [
     "Will Anthropic (ANT) Q4 $10M+ customers be above 265?",
-    0.865,
+    0.86,
     134,
     1451
    ],
    [
-    "Will Anthropic (ANT) Q4 $100K+ customers be above 13,950?",
-    0.95,
-    121,
-    968
+    "Will Netflix (NFLX) close above $50 end of January?",
+    0.9,
+    125,
+    130
    ],
    [
     "Will Anthropic (ANT) Q4 $10M+ customers be above 285?",
-    0.785,
+    0.77,
     75,
     1451
    ],
    [
     "Will Meta (META) close above $620 end of January?",
-    0.83,
+    0.79,
     55,
-    59
+    345
    ],
    [
     "Will NVIDIA (NVDA) close above $110 end of January?",
-    0.895,
+    0.885,
     48,
-    48
+    122
    ],
    [
     "Will Tesla (TSLA) close above $370 on January 4?",
-    0.925,
+    0.895,
     28,
-    28
+    30
    ],
    [
     "Will Meta (META) close above $690 on January 4?",
-    0.785,
+    0.8,
     24,
-    44
+    252
    ],
    [
     "Will Tesla, Inc. (TSLA) hit (HIGH) $405 in January?",
-    0.735,
+    0.74,
     20,
     664
    ],
    [
+    "Will SpaceX (SPCX) hit (HIGH) $155 in January?",
+    0.84,
+    18,
+    253
+   ],
+   [
+    "Will Microsoft (MSFT) close above $440 on January 4?",
+    0.793,
+    13,
+    20
+   ],
+   [
+    "Will Tesla (TSLA) close above $380 on January 4?",
+    0.715,
+    2,
+    30
+   ],
+   [
     "Will Apple (AAPL) close above $290 end of January?",
-    0.934,
+    0.932,
     0,
     0
    ],
    [
     "Will Apple (AAPL) close above $300 end of January?",
-    0.885,
+    0.909,
     0,
     0
    ],
    [
     "Will Apple (AAPL) close above $310 end of January?",
-    0.865,
+    0.845,
     0,
     0
    ],
@@ -105,68 +147,25 @@
    ],
    [
     "Will Microsoft (MSFT) close above $375 end of January?",
-    0.84,
+    0.915,
     0,
-    0
+    225
    ],
    [
     "Will Microsoft (MSFT) close above $390 end of January?",
-    0.895,
+    0.88,
     0,
-    0
+    225
    ],
    [
     "Will Microsoft (MSFT) close above $405 end of January?",
-    0.815,
+    0.79,
     0,
-    0
-   ],
-   [
-    "Will Microsoft (MSFT) close above $420 end of January?",
-    0.73,
-    0,
-    0
-   ],
-   [
-    "Will Amazon (AMZN) close above $210 end of January?",
-    0.876,
-    0,
-    0
-   ],
-   [
-    "Will Amazon (AMZN) close above $220 end of January?",
-    0.878,
-    0,
-    0
-   ],
-   [
-    "Will Amazon (AMZN) close above $230 end of January?",
-    0.82,
-    0,
-    0
-   ],
-   [
-    "Will Amazon (AMZN) close above $240 end of January?",
-    0.865,
-    0,
-    0
-   ],
-   [
-    "Will Amazon (AMZN) close above $250 end of January?",
-    0.78,
-    0,
-    0
-   ],
-   [
-    "Will Google (GOOGL) close above $230 end of January?",
-    0.951,
-    0,
-    0
+    225
    ]
   ]
  },
  "unparsed_sample": [
-  "Will Apple (AAPL) have the biggest single-day move of the Mag 7 in 2026?",
   "Will Coinbase Global, Inc. (COIN) hit (LOW) $100 Week of November 23 2026?",
   "Will USA500 ETF hit (HIGH) $760 in January?",
   "Will USA500 ETF hit (HIGH) $750 in January?",
@@ -225,7 +224,8 @@
   "Will Meta Platforms, Inc. (META) hit (LOW) $660 in January?",
   "Will Meta Platforms, Inc. (META) hit (LOW) $640 in January?",
   "Will Meta Platforms, Inc. (META) hit (LOW) $620 in January?",
-  "Will Meta Platforms, Inc. (META) hit (LOW) $600 in January?"
+  "Will Meta Platforms, Inc. (META) hit (LOW) $600 in January?",
+  "Will Meta Platforms, Inc. (META) hit (LOW) $580 in January?"
  ],
  "candidate_sample": [
   [
@@ -235,342 +235,342 @@
   ],
   [
    "Will Anthropic (ANT) hit (HIGH) $300 before 2028?",
-   0.225,
-   515
+   0.16,
+   2043
   ],
   [
    "Will Anthropic (ANT) hit (HIGH) $250 before 2028?",
-   0.335,
-   556
+   0.205,
+   871
   ],
   [
    "Will Anthropic (ANT) hit (HIGH) $220 before 2028?",
-   0.485,
-   785
+   0.255,
+   890
   ],
   [
    "Will Anthropic (ANT) hit (HIGH) $200 before 2028?",
-   0.615,
-   638
+   0.55,
+   972
   ],
   [
    "Will Anthropic (ANT) hit (HIGH) $180 before 2028?",
-   0.685,
-   830
+   0.88,
+   930
   ],
   [
    "Will Apple (AAPL) hit (HIGH) $400 in January?",
-   0.05,
-   0
+   0.007,
+   221
   ],
   [
    "Will Apple (AAPL) hit (HIGH) $392 in January?",
-   0.295,
+   0.023,
    0
   ],
   [
    "Will Apple (AAPL) hit (HIGH) $384 in January?",
-   0.045,
-   0
+   0.033,
+   330
   ],
   [
    "Will Apple (AAPL) hit (HIGH) $376 in January?",
-   0.085,
+   0.08,
    0
   ],
   [
    "Will Apple (AAPL) hit (HIGH) $368 in January?",
-   0.165,
+   0.145,
    0
   ],
   [
    "Will Apple (AAPL) hit (HIGH) $360 in January?",
-   0.325,
+   0.285,
    0
   ],
   [
    "Will Apple (AAPL) hit (HIGH) $352 in January?",
-   0.525,
-   0
-  ],
-  [
-   "Will Microsoft Corporation (MSFT) hit (HIGH) $570 in January?",
-   0.045,
-   0
-  ],
-  [
-   "Will Microsoft Corporation (MSFT) hit (HIGH) $555 in January?",
-   0.075,
-   1
-  ],
-  [
-   "Will Microsoft Corporation (MSFT) hit (HIGH) $540 in January?",
-   0.125,
-   7
-  ],
-  [
-   "Will Microsoft Corporation (MSFT) hit (HIGH) $525 in January?",
-   0.2,
-   0
-  ],
-  [
-   "Will Microsoft Corporation (MSFT) hit (HIGH) $510 in January?",
-   0.32,
-   0
-  ],
-  [
-   "Will Microsoft Corporation (MSFT) hit (HIGH) $495 in January?",
-   0.47,
-   0
-  ],
-  [
-   "Will Microsoft Corporation (MSFT) hit (HIGH) $480 in January?",
-   0.615,
-   0
-  ],
-  [
-   "Will Amazon.com, Inc. (AMZN) hit (HIGH) $328 in January?",
-   0.051,
-   0
-  ],
-  [
-   "Will Amazon.com, Inc. (AMZN) hit (HIGH) $320 in January?",
-   0.038,
-   0
-  ],
-  [
-   "Will Amazon.com, Inc. (AMZN) hit (HIGH) $312 in January?",
-   0.075,
-   287
-  ],
-  [
-   "Will Amazon.com, Inc. (AMZN) hit (HIGH) $304 in January?",
-   0.14,
-   0
-  ],
-  [
-   "Will Amazon.com, Inc. (AMZN) hit (HIGH) $296 in January?",
-   0.25,
-   79
-  ],
-  [
-   "Will Amazon.com, Inc. (AMZN) hit (HIGH) $288 in January?",
-   0.425,
-   112
-  ],
-  [
-   "Will Amazon.com, Inc. (AMZN) hit (HIGH) $280 in January?",
-   0.65,
-   0
-  ],
-  [
-   "Will Alphabet Inc. (GOOGL) hit (HIGH) $360 in January?",
-   0.013,
-   0
-  ],
-  [
-   "Will Alphabet Inc. (GOOGL) hit (HIGH) $350 in January?",
-   0.18,
-   351
-  ],
-  [
-   "Will Alphabet Inc. (GOOGL) hit (HIGH) $340 in January?",
-   0.067,
-   207
-  ],
-  [
-   "Will Alphabet Inc. (GOOGL) hit (HIGH) $330 in January?",
-   0.08,
-   154
-  ],
-  [
-   "Will Alphabet Inc. (GOOGL) hit (HIGH) $320 in January?",
-   0.145,
-   185
-  ],
-  [
-   "Will Alphabet Inc. (GOOGL) hit (HIGH) $310 in January?",
-   0.27,
-   145
-  ],
-  [
-   "Will Alphabet Inc. (GOOGL) hit (HIGH) $300 in January?",
-   0.47,
-   25
-  ],
-  [
-   "Will Meta Platforms, Inc. (META) hit (HIGH) $860 in January?",
-   0.1,
-   28
-  ],
-  [
-   "Will Meta Platforms, Inc. (META) hit (HIGH) $840 in January?",
-   0.145,
-   76
-  ],
-  [
-   "Will Meta Platforms, Inc. (META) hit (HIGH) $820 in January?",
-   0.205,
-   57
-  ],
-  [
-   "Will Meta Platforms, Inc. (META) hit (HIGH) $800 in January?",
-   0.295,
-   14
-  ],
-  [
-   "Will Meta Platforms, Inc. (META) hit (HIGH) $780 in January?",
-   0.405,
-   0
-  ],
-  [
-   "Will Meta Platforms, Inc. (META) hit (HIGH) $760 in January?",
-   0.525,
-   0
-  ],
-  [
-   "Will Meta Platforms, Inc. (META) hit (HIGH) $740 in January?",
-   0.65,
-   0
-  ],
-  [
-   "Will Tesla, Inc. (TSLA) hit (HIGH) $495 in January?",
-   0.077,
-   40
-  ],
-  [
-   "Will Tesla, Inc. (TSLA) hit (HIGH) $480 in January?",
-   0.155,
-   137
-  ],
-  [
-   "Will Tesla, Inc. (TSLA) hit (HIGH) $465 in January?",
-   0.185,
-   160
-  ],
-  [
-   "Will Tesla, Inc. (TSLA) hit (HIGH) $450 in January?",
-   0.285,
-   8
-  ],
-  [
-   "Will Tesla, Inc. (TSLA) hit (HIGH) $435 in January?",
    0.42,
    0
   ],
   [
+   "Will Microsoft Corporation (MSFT) hit (HIGH) $570 in January?",
+   0.019,
+   1013
+  ],
+  [
+   "Will Microsoft Corporation (MSFT) hit (HIGH) $555 in January?",
+   0.046,
+   181
+  ],
+  [
+   "Will Microsoft Corporation (MSFT) hit (HIGH) $540 in January?",
+   0.095,
+   192
+  ],
+  [
+   "Will Microsoft Corporation (MSFT) hit (HIGH) $525 in January?",
+   0.17,
+   90
+  ],
+  [
+   "Will Microsoft Corporation (MSFT) hit (HIGH) $510 in January?",
+   0.28,
+   0
+  ],
+  [
+   "Will Microsoft Corporation (MSFT) hit (HIGH) $495 in January?",
+   0.435,
+   0
+  ],
+  [
+   "Will Microsoft Corporation (MSFT) hit (HIGH) $480 in January?",
+   0.55,
+   0
+  ],
+  [
+   "Will Amazon.com, Inc. (AMZN) hit (HIGH) $328 in January?",
+   0.035,
+   0
+  ],
+  [
+   "Will Amazon.com, Inc. (AMZN) hit (HIGH) $320 in January?",
+   0.031,
+   0
+  ],
+  [
+   "Will Amazon.com, Inc. (AMZN) hit (HIGH) $312 in January?",
+   0.065,
+   287
+  ],
+  [
+   "Will Amazon.com, Inc. (AMZN) hit (HIGH) $304 in January?",
+   0.115,
+   0
+  ],
+  [
+   "Will Amazon.com, Inc. (AMZN) hit (HIGH) $296 in January?",
+   0.21,
+   79
+  ],
+  [
+   "Will Amazon.com, Inc. (AMZN) hit (HIGH) $288 in January?",
+   0.365,
+   112
+  ],
+  [
+   "Will Amazon.com, Inc. (AMZN) hit (HIGH) $280 in January?",
+   0.53,
+   0
+  ],
+  [
+   "Will Alphabet Inc. (GOOGL) hit (HIGH) $360 in January?",
+   0.011,
+   60
+  ],
+  [
+   "Will Alphabet Inc. (GOOGL) hit (HIGH) $350 in January?",
+   0.023,
+   351
+  ],
+  [
+   "Will Alphabet Inc. (GOOGL) hit (HIGH) $340 in January?",
+   0.035,
+   207
+  ],
+  [
+   "Will Alphabet Inc. (GOOGL) hit (HIGH) $330 in January?",
+   0.065,
+   174
+  ],
+  [
+   "Will Alphabet Inc. (GOOGL) hit (HIGH) $320 in January?",
+   0.12,
+   185
+  ],
+  [
+   "Will Alphabet Inc. (GOOGL) hit (HIGH) $310 in January?",
+   0.23,
+   145
+  ],
+  [
+   "Will Alphabet Inc. (GOOGL) hit (HIGH) $300 in January?",
+   0.41,
+   25
+  ],
+  [
+   "Will Meta Platforms, Inc. (META) hit (HIGH) $860 in January?",
+   0.075,
+   444
+  ],
+  [
+   "Will Meta Platforms, Inc. (META) hit (HIGH) $840 in January?",
+   0.135,
+   76
+  ],
+  [
+   "Will Meta Platforms, Inc. (META) hit (HIGH) $820 in January?",
+   0.19,
+   57
+  ],
+  [
+   "Will Meta Platforms, Inc. (META) hit (HIGH) $800 in January?",
+   0.265,
+   14
+  ],
+  [
+   "Will Meta Platforms, Inc. (META) hit (HIGH) $780 in January?",
+   0.36,
+   0
+  ],
+  [
+   "Will Meta Platforms, Inc. (META) hit (HIGH) $760 in January?",
+   0.48,
+   2
+  ],
+  [
+   "Will Meta Platforms, Inc. (META) hit (HIGH) $740 in January?",
+   0.59,
+   0
+  ],
+  [
+   "Will Tesla, Inc. (TSLA) hit (HIGH) $495 in January?",
+   0.059,
+   40
+  ],
+  [
+   "Will Tesla, Inc. (TSLA) hit (HIGH) $480 in January?",
+   0.12,
+   137
+  ],
+  [
+   "Will Tesla, Inc. (TSLA) hit (HIGH) $465 in January?",
+   0.18,
+   160
+  ],
+  [
+   "Will Tesla, Inc. (TSLA) hit (HIGH) $450 in January?",
+   0.27,
+   8
+  ],
+  [
+   "Will Tesla, Inc. (TSLA) hit (HIGH) $435 in January?",
+   0.4,
+   0
+  ],
+  [
    "Will Tesla, Inc. (TSLA) hit (HIGH) $420 in January?",
-   0.58,
+   0.57,
    20
   ],
   [
    "Will Tesla, Inc. (TSLA) hit (HIGH) $405 in January?",
-   0.735,
+   0.74,
    20
   ],
   [
    "Will NVIDIA (NVDA) hit (HIGH) $192 in January?",
-   0.046,
-   50
+   0.09,
+   555
   ],
   [
    "Will NVIDIA (NVDA) hit (HIGH) $184 in January?",
-   0.047,
-   50
+   0.046,
+   367
   ],
   [
    "Will NVIDIA (NVDA) hit (HIGH) $176 in January?",
-   0.055,
-   264
+   0.05,
+   381
   ],
   [
    "Will NVIDIA (NVDA) hit (HIGH) $168 in January?",
-   0.095,
-   0
+   0.105,
+   25
   ],
   [
    "Will NVIDIA (NVDA) hit (HIGH) $160 in January?",
-   0.175,
+   0.145,
    54
   ],
   [
    "Will NVIDIA (NVDA) hit (HIGH) $152 in January?",
-   0.325,
+   0.285,
    0
   ],
   [
    "Will NVIDIA (NVDA) hit (HIGH) $144 in January?",
-   0.61,
+   0.52,
    75
   ],
   [
    "Will Netflix, Inc. (NFLX) hit (HIGH) $100 in January?",
-   0.489,
+   0.025,
    0
   ],
   [
    "Will Netflix, Inc. (NFLX) hit (HIGH) $95 in January?",
-   0.093,
+   0.021,
    0
   ],
   [
    "Will Netflix, Inc. (NFLX) hit (HIGH) $90 in January?",
-   0.5,
+   0.025,
    0
   ],
   [
    "Will Netflix, Inc. (NFLX) hit (HIGH) $85 in January?",
-   0.093,
+   0.098,
    0
   ],
   [
    "Will Netflix, Inc. (NFLX) hit (HIGH) $80 in January?",
-   0.08,
+   0.07,
    0
   ],
   [
    "Will Netflix, Inc. (NFLX) hit (HIGH) $75 in January?",
-   0.175,
+   0.16,
    108
   ],
   [
    "Will Netflix, Inc. (NFLX) hit (HIGH) $70 in January?",
-   0.28,
+   0.37,
    4
   ],
   [
    "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $246 in January?",
-   0.195,
+   0.185,
    0
   ],
   [
    "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $240 in January?",
-   0.265,
+   0.245,
    0
   ],
   [
    "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $234 in January?",
-   0.39,
+   0.335,
    45
   ],
   [
    "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $228 in January?",
-   0.3,
+   0.45,
    50
   ],
   [
    "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $222 in January?",
-   0.365,
+   0.545,
    150
   ],
   [
    "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $216 in January?",
-   0.499,
+   0.697,
    0
   ],
   [
    "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $210 in January?",
-   0.675,
+   0.605,
    0
   ],
   [
@@ -610,17 +610,17 @@
   ],
   [
    "Will Rocket Lab USA, Inc. (RKLB) hit (HIGH) $84 in January?",
-   0.185,
+   0.054,
    0
   ],
   [
    "Will Rocket Lab USA, Inc. (RKLB) hit (HIGH) $80 in January?",
-   0.19,
+   0.07,
    0
   ],
   [
    "Will Rocket Lab USA, Inc. (RKLB) hit (HIGH) $76 in January?",
-   0.32,
+   0.065,
    0
   ],
   [
