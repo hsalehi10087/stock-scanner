@@ -1,185 +1,171 @@
 {
  "market": "de",
- "trained": "2026-12-02",
+ "trained": "2027-01-02",
  "stocks": 86,
- "decade_doublers": 32,
- "decade_measured": 86,
- "decade_doublers_pct": 37.2,
+ "decade_doublers": 1,
+ "decade_measured": 1,
+ "decade_doublers_pct": 100.0,
  "top_decade_gainers": {
-  "RHM.DE": 13.9,
-  "HAG.DE": 8.5,
-  "AIXA.DE": 7.9,
-  "RWE.DE": 6.9,
-  "TLX.DE": 6.8,
-  "ENR.DE": 5.9,
-  "CBK.DE": 5.5,
-  "DB1.DE": 5.5,
-  "MUV2.DE": 5.2,
-  "ALV.DE": 5.1,
-  "EOAN.DE": 4.7,
-  "HNR1.DE": 4.3,
-  "HOT.DE": 3.9,
-  "AIR.PA": 3.9,
-  "MTX.DE": 3.9
+  "AIR.PA": 3.8
  },
- "samples": 37627,
- "winner_events": 1177,
+ "samples": 37676,
+ "winner_events": 1162,
  "out_of_sample": {
-  "period": "2022-12-05 → 2025-12-04",
-  "base_rate_pct": 4.32,
-  "top10_hit_rate_pct": 7.37,
-  "lift": 1.7,
-  "top10_avg_fwd_12m_pct": 15.7,
-  "all_avg_fwd_12m_pct": 13.9,
-  "top10_median_fwd_12m_pct": 5.7,
-  "all_median_fwd_12m_pct": 7.4
+  "period": "2023-01-06 → 2026-01-05",
+  "base_rate_pct": 4.2,
+  "top10_hit_rate_pct": 6.58,
+  "lift": 1.57,
+  "top10_avg_fwd_12m_pct": 15.6,
+  "all_avg_fwd_12m_pct": 13.6,
+  "top10_median_fwd_12m_pct": 6.6,
+  "all_median_fwd_12m_pct": 6.8
  },
  "importance": [
   [
    "vol20",
-   0.0093
-  ],
-  [
-   "dd12m",
-   0.0077
+   0.0067
   ],
   [
    "log_price",
-   0.0069
+   0.0062
+  ],
+  [
+   "dd12m",
+   0.0036
   ],
   [
    "r12m",
-   0.0032
+   0.0033
+  ],
+  [
+   "vol_ratio",
+   0.0014
   ],
   [
    "r3m",
-   0.0016
+   0.0011
   ],
   [
    "up_days_ratio",
-   0.0013
-  ],
-  [
-   "rs6m",
-   0.0012
-  ],
-  [
-   "slope50",
-   0.0005
-  ],
-  [
-   "range_pos",
-   0.0003
-  ],
-  [
-   "above200",
-   0.0003
+   0.001
   ],
   [
    "volu_ratio",
+   0.0004
+  ],
+  [
+   "range_pos",
+   0.0004
+  ],
+  [
+   "r6m",
+   0.0004
+  ],
+  [
+   "rs6m",
    0.0003
   ],
   [
-   "above50",
-   0.0002
+   "slope50",
+   0.0003
   ],
   [
    "from_hi",
-   0.0002
+   0.0003
   ],
   [
    "from_lo",
-   0.0001
+   0.0002
   ],
   [
    "r1m",
    0.0001
   ],
   [
-   "vol_ratio",
+   "above50",
+   0.0001
+  ],
+  [
+   "above200",
    -0.0004
   ],
   [
-   "r6m",
-   -0.0006
-  ],
-  [
    "log_dollar_vol",
-   -0.007
+   -0.0035
   ]
  ],
  "profile": {
   "r1m": {
-   "winners_median": 0.0119,
-   "others_median": 0.0087
+   "winners_median": 0.0132,
+   "others_median": 0.0092
   },
   "r3m": {
-   "winners_median": 0.0122,
-   "others_median": 0.0238
+   "winners_median": 0.0061,
+   "others_median": 0.0233
   },
   "r6m": {
-   "winners_median": 0.0314,
-   "others_median": 0.0435
+   "winners_median": 0.0291,
+   "others_median": 0.0429
   },
   "r12m": {
-   "winners_median": 0.0259,
-   "others_median": 0.0832
+   "winners_median": 0.0184,
+   "others_median": 0.0847
   },
   "from_hi": {
-   "winners_median": -0.1993,
-   "others_median": -0.1159
+   "winners_median": -0.2067,
+   "others_median": -0.1168
   },
   "from_lo": {
-   "winners_median": 0.4368,
-   "others_median": 0.2864
+   "winners_median": 0.4317,
+   "others_median": 0.2852
   },
   "above50": {
-   "winners_median": 0.0115,
-   "others_median": 0.0096
+   "winners_median": 0.008,
+   "others_median": 0.0097
   },
   "above200": {
-   "winners_median": 0.0225,
+   "winners_median": 0.0181,
    "others_median": 0.0332
   },
   "slope50": {
-   "winners_median": 0.0026,
-   "others_median": 0.0076
+   "winners_median": 0.0021,
+   "others_median": 0.0077
   },
   "vol20": {
-   "winners_median": 0.386,
-   "others_median": 0.26
+   "winners_median": 0.3872,
+   "others_median": 0.2607
   },
   "vol_ratio": {
-   "winners_median": 0.9351,
-   "others_median": 0.9303
+   "winners_median": 0.9252,
+   "others_median": 0.9306
   },
   "volu_ratio": {
-   "winners_median": 0.9864,
-   "others_median": 0.9632
+   "winners_median": 0.9861,
+   "others_median": 0.9622
   },
   "dd12m": {
    "winners_median": -0.4656,
-   "others_median": -0.322
+   "others_median": -0.323
   },
   "log_price": {
-   "winners_median": 3.319,
-   "others_median": 3.7854
+   "winners_median": 3.3277,
+   "others_median": 3.7869
   },
   "log_dollar_vol": {
-   "winners_median": 16.0321,
-   "others_median": 16.6064
+   "winners_median": 16.0477,
+   "others_median": 16.6071
   },
   "rs6m": {
-   "winners_median": -0.0229,
-   "others_median": -0.0103
+   "winners_median": -0.0281,
+   "others_median": -0.0097
   },
   "up_days_ratio": {
    "winners_median": 0.5079,
    "others_median": 0.5079
   },
   "range_pos": {
-   "winners_median": 0.5309,
-   "others_median": 0.5863
+   "winners_median": 0.5219,
+   "others_median": 0.5861
   }
  }
 }
