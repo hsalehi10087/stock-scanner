@@ -1,17 +1,17 @@
 {
  "market": "us",
- "date": "2026-12-26",
- "scored": 1984,
- "no_data": 16,
- "universe": 6863,
+ "date": "2027-01-02",
+ "scored": 2000,
+ "no_data": 0,
+ "universe": 6851,
  "liquid": 2000,
  "distribution": {
-  "0": 168,
-  "1": 559,
-  "2": 710,
-  "3": 382,
-  "4": 142,
-  "5": 23
+  "0": 166,
+  "1": 557,
+  "2": 705,
+  "3": 400,
+  "4": 147,
+  "5": 25
  },
  "fives": [
   "V",
@@ -25,31 +25,22 @@
   "SHEL",
   "EOG",
   "LYV",
-  "P",
-  "NTAP",
+  "RBRK",
   "EW",
+  "NTAP",
   "CBOE",
+  "P",
   "TRGP",
   "FAST",
   "NUE",
-  "RBRK",
   "MET",
   "S",
   "PSA",
-  "SU"
+  "SU",
+  "FROG",
+  "NDSN"
  ],
- "dropped": [
-  {
-   "ticker": "MSCI",
-   "name": "MSCI Inc. Common Stock",
-   "score": 3
-  },
-  {
-   "ticker": "EXPD",
-   "name": "Expeditors International of Washington, Inc. Common Stock",
-   "score": 3
-  }
- ],
+ "dropped": [],
  "top": [
   {
    "ticker": "SHEL",
@@ -304,6 +295,24 @@
    }
   },
   {
+   "ticker": "NDSN",
+   "name": "Nordson Corporation - Common Stock",
+   "date": "2027-01-02",
+   "score": 5,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": true,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": 0.0,
+    "peg": 4.97
+   }
+  },
+  {
    "ticker": "CSX",
    "name": "CSX Corporation - Common Stock",
    "date": "2026-12-26",
@@ -391,23 +400,6 @@
    "badges": {
     "dilution_pct": -0.5,
     "peg": 51.13
-   }
-  },
-  {
-   "ticker": "CRWD",
-   "name": "CrowdStrike Holdings, Inc. - Class A Com",
-   "date": "2026-12-26",
-   "score": 5,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": true,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": 2.2
    }
   }
  ]
