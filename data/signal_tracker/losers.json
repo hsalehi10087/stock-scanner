@@ -540,13 +540,14 @@
 }
 },
 "ARAY": {
-"count": 1,
+"count": 2,
 "events": [
-"2026-12-28"
+"2026-12-28",
+"2026-12-31"
 ],
 "first_date": "2026-12-28",
 "first_price": 6.18,
-"last_date": "2026-12-28",
+"last_date": "2026-12-31",
 "qs": 0,
 "qs_flags": {
 "analysts": false,
@@ -1836,6 +1837,23 @@
 "profit": true
 }
 },
+"EAF": {
+"count": 1,
+"events": [
+"2026-12-31"
+],
+"first_date": "2026-12-31",
+"first_price": 8.78,
+"last_date": "2026-12-31",
+"qs": 0,
+"qs_flags": {
+"analysts": null,
+"cash": false,
+"growth": false,
+"momentum": false,
+"profit": false
+}
+},
 "EFOR": {
 "count": 1,
 "events": [
@@ -2035,13 +2053,14 @@
 }
 },
 "EVCM": {
-"count": 1,
+"count": 2,
 "events": [
-"2026-11-24"
+"2026-11-24",
+"2026-12-31"
 ],
 "first_date": "2026-11-24",
 "first_price": 5.31,
-"last_date": "2026-11-24",
+"last_date": "2026-12-31",
 "qs": 2,
 "qs_flags": {
 "analysts": false,
@@ -3566,6 +3585,23 @@
 "profit": false
 }
 },
+"ONCY": {
+"count": 1,
+"events": [
+"2026-12-31"
+],
+"first_date": "2026-12-31",
+"first_price": 6.11,
+"last_date": "2026-12-31",
+"qs": 0,
+"qs_flags": {
+"analysts": null,
+"cash": false,
+"growth": false,
+"momentum": false,
+"profit": null
+}
+},
 "OPI": {
 "count": 1,
 "events": [
@@ -3646,6 +3682,23 @@
 "qs": 2,
 "qs_flags": {
 "analysts": true,
+"cash": false,
+"growth": true,
+"momentum": false,
+"profit": false
+}
+},
+"OZ": {
+"count": 1,
+"events": [
+"2026-12-31"
+],
+"first_date": "2026-12-31",
+"first_price": 28.0,
+"last_date": "2026-12-31",
+"qs": 1,
+"qs_flags": {
+"analysts": null,
 "cash": false,
 "growth": true,
 "momentum": false,
@@ -4203,13 +4256,14 @@
 "last_date": "2026-11-19"
 },
 "SABA": {
-"count": 1,
+"count": 2,
 "events": [
-"2026-12-30"
+"2026-12-30",
+"2026-12-31"
 ],
 "first_date": "2026-12-30",
 "first_price": 6.68,
-"last_date": "2026-12-30",
+"last_date": "2026-12-31",
 "qs": 0,
 "qs_flags": {
 "analysts": null,
@@ -4338,6 +4392,23 @@
 "analysts": true,
 "cash": false,
 "growth": false,
+"momentum": false,
+"profit": false
+}
+},
+"SGLY": {
+"count": 1,
+"events": [
+"2026-12-31"
+],
+"first_date": "2026-12-31",
+"first_price": 6.06,
+"last_date": "2026-12-31",
+"qs": 1,
+"qs_flags": {
+"analysts": null,
+"cash": false,
+"growth": true,
 "momentum": false,
 "profit": false
 }
@@ -4957,6 +5028,23 @@
 "analysts": true,
 "cash": false,
 "growth": false,
+"momentum": false,
+"profit": false
+}
+},
+"ULCC": {
+"count": 1,
+"events": [
+"2026-12-31"
+],
+"first_date": "2026-12-31",
+"first_price": 7.76,
+"last_date": "2026-12-31",
+"qs": 1,
+"qs_flags": {
+"analysts": null,
+"cash": false,
+"growth": true,
 "momentum": false,
 "profit": false
 }
