@@ -1,27 +1,28 @@
 {
  "market": "jp",
- "date": "2026-12-26",
- "scored": 1962,
- "no_data": 38,
+ "date": "2027-01-02",
+ "scored": 2000,
+ "no_data": 0,
  "universe": 3590,
  "liquid": 2000,
  "distribution": {
-  "0": 186,
-  "1": 553,
-  "2": 691,
-  "3": 387,
-  "4": 122,
-  "5": 23
+  "0": 171,
+  "1": 541,
+  "2": 700,
+  "3": 422,
+  "4": 141,
+  "5": 25
  },
  "fives": [
   "9962.T",
   "6869.T",
   "9684.T",
   "4475.T",
+  "7867.T",
+  "7581.T",
   "6952.T",
   "3774.T",
   "1980.T",
-  "7552.T",
   "8020.T",
   "4258.T",
   "4180.T",
@@ -33,8 +34,9 @@
   "7839.T",
   "6080.T",
   "8163.T",
-  "6284.T",
   "7085.T",
+  "6284.T",
+  "7522.T",
   "5136.T",
   "3843.T"
  ],
@@ -74,6 +76,24 @@
    "badges": {
     "dilution_pct": 0.6,
     "peg": 0.37
+   }
+  },
+  {
+   "ticker": "7522.T",
+   "name": "WATAMI CO.,LTD.",
+   "date": "2027-01-02",
+   "score": 5,
+   "known": 5,
+   "flags": {
+    "growth": true,
+    "cash": true,
+    "profit": true,
+    "momentum": true,
+    "analysts": true
+   },
+   "badges": {
+    "dilution_pct": 0.1,
+    "peg": 0.39
    }
   },
   {
@@ -185,9 +205,9 @@
    }
   },
   {
-   "ticker": "7552.T",
-   "name": "HAPPINET CORPORATION",
-   "date": "2026-12-26",
+   "ticker": "7581.T",
+   "name": "SAIZERIYA CO.,LTD.",
+   "date": "2027-01-02",
    "score": 5,
    "known": 5,
    "flags": {
@@ -198,8 +218,8 @@
     "analysts": true
    },
    "badges": {
-    "dilution_pct": -1.3,
-    "peg": 0.7
+    "dilution_pct": -0.0,
+    "peg": 0.8
    }
   },
   {
@@ -380,24 +400,6 @@
    "badges": {
     "dilution_pct": -5.9,
     "peg": 2.48
-   }
-  },
-  {
-   "ticker": "3774.T",
-   "name": "Internet Initiative Japan Inc.",
-   "date": "2026-12-26",
-   "score": 5,
-   "known": 5,
-   "flags": {
-    "growth": true,
-    "cash": true,
-    "profit": true,
-    "momentum": true,
-    "analysts": true
-   },
-   "badges": {
-    "dilution_pct": 0.2,
-    "peg": 2.98
    }
   }
  ]
