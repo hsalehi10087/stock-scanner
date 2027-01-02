@@ -1,14 +1,15 @@
 {
- "date": "2027-01-01",
- "new": 0,
+ "date": "2027-01-02",
+ "new": 45,
  "log": [
-  "Congress CapitolTrades: 2 rows",
+  "Congress CapitolTrades: 16099 rows",
   "13F: 157 events",
   "ARK: 0 events",
-  "Congress: 2 events from 2 rows",
+  "Congress: 31 events from 16099 rows",
   "House PTR index 2027: PtrError HTTP 404 for https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2027",
-  "House PTR: 1 new reports, 0 stock events",
-  "Insiders: 0 events",
-  "new events: 0 (total sources: 13F/ARK/Congress/Insiders)"
+  "House PTR: 2 new reports, 43 stock events",
+  "Insiders: 4 events",
+  "new events: 45 (total sources: 13F/ARK/Congress/Insiders)",
+  "select failed: single positional indexer is out-of-bounds"
  ]
 }
