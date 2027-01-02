@@ -1,15 +1,15 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "markets": {
   "us": {
    "data_date": "2026-12-31",
-   "scored": 1473,
+   "scored": 1485,
    "picks": [
     {
      "ticker": "FORM",
-     "name": "FormFactor, Inc.",
+     "name": "FormFactor",
      "price": 69.6,
-     "prob": 0.904,
+     "prob": 0.909,
      "rank": 1,
      "r6m": -43.7,
      "from_hi": -56.5,
@@ -26,7 +26,7 @@
      "ticker": "RSI",
      "name": "Rush Street Interactive, Inc.",
      "price": 12.77,
-     "prob": 0.876,
+     "prob": 0.882,
      "rank": 2,
      "r6m": -59.7,
      "from_hi": -63.0,
@@ -38,23 +38,75 @@
      "canslim": "3/7",
      "buffett": "3/5",
      "quality": "⭐۳/۵ ⚠️رقیق‌شدن"
+    },
+    {
+     "ticker": "CORT",
+     "name": "Corcept Therapeutics Incorporated",
+     "price": 78.33,
+     "prob": 0.865,
+     "rank": 3,
+     "r6m": -13.2,
+     "from_hi": -36.6,
+     "volu_ratio": 0.87,
+     "passed": [
+      "بافت"
+     ],
+     "health": "4/5",
+     "canslim": "2/7",
+     "buffett": "5/5",
+     "quality": "⭐۴/۵"
+    },
+    {
+     "ticker": "WRBY",
+     "name": "Warby Parker",
+     "price": 17.28,
+     "prob": 0.862,
+     "rank": 4,
+     "r6m": -40.9,
+     "from_hi": -43.0,
+     "volu_ratio": 1.04,
+     "passed": [
+      "صورت مالی"
+     ],
+     "health": "5/5",
+     "canslim": "1/7",
+     "buffett": "1/5",
+     "quality": "⭐۳/۵"
     }
    ],
    "checked": 40,
-   "dropped": 38,
+   "dropped": 36,
    "market_up": false,
-   "median_prob": 0.382
+   "median_prob": 0.405
   },
   "cn": {
    "data_date": "2026-12-31",
    "scored": 1500,
    "picks": [
     {
+     "ticker": "002463.SZ",
+     "name": "HDGF",
+     "price": 67.68,
+     "prob": 0.698,
+     "rank": 1,
+     "r6m": -55.7,
+     "from_hi": -56.3,
+     "volu_ratio": 0.88,
+     "passed": [
+      "صورت مالی",
+      "بافت"
+     ],
+     "health": "5/5",
+     "canslim": "2/7",
+     "buffett": "4/5",
+     "quality": "⭐۴/۵"
+    },
+    {
      "ticker": "300812.SZ",
      "name": "ETMADE",
      "price": 14.46,
-     "prob": 0.7,
-     "rank": 1,
+     "prob": 0.684,
+     "rank": 2,
      "r6m": -50.7,
      "from_hi": -70.0,
      "volu_ratio": 0.85,
@@ -67,28 +119,29 @@
      "quality": "⭐۱/۵ (۱ نامعلوم)"
     },
     {
-     "ticker": "603228.SS",
-     "name": "SHENZHEN KINWONG ELECTRONIC CO",
-     "price": 48.4,
-     "prob": 0.679,
-     "rank": 2,
-     "r6m": -33.2,
-     "from_hi": -56.7,
-     "volu_ratio": 0.62,
+     "ticker": "300394.SZ",
+     "name": "TFC",
+     "price": 126.57,
+     "prob": 0.683,
+     "rank": 3,
+     "r6m": -58.1,
+     "from_hi": -64.2,
+     "volu_ratio": 1.0,
      "passed": [
-      "صورت مالی"
+      "صورت مالی",
+      "بافت"
      ],
      "health": "5/5",
-     "canslim": "1/7",
-     "buffett": "2/5",
-     "quality": "⭐۳/۵ ⚠️رقیق‌شدن"
+     "canslim": "2/7",
+     "buffett": "5/5",
+     "quality": "⭐۳/۵"
     },
     {
      "ticker": "002970.SZ",
      "name": "STREAMAX",
      "price": 29.03,
-     "prob": 0.67,
-     "rank": 3,
+     "prob": 0.666,
+     "rank": 4,
      "r6m": -45.7,
      "from_hi": -64.6,
      "volu_ratio": 0.67,
@@ -101,55 +154,37 @@
      "quality": "⭐۳/۵"
     },
     {
-     "ticker": "301607.SZ",
-     "name": "EVTECH",
-     "price": 26.36,
-     "prob": 0.63,
-     "rank": 4,
-     "r6m": -49.6,
-     "from_hi": -54.1,
-     "volu_ratio": 0.54,
-     "passed": [
-      "بافت"
-     ],
-     "health": "4/5",
-     "canslim": "2/7",
-     "buffett": "4/5",
-     "quality": "⭐۲/۵"
-    },
-    {
-     "ticker": "300684.SZ",
-     "name": "JONES TECH PLC",
-     "price": 45.98,
-     "prob": 0.609,
+     "ticker": "300964.SZ",
+     "name": "ALLFAVOR",
+     "price": 62.3,
+     "prob": 0.641,
      "rank": 5,
-     "r6m": -24.6,
-     "from_hi": -61.5,
-     "volu_ratio": 0.69,
+     "r6m": -27.7,
+     "from_hi": -27.7,
+     "volu_ratio": 0.64,
      "passed": [
-      "صورت مالی",
-      "بافت"
+      "صورت مالی"
      ],
      "health": "5/5",
-     "canslim": "1/7",
-     "buffett": "4/5",
-     "quality": "⭐۳/۵"
+     "canslim": "2/7",
+     "buffett": "2/5",
+     "quality": "⭐۱/۵ (۱ نامعلوم)"
     }
    ],
-   "checked": 32,
-   "dropped": 27,
+   "checked": 12,
+   "dropped": 7,
    "market_up": false,
-   "median_prob": 0.308
+   "median_prob": 0.305
   },
   "in": {
    "data_date": "2027-01-01",
-   "scored": 716,
+   "scored": 725,
    "picks": [
     {
      "ticker": "LOTUSDEV.NS",
      "name": "SRI LOTUS DEVELOPERS AND REALTY Ltd.",
      "price": 188.42,
-     "prob": 0.612,
+     "prob": 0.548,
      "rank": 1,
      "r6m": 26.5,
      "from_hi": -24.0,
@@ -166,7 +201,7 @@
      "ticker": "STLTECH.NS",
      "name": "Sterlite Technologies Ltd.",
      "price": 578.85,
-     "prob": 0.459,
+     "prob": 0.442,
      "rank": 2,
      "r6m": -2.0,
      "from_hi": -43.1,
@@ -180,73 +215,71 @@
      "quality": "⭐۴/۵"
     },
     {
-     "ticker": "SHILPAMED.NS",
-     "name": "Shilpa Medicare Ltd.",
-     "price": 936.35,
-     "prob": 0.426,
+     "ticker": "WELCORP.NS",
+     "name": "Welspun Corp Ltd.",
+     "price": 2320.4,
+     "prob": 0.411,
      "rank": 3,
-     "r6m": 64.2,
-     "from_hi": -12.8,
-     "volu_ratio": 0.57,
-     "passed": [
-      "صورت مالی",
-      "کن‌اسلیم"
-     ],
-     "health": "5/5",
-     "canslim": "5/7",
-     "buffett": "2/5",
-     "quality": "⭐۴/۵ ⚠️رقیق‌شدن"
-    },
-    {
-     "ticker": "JAYNECOIND.NS",
-     "name": "Jayaswal Neco Industries Ltd.",
-     "price": 85.83,
-     "prob": 0.423,
-     "rank": 4,
-     "r6m": 0.2,
-     "from_hi": -25.5,
-     "volu_ratio": 0.65,
-     "passed": [
-      "صورت مالی",
-      "بافت"
-     ],
-     "health": "5/5",
-     "canslim": "3/7",
-     "buffett": "4/5",
-     "quality": "⭐۳/۵ (۱ نامعلوم)"
-    },
-    {
-     "ticker": "MANYAVAR.NS",
-     "name": "Vedant Fashions Ltd.",
-     "price": 469.15,
-     "prob": 0.416,
-     "rank": 5,
-     "r6m": 18.5,
-     "from_hi": -19.9,
-     "volu_ratio": 0.16,
+     "r6m": 57.0,
+     "from_hi": -18.4,
+     "volu_ratio": 0.32,
      "passed": [
       "بافت"
      ],
      "health": "3/5",
-     "canslim": "1/7",
+     "canslim": "3/7",
      "buffett": "5/5",
-     "quality": "⭐۳/۵"
+     "quality": "⭐۱/۵ (۱ نامعلوم)"
+    },
+    {
+     "ticker": "SUNFLAG.NS",
+     "name": "Sunflag Iron & Steel Company Ltd.",
+     "price": 371.45,
+     "prob": 0.402,
+     "rank": 4,
+     "r6m": 9.8,
+     "from_hi": -21.7,
+     "volu_ratio": 0.46,
+     "passed": [
+      "صورت مالی"
+     ],
+     "health": "5/5",
+     "canslim": "2/7",
+     "buffett": "3/5",
+     "quality": "⭐۲/۵"
+    },
+    {
+     "ticker": "ASHOKA.NS",
+     "name": "Ashoka Buildcon Ltd.",
+     "price": 103.77,
+     "prob": 0.39,
+     "rank": 5,
+     "r6m": -21.5,
+     "from_hi": -39.7,
+     "volu_ratio": 0.71,
+     "passed": [
+      "بافت"
+     ],
+     "health": "4/5",
+     "canslim": "2/7",
+     "buffett": "4/5",
+     "quality": "⭐۱/۵"
     }
    ],
-   "checked": 22,
-   "dropped": 17,
+   "checked": 20,
+   "dropped": 15,
    "market_up": true,
-   "median_prob": 0.134
+   "median_prob": 0.132
   },
   "jp": {
    "data_date": "2026-12-30",
-   "scored": 1499,
+   "scored": 1500,
    "picks": [
     {
      "ticker": "4165.T",
      "name": "PLAID INC",
      "price": 221.0,
-     "prob": 0.895,
+     "prob": 0.88,
      "rank": 1,
      "r6m": -51.0,
      "from_hi": -74.5,
@@ -260,11 +293,29 @@
      "quality": "⭐۳/۵"
     },
     {
+     "ticker": "5802.T",
+     "name": "SUMITOMO ELECTRIC INDUSTRIES",
+     "price": 1589.0,
+     "prob": 0.826,
+     "rank": 2,
+     "r6m": -47.6,
+     "from_hi": -54.1,
+     "volu_ratio": 0.78,
+     "passed": [
+      "صورت مالی",
+      "بافت"
+     ],
+     "health": "5/5",
+     "canslim": "4/7",
+     "buffett": "4/5",
+     "quality": "⭐۴/۵"
+    },
+    {
      "ticker": "4477.T",
      "name": "BASE INC",
      "price": 321.0,
-     "prob": 0.792,
-     "rank": 2,
+     "prob": 0.791,
+     "rank": 3,
      "r6m": 27.5,
      "from_hi": -19.2,
      "volu_ratio": 0.47,
@@ -280,8 +331,8 @@
      "ticker": "7803.T",
      "name": "BUSHIROAD INC",
      "price": 525.0,
-     "prob": 0.778,
-     "rank": 3,
+     "prob": 0.763,
+     "rank": 4,
      "r6m": 103.1,
      "from_hi": -3.7,
      "volu_ratio": 0.68,
@@ -292,40 +343,57 @@
      "canslim": "4/7",
      "buffett": "2/5",
      "quality": "⭐۳/۵"
+    },
+    {
+     "ticker": "6994.T",
+     "name": "SHIZUKI ELECTRIC CO INC",
+     "price": 993.0,
+     "prob": 0.758,
+     "rank": 5,
+     "r6m": -31.1,
+     "from_hi": -31.1,
+     "volu_ratio": 0.71,
+     "passed": [
+      "صورت مالی"
+     ],
+     "health": "5/5",
+     "canslim": "2/7",
+     "buffett": "3/5",
+     "quality": "⭐۳/۵"
     }
    ],
-   "checked": 40,
-   "dropped": 37,
+   "checked": 28,
+   "dropped": 23,
    "market_up": true,
-   "median_prob": 0.258
+   "median_prob": 0.245
   },
   "tw": {
    "data_date": "2026-12-31",
    "scored": 1200,
    "picks": [
     {
-     "ticker": "7805.TWO",
-     "name": "QNAP",
-     "price": 513.0,
-     "prob": 0.631,
+     "ticker": "7717.TWO",
+     "name": "LIGHTEL CORPORATION",
+     "price": 629.0,
+     "prob": 0.693,
      "rank": 1,
-     "r6m": -0.2,
-     "from_hi": -17.4,
-     "volu_ratio": 1.97,
+     "r6m": 43.9,
+     "from_hi": -31.5,
+     "volu_ratio": 2.13,
      "passed": [
       "صورت مالی",
       "بافت"
      ],
      "health": "5/5",
-     "canslim": "2/7",
-     "buffett": "4/5",
-     "quality": "⭐۲/۵ (۱ نامعلوم) ⚠️رقیق‌شدن"
+     "canslim": "4/7",
+     "buffett": "5/5",
+     "quality": "⭐۳/۵ (۱ نامعلوم) ⚠️رقیق‌شدن"
     },
     {
      "ticker": "6925.TWO",
      "name": "eLand",
      "price": 112.0,
-     "prob": 0.6,
+     "prob": 0.631,
      "rank": 2,
      "r6m": 88.2,
      "from_hi": -21.1,
@@ -339,45 +407,29 @@
      "quality": "⭐۲/۵ (۱ نامعلوم) ⚠️رقیق‌شدن"
     },
     {
-     "ticker": "4157.TWO",
-     "name": "TAIGEN BIOPHARMACEUTICALS HLDGS",
-     "price": 8.06,
-     "prob": 0.581,
+     "ticker": "7805.TWO",
+     "name": "QNAP",
+     "price": 513.0,
+     "prob": 0.631,
      "rank": 3,
-     "r6m": -6.4,
-     "from_hi": -48.3,
-     "volu_ratio": 0.63,
+     "r6m": -0.2,
+     "from_hi": -17.4,
+     "volu_ratio": 1.97,
      "passed": [
-      "صورت مالی"
+      "صورت مالی",
+      "بافت"
      ],
      "health": "5/5",
-     "canslim": "0/7",
+     "canslim": "2/7",
      "buffett": "4/5",
-     "quality": "⭐۱/۵"
-    },
-    {
-     "ticker": "3558.TWO",
-     "name": "SENAO NETWORKS INC",
-     "price": 135.0,
-     "prob": 0.58,
-     "rank": 4,
-     "r6m": 2.0,
-     "from_hi": -6.2,
-     "volu_ratio": 3.3,
-     "passed": [
-      "صورت مالی"
-     ],
-     "health": "5/5",
-     "canslim": "4/7",
-     "buffett": "2/5",
-     "quality": "⭐۲/۵"
+     "quality": "⭐۲/۵ (۱ نامعلوم) ⚠️رقیق‌شدن"
     },
     {
      "ticker": "5511.TWO",
      "name": "TE CHANG CONSTRUCTION",
      "price": 76.0,
-     "prob": 0.578,
-     "rank": 5,
+     "prob": 0.609,
+     "rank": 4,
      "r6m": 21.9,
      "from_hi": 0.0,
      "volu_ratio": 0.59,
@@ -388,12 +440,30 @@
      "canslim": "3/7",
      "buffett": "5/5",
      "quality": "⭐۲/۵"
+    },
+    {
+     "ticker": "6739.TWO",
+     "name": "GUTC",
+     "price": 628.0,
+     "prob": 0.604,
+     "rank": 5,
+     "r6m": -39.6,
+     "from_hi": -62.8,
+     "volu_ratio": 0.45,
+     "passed": [
+      "صورت مالی",
+      "بافت"
+     ],
+     "health": "5/5",
+     "canslim": "2/7",
+     "buffett": "5/5",
+     "quality": "⭐۲/۵ (۱ نامعلوم)"
     }
    ],
-   "checked": 25,
-   "dropped": 20,
+   "checked": 9,
+   "dropped": 4,
    "market_up": false,
-   "median_prob": 0.349
+   "median_prob": 0.315
   },
   "kr": {
    "data_date": "2026-12-30",
@@ -402,7 +472,7 @@
    "checked": 40,
    "dropped": 40,
    "market_up": false,
-   "median_prob": 0.52
+   "median_prob": 0.513
   },
   "hk": {
    "data_date": "2026-12-31",
@@ -411,7 +481,7 @@
    "checked": 40,
    "dropped": 40,
    "market_up": false,
-   "median_prob": 0.365
+   "median_prob": 0.348
   },
   "gb": {
    "data_date": "2026-12-31",
@@ -420,7 +490,7 @@
    "checked": 40,
    "dropped": 40,
    "market_up": true,
-   "median_prob": 0.018
+   "median_prob": 0.021
   },
   "de": {
    "data_date": "2026-12-31",
@@ -429,43 +499,25 @@
    "checked": 1,
    "dropped": 1,
    "market_up": true,
-   "median_prob": 0.001
+   "median_prob": 0.0
   },
   "ca": {
    "data_date": "2026-12-31",
-   "scored": 578,
-   "picks": [
-    {
-     "ticker": "ALC.TO",
-     "name": "ALGOMA CENTRAL",
-     "price": 35.83,
-     "prob": 0.704,
-     "rank": 1,
-     "r6m": 70.1,
-     "from_hi": -1.0,
-     "volu_ratio": 1.27,
-     "passed": [
-      "کن‌اسلیم"
-     ],
-     "health": "3/5",
-     "canslim": "6/7",
-     "buffett": "1/5",
-     "quality": "⭐۴/۵ (۱ نامعلوم)"
-    }
-   ],
-   "checked": 40,
-   "dropped": 39,
-   "market_up": true,
-   "median_prob": 0.125
-  },
-  "au": {
-   "data_date": "2026-12-31",
-   "scored": 463,
+   "scored": 572,
    "picks": [],
    "checked": 40,
    "dropped": 40,
    "market_up": true,
-   "median_prob": 0.155
+   "median_prob": 0.142
+  },
+  "au": {
+   "data_date": "2026-12-31",
+   "scored": 465,
+   "picks": [],
+   "checked": 40,
+   "dropped": 40,
+   "market_up": true,
+   "median_prob": 0.166
   }
  }
 }

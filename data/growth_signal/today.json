@@ -1,91 +1,89 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "markets": {
   "us": {
    "data_date": "2026-12-31",
-   "scored": 1473,
-   "technical": 130,
-   "checked": 7,
+   "scored": 1485,
+   "technical": 134,
+   "checked": 8,
    "signals": [
     {
-     "ticker": "GRMN",
-     "name": "Garmin",
-     "price": 285.51,
-     "setups": [
-      "trend",
-      "vcp",
-      "pullback"
-     ],
-     "tech_rank": 0.502,
-     "fundamentals": [
-      "صورت مالی",
-      "بافت",
-      "سود پیاپی (SEC)"
-     ],
-     "quality": "⭐۲/۵",
-     "profit_streak": 7,
-     "profit_basis": "گزارش رسمی SEC، نسبت به همان فصل سال قبل",
-     "profit_more": true,
-     "chart": "روند صعودی",
-     "chart_score": 1.0,
-     "sec": {
-      "date": "2027-01-01",
-      "period_end": "2026-09-26",
-      "stale": false,
-      "derived": false,
-      "revenue_yoy": 12.2,
-      "net_income_yoy": 34.9,
-      "eps_yoy": 34.6,
-      "profit_streak_yoy": 7,
-      "revenue_streak_yoy": 8,
-      "operating_margin": 30.8,
-      "margin_up": true,
-      "net_margin": 27.3,
-      "one_off": false,
-      "revenue_ttm": 7886612000,
-      "net_income_ttm": 2017340000,
-      "eps_ttm": 10.41
-     },
-     "k8": []
-    },
-    {
-     "ticker": "NXPI",
-     "name": "NXP Semiconductors",
-     "price": 261.78,
+     "ticker": "PRVA",
+     "name": "Privia Health Group, Inc.",
+     "price": 25.59,
      "setups": [
       "trend",
       "pullback",
       "longpat"
      ],
-     "tech_rank": 0.474,
+     "tech_rank": 0.389,
      "fundamentals": [
-      "بافت",
+      "صورت مالی",
+      "سود پیاپی (SEC)"
+     ],
+     "quality": "⭐۳/۵",
+     "profit_streak": 2,
+     "profit_basis": "گزارش رسمی SEC، نسبت به همان فصل سال قبل",
+     "profit_more": false,
+     "chart": "سقف دوقلو (هشدار)، فنجان‌ودسته (نزدیک سقف)",
+     "chart_score": 1.5,
+     "sec": {
+      "date": "2027-01-02",
+      "period_end": "2026-09-30",
+      "stale": false,
+      "derived": false,
+      "revenue_yoy": 13.2,
+      "net_income_yoy": 96.6,
+      "eps_yoy": 100.0,
+      "profit_streak_yoy": 2,
+      "revenue_streak_yoy": 8,
+      "operating_margin": 3.1,
+      "margin_up": true,
+      "net_margin": 2.1,
+      "one_off": false,
+      "revenue_ttm": 2434610000,
+      "net_income_ttm": 34750000,
+      "eps_ttm": 0.27
+     },
+     "k8": []
+    },
+    {
+     "ticker": "OUT",
+     "name": "Outfront Media",
+     "price": 33.33,
+     "setups": [
+      "trend",
+      "pullback",
+      "longpat"
+     ],
+     "tech_rank": 0.333,
+     "fundamentals": [
       "کیفیت رشد",
       "سود پیاپی (SEC)"
      ],
-     "quality": "⭐۴/۵",
-     "profit_streak": 3,
+     "quality": "⭐۴/۵ ⚠️رقیق‌شدن",
+     "profit_streak": 5,
      "profit_basis": "گزارش رسمی SEC، نسبت به همان فصل سال قبل",
      "profit_more": true,
-     "chart": "مثلث صعودی",
-     "chart_score": 2.0,
+     "chart": "سقف دوقلو (هشدار)، سرووشانه معکوس (شکست)، فنجان‌ودسته (شکست سقف)",
+     "chart_score": 3.0,
      "sec": {
-      "date": "2027-01-01",
-      "period_end": "2026-09-27",
+      "date": "2027-01-02",
+      "period_end": "2026-09-30",
       "stale": false,
       "derived": false,
-      "revenue_yoy": 19.3,
-      "net_income_yoy": 40.1,
-      "eps_yoy": 40.3,
-      "profit_streak_yoy": 3,
-      "revenue_streak_yoy": 4,
-      "operating_margin": 32.4,
-      "margin_up": true,
-      "net_margin": 23.3,
+      "revenue_yoy": 9.3,
+      "net_income_yoy": 26.3,
+      "eps_yoy": 24.1,
+      "profit_streak_yoy": 5,
+      "revenue_streak_yoy": 5,
+      "operating_margin": 20.1,
+      "margin_up": false,
+      "net_margin": 12.7,
       "one_off": false,
-      "revenue_ttm": 13798000000,
-      "net_income_ttm": 3228000000,
-      "eps_ttm": 12.73
+      "revenue_ttm": 1976500000,
+      "net_income_ttm": 258200000,
+      "eps_ttm": 1.48
      },
      "k8": []
     }
@@ -96,91 +94,44 @@
     "ext": 0,
     "rsi": 0,
     "earn": 0,
-    "fund": 5
+    "fund": 6
    }
   },
   "cn": {
    "data_date": "2026-12-31",
    "scored": 1500,
-   "technical": 42,
-   "checked": 12,
+   "technical": 43,
+   "checked": 11,
    "signals": [],
    "market_up50": false,
    "cap": 2,
    "dropped": {
-    "ext": 10,
-    "rsi": 2,
+    "ext": 11,
+    "rsi": 1,
     "earn": 0,
-    "fund": 12
+    "fund": 11
    }
   },
   "in": {
    "data_date": "2027-01-01",
-   "scored": 716,
+   "scored": 725,
    "technical": 77,
-   "checked": 17,
-   "signals": [
-    {
-     "ticker": "APOLLOHOSP.NS",
-     "name": "Apollo Hospitals Enterprise Ltd.",
-     "price": 9628.5,
-     "setups": [
-      "trend",
-      "vcp",
-      "longpat"
-     ],
-     "tech_rank": 0.031,
-     "fundamentals": [
-      "کن‌اسلیم",
-      "کیفیت رشد",
-      "سود پیاپی"
-     ],
-     "quality": "⭐۴/۵",
-     "profit_streak": 4,
-     "profit_basis": "فصل‌به‌فصل",
-     "profit_more": true,
-     "chart": "شکست سقف ۵۲ هفته",
-     "chart_score": 1.7,
-     "sec": null,
-     "k8": []
-    },
-    {
-     "ticker": "WELSPUNLIV.NS",
-     "name": "Welspun Living Ltd.",
-     "price": 266.3,
-     "setups": [
-      "trend",
-      "pullback"
-     ],
-     "tech_rank": 0.73,
-     "fundamentals": [
-      "کیفیت رشد",
-      "سود پیاپی"
-     ],
-     "quality": "⭐۴/۵",
-     "profit_streak": 3,
-     "profit_basis": "فصل‌به‌فصل",
-     "profit_more": true,
-     "chart": "روند صعودی",
-     "chart_score": 1.0,
-     "sec": null,
-     "k8": []
-    }
-   ],
+   "checked": 16,
+   "signals": [],
    "market_up50": true,
    "cap": 8,
    "dropped": {
     "ext": 1,
     "rsi": 0,
     "earn": 0,
-    "fund": 15
+    "fund": 16
    }
   },
   "jp": {
    "data_date": "2026-12-30",
-   "scored": 1499,
-   "technical": 221,
-   "checked": 16,
+   "scored": 1500,
+   "technical": 222,
+   "checked": 17,
    "signals": [],
    "market_up50": true,
    "cap": 8,
@@ -188,58 +139,58 @@
     "ext": 3,
     "rsi": 0,
     "earn": 0,
-    "fund": 16
+    "fund": 17
    }
   },
   "tw": {
    "data_date": "2026-12-31",
    "scored": 1200,
-   "technical": 51,
-   "checked": 7,
+   "technical": 52,
+   "checked": 6,
    "signals": [],
    "market_up50": false,
    "cap": 2,
    "dropped": {
-    "ext": 17,
+    "ext": 18,
     "rsi": 1,
     "earn": 0,
-    "fund": 7
+    "fund": 6
    }
   },
   "kr": {
    "data_date": "2026-12-30",
    "scored": 1200,
-   "technical": 42,
-   "checked": 15,
+   "technical": 41,
+   "checked": 16,
    "signals": [],
-   "market_up50": true,
-   "cap": 8,
+   "market_up50": false,
+   "cap": 2,
    "dropped": {
-    "ext": 13,
+    "ext": 12,
     "rsi": 0,
     "earn": 0,
-    "fund": 15
+    "fund": 16
    }
   },
   "hk": {
    "data_date": "2026-12-31",
    "scored": 1000,
-   "technical": 53,
-   "checked": 20,
+   "technical": 52,
+   "checked": 21,
    "signals": [],
    "market_up50": false,
    "cap": 2,
    "dropped": {
-    "ext": 6,
+    "ext": 5,
     "rsi": 3,
     "earn": 0,
-    "fund": 20
+    "fund": 21
    }
   },
   "gb": {
    "data_date": "2026-12-31",
    "scored": 346,
-   "technical": 54,
+   "technical": 55,
    "checked": 30,
    "signals": [],
    "market_up50": true,
@@ -268,8 +219,8 @@
   },
   "ca": {
    "data_date": "2026-12-31",
-   "scored": 578,
-   "technical": 56,
+   "scored": 572,
+   "technical": 55,
    "checked": 22,
    "signals": [],
    "market_up50": false,
@@ -283,7 +234,7 @@
   },
   "au": {
    "data_date": "2026-12-31",
-   "scored": 463,
+   "scored": 465,
    "technical": 42,
    "checked": 25,
    "signals": [],
